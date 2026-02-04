@@ -8,9 +8,9 @@ import {
   NavButtons,
   Button
 } from "./Cards.styled";
-import { words } from "./utils/enums";
 
-export const Cards = () => {
+
+export const Cards = ({words}) => {
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
 

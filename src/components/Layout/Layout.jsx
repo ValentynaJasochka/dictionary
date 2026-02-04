@@ -1,4 +1,4 @@
-import { Container, Navigation } from "./Layout.styled";
+import { Container, Navigation, StyledLink } from "./Layout.styled";
 import { Outlet } from "react-router"
 // import {  Outlet } from 'react-router-dom';
 export const Layout = ({children}) => {
@@ -6,19 +6,15 @@ export const Layout = ({children}) => {
   return (
     <Container>
       <header>
-        <div>
           <Navigation>
-            <li></li>
-            <li></li>
-            <li></li>
+            <StyledLink to="/english" >English</StyledLink >
+            <StyledLink to="/polish" >Polish</StyledLink >
           </Navigation>
-        </div>
       </header>
       <main>
-        {children}
-        <Outlet>
+        {/* {children} */}
+        <Outlet/>
           
-        </Outlet>
         </main>
     </Container>
   );
