@@ -1,4 +1,5 @@
 import { Tooltip } from "../Tooltip/Tooltip";
+import { LanguageIcon } from "../Icons/Icons";
 import {
   HeaderWrapper,
   Navigation,
@@ -15,6 +16,7 @@ export const Header = ({ languages, onSelect, addLanguage }) => {
             key={lang.id}
             onClick={() => onSelect(lang.id)}
           >
+            <LanguageIcon />
             {lang.label}
           </StyledLink>
         ))}

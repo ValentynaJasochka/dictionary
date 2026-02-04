@@ -14,13 +14,19 @@ export const SidebarWrapper = styled.aside`
 `;
 
 export const Topic = styled.div`
+  display: flex;
+  align-items: center;
   font-size: 16px;
   font-weight: 600;
   margin-bottom: 16px;
+  gap: 10px;
   cursor: pointer;
 `;
 
 export const Folder = styled.div`
+  display: flex;
+  align-items: center;
+  gap: 8px;
   margin-left: 20px;
   margin-bottom: 12px;
   font-size: 15px;

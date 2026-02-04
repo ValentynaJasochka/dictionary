@@ -15,7 +15,7 @@ export const Cards = ({ words }) => {
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
 
-  const current = words[index];
+  const current = words[index]||{ word: "No words", sentence: "", translate: "", sentence_translate: "" };
 
   const handleNext = () => {
     setFlipped(false);

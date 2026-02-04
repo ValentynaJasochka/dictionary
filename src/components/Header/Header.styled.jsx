@@ -20,6 +20,9 @@ export const StyledLink = styled.button`
   font-weight: 600;
   color: #111827;
   cursor: pointer;
+   display: flex;
+ align-items: center;
+ gap: 8px;
 
   &:hover,
   &:focus {

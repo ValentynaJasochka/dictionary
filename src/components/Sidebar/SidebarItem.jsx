@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Topic, Folder } from "./Sidebar.styled";
+import { FolderIcon, ListIcon } from "../Icons/Icons";
 
 export const SidebarItem = ({ topic, onSelectWords }) => {
   const [open, setOpen] = useState(false);
@@ -7,15 +8,14 @@ export const SidebarItem = ({ topic, onSelectWords }) => {
   return (
     <div>
       <Topic onClick={() => setOpen(!open)}>
-        {open ? "▾" : "▸"} {topic.name}
+        <FolderIcon />
+        {topic.name}
       </Topic>
 
       {open &&
-        topic.folders.map(folder => (
-          <Folder
-            key={folder.name}
-            onClick={() => onSelectWords(folder.words)}
-          >
+        topic.folders.map((folder) => (
+          <Folder key={folder.name} onClick={() => onSelectWords(folder.words)}>
+             <ListIcon />
             {folder.name}
           </Folder>
         ))}
