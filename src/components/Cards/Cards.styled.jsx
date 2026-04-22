@@ -9,8 +9,8 @@ export const CardWrapper = styled.div`
 `;
 
 export const Card = styled.div`
-  width: 400px;
-  height: 300px;
+  width: ${({ quiz }) => (quiz ? "680px" : "400px")};
+  height: ${({ quiz }) => (quiz ? "460px" : "300px")};
   perspective: 1000px;
   cursor: pointer;
 `;
@@ -32,8 +32,10 @@ export const CardSide = styled.div`
   backface-visibility: hidden;
   background: #f9fafb;
   border-radius: 12px;
-  padding: 20px;
+  padding: 28px;
   box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  overflow-y: auto;
+  box-sizing: border-box;
 `;
 
 export const CardFront = styled(CardSide)`
@@ -58,7 +60,16 @@ export const Word = styled.h2`
 export const Sentence = styled.p`
   font-size: 18px;
   color: #555;
-  text-align: center;
+  text-align: left;
+`;
+
+export const Label = styled.h3`
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #6b7280;
+  margin-bottom: 12px;
 `;
 
 export const NavButtons = styled.div`

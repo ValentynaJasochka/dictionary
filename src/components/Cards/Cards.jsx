@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import {
   CardWrapper,
   Card,
@@ -8,14 +8,21 @@ import {
   NavButtons,
   Button,
   Word,
-  Sentence
+  Sentence,
+  Label
 } from "./Cards.styled";
 
-export const Cards = ({ words }) => {
+export const Cards = ({ words, mode }) => {
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
 
-  const current = words[index]||{ word: "No words", sentence: "", translate: "", sentence_translate: "" };
+  useEffect(() => {
+    setIndex(0);
+    setFlipped(false);
+  }, [words]);
+
+  const current = words[index] || {};
+  const isQuiz = mode === "quiz";
 
   const handleNext = () => {
     setFlipped(false);
@@ -26,19 +33,44 @@ export const Cards = ({ words }) => {
     setFlipped(false);
     if (index > 0) setIndex(index - 1);
   };
-
+const renderWithBreaks = (text) => {
+  return text.split(/<br\s*\/?>/).map((part, i) => (
+    <span key={i}>
+      {part}
+      <br />
+    </span>
+  ));
+};
   return (
     <CardWrapper>
-      <Card onClick={() => setFlipped(!flipped)}>
+      <Card onClick={() => setFlipped(!flipped)} quiz={isQuiz}>
         <CardInner flipped={flipped}>
           <CardFront>
-            <Word>{current.word}</Word>
-            <Sentence>{current.sentence}</Sentence>
+            {isQuiz ? (
+              <>
+                <Word>{current.question}</Word>
+                <Sentence>{renderWithBreaks(current["clever answer"])}</Sentence>
+              </>
+            ) : (
+              <>
+                <Word>{current.word}</Word>
+                <Sentence>{current.sentence}</Sentence>
+              </>
+            )}
           </CardFront>
 
           <CardBack>
-            <Word>{current.translate}</Word>
-            <Sentence>{current.sentence_translate}</Sentence>
+            {isQuiz ? (
+              <>
+                <Label>My answer</Label>
+                <Sentence>{renderWithBreaks(current["my answer"])}</Sentence>
+              </>
+            ) : (
+              <>
+                <Word>{current.translate}</Word>
+                <Sentence>{current.sentence_translate}</Sentence>
+              </>
+            )}
           </CardBack>
         </CardInner>
       </Card>

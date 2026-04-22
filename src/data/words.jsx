@@ -350,6 +350,27 @@ export const WORDS = [
                 sentence: "Better irrigation increased crop yield.",
                 sentence_translate: "Краще зрошення підвищило врожайність.",
               },
+              {
+                word: "contaminate",
+                translate: "забруднювати",
+                sentence: "The flood contaminated large areas of farmland.",
+                sentence_translate:
+                  "Повінь забруднила великі сільськогосподарські території.",
+              },
+
+              {
+                word: "vulnerable",
+                translate: "вразливий",
+                sentence: "Children are particularly vulnerable to disease.",
+                sentence_translate: "Діти особливо вразливі до хвороб.",
+              },
+              {
+                word: "conserve",
+                translate: "зберігати / заощаджувати",
+                sentence: "The program aims to conserve natural resources.",
+                sentence_translate:
+                  "Програма спрямована на збереження природних ресурсів.",
+              },
             ],
           },
         ],
@@ -390,6 +411,12 @@ export const WORDS = [
                 translate: "розслідування / запит",
                 sentence: "An inquiry was launched by the government.",
                 sentence_translate: "Уряд розпочав розслідування.",
+              },
+              {
+                word: "plaintiff",
+                translate: "позивач",
+                sentence: "The plaintiff demanded financial compensation.",
+                sentence_translate: "Позивач вимагав фінансової компенсації.",
               },
             ],
           },
@@ -467,6 +494,19 @@ export const WORDS = [
                 sentence: "New facts emerged during the interview.",
                 sentence_translate: "Під час інтервʼю зʼявилися нові факти.",
               },
+              {
+                word: "literate",
+                translate: "грамотний; освічений",
+                sentence: "Most young people today are digitally literate.",
+                sentence_translate:
+                  "Більшість молодих людей сьогодні є цифрово грамотними.",
+              },
+              {
+                word: "intentional",
+                translate: "навмисний, умисний",
+                sentence: "His actions were clearly intentional.",
+                sentence_translate: "Його дії були очевидно навмисними.",
+              },
             ],
           },
           {
@@ -525,6 +565,13 @@ export const WORDS = [
                 translate: "зміцнювати",
                 sentence: "The structure was reinforced.",
                 sentence_translate: "Конструкцію було зміцнено.",
+              },
+              {
+                word: "insufficient",
+                translate: "недостатній",
+                sentence: "The evidence was insufficient to prove guilt.",
+                sentence_translate:
+                  "Доказів було недостатньо, щоб довести провину.",
               },
             ],
           },

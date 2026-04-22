@@ -23,16 +23,18 @@
 import { useState } from "react";
 import { INITIAL_LANGUAGES } from "./data/languages";
 import { WORDS } from "./data/words";
+import { WORDS as QUIZ_DATA } from "./data/jsQuestions";
 import { DictionaryPage } from "./pages/DictionaryPage";
 
 export const App = () => {
   const [languages, setLanguages] = useState(INITIAL_LANGUAGES);
   const [activeLanguage, setActiveLanguage] = useState("en");
   const [activeWords, setActiveWords] = useState([]);
+  const [mode, setMode] = useState("dictionary");
 
   const addLanguage = () => {
     if (languages.length >= 5) return;
-    const newLang = { id: "de", label: "German" }; // тимчасово
+    const newLang = { id: "de", label: "German" };
     setLanguages(prev => [...prev, newLang]);
   };
 
@@ -45,6 +47,9 @@ export const App = () => {
       activeWords={activeWords}
       setActiveWords={setActiveWords}
       addLanguage={addLanguage}
+      mode={mode}
+      setMode={setMode}
+      quizData={QUIZ_DATA}
     />
   );
 };

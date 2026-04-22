@@ -1,13 +1,14 @@
 import { Tooltip } from "../Tooltip/Tooltip";
-import { LanguageIcon } from "../Icons/Icons";
+import { LanguageIcon, QuizIcon } from "../Icons/Icons";
 import {
   HeaderWrapper,
   Navigation,
   StyledLink,
-  AddButton
+  AddButton,
+  Divider
 } from "./Header.styled";
 
-export const Header = ({ languages, onSelect, addLanguage }) => {
+export const Header = ({ languages, onSelect, addLanguage, mode, onQuizSelect }) => {
   return (
     <HeaderWrapper>
       <Navigation>
@@ -15,6 +16,7 @@ export const Header = ({ languages, onSelect, addLanguage }) => {
           <StyledLink
             key={lang.id}
             onClick={() => onSelect(lang.id)}
+            active={mode === "dictionary"}
           >
             <LanguageIcon />
             {lang.label}
@@ -24,6 +26,13 @@ export const Header = ({ languages, onSelect, addLanguage }) => {
         <Tooltip text="Додати мову">
           <AddButton onClick={addLanguage}>+</AddButton>
         </Tooltip>
+
+        <Divider />
+
+        <StyledLink onClick={onQuizSelect} active={mode === "quiz"}>
+          <QuizIcon />
+          Quiz for interview
+        </StyledLink>
       </Navigation>
     </HeaderWrapper>
   );

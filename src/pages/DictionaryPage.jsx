@@ -17,35 +17,51 @@ export const DictionaryPage = ({
   activeWords,
   setActiveWords,
   addLanguage,
+  mode,
+  setMode,
+  quizData,
 }) => {
   const languageData = wordsData.find(
     item => item.language === activeLanguage
   );
 
+  const topics =
+    mode === "quiz"
+      ? quizData[0]?.topics || []
+      : languageData?.topics || [];
+
+  const handleModeSwitch = (newMode) => {
+    setMode(newMode);
+    setActiveWords([]);
+  };
+
   return (
     <PageWrapper>
       <Header
         languages={languages}
-        onSelect={setActiveLanguage}
+        onSelect={(id) => { handleModeSwitch("dictionary"); setActiveLanguage(id); }}
         addLanguage={addLanguage}
+        mode={mode}
+        onQuizSelect={() => handleModeSwitch("quiz")}
       />
 
       <Container>
         <Layout>
           <MainContent>
             <Sidebar
-              topics={languageData?.topics || []}
+              topics={topics}
               onSelectWords={setActiveWords}
             />
 
             <ContentArea>
               {activeWords.length > 0 && (
-                <Cards words={activeWords} />
+                <Cards words={activeWords} mode={mode} />
               )}
             </ContentArea>
           </MainContent>
         </Layout>
       </Container>
+
     </PageWrapper>
   );
 };
