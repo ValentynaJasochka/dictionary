@@ -1,0 +1,919 @@
+{
+  "name": "Сім’я та стосунки",
+  "sourceTopics": [
+    "Сім’я",
+    "Стосунки",
+    "Дружба",
+    "Знайомство",
+    "Допомога",
+    "Підтримка",
+    "Турбота",
+    "Спільні дії",
+    "Основні дієслова"
+  ],
+  "folders": [
+    {
+      "name": "A1",
+      "words": [
+        {
+          "word": "brother",
+          "translate": "брат",
+          "sentence": "My brother is ten years old.",
+          "sentence_translate": "Моєму братові десять років.",
+          "рівень": "A1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "cousin",
+          "translate": "двоюрідний брат; двоюрідна сестра",
+          "sentence": "My cousin lives near our house.",
+          "sentence_translate": "Мій двоюрідний брат живе неподалік від нашого будинку.",
+          "рівень": "A1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "dad",
+          "translate": "тато",
+          "sentence": "My dad cooks dinner.",
+          "sentence_translate": "Мій тато готує вечерю.",
+          "рівень": "A1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "family",
+          "translate": "сім’я; родина",
+          "sentence": "I love my family.",
+          "sentence_translate": "Я люблю свою родину.",
+          "рівень": "A1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "father",
+          "translate": "батько",
+          "sentence": "My father works at a school.",
+          "sentence_translate": "Мій батько працює в школі.",
+          "рівень": "A1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "friend",
+          "translate": "друг; подруга",
+          "sentence": "My friend sits next to me.",
+          "sentence_translate": "Мій друг сидить поруч зі мною.",
+          "рівень": "A1",
+          "тема": "Дружба"
+        },
+        {
+          "word": "grandfather",
+          "translate": "дідусь; дід",
+          "sentence": "My grandfather tells interesting stories.",
+          "sentence_translate": "Мій дідусь розповідає цікаві історії.",
+          "рівень": "A1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "grandma",
+          "translate": "бабуся",
+          "sentence": "My grandma makes delicious cakes.",
+          "sentence_translate": "Моя бабуся готує смачні торти.",
+          "рівень": "A1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "grandmother",
+          "translate": "бабуся",
+          "sentence": "My grandmother lives in a village.",
+          "sentence_translate": "Моя бабуся живе в селі.",
+          "рівень": "A1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "grandpa",
+          "translate": "дідусь",
+          "sentence": "I play chess with my grandpa.",
+          "sentence_translate": "Я граю в шахи зі своїм дідусем.",
+          "рівень": "A1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "mother",
+          "translate": "мати; мама",
+          "sentence": "My mother works in a shop.",
+          "sentence_translate": "Моя мама працює в магазині.",
+          "рівень": "A1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "mum",
+          "translate": "мама",
+          "sentence": "My mum reads me a story at bedtime.",
+          "sentence_translate": "Моя мама читає мені казку перед сном.",
+          "рівень": "A1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "name",
+          "translate": "ім’я; назва",
+          "sentence": "What is your name?",
+          "sentence_translate": "Як тебе звати?",
+          "рівень": "A1",
+          "тема": "Знайомство"
+        },
+        {
+          "word": "sister",
+          "translate": "сестра",
+          "sentence": "My sister is six years old.",
+          "sentence_translate": "Моїй сестрі шість років.",
+          "рівень": "A1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "aunt",
+          "translate": "тітка",
+          "sentence": "My aunt lives in a big city.",
+          "sentence_translate": "Моя тітка живе у великому місті.",
+          "рівень": "A1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "be called",
+          "translate": "називатися; мати ім’я",
+          "sentence": "What will your new puppy be called?",
+          "sentence_translate": "Як зватимуть твого нового цуцика?",
+          "рівень": "A1",
+          "тема": "Знайомство"
+        },
+        {
+          "word": "daughter",
+          "translate": "дочка; донька",
+          "sentence": "Their daughter is in my class.",
+          "sentence_translate": "Їхня донька навчається в моєму класі.",
+          "рівень": "A1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "granddaughter",
+          "translate": "онука",
+          "sentence": "Their granddaughter is five years old.",
+          "sentence_translate": "Їхній онуці п’ять років.",
+          "рівень": "A1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "grandparent",
+          "translate": "дідусь або бабуся",
+          "sentence": "My grandparents live near the sea.",
+          "sentence_translate": "Мої дідусь і бабуся живуть біля моря.",
+          "рівень": "A1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "grandson",
+          "translate": "онук",
+          "sentence": "Her grandson likes playing football.",
+          "sentence_translate": "Її онук любить грати у футбол.",
+          "рівень": "A1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "parent",
+          "translate": "хтось із батьків; батько або мати",
+          "sentence": "A parent must sign this form.",
+          "sentence_translate": "Хтось із батьків має підписати цю анкету.",
+          "рівень": "A1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "son",
+          "translate": "син",
+          "sentence": "Their son is in my class.",
+          "sentence_translate": "Їхній син навчається в моєму класі.",
+          "рівень": "A1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "uncle",
+          "translate": "дядько",
+          "sentence": "My uncle lives in a village.",
+          "sentence_translate": "Мій дядько живе в селі.",
+          "рівень": "A1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "help",
+          "translate": "допомагати",
+          "sentence": "Can you help me with this box?",
+          "sentence_translate": "Можеш допомогти мені з цією коробкою?",
+          "рівень": "A1",
+          "тема": "Основні дієслова"
+        }
+      ]
+    },
+    {
+      "name": "A2",
+      "words": [
+        {
+          "word": "husband",
+          "translate": "чоловік (у шлюбі)",
+          "sentence": "Her husband works at the local hospital.",
+          "sentence_translate": "Її чоловік працює в місцевій лікарні.",
+          "рівень": "A2",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "look after",
+          "translate": "доглядати; піклуватися про",
+          "sentence": "I look after my little brother after school.",
+          "sentence_translate": "Я доглядаю за своїм маленьким братом після школи.",
+          "рівень": "A2",
+          "тема": "Турбота"
+        },
+        {
+          "word": "married",
+          "translate": "одружений; заміжня",
+          "sentence": "My aunt is married and has two children.",
+          "sentence_translate": "Моя тітка заміжня й має двох дітей.",
+          "рівень": "A2",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "together",
+          "translate": "разом",
+          "sentence": "We do our homework together.",
+          "sentence_translate": "Ми разом робимо домашнє завдання.",
+          "рівень": "A2",
+          "тема": "Спільні дії"
+        },
+        {
+          "word": "wife",
+          "translate": "дружина",
+          "sentence": "His wife works at the local library.",
+          "sentence_translate": "Його дружина працює в місцевій бібліотеці.",
+          "рівень": "A2",
+          "тема": "Сім’я"
+        }
+      ]
+    },
+    {
+      "name": "B1",
+      "words": [
+        {
+          "word": "accompany",
+          "translate": "супроводжувати",
+          "sentence": "An adult must accompany children under twelve.",
+          "sentence_translate": "Дітей до дванадцяти років має супроводжувати дорослий.",
+          "рівень": "B1",
+          "тема": "Спільні дії"
+        },
+        {
+          "word": "assist",
+          "translate": "допомагати; сприяти",
+          "sentence": "A member of staff will assist you with your luggage.",
+          "sentence_translate": "Працівник допоможе вам із багажем.",
+          "рівень": "B1",
+          "тема": "Допомога"
+        },
+        {
+          "word": "aunt",
+          "translate": "тітка",
+          "sentence": "My aunt offered to look after our cat during the holiday.",
+          "sentence_translate": "Моя тітка запропонувала доглянути за нашим котом під час відпустки.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "babysit",
+          "translate": "доглядати за дитиною за відсутності батьків",
+          "sentence": "Can you babysit for us on Saturday evening?",
+          "sentence_translate": "Можеш доглянути за нашою дитиною в суботу ввечері?",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "birth",
+          "translate": "народження",
+          "sentence": "The family celebrated the birth of their daughter.",
+          "sentence_translate": "Родина відсвяткувала народження доньки.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "boyfriend",
+          "translate": "хлопець; коханий (романтичний партнер)",
+          "sentence": "Her boyfriend is studying at the same university.",
+          "sentence_translate": "Її хлопець навчається в тому самому університеті.",
+          "рівень": "B1",
+          "тема": "Стосунки"
+        },
+        {
+          "word": "break up",
+          "translate": "розходитися; припиняти стосунки; завершувати навчання перед канікулами",
+          "sentence": "They decided to break up after several years together.",
+          "sentence_translate": "Вони вирішили розійтися після кількох років разом.",
+          "рівень": "B1",
+          "тема": "Стосунки"
+        },
+        {
+          "word": "bring up",
+          "translate": "виховувати; порушувати тему",
+          "sentence": "She was brought up by her grandparents.",
+          "sentence_translate": "Її виховували дідусь і бабуся.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "brother",
+          "translate": "брат",
+          "sentence": "My older brother helped me prepare for the interview.",
+          "sentence_translate": "Мій старший брат допоміг мені підготуватися до співбесіди.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "by name",
+          "translate": "на ім’я; за назвою",
+          "sentence": "The teacher knows every student by name.",
+          "sentence_translate": "Учитель знає кожного учня на ім’я.",
+          "рівень": "B1",
+          "тема": "Знайомство"
+        },
+        {
+          "word": "call for",
+          "translate": "заходити або заїжджати по когось; вимагати",
+          "sentence": "I will call for you at eight, and we can walk to school together.",
+          "sentence_translate": "Я зайду по тебе о восьмій, і ми зможемо разом піти до школи.",
+          "рівень": "B1",
+          "тема": "Спільні дії"
+        },
+        {
+          "word": "care",
+          "translate": "турбота; догляд; дбати; хвилюватися",
+          "sentence": "These plants need very little care.",
+          "sentence_translate": "Цим рослинам потрібно зовсім мало догляду.",
+          "рівень": "B1",
+          "тема": "Турбота"
+        },
+        {
+          "word": "charity",
+          "translate": "благодійність; благодійна організація",
+          "sentence": "We raised money for a local charity.",
+          "sentence_translate": "Ми зібрали гроші для місцевої благодійної організації.",
+          "рівень": "B1",
+          "тема": "Допомога"
+        },
+        {
+          "word": "cousin",
+          "translate": "двоюрідний брат; двоюрідна сестра",
+          "sentence": "My cousin is studying medicine at university.",
+          "sentence_translate": "Моя двоюрідна сестра вивчає медицину в університеті.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "dad",
+          "translate": "тато",
+          "sentence": "My dad taught me how to repair a bicycle.",
+          "sentence_translate": "Мій тато навчив мене ремонтувати велосипед.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "daughter",
+          "translate": "донька; дочка",
+          "sentence": "Their daughter has just started university.",
+          "sentence_translate": "Їхня донька щойно почала навчатися в університеті.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "elder",
+          "translate": "старший (зазвичай про родича)",
+          "sentence": "My elder sister works as a journalist.",
+          "sentence_translate": "Моя старша сестра працює журналісткою.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "encourage",
+          "translate": "заохочувати; підбадьорювати",
+          "sentence": "Our teacher encourages us to ask questions.",
+          "sentence_translate": "Наш учитель заохочує нас ставити запитання.",
+          "рівень": "B1",
+          "тема": "Підтримка"
+        },
+        {
+          "word": "enemy",
+          "translate": "ворог; супротивник",
+          "sentence": "The two enemies finally agreed to make peace.",
+          "sentence_translate": "Двоє ворогів нарешті погодилися помиритися.",
+          "рівень": "B1",
+          "тема": "Стосунки"
+        },
+        {
+          "word": "engaged",
+          "translate": "заручений; зайнятий (про телефонну лінію)",
+          "sentence": "They got engaged during their holiday in Italy.",
+          "sentence_translate": "Вони заручилися під час відпочинку в Італії.",
+          "рівень": "B1",
+          "тема": "Стосунки"
+        },
+        {
+          "word": "family",
+          "translate": "сім’я; родина",
+          "sentence": "Her family supported her decision to study abroad.",
+          "sentence_translate": "Її родина підтримала її рішення навчатися за кордоном.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "father",
+          "translate": "батько",
+          "sentence": "My father encouraged me to apply for the course.",
+          "sentence_translate": "Мій батько заохотив мене подати заявку на курс.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "favour",
+          "translate": "послуга; прихильність",
+          "sentence": "Could you do me a favour and collect my parcel?",
+          "sentence_translate": "Можеш зробити мені послугу й забрати мою посилку?",
+          "рівень": "B1",
+          "тема": "Допомога"
+        },
+        {
+          "word": "fight",
+          "translate": "бійка; боротьба; битися; боротися",
+          "sentence": "The neighbours often fight about the noise.",
+          "sentence_translate": "Сусіди часто сваряться через шум.",
+          "рівень": "B1",
+          "тема": "Стосунки"
+        },
+        {
+          "word": "forgive",
+          "translate": "прощати",
+          "sentence": "She forgave him for being late.",
+          "sentence_translate": "Вона пробачила йому запізнення.",
+          "рівень": "B1",
+          "тема": "Стосунки"
+        },
+        {
+          "word": "friend",
+          "translate": "друг; подруга",
+          "sentence": "A close friend helped me prepare for the exam.",
+          "sentence_translate": "Близький друг допоміг мені підготуватися до іспиту.",
+          "рівень": "B1",
+          "тема": "Дружба"
+        },
+        {
+          "word": "friendship",
+          "translate": "дружба",
+          "sentence": "Their friendship began when they were at school.",
+          "sentence_translate": "Їхня дружба почалася ще в школі.",
+          "рівень": "B1",
+          "тема": "Дружба"
+        },
+        {
+          "word": "get along (with)",
+          "translate": "ладнати; мати добрі стосунки",
+          "sentence": "I get along with my new colleagues.",
+          "sentence_translate": "Я добре ладнаю з новими колегами.",
+          "рівень": "B1",
+          "тема": "Стосунки"
+        },
+        {
+          "word": "get on (with)",
+          "translate": "ладнати; продовжувати роботу над",
+          "sentence": "I get on well with my neighbours.",
+          "sentence_translate": "Я добре ладнаю зі своїми сусідами.",
+          "рівень": "B1",
+          "тема": "Стосунки"
+        },
+        {
+          "word": "girlfriend",
+          "translate": "дівчина; кохана (романтична партнерка)",
+          "sentence": "His girlfriend is studying architecture at university.",
+          "sentence_translate": "Його дівчина вивчає архітектуру в університеті.",
+          "рівень": "B1",
+          "тема": "Стосунки"
+        },
+        {
+          "word": "grand(d)ad",
+          "translate": "дідусь (варіанти grandad / granddad)",
+          "sentence": "My granddad taught me how to play chess.",
+          "sentence_translate": "Мій дідусь навчив мене грати в шахи.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "grandchild",
+          "translate": "онук; онука",
+          "sentence": "Their youngest grandchild started school this year.",
+          "sentence_translate": "Їхній наймолодший онук пішов до школи цього року.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "granddaughter",
+          "translate": "онука",
+          "sentence": "Her granddaughter calls her every weekend.",
+          "sentence_translate": "Її онука телефонує їй кожних вихідних.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "grandfather",
+          "translate": "дідусь; дід",
+          "sentence": "My grandfather enjoys telling stories about his childhood.",
+          "sentence_translate": "Мій дідусь любить розповідати історії про своє дитинство.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "grandma",
+          "translate": "бабуся",
+          "sentence": "Grandma showed me how to bake her favourite cake.",
+          "sentence_translate": "Бабуся показала мені, як пекти її улюблений торт.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "grandmother",
+          "translate": "бабуся",
+          "sentence": "My grandmother has lived in this village all her life.",
+          "sentence_translate": "Моя бабуся прожила в цьому селі все життя.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "grandpa",
+          "translate": "дідусь",
+          "sentence": "I helped Grandpa repair the garden gate.",
+          "sentence_translate": "Я допоміг дідусеві полагодити садову хвіртку.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "grandparent",
+          "translate": "дідусь або бабуся",
+          "sentence": "Each child invited a grandparent to the school celebration.",
+          "sentence_translate": "Кожна дитина запросила когось із дідуся чи бабусі на шкільне свято.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "grandson",
+          "translate": "онук",
+          "sentence": "Their grandson is studying engineering abroad.",
+          "sentence_translate": "Їхній онук вивчає інженерію за кордоном.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "granny",
+          "translate": "бабуся; бабуня (розмовне)",
+          "sentence": "We spent the afternoon helping Granny in the garden.",
+          "sentence_translate": "Ми провели другу половину дня, допомагаючи бабусі в саду.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "honeymoon",
+          "translate": "медовий місяць; весільна подорож",
+          "sentence": "They went to Greece for their honeymoon.",
+          "sentence_translate": "Вони поїхали до Греції у весільну подорож.",
+          "рівень": "B1",
+          "тема": "Стосунки"
+        },
+        {
+          "word": "hug",
+          "translate": "обійми; обіймати",
+          "sentence": "She gave her sister a hug before leaving.",
+          "sentence_translate": "Вона обійняла сестру перед від’їздом.",
+          "рівень": "B1",
+          "тема": "Стосунки"
+        },
+        {
+          "word": "husband",
+          "translate": "чоловік (у шлюбі)",
+          "sentence": "Her husband works as an engineer for a local firm.",
+          "sentence_translate": "Її чоловік працює інженером у місцевій фірмі.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "in love",
+          "translate": "закоханий; закохана",
+          "sentence": "They fell in love while studying at university.",
+          "sentence_translate": "Вони закохалися під час навчання в університеті.",
+          "рівень": "B1",
+          "тема": "Стосунки"
+        },
+        {
+          "word": "join",
+          "translate": "приєднуватися; вступати; з’єднувати",
+          "sentence": "Would you like to join us for dinner?",
+          "sentence_translate": "Хочеш приєднатися до нас на вечерю?",
+          "рівень": "B1",
+          "тема": "Спільні дії"
+        },
+        {
+          "word": "kiss",
+          "translate": "поцілунок; цілувати",
+          "sentence": "She gave her daughter a kiss before leaving.",
+          "sentence_translate": "Вона поцілувала доньку перед від’їздом.",
+          "рівень": "B1",
+          "тема": "Стосунки"
+        },
+        {
+          "word": "look after",
+          "translate": "доглядати; піклуватися про",
+          "sentence": "Could you look after our plants while we are away?",
+          "sentence_translate": "Можеш доглядати за нашими рослинами, поки нас не буде?",
+          "рівень": "B1",
+          "тема": "Турбота"
+        },
+        {
+          "word": "marriage",
+          "translate": "шлюб; подружнє життя",
+          "sentence": "They celebrated twenty years of marriage.",
+          "sentence_translate": "Вони відсвяткували двадцять років подружнього життя.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "married",
+          "translate": "одружений; заміжня",
+          "sentence": "My sister has been married for three years.",
+          "sentence_translate": "Моя сестра заміжня вже три роки.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "marry",
+          "translate": "одружуватися; виходити заміж; брати шлюб",
+          "sentence": "They plan to marry next summer.",
+          "sentence_translate": "Вони планують одружитися наступного літа.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "mate",
+          "translate": "приятель; друг; товариш (розмовне)",
+          "sentence": "I met an old school mate at the concert.",
+          "sentence_translate": "На концерті я зустрів давнього шкільного приятеля.",
+          "рівень": "B1",
+          "тема": "Дружба"
+        },
+        {
+          "word": "mother",
+          "translate": "мати; мама",
+          "sentence": "My mother encouraged me to study abroad.",
+          "sentence_translate": "Моя мама заохотила мене навчатися за кордоном.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "mum",
+          "translate": "мама (британське розмовне)",
+          "sentence": "My mum helped me prepare for the interview.",
+          "sentence_translate": "Моя мама допомогла мені підготуватися до співбесіди.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "name",
+          "translate": "ім’я; назва; називати",
+          "sentence": "They named the new library after a local author.",
+          "sentence_translate": "Вони назвали нову бібліотеку на честь місцевого письменника.",
+          "рівень": "B1",
+          "тема": "Знайомство"
+        },
+        {
+          "word": "nephew",
+          "translate": "племінник; небіж",
+          "sentence": "My nephew is learning to ride a bicycle.",
+          "sentence_translate": "Мій племінник вчиться їздити на велосипеді.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "niece",
+          "translate": "племінниця; небога",
+          "sentence": "My niece is studying art at college.",
+          "sentence_translate": "Моя племінниця вивчає мистецтво в коледжі.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "parent",
+          "translate": "батько або мати; хтось із батьків",
+          "sentence": "A parent must sign the permission form.",
+          "sentence_translate": "Хтось із батьків має підписати бланк дозволу.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "partner",
+          "translate": "партнер; партнерка; напарник",
+          "sentence": "Discuss your answers with a partner.",
+          "sentence_translate": "Обговори відповіді з напарником.",
+          "рівень": "B1",
+          "тема": "Спільні дії"
+        },
+        {
+          "word": "penfriend",
+          "translate": "друг за листуванням; подруга за листуванням",
+          "sentence": "My penfriend lives in a small town in Spain.",
+          "sentence_translate": "Мій друг за листуванням живе в маленькому місті в Іспанії.",
+          "рівень": "B1",
+          "тема": "Дружба"
+        },
+        {
+          "word": "pregnant",
+          "translate": "вагітна",
+          "sentence": "She told her family that she was pregnant.",
+          "sentence_translate": "Вона повідомила родині, що вагітна.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "raise",
+          "translate": "піднімати; збільшувати; збирати кошти; виховувати",
+          "sentence": "The concert helped raise money for the local hospital.",
+          "sentence_translate": "Концерт допоміг зібрати гроші для місцевої лікарні.",
+          "рівень": "B1",
+          "тема": "Допомога"
+        },
+        {
+          "word": "relation",
+          "translate": "родич; зв’язок; відношення",
+          "sentence": "A distant relation offered us a place to stay.",
+          "sentence_translate": "Далекий родич запропонував нам зупинитися в нього.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "relationship",
+          "translate": "стосунки; взаємозв’язок",
+          "sentence": "She has a good relationship with her colleagues.",
+          "sentence_translate": "У неї добрі стосунки з колегами.",
+          "рівень": "B1",
+          "тема": "Стосунки"
+        },
+        {
+          "word": "relative",
+          "translate": "родич; родичка",
+          "sentence": "Several relatives came to the graduation ceremony.",
+          "sentence_translate": "На церемонію вручення дипломів прийшло кілька родичів.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "rely (on)",
+          "translate": "покладатися на; залежати від",
+          "sentence": "You can rely on her to arrive on time.",
+          "sentence_translate": "Можеш розраховувати, що вона прийде вчасно.",
+          "рівень": "B1",
+          "тема": "Стосунки"
+        },
+        {
+          "word": "respect",
+          "translate": "повага; поважати",
+          "sentence": "We should respect other people’s opinions.",
+          "sentence_translate": "Нам слід поважати думки інших людей.",
+          "рівень": "B1",
+          "тема": "Стосунки"
+        },
+        {
+          "word": "romance",
+          "translate": "романтичні стосунки; любовна історія",
+          "sentence": "The novel tells the story of a summer romance.",
+          "sentence_translate": "Роман розповідає історію літнього кохання.",
+          "рівень": "B1",
+          "тема": "Стосунки"
+        },
+        {
+          "word": "romantic",
+          "translate": "романтичний",
+          "sentence": "They had a romantic dinner beside the sea.",
+          "sentence_translate": "Вони влаштували романтичну вечерю біля моря.",
+          "рівень": "B1",
+          "тема": "Стосунки"
+        },
+        {
+          "word": "share",
+          "translate": "ділитися; спільно користуватися",
+          "sentence": "We share a flat to save money on rent.",
+          "sentence_translate": "Ми разом орендуємо квартиру, щоб заощаджувати на орендній платі.",
+          "рівень": "B1",
+          "тема": "Спільні дії"
+        },
+        {
+          "word": "sister",
+          "translate": "сестра",
+          "sentence": "My sister has just qualified as a nurse.",
+          "sentence_translate": "Моя сестра щойно здобула кваліфікацію медсестри.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "son",
+          "translate": "син",
+          "sentence": "Their son has just started studying engineering.",
+          "sentence_translate": "Їхній син щойно почав вивчати інженерію.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "split up",
+          "translate": "розходитися; розлучатися; розділятися",
+          "sentence": "They decided to split up after several years together.",
+          "sentence_translate": "Вони вирішили розійтися після кількох років разом.",
+          "рівень": "B1",
+          "тема": "Стосунки"
+        },
+        {
+          "word": "support",
+          "translate": "підтримка; підтримувати; утримувати",
+          "sentence": "My family supported my decision to study abroad.",
+          "sentence_translate": "Моя родина підтримала моє рішення навчатися за кордоном.",
+          "рівень": "B1",
+          "тема": "Підтримка"
+        },
+        {
+          "word": "take care of",
+          "translate": "доглядати; піклуватися про",
+          "sentence": "My neighbour will take care of the plants while I am away.",
+          "sentence_translate": "Мій сусід догляне за рослинами, поки мене не буде.",
+          "рівень": "B1",
+          "тема": "Турбота"
+        },
+        {
+          "word": "take part (in)",
+          "translate": "брати участь",
+          "sentence": "Several schools will take part in the competition.",
+          "sentence_translate": "Кілька шкіл візьмуть участь у конкурсі.",
+          "рівень": "B1",
+          "тема": "Спільні дії"
+        },
+        {
+          "word": "team",
+          "translate": "команда; група",
+          "sentence": "Our team worked together to finish the project.",
+          "sentence_translate": "Наша команда працювала разом, щоб завершити проєкт.",
+          "рівень": "B1",
+          "тема": "Спільні дії"
+        },
+        {
+          "word": "together",
+          "translate": "разом",
+          "sentence": "We worked together to complete the project on time.",
+          "sentence_translate": "Ми працювали разом, щоб завершити проєкт вчасно.",
+          "рівень": "B1",
+          "тема": "Спільні дії"
+        },
+        {
+          "word": "trust",
+          "translate": "довіряти; покладатися",
+          "sentence": "You can trust him to keep his promise.",
+          "sentence_translate": "Ти можеш довіряти йому: він дотримає обіцянки.",
+          "рівень": "B1",
+          "тема": "Стосунки"
+        },
+        {
+          "word": "twin",
+          "translate": "близнюк; близнючка",
+          "sentence": "Her twin lives in a different city.",
+          "sentence_translate": "Її сестра-близнючка живе в іншому місті.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "uncle",
+          "translate": "дядько",
+          "sentence": "My uncle offered to give us a lift to the airport.",
+          "sentence_translate": "Мій дядько запропонував підвезти нас до аеропорту.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "volunteer",
+          "translate": "волонтер; волонтерка; добровільно допомагати",
+          "sentence": "She volunteers at a local charity shop.",
+          "sentence_translate": "Вона працює волонтеркою в місцевій благодійній крамниці.",
+          "рівень": "B1",
+          "тема": "Допомога"
+        },
+        {
+          "word": "wife",
+          "translate": "дружина",
+          "sentence": "His wife works as a librarian at the university.",
+          "sentence_translate": "Його дружина працює бібліотекаркою в університеті.",
+          "рівень": "B1",
+          "тема": "Сім’я"
+        }
+      ]
+    }
+  ]
+}

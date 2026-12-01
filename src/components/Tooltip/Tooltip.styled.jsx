@@ -7,12 +7,13 @@ export const Wrapper = styled.div`
   &:hover span,
   &:focus-within span {
     opacity: 1;
-    transform: translateY(0);
+    transform: translateX(-50%) translateY(0);
   }
 `;
 
 export const Tip = styled.span`
   position: absolute;
+  z-index: 1;
   bottom: -32px;
   left: 50%;
   transform: translateX(-50%) translateY(5px);

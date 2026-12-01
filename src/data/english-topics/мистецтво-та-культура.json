@@ -1,0 +1,1415 @@
+{
+  "name": "Мистецтво та культура",
+  "sourceTopics": [
+    "Віра і традиції",
+    "Історія",
+    "Казки та історія",
+    "Культура",
+    "Кіно",
+    "Література та кіно",
+    "Література",
+    "Малювання",
+    "Мистецтво",
+    "Музика",
+    "Творчість",
+    "Театр і кіно",
+    "Фантастика",
+    "Фотографія",
+    "Спосіб дії",
+    "Рух і дії",
+    "Основні дієслова"
+  ],
+  "folders": [
+    {
+      "name": "A1",
+      "words": [
+        {
+          "word": "alien",
+          "translate": "інопланетянин",
+          "sentence": "The alien has three eyes.",
+          "sentence_translate": "В інопланетянина три ока.",
+          "рівень": "A1",
+          "тема": "Фантастика"
+        },
+        {
+          "word": "draw",
+          "translate": "малювати",
+          "sentence": "I like to draw animals.",
+          "sentence_translate": "Я люблю малювати тварин.",
+          "рівень": "A1",
+          "тема": "Малювання"
+        },
+        {
+          "word": "drawing",
+          "translate": "малюнок; малювання",
+          "sentence": "This is a drawing of my house.",
+          "sentence_translate": "Це малюнок мого будинку.",
+          "рівень": "A1",
+          "тема": "Малювання"
+        },
+        {
+          "word": "guitar",
+          "translate": "гітара",
+          "sentence": "My sister plays the guitar.",
+          "sentence_translate": "Моя сестра грає на гітарі.",
+          "рівень": "A1",
+          "тема": "Музика"
+        },
+        {
+          "word": "line",
+          "translate": "лінія; рядок",
+          "sentence": "Draw a straight line.",
+          "sentence_translate": "Намалюй пряму лінію.",
+          "рівень": "A1",
+          "тема": "Малювання"
+        },
+        {
+          "word": "monster",
+          "translate": "монстр; чудовисько",
+          "sentence": "The monster in the story has three eyes.",
+          "sentence_translate": "У монстра з цієї історії три ока.",
+          "рівень": "A1",
+          "тема": "Фантастика"
+        },
+        {
+          "word": "music",
+          "translate": "музика",
+          "sentence": "I listen to music after school.",
+          "sentence_translate": "Я слухаю музику після школи.",
+          "рівень": "A1",
+          "тема": "Музика"
+        },
+        {
+          "word": "paint",
+          "translate": "фарба; малювати фарбами; фарбувати",
+          "sentence": "I paint a picture of a tree.",
+          "sentence_translate": "Я малюю фарбами дерево.",
+          "рівень": "A1",
+          "тема": "Малювання"
+        },
+        {
+          "word": "painting",
+          "translate": "картина; малювання фарбами",
+          "sentence": "There is a painting on the wall.",
+          "sentence_translate": "На стіні є картина.",
+          "рівень": "A1",
+          "тема": "Малювання"
+        },
+        {
+          "word": "piano",
+          "translate": "піаніно; фортепіано",
+          "sentence": "My sister plays the piano.",
+          "sentence_translate": "Моя сестра грає на піаніно.",
+          "рівень": "A1",
+          "тема": "Музика"
+        },
+        {
+          "word": "picture",
+          "translate": "малюнок; зображення; картина",
+          "sentence": "Draw a picture of your house.",
+          "sentence_translate": "Намалюй свій будинок.",
+          "рівень": "A1",
+          "тема": "Малювання"
+        },
+        {
+          "word": "sing",
+          "translate": "співати",
+          "sentence": "We sing songs at school.",
+          "sentence_translate": "Ми співаємо пісні в школі.",
+          "рівень": "A1",
+          "тема": "Музика"
+        },
+        {
+          "word": "song",
+          "translate": "пісня",
+          "sentence": "This is my favourite song.",
+          "sentence_translate": "Це моя улюблена пісня.",
+          "рівень": "A1",
+          "тема": "Музика"
+        },
+        {
+          "word": "band",
+          "translate": "музичний гурт",
+          "sentence": "My brother plays in a band.",
+          "sentence_translate": "Мій брат грає в музичному гурті.",
+          "рівень": "A1",
+          "тема": "Музика"
+        },
+        {
+          "word": "dance",
+          "translate": "танцювати; танець",
+          "sentence": "We dance to our favourite song.",
+          "sentence_translate": "Ми танцюємо під свою улюблену пісню.",
+          "рівень": "A1",
+          "тема": "Музика"
+        },
+        {
+          "word": "film star",
+          "translate": "кінозірка",
+          "sentence": "My favourite film star is in this film.",
+          "sentence_translate": "У цьому фільмі знімається моя улюблена кінозірка.",
+          "рівень": "A1",
+          "тема": "Кіно"
+        },
+        {
+          "word": "movie",
+          "translate": "фільм (американська назва)",
+          "sentence": "We watch a funny movie together.",
+          "sentence_translate": "Ми разом дивимося смішний фільм.",
+          "рівень": "A1",
+          "тема": "Кіно"
+        },
+        {
+          "word": "pop star",
+          "translate": "попзірка",
+          "sentence": "My sister wants to be a pop star.",
+          "sentence_translate": "Моя сестра хоче стати попзіркою.",
+          "рівень": "A1",
+          "тема": "Музика"
+        }
+      ]
+    },
+    {
+      "name": "A2",
+      "words": [
+        {
+          "word": "act",
+          "translate": "грати роль; виступати в п’єсі; діяти",
+          "sentence": "I want to act in the school play.",
+          "sentence_translate": "Я хочу зіграти в шкільній виставі.",
+          "рівень": "A2",
+          "тема": "Театр і кіно"
+        },
+        {
+          "word": "art",
+          "translate": "мистецтво; образотворче мистецтво",
+          "sentence": "We learn about famous paintings in art class.",
+          "sentence_translate": "На уроці образотворчого мистецтва ми дізнаємося про відомі картини.",
+          "рівень": "A2",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "cartoon",
+          "translate": "мультфільм",
+          "sentence": "We watched a funny cartoon about a dog.",
+          "sentence_translate": "Ми подивилися смішний мультфільм про собаку.",
+          "рівень": "A2",
+          "тема": "Кіно"
+        },
+        {
+          "word": "concert",
+          "translate": "концерт",
+          "sentence": "We went to a concert on Saturday.",
+          "sentence_translate": "У суботу ми ходили на концерт.",
+          "рівень": "A2",
+          "тема": "Музика"
+        },
+        {
+          "word": "crown",
+          "translate": "корона",
+          "sentence": "The king wore a golden crown.",
+          "sentence_translate": "На королі була золота корона.",
+          "рівень": "A2",
+          "тема": "Казки та історія"
+        },
+        {
+          "word": "design",
+          "translate": "дизайн; задум; проєктувати; розробляти",
+          "sentence": "We can design a poster for the school concert.",
+          "sentence_translate": "Ми можемо розробити плакат для шкільного концерту.",
+          "рівень": "A2",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "drum",
+          "translate": "барабан",
+          "sentence": "My brother plays the drum in the school band.",
+          "sentence_translate": "Мій брат грає на барабані в шкільному гурті.",
+          "рівень": "A2",
+          "тема": "Музика"
+        },
+        {
+          "word": "glue",
+          "translate": "клей; клеїти; приклеювати",
+          "sentence": "Use some glue to stick the picture on the card.",
+          "sentence_translate": "Скористайся клеєм, щоб приклеїти малюнок до листівки.",
+          "рівень": "A2",
+          "тема": "Творчість"
+        },
+        {
+          "word": "instrument",
+          "translate": "інструмент (зокрема музичний)",
+          "sentence": "What musical instrument can you play?",
+          "sentence_translate": "На якому музичному інструменті ти вмієш грати?",
+          "рівень": "A2",
+          "тема": "Музика"
+        },
+        {
+          "word": "invent",
+          "translate": "винаходити; вигадувати",
+          "sentence": "We want to invent a new game.",
+          "sentence_translate": "Ми хочемо вигадати нову гру.",
+          "рівень": "A2",
+          "тема": "Творчість"
+        },
+        {
+          "word": "king",
+          "translate": "король",
+          "sentence": "The king lived in a large castle.",
+          "sentence_translate": "Король жив у великому замку.",
+          "рівень": "A2",
+          "тема": "Казки та історія"
+        },
+        {
+          "word": "pop music",
+          "translate": "попмузика",
+          "sentence": "My sister likes listening to pop music.",
+          "sentence_translate": "Моя сестра любить слухати попмузику.",
+          "рівень": "A2",
+          "тема": "Музика"
+        },
+        {
+          "word": "pyramid",
+          "translate": "піраміда",
+          "sentence": "We saw a picture of a pyramid in our history book.",
+          "sentence_translate": "У підручнику з історії ми побачили зображення піраміди.",
+          "рівень": "A2",
+          "тема": "Казки та історія"
+        },
+        {
+          "word": "queen",
+          "translate": "королева",
+          "sentence": "The queen wore a beautiful crown.",
+          "sentence_translate": "На королеві була гарна корона.",
+          "рівень": "A2",
+          "тема": "Казки та історія"
+        },
+        {
+          "word": "rock music",
+          "translate": "рок-музика",
+          "sentence": "My dad enjoys listening to rock music.",
+          "sentence_translate": "Мій тато любить слухати рок-музику.",
+          "рівень": "A2",
+          "тема": "Музика"
+        },
+        {
+          "word": "scissors",
+          "translate": "ножиці",
+          "sentence": "Use scissors to cut out the picture.",
+          "sentence_translate": "Скористайся ножицями, щоб вирізати малюнок.",
+          "рівень": "A2",
+          "тема": "Творчість"
+        },
+        {
+          "word": "singer",
+          "translate": "співак; співачка",
+          "sentence": "My favourite singer has a new song.",
+          "sentence_translate": "У моєї улюбленої співачки нова пісня.",
+          "рівень": "A2",
+          "тема": "Музика"
+        },
+        {
+          "word": "stage",
+          "translate": "сцена",
+          "sentence": "The actors walked onto the stage.",
+          "sentence_translate": "Актори вийшли на сцену.",
+          "рівень": "A2",
+          "тема": "Театр і кіно"
+        },
+        {
+          "word": "theatre",
+          "translate": "театр",
+          "sentence": "We saw a play at the theatre last night.",
+          "sentence_translate": "Учора ввечері ми дивилися виставу в театрі.",
+          "рівень": "A2",
+          "тема": "Театр і кіно"
+        },
+        {
+          "word": "tune",
+          "translate": "мелодія",
+          "sentence": "My sister played a lovely tune on the piano.",
+          "sentence_translate": "Моя сестра зіграла гарну мелодію на піаніно.",
+          "рівень": "A2",
+          "тема": "Музика"
+        },
+        {
+          "word": "violin",
+          "translate": "скрипка",
+          "sentence": "My brother is learning to play the violin.",
+          "sentence_translate": "Мій брат вчиться грати на скрипці.",
+          "рівень": "A2",
+          "тема": "Музика"
+        }
+      ]
+    },
+    {
+      "name": "B1",
+      "words": [
+        {
+          "word": "act",
+          "translate": "дія; акт вистави; діяти; грати роль",
+          "sentence": "She wants to act in a play at the local theatre.",
+          "sentence_translate": "Вона хоче зіграти у виставі в місцевому театрі.",
+          "рівень": "B1",
+          "тема": "Театр і кіно"
+        },
+        {
+          "word": "album",
+          "translate": "альбом (музичний або фотографічний)",
+          "sentence": "Their new album has twelve songs.",
+          "sentence_translate": "У їхньому новому альбомі дванадцять пісень.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "ancient",
+          "translate": "стародавній; давній",
+          "sentence": "We visited an ancient castle during our holiday.",
+          "sentence_translate": "Під час відпустки ми відвідали стародавній замок.",
+          "рівень": "B1",
+          "тема": "Історія"
+        },
+        {
+          "word": "architecture",
+          "translate": "архітектура",
+          "sentence": "I am interested in the architecture of old cities.",
+          "sentence_translate": "Мене цікавить архітектура старих міст.",
+          "рівень": "B1",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "art",
+          "translate": "мистецтво; образотворче мистецтво",
+          "sentence": "The museum has a large collection of modern art.",
+          "sentence_translate": "У музеї є велика колекція сучасного мистецтва.",
+          "рівень": "B1",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "audience",
+          "translate": "аудиторія; глядачі; слухачі",
+          "sentence": "The audience clapped at the end of the concert.",
+          "sentence_translate": "Наприкінці концерту глядачі аплодували.",
+          "рівень": "B1",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "ballet",
+          "translate": "балет",
+          "sentence": "She has been learning ballet since she was six.",
+          "sentence_translate": "Вона займається балетом із шести років.",
+          "рівень": "B1",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "band",
+          "translate": "музичний гурт; смужка; стрічка",
+          "sentence": "The band performed three songs at the festival.",
+          "sentence_translate": "Гурт виконав три пісні на фестивалі.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "battle",
+          "translate": "битва; бій; боротьба",
+          "sentence": "We learned about a famous battle in our history lesson.",
+          "sentence_translate": "На уроці історії ми дізналися про відому битву.",
+          "рівень": "B1",
+          "тема": "Історія"
+        },
+        {
+          "word": "bestseller",
+          "translate": "бестселер; книжка або товар із великими продажами",
+          "sentence": "Her first novel became a bestseller.",
+          "sentence_translate": "Її перший роман став бестселером.",
+          "рівень": "B1",
+          "тема": "Література"
+        },
+        {
+          "word": "biography",
+          "translate": "біографія; життєпис",
+          "sentence": "I am reading a biography of a famous scientist.",
+          "sentence_translate": "Я читаю біографію відомого науковця.",
+          "рівень": "B1",
+          "тема": "Література"
+        },
+        {
+          "word": "bomb",
+          "translate": "бомба; бомбардувати",
+          "sentence": "The museum displayed a bomb from the war.",
+          "sentence_translate": "У музеї була виставлена бомба часів війни.",
+          "рівень": "B1",
+          "тема": "Історія"
+        },
+        {
+          "word": "brush",
+          "translate": "щітка; пензель; чистити щіткою; розчісувати",
+          "sentence": "Use a small brush to paint the details.",
+          "sentence_translate": "Скористайся маленьким пензлем, щоб намалювати деталі.",
+          "рівень": "B1",
+          "тема": "Творчість"
+        },
+        {
+          "word": "cartoon",
+          "translate": "мультфільм; карикатура",
+          "sentence": "The cartoon tells the story of a brave young lion.",
+          "sentence_translate": "Мультфільм розповідає історію сміливого молодого лева.",
+          "рівень": "B1",
+          "тема": "Кіно"
+        },
+        {
+          "word": "castle",
+          "translate": "замок; фортеця",
+          "sentence": "The castle was built more than five hundred years ago.",
+          "sentence_translate": "Замок побудували понад п’ятсот років тому.",
+          "рівень": "B1",
+          "тема": "Історія"
+        },
+        {
+          "word": "CD",
+          "translate": "компакт-диск",
+          "sentence": "She bought a CD of her favourite band’s new album.",
+          "sentence_translate": "Вона купила компакт-диск із новим альбомом улюбленого гурту.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "chapter",
+          "translate": "розділ; глава книжки",
+          "sentence": "I read the first chapter before going to bed.",
+          "sentence_translate": "Я прочитав перший розділ перед сном.",
+          "рівень": "B1",
+          "тема": "Література"
+        },
+        {
+          "word": "character",
+          "translate": "характер; персонаж",
+          "sentence": "The main character in the novel is a young journalist.",
+          "sentence_translate": "Головний персонаж роману — молодий журналіст.",
+          "рівень": "B1",
+          "тема": "Література"
+        },
+        {
+          "word": "cinema",
+          "translate": "кінотеатр; кіно",
+          "sentence": "The new film is showing at our local cinema.",
+          "sentence_translate": "Новий фільм іде в нашому місцевому кінотеатрі.",
+          "рівень": "B1",
+          "тема": "Кіно"
+        },
+        {
+          "word": "clap",
+          "translate": "плескати в долоні; аплодувати",
+          "sentence": "The audience began to clap when the singer appeared.",
+          "sentence_translate": "Глядачі почали аплодувати, коли з’явилася співачка.",
+          "рівень": "B1",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "classical",
+          "translate": "класичний",
+          "sentence": "She prefers classical music to pop music.",
+          "sentence_translate": "Вона віддає перевагу класичній музиці, а не попмузиці.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "comedy",
+          "translate": "комедія",
+          "sentence": "We chose a comedy because we wanted something cheerful.",
+          "sentence_translate": "Ми вибрали комедію, бо хотіли чогось веселого.",
+          "рівень": "B1",
+          "тема": "Кіно"
+        },
+        {
+          "word": "comic",
+          "translate": "комічний; смішний; комікс",
+          "sentence": "The comic tells the story of a young superhero.",
+          "sentence_translate": "Комікс розповідає історію юного супергероя.",
+          "рівень": "B1",
+          "тема": "Література"
+        },
+        {
+          "word": "concert",
+          "translate": "концерт",
+          "sentence": "We bought tickets for a concert next weekend.",
+          "sentence_translate": "Ми купили квитки на концерт наступними вихідними.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "contents",
+          "translate": "вміст; зміст книжки",
+          "sentence": "The contents page shows where each chapter begins.",
+          "sentence_translate": "У змісті вказано, де починається кожен розділ.",
+          "рівень": "B1",
+          "тема": "Література"
+        },
+        {
+          "word": "costume",
+          "translate": "костюм (сценічний або маскарадний)",
+          "sentence": "The actors wore colourful costumes in the play.",
+          "sentence_translate": "Актори були в барвистих костюмах під час вистави.",
+          "рівень": "B1",
+          "тема": "Театр і кіно"
+        },
+        {
+          "word": "create",
+          "translate": "створювати",
+          "sentence": "The students created a website for their project.",
+          "sentence_translate": "Учні створили вебсайт для свого проєкту.",
+          "рівень": "B1",
+          "тема": "Творчість"
+        },
+        {
+          "word": "cultural",
+          "translate": "культурний; пов’язаний із культурою",
+          "sentence": "The city offers many cultural events in summer.",
+          "sentence_translate": "Улітку в місті проводять багато культурних заходів.",
+          "рівень": "B1",
+          "тема": "Культура"
+        },
+        {
+          "word": "culture",
+          "translate": "культура",
+          "sentence": "Travelling helps us learn about other cultures.",
+          "sentence_translate": "Подорожі допомагають нам дізнаватися про інші культури.",
+          "рівень": "B1",
+          "тема": "Культура"
+        },
+        {
+          "word": "custom",
+          "translate": "звичай; традиція",
+          "sentence": "It is a local custom to welcome guests with food.",
+          "sentence_translate": "Пригощати гостей їжею — місцевий звичай.",
+          "рівень": "B1",
+          "тема": "Культура"
+        },
+        {
+          "word": "dance",
+          "translate": "танець; танцювати",
+          "sentence": "They invited us to dance at the wedding.",
+          "sentence_translate": "Вони запросили нас потанцювати на весіллі.",
+          "рівень": "B1",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "decorate",
+          "translate": "прикрашати; оздоблювати",
+          "sentence": "We decorated the hall with flowers for the celebration.",
+          "sentence_translate": "Ми прикрасили залу квітами до святкування.",
+          "рівень": "B1",
+          "тема": "Творчість"
+        },
+        {
+          "word": "design",
+          "translate": "дизайн; задум; проєктувати; розробляти",
+          "sentence": "The students designed a poster for the school festival.",
+          "sentence_translate": "Учні розробили плакат для шкільного фестивалю.",
+          "рівень": "B1",
+          "тема": "Творчість"
+        },
+        {
+          "word": "display",
+          "translate": "показ; експозиція; виставляти; відображати",
+          "sentence": "The museum displays objects from ancient Egypt.",
+          "sentence_translate": "Музей виставляє предмети зі Стародавнього Єгипту.",
+          "рівень": "B1",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "documentary",
+          "translate": "документальний фільм; документальна передача",
+          "sentence": "We watched a documentary about life in the ocean.",
+          "sentence_translate": "Ми дивилися документальний фільм про життя в океані.",
+          "рівень": "B1",
+          "тема": "Кіно"
+        },
+        {
+          "word": "drama",
+          "translate": "драма; драматичне мистецтво",
+          "sentence": "She studies drama and hopes to become an actress.",
+          "sentence_translate": "Вона вивчає драматичне мистецтво й сподівається стати акторкою.",
+          "рівень": "B1",
+          "тема": "Театр і кіно"
+        },
+        {
+          "word": "draw",
+          "translate": "малювати; креслити; тягнути",
+          "sentence": "The architect began to draw a plan of the building.",
+          "sentence_translate": "Архітектор почав креслити план будівлі.",
+          "рівень": "B1",
+          "тема": "Творчість"
+        },
+        {
+          "word": "drawing",
+          "translate": "малюнок; креслення; малювання",
+          "sentence": "His drawing won first prize in the competition.",
+          "sentence_translate": "Його малюнок здобув першу нагороду на конкурсі.",
+          "рівень": "B1",
+          "тема": "Творчість"
+        },
+        {
+          "word": "drum",
+          "translate": "барабан",
+          "sentence": "The drum was so loud that we could hear it outside.",
+          "sentence_translate": "Барабан був такий гучний, що його було чути надворі.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "ending",
+          "translate": "закінчення; кінцівка",
+          "sentence": "The film had a surprising ending.",
+          "sentence_translate": "У фільму була несподівана кінцівка.",
+          "рівень": "B1",
+          "тема": "Література та кіно"
+        },
+        {
+          "word": "episode",
+          "translate": "епізод; серія",
+          "sentence": "The final episode answered all our questions.",
+          "sentence_translate": "Остання серія дала відповіді на всі наші запитання.",
+          "рівень": "B1",
+          "тема": "Кіно"
+        },
+        {
+          "word": "exhibition",
+          "translate": "виставка",
+          "sentence": "The gallery is holding an exhibition of modern paintings.",
+          "sentence_translate": "У галереї проходить виставка сучасних картин.",
+          "рівень": "B1",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "fiction",
+          "translate": "художня література; вигадка",
+          "sentence": "I prefer reading fiction to books about history.",
+          "sentence_translate": "Я віддаю перевагу художній літературі, а не книжкам з історії.",
+          "рівень": "B1",
+          "тема": "Література"
+        },
+        {
+          "word": "film",
+          "translate": "фільм; знімати на відео",
+          "sentence": "They filmed the final scene near our village.",
+          "sentence_translate": "Вони зняли останню сцену біля нашого села.",
+          "рівень": "B1",
+          "тема": "Кіно"
+        },
+        {
+          "word": "flute",
+          "translate": "флейта",
+          "sentence": "She plays the flute in the school orchestra.",
+          "sentence_translate": "Вона грає на флейті в шкільному оркестрі.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "folk",
+          "translate": "народний; люди; народ",
+          "sentence": "The festival includes traditional folk music.",
+          "sentence_translate": "Фестиваль включає традиційну народну музику.",
+          "рівень": "B1",
+          "тема": "Культура"
+        },
+        {
+          "word": "gallery",
+          "translate": "галерея",
+          "sentence": "The gallery is showing paintings by local artists.",
+          "sentence_translate": "У галереї виставляють картини місцевих художників.",
+          "рівень": "B1",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "guitar",
+          "translate": "гітара",
+          "sentence": "He plays the guitar in a local band.",
+          "sentence_translate": "Він грає на гітарі в місцевому гурті.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "guitarist",
+          "translate": "гітарист; гітаристка",
+          "sentence": "The guitarist performed a beautiful solo.",
+          "sentence_translate": "Гітарист виконав гарне соло.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "gun",
+          "translate": "рушниця; пістолет; вогнепальна зброя",
+          "sentence": "The museum displays old uniforms and guns.",
+          "sentence_translate": "У музеї виставлені старі мундири й рушниці.",
+          "рівень": "B1",
+          "тема": "Історія"
+        },
+        {
+          "word": "hero",
+          "translate": "герой",
+          "sentence": "The hero of the story saves his village from danger.",
+          "sentence_translate": "Герой історії рятує своє село від небезпеки.",
+          "рівень": "B1",
+          "тема": "Література"
+        },
+        {
+          "word": "heroine",
+          "translate": "героїня",
+          "sentence": "The heroine travels across the country to find her family.",
+          "sentence_translate": "Героїня подорожує країною, щоб знайти свою родину.",
+          "рівень": "B1",
+          "тема": "Література"
+        },
+        {
+          "word": "hip hop",
+          "translate": "хіп-хоп",
+          "sentence": "She enjoys dancing to hip hop with her friends.",
+          "sentence_translate": "Їй подобається танцювати під хіп-хоп із друзями.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "historic",
+          "translate": "історично важливий; визначний",
+          "sentence": "We visited a historic castle near the coast.",
+          "sentence_translate": "Ми відвідали історично важливий замок біля узбережжя.",
+          "рівень": "B1",
+          "тема": "Історія"
+        },
+        {
+          "word": "historical",
+          "translate": "історичний; пов’язаний із минулим",
+          "sentence": "The film is based on historical events.",
+          "sentence_translate": "Фільм заснований на історичних подіях.",
+          "рівень": "B1",
+          "тема": "Історія"
+        },
+        {
+          "word": "history",
+          "translate": "історія",
+          "sentence": "The museum explains the history of the local railway.",
+          "sentence_translate": "Музей розповідає історію місцевої залізниці.",
+          "рівень": "B1",
+          "тема": "Історія"
+        },
+        {
+          "word": "horror",
+          "translate": "пов’язаний із жахами; жахів (про жанр)",
+          "sentence": "I prefer comedies to horror films.",
+          "sentence_translate": "Я віддаю перевагу комедіям, а не фільмам жахів.",
+          "рівень": "B1",
+          "тема": "Кіно"
+        },
+        {
+          "word": "imagination",
+          "translate": "уява",
+          "sentence": "Writing stories is a good way to develop your imagination.",
+          "sentence_translate": "Написання історій — гарний спосіб розвинути уяву.",
+          "рівень": "B1",
+          "тема": "Творчість"
+        },
+        {
+          "word": "inspire",
+          "translate": "надихати",
+          "sentence": "The exhibition inspired me to start painting again.",
+          "sentence_translate": "Виставка надихнула мене знову почати малювати.",
+          "рівень": "B1",
+          "тема": "Творчість"
+        },
+        {
+          "word": "instrument",
+          "translate": "інструмент; прилад",
+          "sentence": "She can play several musical instruments.",
+          "sentence_translate": "Вона вміє грати на кількох музичних інструментах.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "invent",
+          "translate": "винаходити; вигадувати",
+          "sentence": "The students invented a game to practise new vocabulary.",
+          "sentence_translate": "Учні вигадали гру для практики нової лексики.",
+          "рівень": "B1",
+          "тема": "Творчість"
+        },
+        {
+          "word": "jazz",
+          "translate": "джаз",
+          "sentence": "The café plays live jazz on Friday evenings.",
+          "sentence_translate": "У п’ятницю ввечері в кафе грають живий джаз.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "king",
+          "translate": "король",
+          "sentence": "The king ruled the country for many years.",
+          "sentence_translate": "Король правив країною багато років.",
+          "рівень": "B1",
+          "тема": "Історія"
+        },
+        {
+          "word": "knit",
+          "translate": "в’язати",
+          "sentence": "My grandmother taught me to knit a scarf.",
+          "sentence_translate": "Бабуся навчила мене в’язати шарф.",
+          "рівень": "B1",
+          "тема": "Творчість"
+        },
+        {
+          "word": "literature",
+          "translate": "література",
+          "sentence": "She studies English literature at university.",
+          "sentence_translate": "Вона вивчає англійську літературу в університеті.",
+          "рівень": "B1",
+          "тема": "Література"
+        },
+        {
+          "word": "live",
+          "translate": "живий; наживо; прямого ефіру",
+          "sentence": "We watched a live performance by a local band.",
+          "sentence_translate": "Ми подивилися живий виступ місцевого гурту.",
+          "рівень": "B1",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "magic",
+          "translate": "магія; чаклунство; чарівний",
+          "sentence": "The story is about a child with a magic ring.",
+          "sentence_translate": "Історія розповідає про дитину з чарівною каблучкою.",
+          "рівень": "B1",
+          "тема": "Фантастика"
+        },
+        {
+          "word": "monster",
+          "translate": "монстр; чудовисько",
+          "sentence": "The monster in the story turns out to be friendly.",
+          "sentence_translate": "Монстр в історії зрештою виявляється дружнім.",
+          "рівень": "B1",
+          "тема": "Фантастика"
+        },
+        {
+          "word": "monument",
+          "translate": "пам’ятник; монумент; історична пам’ятка",
+          "sentence": "The monument stands in the centre of the square.",
+          "sentence_translate": "Пам’ятник стоїть у центрі площі.",
+          "рівень": "B1",
+          "тема": "Історія"
+        },
+        {
+          "word": "movie",
+          "translate": "фільм (американська назва)",
+          "sentence": "The movie is based on a famous novel.",
+          "sentence_translate": "Фільм заснований на відомому романі.",
+          "рівень": "B1",
+          "тема": "Кіно"
+        },
+        {
+          "word": "movie star",
+          "translate": "кінозірка (американська назва)",
+          "sentence": "The movie star answered questions after the performance.",
+          "sentence_translate": "Кінозірка відповідала на запитання після виступу.",
+          "рівень": "B1",
+          "тема": "Кіно"
+        },
+        {
+          "word": "movie theater",
+          "translate": "кінотеатр (американська назва)",
+          "sentence": "There is a new movie theater near the shopping mall.",
+          "sentence_translate": "Біля торговельного центру є новий кінотеатр.",
+          "рівень": "B1",
+          "тема": "Кіно"
+        },
+        {
+          "word": "museum",
+          "translate": "музей",
+          "sentence": "The museum has an exhibition about local history.",
+          "sentence_translate": "У музеї є виставка про місцеву історію.",
+          "рівень": "B1",
+          "тема": "Культура"
+        },
+        {
+          "word": "music",
+          "translate": "музика",
+          "sentence": "Listening to music helps me relax after work.",
+          "sentence_translate": "Слухання музики допомагає мені розслабитися після роботи.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "musical",
+          "translate": "музичний; обдарований у музиці",
+          "sentence": "She comes from a very musical family.",
+          "sentence_translate": "Вона походить із родини, де всі дуже музично обдаровані.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "novel",
+          "translate": "роман",
+          "sentence": "The novel tells the story of a family living abroad.",
+          "sentence_translate": "Роман розповідає історію родини, яка живе за кордоном.",
+          "рівень": "B1",
+          "тема": "Література"
+        },
+        {
+          "word": "opera",
+          "translate": "опера",
+          "sentence": "We saw an opera at the city theatre.",
+          "sentence_translate": "Ми подивилися оперу в міському театрі.",
+          "рівень": "B1",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "orchestra",
+          "translate": "оркестр",
+          "sentence": "The orchestra performed music by local composers.",
+          "sentence_translate": "Оркестр виконав музику місцевих композиторів.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "paint",
+          "translate": "фарба; малювати фарбами; фарбувати",
+          "sentence": "We painted the kitchen walls a lighter colour.",
+          "sentence_translate": "Ми пофарбували стіни кухні у світліший колір.",
+          "рівень": "B1",
+          "тема": "Творчість"
+        },
+        {
+          "word": "painting",
+          "translate": "картина; малювання фарбами; фарбування",
+          "sentence": "The gallery bought a painting by a local artist.",
+          "sentence_translate": "Галерея купила картину місцевого художника.",
+          "рівень": "B1",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "palace",
+          "translate": "палац",
+          "sentence": "Visitors can explore the palace gardens in summer.",
+          "sentence_translate": "Улітку відвідувачі можуть оглянути палацові сади.",
+          "рівень": "B1",
+          "тема": "Історія"
+        },
+        {
+          "word": "perform",
+          "translate": "виступати; виконувати",
+          "sentence": "The band will perform at the festival on Saturday.",
+          "sentence_translate": "Гурт виступить на фестивалі в суботу.",
+          "рівень": "B1",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "performance",
+          "translate": "виступ; виконання; результативність",
+          "sentence": "The audience enjoyed the actor’s performance.",
+          "sentence_translate": "Глядачам сподобався виступ актора.",
+          "рівень": "B1",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "photo",
+          "translate": "фотографія",
+          "sentence": "This photo reminds me of our holiday by the sea.",
+          "sentence_translate": "Ця фотографія нагадує мені про наш відпочинок біля моря.",
+          "рівень": "B1",
+          "тема": "Фотографія"
+        },
+        {
+          "word": "photograph",
+          "translate": "фотографія; фотографувати",
+          "sentence": "We photographed the old bridge at sunset.",
+          "sentence_translate": "Ми сфотографували старий міст на заході сонця.",
+          "рівень": "B1",
+          "тема": "Фотографія"
+        },
+        {
+          "word": "photography",
+          "translate": "фотографія; фотомистецтво",
+          "sentence": "She took a photography course to improve her skills.",
+          "sentence_translate": "Вона пройшла курс фотографії, щоб покращити свої навички.",
+          "рівень": "B1",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "piano",
+          "translate": "піаніно; фортепіано",
+          "sentence": "She practises the piano for an hour every evening.",
+          "sentence_translate": "Вона щовечора годину вправляється в грі на піаніно.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "picture",
+          "translate": "малюнок; фотографія; картина; зображення",
+          "sentence": "The picture shows a busy market in the old town.",
+          "sentence_translate": "На зображенні показано жвавий ринок у старому місті.",
+          "рівень": "B1",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "play",
+          "translate": "грати; гратися; п’єса; вистава",
+          "sentence": "We saw a play by a local writer at the theatre.",
+          "sentence_translate": "У театрі ми подивилися виставу за п’єсою місцевого письменника.",
+          "рівень": "B1",
+          "тема": "Театр і кіно"
+        },
+        {
+          "word": "plot",
+          "translate": "сюжет; ділянка землі",
+          "sentence": "The film has an interesting plot and a surprising ending.",
+          "sentence_translate": "У фільму цікавий сюжет і несподівана кінцівка.",
+          "рівень": "B1",
+          "тема": "Література та кіно"
+        },
+        {
+          "word": "poem",
+          "translate": "вірш",
+          "sentence": "She read a poem aloud during the celebration.",
+          "sentence_translate": "Вона прочитала вірш уголос під час святкування.",
+          "рівень": "B1",
+          "тема": "Література"
+        },
+        {
+          "word": "poetry",
+          "translate": "поезія",
+          "sentence": "Reading poetry helps me notice the rhythm of language.",
+          "sentence_translate": "Читання поезії допомагає мені помічати ритм мови.",
+          "рівень": "B1",
+          "тема": "Література"
+        },
+        {
+          "word": "pop",
+          "translate": "попмузика",
+          "sentence": "The radio station plays mostly pop and rock.",
+          "sentence_translate": "Радіостанція транслює переважно попмузику й рок.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "pottery",
+          "translate": "гончарство; керамічні вироби",
+          "sentence": "She joined a pottery class at the local college.",
+          "sentence_translate": "Вона записалася на заняття з гончарства в місцевому коледжі.",
+          "рівень": "B1",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "pray",
+          "translate": "молитися",
+          "sentence": "They gathered to pray for peace.",
+          "sentence_translate": "Вони зібралися, щоб помолитися за мир.",
+          "рівень": "B1",
+          "тема": "Віра і традиції"
+        },
+        {
+          "word": "prayer",
+          "translate": "молитва",
+          "sentence": "She said a quiet prayer before the ceremony.",
+          "sentence_translate": "Перед церемонією вона тихо промовила молитву.",
+          "рівень": "B1",
+          "тема": "Віра і традиції"
+        },
+        {
+          "word": "prince",
+          "translate": "принц; князь",
+          "sentence": "The prince appears in the final chapter of the story.",
+          "sentence_translate": "Принц з’являється в останньому розділі історії.",
+          "рівень": "B1",
+          "тема": "Казки та історія"
+        },
+        {
+          "word": "princess",
+          "translate": "принцеса; княжна",
+          "sentence": "The princess travelled to the village without her guards.",
+          "sentence_translate": "Принцеса вирушила до села без охоронців.",
+          "рівень": "B1",
+          "тема": "Казки та історія"
+        },
+        {
+          "word": "queen",
+          "translate": "королева",
+          "sentence": "The portrait shows the queen wearing a golden crown.",
+          "sentence_translate": "На портреті королева зображена в золотій короні.",
+          "рівень": "B1",
+          "тема": "Історія"
+        },
+        {
+          "word": "rap",
+          "translate": "реп",
+          "sentence": "He writes rap songs about life in his neighbourhood.",
+          "sentence_translate": "Він пише реп-пісні про життя у своєму районі.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "reader",
+          "translate": "читач; читачка; пристрій для читання",
+          "sentence": "The article invites readers to share their opinions.",
+          "sentence_translate": "Стаття запрошує читачів поділитися своїми думками.",
+          "рівень": "B1",
+          "тема": "Література"
+        },
+        {
+          "word": "religion",
+          "translate": "релігія; віра",
+          "sentence": "The course explores the role of religion in history.",
+          "sentence_translate": "Курс досліджує роль релігії в історії.",
+          "рівень": "B1",
+          "тема": "Віра і традиції"
+        },
+        {
+          "word": "role",
+          "translate": "роль",
+          "sentence": "She played the main role in the school production.",
+          "sentence_translate": "Вона зіграла головну роль у шкільній постановці.",
+          "рівень": "B1",
+          "тема": "Театр і кіно"
+        },
+        {
+          "word": "ruin",
+          "translate": "руїна; руїни; зруйнована споруда",
+          "sentence": "We explored the ruins of an ancient temple.",
+          "sentence_translate": "Ми дослідили руїни стародавнього храму.",
+          "рівень": "B1",
+          "тема": "Історія"
+        },
+        {
+          "word": "scene",
+          "translate": "сцена; епізод; місце події",
+          "sentence": "My favourite scene takes place beside the river.",
+          "sentence_translate": "Моя улюблена сцена відбувається біля річки.",
+          "рівень": "B1",
+          "тема": "Театр і кіно"
+        },
+        {
+          "word": "science fiction",
+          "translate": "наукова фантастика",
+          "sentence": "I enjoy science fiction because it explores unusual ideas.",
+          "sentence_translate": "Мені подобається наукова фантастика, бо вона досліджує незвичайні ідеї.",
+          "рівень": "B1",
+          "тема": "Література та кіно"
+        },
+        {
+          "word": "sculpture",
+          "translate": "скульптура; мистецтво скульптури",
+          "sentence": "The gallery displays a sculpture made from recycled metal.",
+          "sentence_translate": "У галереї виставлена скульптура з переробленого металу.",
+          "рівень": "B1",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "selfie",
+          "translate": "селфі; фото самого себе",
+          "sentence": "We took a selfie in front of the castle.",
+          "sentence_translate": "Ми зробили селфі перед замком.",
+          "рівень": "B1",
+          "тема": "Фотографія"
+        },
+        {
+          "word": "series",
+          "translate": "серія; низка; серіал",
+          "sentence": "The series follows a family living in a small village.",
+          "sentence_translate": "Серіал розповідає про родину, яка живе в маленькому селі.",
+          "рівень": "B1",
+          "тема": "Кіно"
+        },
+        {
+          "word": "sew",
+          "translate": "шити; пришивати",
+          "sentence": "Can you sew this button back onto my shirt?",
+          "sentence_translate": "Можеш пришити цей ґудзик назад до моєї сорочки?",
+          "рівень": "B1",
+          "тема": "Творчість"
+        },
+        {
+          "word": "shoot",
+          "translate": "стріляти; знімати фільм; бити по воротах",
+          "sentence": "They will shoot the final scene in the old castle.",
+          "sentence_translate": "Вони знімуть останню сцену в старому замку.",
+          "рівень": "B1",
+          "тема": "Театр і кіно"
+        },
+        {
+          "word": "sing",
+          "translate": "співати",
+          "sentence": "The children sang a song at the school celebration.",
+          "sentence_translate": "Діти заспівали пісню на шкільному святі.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "singing",
+          "translate": "спів",
+          "sentence": "Singing in a group helps her feel more confident.",
+          "sentence_translate": "Спів у групі допомагає їй почуватися впевненіше.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "soap opera",
+          "translate": "мильна опера; багатосерійна мелодрама",
+          "sentence": "My grandmother watches a soap opera every evening.",
+          "sentence_translate": "Моя бабуся щовечора дивиться багатосерійну мелодраму.",
+          "рівень": "B1",
+          "тема": "Кіно"
+        },
+        {
+          "word": "song",
+          "translate": "пісня",
+          "sentence": "The band performed several songs from its latest album.",
+          "sentence_translate": "Гурт виконав кілька пісень зі свого найновішого альбому.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "soul",
+          "translate": "душа; соул (музичний жанр)",
+          "sentence": "She enjoys listening to soul music.",
+          "sentence_translate": "Вона любить слухати музику в стилі соул.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "soundtrack",
+          "translate": "саундтрек; звукова доріжка",
+          "sentence": "The film has a memorable soundtrack.",
+          "sentence_translate": "У фільму незабутній саундтрек.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "star",
+          "translate": "зірка; зоря; знаменитість",
+          "sentence": "The film stars answered questions after the performance.",
+          "sentence_translate": "Кінозірки відповідали на запитання після показу.",
+          "рівень": "B1",
+          "тема": "Кіно"
+        },
+        {
+          "word": "statue",
+          "translate": "статуя",
+          "sentence": "There is a statue of a famous writer in the square.",
+          "sentence_translate": "На площі є статуя відомого письменника.",
+          "рівень": "B1",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "story",
+          "translate": "історія; розповідь; оповідання",
+          "sentence": "The guide told us a story about the old castle.",
+          "sentence_translate": "Екскурсовод розповів нам історію про старий замок.",
+          "рівень": "B1",
+          "тема": "Література"
+        },
+        {
+          "word": "studio",
+          "translate": "студія; майстерня",
+          "sentence": "The artist works in a small studio above the shop.",
+          "sentence_translate": "Художниця працює в маленькій майстерні над магазином.",
+          "рівень": "B1",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "style",
+          "translate": "стиль; манера; фасон",
+          "sentence": "The building combines traditional and modern styles.",
+          "sentence_translate": "Будівля поєднує традиційний і сучасний стилі.",
+          "рівень": "B1",
+          "тема": "Мистецтво"
+        },
+        {
+          "word": "superhero",
+          "translate": "супергерой; супергероїня",
+          "sentence": "The child dressed as a superhero for the party.",
+          "sentence_translate": "Дитина вдяглася супергероєм на вечірку.",
+          "рівень": "B1",
+          "тема": "Фантастика"
+        },
+        {
+          "word": "theatre",
+          "translate": "театр (британське написання)",
+          "sentence": "We booked tickets for a play at the local theatre.",
+          "sentence_translate": "Ми забронювали квитки на виставу в місцевому театрі.",
+          "рівень": "B1",
+          "тема": "Театр і кіно"
+        },
+        {
+          "word": "thriller",
+          "translate": "трилер; гостросюжетний твір",
+          "sentence": "The thriller kept us guessing until the final scene.",
+          "sentence_translate": "Трилер змушував нас гадати до останньої сцени.",
+          "рівень": "B1",
+          "тема": "Література та кіно"
+        },
+        {
+          "word": "traditional",
+          "translate": "традиційний",
+          "sentence": "The festival includes traditional music and dancing.",
+          "sentence_translate": "Фестиваль включає традиційну музику й танці.",
+          "рівень": "B1",
+          "тема": "Культура"
+        },
+        {
+          "word": "trumpet",
+          "translate": "труба (музичний інструмент)",
+          "sentence": "She plays the trumpet in the school orchestra.",
+          "sentence_translate": "Вона грає на трубі в шкільному оркестрі.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "tune",
+          "translate": "мелодія",
+          "sentence": "He played a familiar tune on the piano.",
+          "sentence_translate": "Він зіграв знайому мелодію на піаніно.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "violin",
+          "translate": "скрипка",
+          "sentence": "She has played the violin since childhood.",
+          "sentence_translate": "Вона грає на скрипці з дитинства.",
+          "рівень": "B1",
+          "тема": "Музика"
+        },
+        {
+          "word": "war",
+          "translate": "війна",
+          "sentence": "The museum explains how the war affected local families.",
+          "sentence_translate": "Музей пояснює, як війна вплинула на місцеві родини.",
+          "рівень": "B1",
+          "тема": "Історія"
+        },
+        {
+          "word": "by hand",
+          "translate": "вручну; від руки",
+          "sentence": "She wrote the invitation by hand.",
+          "sentence_translate": "Вона написала запрошення від руки.",
+          "рівень": "B1",
+          "тема": "Спосіб дії"
+        },
+        {
+          "word": "fold",
+          "translate": "складати; згинати",
+          "sentence": "Fold the paper in half before cutting it.",
+          "sentence_translate": "Склади папір навпіл, перш ніж його різати.",
+          "рівень": "B1",
+          "тема": "Рух і дії"
+        },
+        {
+          "word": "stick",
+          "translate": "палиця; паличка; приклеювати; прилипати",
+          "sentence": "Stick the label on the outside of the parcel.",
+          "sentence_translate": "Приклей етикетку зовні посилки.",
+          "рівень": "B1",
+          "тема": "Основні дієслова"
+        }
+      ]
+    }
+  ]
+}

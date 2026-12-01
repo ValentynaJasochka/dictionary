@@ -1,0 +1,788 @@
+{
+  "name": "Суспільство, закон і безпека",
+  "sourceTopics": [
+    "Суспільство",
+    "Закон і порядок",
+    "Безпека",
+    "Правила",
+    "Справедливість",
+    "Документи"
+  ],
+  "folders": [
+    {
+      "name": "A1",
+      "words": [
+        {
+          "word": "dangerous",
+          "translate": "небезпечний",
+          "sentence": "It is dangerous to play on the road.",
+          "sentence_translate": "Гратися на дорозі небезпечно.",
+          "рівень": "A1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "helmet",
+          "translate": "шолом",
+          "sentence": "Wear a helmet when you ride your bike.",
+          "sentence_translate": "Одягай шолом, коли їздиш на велосипеді.",
+          "рівень": "A1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "safe",
+          "translate": "безпечний; у безпеці",
+          "sentence": "Your kitten is safe with us.",
+          "sentence_translate": "Твоє кошеня з нами в безпеці.",
+          "рівень": "A1",
+          "тема": "Безпека"
+        }
+      ]
+    },
+    {
+      "name": "A2",
+      "words": [
+        {
+          "word": "burn",
+          "translate": "горіти; палити; обпікати",
+          "sentence": "Do not touch the hot pan, or you may burn your hand.",
+          "sentence_translate": "Не торкайся гарячої сковорідки, бо можеш обпекти руку.",
+          "рівень": "A2",
+          "тема": "Безпека"
+        },
+        {
+          "word": "fire engine",
+          "translate": "пожежна машина (британська назва)",
+          "sentence": "A fire engine stopped outside the building.",
+          "sentence_translate": "Біля будівлі зупинилася пожежна машина.",
+          "рівень": "A2",
+          "тема": "Безпека"
+        },
+        {
+          "word": "fire",
+          "translate": "вогонь; пожежа",
+          "sentence": "Do not stand too close to the fire.",
+          "sentence_translate": "Не стій надто близько до вогню.",
+          "рівень": "A2",
+          "тема": "Безпека"
+        }
+      ]
+    },
+    {
+      "name": "B1",
+      "words": [
+        {
+          "word": "accident",
+          "translate": "нещасний випадок; аварія",
+          "sentence": "There was a car accident near the station.",
+          "sentence_translate": "Біля вокзалу сталася автомобільна аварія.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "alarm",
+          "translate": "сигнал тривоги; сигналізація; будильник",
+          "sentence": "The fire alarm rang during the lesson.",
+          "sentence_translate": "Під час уроку пролунала пожежна сигналізація.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "allow",
+          "translate": "дозволяти",
+          "sentence": "The museum does not allow visitors to take photos.",
+          "sentence_translate": "Музей не дозволяє відвідувачам фотографувати.",
+          "рівень": "B1",
+          "тема": "Правила"
+        },
+        {
+          "word": "army",
+          "translate": "армія; сухопутні війська",
+          "sentence": "My grandfather served in the army when he was young.",
+          "sentence_translate": "Мій дідусь служив в армії в молодості.",
+          "рівень": "B1",
+          "тема": "Суспільство"
+        },
+        {
+          "word": "arrest",
+          "translate": "заарештовувати; затримувати",
+          "sentence": "The police arrested a man after the robbery.",
+          "sentence_translate": "Поліція заарештувала чоловіка після пограбування.",
+          "рівень": "B1",
+          "тема": "Закон і порядок"
+        },
+        {
+          "word": "attack",
+          "translate": "напад; атака; нападати",
+          "sentence": "The dog may attack if it feels threatened.",
+          "sentence_translate": "Собака може напасти, якщо відчує загрозу.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "belt",
+          "translate": "ремінь; пояс",
+          "sentence": "Please fasten your seat belt before we leave.",
+          "sentence_translate": "Будь ласка, пристебни ремінь безпеки, перш ніж ми вирушимо.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "break in",
+          "translate": "вдиратися; проникати зі зломом",
+          "sentence": "Someone tried to break in through the back window.",
+          "sentence_translate": "Хтось намагався вдертися через заднє вікно.",
+          "рівень": "B1",
+          "тема": "Закон і порядок"
+        },
+        {
+          "word": "burn",
+          "translate": "горіти; спалювати; обпікати",
+          "sentence": "Be careful not to burn your hand on the hot pan.",
+          "sentence_translate": "Будь обережний, щоб не обпекти руку об гарячу сковорідку.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "burning",
+          "translate": "палаючий; гарячий; пекучий",
+          "sentence": "The fire fighters entered the burning building.",
+          "sentence_translate": "Пожежники увійшли до палаючої будівлі.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "copy",
+          "translate": "копія; примірник; копіювати",
+          "sentence": "Please send me a copy of the timetable.",
+          "sentence_translate": "Будь ласка, надішли мені копію розкладу.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "crash",
+          "translate": "аварія; зіткнення; розбиватися; зазнавати збою",
+          "sentence": "No one was injured in the crash.",
+          "sentence_translate": "В аварії ніхто не постраждав.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "crime",
+          "translate": "злочин; злочинність",
+          "sentence": "The police are investigating the crime.",
+          "sentence_translate": "Поліція розслідує злочин.",
+          "рівень": "B1",
+          "тема": "Закон і порядок"
+        },
+        {
+          "word": "criminal",
+          "translate": "злочинець; злочинниця",
+          "sentence": "The police arrested the criminal near the station.",
+          "sentence_translate": "Поліція заарештувала злочинця біля вокзалу.",
+          "рівень": "B1",
+          "тема": "Закон і порядок"
+        },
+        {
+          "word": "danger",
+          "translate": "небезпека",
+          "sentence": "The warning sign tells visitors about the danger.",
+          "sentence_translate": "Попереджувальний знак повідомляє відвідувачам про небезпеку.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "dangerous",
+          "translate": "небезпечний",
+          "sentence": "It is dangerous to swim here when the sea is rough.",
+          "sentence_translate": "Тут небезпечно плавати, коли море неспокійне.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "declare",
+          "translate": "оголошувати; заявляти; декларувати",
+          "sentence": "You must declare certain goods at customs.",
+          "sentence_translate": "Деякі товари потрібно декларувати на митниці.",
+          "рівень": "B1",
+          "тема": "Закон і порядок"
+        },
+        {
+          "word": "document",
+          "translate": "документ",
+          "sentence": "Keep a copy of every important document.",
+          "sentence_translate": "Зберігай копію кожного важливого документа.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "driver’s licence",
+          "translate": "посвідчення водія",
+          "sentence": "You need a valid driver’s licence to rent a car.",
+          "sentence_translate": "Щоб орендувати автомобіль, потрібне чинне посвідчення водія.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "driving licence",
+          "translate": "посвідчення водія (британська назва)",
+          "sentence": "She received her driving licence after passing the test.",
+          "sentence_translate": "Вона отримала посвідчення водія після складання іспиту.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "election",
+          "translate": "вибори",
+          "sentence": "The school held an election for student president.",
+          "sentence_translate": "У школі провели вибори президента учнівського самоврядування.",
+          "рівень": "B1",
+          "тема": "Суспільство"
+        },
+        {
+          "word": "emergency",
+          "translate": "надзвичайна ситуація; невідкладний випадок",
+          "sentence": "Keep this number in case of an emergency.",
+          "sentence_translate": "Збережи цей номер на випадок надзвичайної ситуації.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "explode",
+          "translate": "вибухати",
+          "sentence": "The old battery began to smoke but did not explode.",
+          "sentence_translate": "Стара батарея почала диміти, але не вибухнула.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "fair",
+          "translate": "справедливий; світлий; ярмарок",
+          "sentence": "The teacher gave everyone a fair chance to answer.",
+          "sentence_translate": "Учитель дав усім рівну можливість відповісти.",
+          "рівень": "B1",
+          "тема": "Справедливість"
+        },
+        {
+          "word": "fasten",
+          "translate": "застібати; закріплювати",
+          "sentence": "Please fasten your seat belt before take-off.",
+          "sentence_translate": "Будь ласка, пристебни ремінь безпеки перед зльотом.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "file",
+          "translate": "файл; папка документів; справа",
+          "sentence": "Keep all the booking details in one file.",
+          "sentence_translate": "Зберігай усі подробиці бронювання в одному файлі.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "fill in",
+          "translate": "заповнювати (бланк або форму)",
+          "sentence": "Please fill in this form before your appointment.",
+          "sentence_translate": "Будь ласка, заповни цей бланк перед прийомом.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "fine",
+          "translate": "добрий; чудовий; гарний; штраф",
+          "sentence": "He had to pay a fine for parking in the wrong place.",
+          "sentence_translate": "Йому довелося заплатити штраф за паркування в недозволеному місці.",
+          "рівень": "B1",
+          "тема": "Закон і порядок"
+        },
+        {
+          "word": "fire",
+          "translate": "вогонь; пожежа",
+          "sentence": "The family escaped safely from the fire.",
+          "sentence_translate": "Родина безпечно врятувалася від пожежі.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "forbidden",
+          "translate": "заборонений",
+          "sentence": "Smoking is forbidden inside the building.",
+          "sentence_translate": "Куріння всередині будівлі заборонене.",
+          "рівень": "B1",
+          "тема": "Правила"
+        },
+        {
+          "word": "form",
+          "translate": "форма; бланк; формувати; утворювати",
+          "sentence": "Please complete the form before the interview.",
+          "sentence_translate": "Будь ласка, заповни бланк перед співбесідою.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "generation",
+          "translate": "покоління",
+          "sentence": "Each generation has its own favourite music.",
+          "sentence_translate": "Кожне покоління має свою улюблену музику.",
+          "рівень": "B1",
+          "тема": "Суспільство"
+        },
+        {
+          "word": "government",
+          "translate": "уряд; державна влада",
+          "sentence": "The government announced plans to improve public transport.",
+          "sentence_translate": "Уряд оголосив про плани покращити громадський транспорт.",
+          "рівень": "B1",
+          "тема": "Суспільство"
+        },
+        {
+          "word": "helmet",
+          "translate": "шолом",
+          "sentence": "Every cyclist should wear a helmet.",
+          "sentence_translate": "Кожному велосипедистові слід носити шолом.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "ID",
+          "translate": "посвідчення особи; документ для ідентифікації",
+          "sentence": "You must show your ID when you collect the tickets.",
+          "sentence_translate": "Під час отримання квитків потрібно показати посвідчення особи.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "ID card",
+          "translate": "картка-посвідчення особи",
+          "sentence": "Please bring your ID card to the exam.",
+          "sentence_translate": "Будь ласка, принеси картку-посвідчення особи на іспит.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "identification",
+          "translate": "ідентифікація; посвідчення особи",
+          "sentence": "The bank requires proof of identification to open an account.",
+          "sentence_translate": "Для відкриття рахунку банк вимагає документ, що посвідчує особу.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "identity card (ID)",
+          "translate": "посвідчення особи; ідентифікаційна картка",
+          "sentence": "She keeps her identity card in a safe pocket.",
+          "sentence_translate": "Вона тримає посвідчення особи в надійній кишені.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "international",
+          "translate": "міжнародний",
+          "sentence": "The city hosts an international film festival every year.",
+          "sentence_translate": "Щороку в місті проходить міжнародний кінофестиваль.",
+          "рівень": "B1",
+          "тема": "Суспільство"
+        },
+        {
+          "word": "jail",
+          "translate": "в’язниця (американська назва)",
+          "sentence": "He was sent to jail after the trial.",
+          "sentence_translate": "Після суду його відправили до в’язниці.",
+          "рівень": "B1",
+          "тема": "Закон і порядок"
+        },
+        {
+          "word": "law",
+          "translate": "закон; право",
+          "sentence": "The law requires drivers to wear seat belts.",
+          "sentence_translate": "Закон зобов’язує водіїв пристібатися ременями безпеки.",
+          "рівень": "B1",
+          "тема": "Закон і порядок"
+        },
+        {
+          "word": "licence",
+          "translate": "ліцензія; дозвіл; посвідчення",
+          "sentence": "You need a licence to drive this type of vehicle.",
+          "sentence_translate": "Щоб керувати таким транспортним засобом, потрібне посвідчення.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "limit",
+          "translate": "межа; обмеження; обмежувати",
+          "sentence": "There is a limit of two bags per passenger.",
+          "sentence_translate": "Кожен пасажир може взяти не більше двох сумок.",
+          "рівень": "B1",
+          "тема": "Правила"
+        },
+        {
+          "word": "lock",
+          "translate": "замок; замикати",
+          "sentence": "Remember to lock the door before you leave.",
+          "sentence_translate": "Не забудь замкнути двері перед виходом.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "look out",
+          "translate": "стерегтися; бути обережним",
+          "sentence": "Look out! There is a bicycle coming behind you.",
+          "sentence_translate": "Обережно! Позаду тебе їде велосипед.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "national",
+          "translate": "національний; державний",
+          "sentence": "She won a national competition for young artists.",
+          "sentence_translate": "Вона перемогла в національному конкурсі молодих художників.",
+          "рівень": "B1",
+          "тема": "Суспільство"
+        },
+        {
+          "word": "on fire",
+          "translate": "у вогні; охоплений полум’ям",
+          "sentence": "The neighbours called for help when they saw the garage was on fire.",
+          "sentence_translate": "Сусіди покликали на допомогу, коли побачили, що гараж горить.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "organisation",
+          "translate": "організація; упорядкування",
+          "sentence": "The organisation supports families in need.",
+          "sentence_translate": "Організація підтримує родини, які потребують допомоги.",
+          "рівень": "B1",
+          "тема": "Суспільство"
+        },
+        {
+          "word": "passport",
+          "translate": "паспорт; закордонний паспорт",
+          "sentence": "Check that your passport is still valid before booking.",
+          "sentence_translate": "Перевір, чи твій паспорт досі чинний, перш ніж бронювати.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "permission",
+          "translate": "дозвіл",
+          "sentence": "You need permission to take photographs inside the museum.",
+          "sentence_translate": "Для фотографування всередині музею потрібен дозвіл.",
+          "рівень": "B1",
+          "тема": "Правила"
+        },
+        {
+          "word": "permit",
+          "translate": "дозволяти",
+          "sentence": "The rules do not permit visitors to feed the animals.",
+          "sentence_translate": "Правила не дозволяють відвідувачам годувати тварин.",
+          "рівень": "B1",
+          "тема": "Правила"
+        },
+        {
+          "word": "permitted",
+          "translate": "дозволений",
+          "sentence": "Only permitted items may be taken into the exam room.",
+          "sentence_translate": "До екзаменаційної аудиторії можна брати лише дозволені речі.",
+          "рівень": "B1",
+          "тема": "Правила"
+        },
+        {
+          "word": "photocopy",
+          "translate": "фотокопія; ксерокопія",
+          "sentence": "Please bring a photocopy of your passport.",
+          "sentence_translate": "Будь ласка, принеси ксерокопію паспорта.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "police",
+          "translate": "поліція",
+          "sentence": "The police asked witnesses to contact them.",
+          "sentence_translate": "Поліція попросила свідків зв’язатися з нею.",
+          "рівень": "B1",
+          "тема": "Закон і порядок"
+        },
+        {
+          "word": "police station",
+          "translate": "відділок поліції",
+          "sentence": "We reported the missing bag at the police station.",
+          "sentence_translate": "Ми повідомили про зниклу сумку у відділку поліції.",
+          "рівень": "B1",
+          "тема": "Закон і порядок"
+        },
+        {
+          "word": "political",
+          "translate": "політичний",
+          "sentence": "The article discusses recent political changes.",
+          "sentence_translate": "Стаття розглядає нещодавні політичні зміни.",
+          "рівень": "B1",
+          "тема": "Суспільство"
+        },
+        {
+          "word": "politics",
+          "translate": "політика",
+          "sentence": "He became interested in politics while at university.",
+          "sentence_translate": "Він зацікавився політикою під час навчання в університеті.",
+          "рівень": "B1",
+          "тема": "Суспільство"
+        },
+        {
+          "word": "population",
+          "translate": "населення; популяція",
+          "sentence": "The population of the town has grown quickly.",
+          "sentence_translate": "Населення міста швидко зросло.",
+          "рівень": "B1",
+          "тема": "Суспільство"
+        },
+        {
+          "word": "president",
+          "translate": "президент; голова організації",
+          "sentence": "The club elected a new president last month.",
+          "sentence_translate": "Минулого місяця клуб обрав нового президента.",
+          "рівень": "B1",
+          "тема": "Суспільство"
+        },
+        {
+          "word": "prevent",
+          "translate": "запобігати; перешкоджати",
+          "sentence": "A helmet can help prevent serious head injuries.",
+          "sentence_translate": "Шолом може допомогти запобігти серйозним травмам голови.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "prison",
+          "translate": "в’язниця",
+          "sentence": "He spent several years in prison.",
+          "sentence_translate": "Він провів кілька років у в’язниці.",
+          "рівень": "B1",
+          "тема": "Закон і порядок"
+        },
+        {
+          "word": "prisoner",
+          "translate": "в’язень; ув’язнений",
+          "sentence": "The prisoner was allowed to receive letters from his family.",
+          "sentence_translate": "В’язневі дозволили отримувати листи від родини.",
+          "рівень": "B1",
+          "тема": "Закон і порядок"
+        },
+        {
+          "word": "prohibited",
+          "translate": "заборонений",
+          "sentence": "Photography is prohibited in this part of the museum.",
+          "sentence_translate": "У цій частині музею фотографування заборонене.",
+          "рівень": "B1",
+          "тема": "Правила"
+        },
+        {
+          "word": "protect",
+          "translate": "захищати; оберігати",
+          "sentence": "These clothes protect you from wind and rain.",
+          "sentence_translate": "Цей одяг захищає тебе від вітру й дощу.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "public",
+          "translate": "громадський; публічний; громадськість",
+          "sentence": "The gardens are open to the public in summer.",
+          "sentence_translate": "Улітку сади відкриті для відвідувачів.",
+          "рівень": "B1",
+          "тема": "Суспільство"
+        },
+        {
+          "word": "put out",
+          "translate": "гасити; виставляти назовні",
+          "sentence": "The firefighters put out the fire before it spread.",
+          "sentence_translate": "Пожежники загасили вогонь, перш ніж він поширився.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "register",
+          "translate": "реєструвати; реєструватися",
+          "sentence": "You must register online before joining the course.",
+          "sentence_translate": "Перед початком курсу потрібно зареєструватися онлайн.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "registration",
+          "translate": "реєстрація",
+          "sentence": "Registration closes two weeks before the exam.",
+          "sentence_translate": "Реєстрація закінчується за два тижні до іспиту.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "rescue",
+          "translate": "порятунок; рятувати",
+          "sentence": "The team rescued two climbers during the storm.",
+          "sentence_translate": "Команда врятувала двох альпіністів під час бурі.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "right",
+          "translate": "правильний; правий; праворуч; право",
+          "sentence": "You have the right to ask for more information.",
+          "sentence_translate": "Ти маєш право попросити додаткову інформацію.",
+          "рівень": "B1",
+          "тема": "Правила"
+        },
+        {
+          "word": "rob",
+          "translate": "грабувати",
+          "sentence": "Someone tried to rob the shop last night.",
+          "sentence_translate": "Хтось намагався пограбувати магазин минулої ночі.",
+          "рівень": "B1",
+          "тема": "Закон і порядок"
+        },
+        {
+          "word": "rule",
+          "translate": "правило; правління; керувати",
+          "sentence": "Everyone must follow the safety rules.",
+          "sentence_translate": "Усі мають дотримуватися правил безпеки.",
+          "рівень": "B1",
+          "тема": "Правила"
+        },
+        {
+          "word": "safe",
+          "translate": "безпечний; у безпеці",
+          "sentence": "Keep your passport in a safe place.",
+          "sentence_translate": "Тримай паспорт у безпечному місці.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "safely",
+          "translate": "безпечно; благополучно",
+          "sentence": "Please let us know when you arrive safely.",
+          "sentence_translate": "Будь ласка, повідом нам, коли благополучно дістанешся.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "seat belt",
+          "translate": "ремінь безпеки",
+          "sentence": "Fasten your seat belt before the car starts moving.",
+          "sentence_translate": "Пристебни ремінь безпеки, перш ніж машина почне рухатися.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "security",
+          "translate": "безпека; охорона",
+          "sentence": "Airport security checked our bags before the flight.",
+          "sentence_translate": "Служба безпеки аеропорту перевірила наші сумки перед польотом.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "sign",
+          "translate": "знак; вивіска; підписувати",
+          "sentence": "Please sign the form at the bottom of the page.",
+          "sentence_translate": "Будь ласка, підпиши бланк унизу сторінки.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "signature",
+          "translate": "підпис",
+          "sentence": "Your signature is required on the final page.",
+          "sentence_translate": "На останній сторінці потрібен твій підпис.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "smoke",
+          "translate": "дим; курити; диміти",
+          "sentence": "Smoke was coming from the old engine.",
+          "sentence_translate": "Зі старого двигуна йшов дим.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "social",
+          "translate": "соціальний; громадський; пов’язаний зі спілкуванням",
+          "sentence": "The club organises social events for its members.",
+          "sentence_translate": "Клуб організовує зустрічі для спілкування своїх учасників.",
+          "рівень": "B1",
+          "тема": "Суспільство"
+        },
+        {
+          "word": "society",
+          "translate": "суспільство; товариство",
+          "sentence": "Education plays an important role in society.",
+          "sentence_translate": "Освіта відіграє важливу роль у суспільстві.",
+          "рівень": "B1",
+          "тема": "Суспільство"
+        },
+        {
+          "word": "steal",
+          "translate": "красти; викрадати",
+          "sentence": "Someone tried to steal a bicycle outside the shop.",
+          "sentence_translate": "Хтось намагався вкрасти велосипед біля магазину.",
+          "рівень": "B1",
+          "тема": "Закон і порядок"
+        },
+        {
+          "word": "thief",
+          "translate": "злодій; злодійка",
+          "sentence": "The thief stole a bicycle from outside the shop.",
+          "sentence_translate": "Злодій украв велосипед біля магазину.",
+          "рівень": "B1",
+          "тема": "Закон і порядок"
+        },
+        {
+          "word": "unfair",
+          "translate": "несправедливий",
+          "sentence": "It is unfair to blame one person for the whole problem.",
+          "sentence_translate": "Несправедливо звинувачувати одну людину в усій проблемі.",
+          "рівень": "B1",
+          "тема": "Справедливість"
+        },
+        {
+          "word": "visa",
+          "translate": "віза",
+          "sentence": "You may need a visa to visit that country.",
+          "sentence_translate": "Для відвідування тієї країни тобі може знадобитися віза.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "vote",
+          "translate": "голос; голосування; голосувати",
+          "sentence": "The members voted for a new club president.",
+          "sentence_translate": "Учасники проголосували за нового президента клубу.",
+          "рівень": "B1",
+          "тема": "Суспільство"
+        },
+        {
+          "word": "warn",
+          "translate": "попереджати; застерігати",
+          "sentence": "The guide warned us not to go too close to the cliff.",
+          "sentence_translate": "Провідник застеріг нас не підходити надто близько до урвища.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "warning",
+          "translate": "попередження; застереження",
+          "sentence": "We heard a weather warning before leaving home.",
+          "sentence_translate": "Ми почули попередження про небезпечну погоду перед виходом із дому.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "written",
+          "translate": "письмовий; написаний",
+          "sentence": "You need written permission to use these photographs.",
+          "sentence_translate": "Для використання цих фотографій потрібен письмовий дозвіл.",
+          "рівень": "B1",
+          "тема": "Документи"
+        }
+      ]
+    }
+  ]
+}

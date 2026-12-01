@@ -1,0 +1,445 @@
+{
+  "name": "Шопінг",
+  "sourceTopics": [
+    "Покупки",
+    "Магазини",
+    "Послуги",
+    "Послуги та можливості",
+    "Доступність",
+    "Гроші",
+    "Основні дієслова"
+  ],
+  "folders": [
+    {
+      "name": "A1",
+      "words": [
+        {
+          "word": "bookshop",
+          "translate": "книгарня",
+          "sentence": "We buy books at the bookshop.",
+          "sentence_translate": "Ми купуємо книжки в книгарні.",
+          "рівень": "A1",
+          "тема": "Магазини"
+        },
+        {
+          "word": "shop",
+          "translate": "магазин; крамниця; купувати; ходити за покупками",
+          "sentence": "We buy bread at this shop.",
+          "sentence_translate": "Ми купуємо хліб у цьому магазині.",
+          "рівень": "A1",
+          "тема": "Магазини"
+        },
+        {
+          "word": "store",
+          "translate": "магазин (американська назва)",
+          "sentence": "We buy milk at the store.",
+          "sentence_translate": "Ми купуємо молоко в магазині.",
+          "рівень": "A1",
+          "тема": "Магазини"
+        },
+        {
+          "word": "buy",
+          "translate": "купувати",
+          "sentence": "I want to buy a new book.",
+          "sentence_translate": "Я хочу купити нову книжку.",
+          "рівень": "A1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "go shopping",
+          "translate": "ходити за покупками",
+          "sentence": "We go shopping on Saturdays.",
+          "sentence_translate": "Ми ходимо за покупками щосуботи.",
+          "рівень": "A1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "market",
+          "translate": "ринок; базар",
+          "sentence": "We buy fresh fruit at the market.",
+          "sentence_translate": "Ми купуємо свіжі фрукти на ринку.",
+          "рівень": "A1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "shopping centre",
+          "translate": "торговельний центр",
+          "sentence": "There is a new shopping centre in our town.",
+          "sentence_translate": "У нашому місті є новий торговельний центр.",
+          "рівень": "A1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "shopping",
+          "translate": "покупки; купування товарів",
+          "sentence": "I do the shopping with my mum.",
+          "sentence_translate": "Я роблю покупки разом із мамою.",
+          "рівень": "A1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "supermarket",
+          "translate": "супермаркет",
+          "sentence": "We buy food at the supermarket.",
+          "sentence_translate": "Ми купуємо їжу в супермаркеті.",
+          "рівень": "A1",
+          "тема": "Покупки"
+        }
+      ]
+    },
+    {
+      "name": "A2",
+      "words": [
+        {
+          "word": "cheap",
+          "translate": "дешевий; недорогий",
+          "sentence": "This book is cheap, but it is very good.",
+          "sentence_translate": "Ця книжка недорога, але дуже хороша.",
+          "рівень": "A2",
+          "тема": "Покупки"
+        },
+        {
+          "word": "expensive",
+          "translate": "дорогий; коштовний",
+          "sentence": "This watch is too expensive for me.",
+          "sentence_translate": "Цей годинник для мене занадто дорогий.",
+          "рівень": "A2",
+          "тема": "Покупки"
+        },
+        {
+          "word": "sell",
+          "translate": "продавати",
+          "sentence": "They sell fresh fruit at the market.",
+          "sentence_translate": "На ринку вони продають свіжі фрукти.",
+          "рівень": "A2",
+          "тема": "Покупки"
+        }
+      ]
+    },
+    {
+      "name": "B1",
+      "words": [
+        {
+          "word": "afford",
+          "translate": "мати змогу собі дозволити (фінансово)",
+          "sentence": "I cannot afford to buy a new laptop yet.",
+          "sentence_translate": "Я ще не можу дозволити собі купити новий ноутбук.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "bargain",
+          "translate": "вигідна покупка; вигідна угода",
+          "sentence": "This jacket was a real bargain in the sale.",
+          "sentence_translate": "Ця куртка була справді вигідною покупкою на розпродажі.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "bill",
+          "translate": "рахунок до сплати; банкнота",
+          "sentence": "Could we have the bill, please?",
+          "sentence_translate": "Можна нам рахунок, будь ласка?",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "bookstore",
+          "translate": "книгарня (американська назва)",
+          "sentence": "We found a useful travel guide in the bookstore.",
+          "sentence_translate": "Ми знайшли корисний путівник у книгарні.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "buyer",
+          "translate": "покупець; покупчиня",
+          "sentence": "The buyer asked several questions about the car.",
+          "sentence_translate": "Покупець поставив кілька запитань про автомобіль.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "change",
+          "translate": "зміна; решта; міняти; змінюватися",
+          "sentence": "The shop assistant gave me the wrong change.",
+          "sentence_translate": "Продавець дав мені неправильну решту.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "changing room",
+          "translate": "роздягальня; примірочна",
+          "sentence": "You can try on the jacket in the changing room.",
+          "sentence_translate": "Ти можеш приміряти куртку в примірочній.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "charge",
+          "translate": "плата; стягувати плату; заряджати",
+          "sentence": "The hotel charges extra for breakfast.",
+          "sentence_translate": "Готель стягує додаткову плату за сніданок.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "checkout",
+          "translate": "каса; оплата покупок; виписка з готелю",
+          "sentence": "There was a long queue at the checkout.",
+          "sentence_translate": "Біля каси була довга черга.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "cost",
+          "translate": "вартість; коштувати",
+          "sentence": "The cost of the trip includes accommodation.",
+          "sentence_translate": "У вартість поїздки входить проживання.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "customer",
+          "translate": "клієнт; клієнтка; покупець",
+          "sentence": "The assistant helped a customer choose a new phone.",
+          "sentence_translate": "Продавець допоміг покупцеві вибрати новий телефон.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "deliver",
+          "translate": "доставляти; вручати",
+          "sentence": "The shop will deliver the furniture on Friday.",
+          "sentence_translate": "Магазин доставить меблі в п’ятницю.",
+          "рівень": "B1",
+          "тема": "Послуги"
+        },
+        {
+          "word": "delivery",
+          "translate": "доставка; вручення",
+          "sentence": "Delivery is free for orders over fifty pounds.",
+          "sentence_translate": "Для замовлень на суму понад п’ятдесят фунтів доставка безкоштовна.",
+          "рівень": "B1",
+          "тема": "Послуги"
+        },
+        {
+          "word": "department store",
+          "translate": "універмаг",
+          "sentence": "The department store sells everything from clothes to furniture.",
+          "sentence_translate": "Універмаг продає все — від одягу до меблів.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "discount",
+          "translate": "знижка",
+          "sentence": "Students can get a discount on museum tickets.",
+          "sentence_translate": "Студенти можуть отримати знижку на квитки до музею.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "drugstore",
+          "translate": "аптека з магазином супутніх товарів (американська назва)",
+          "sentence": "We stopped at a drugstore to buy some shampoo.",
+          "sentence_translate": "Ми зайшли до аптеки-магазину, щоб купити шампунь.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "duty-free",
+          "translate": "безмитний; товари або магазин безмитної торгівлі",
+          "sentence": "We bought some perfume at the duty-free shop.",
+          "sentence_translate": "Ми купили парфуми в магазині безмитної торгівлі.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "for sale",
+          "translate": "на продаж; продається",
+          "sentence": "The house next door is for sale.",
+          "sentence_translate": "Сусідній будинок продається.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "goods",
+          "translate": "товари; продукція",
+          "sentence": "The shop sells household goods and electrical equipment.",
+          "sentence_translate": "Магазин продає побутові товари й електрообладнання.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "grocery store",
+          "translate": "продуктовий магазин (американська назва)",
+          "sentence": "There is a grocery store opposite our apartment building.",
+          "sentence_translate": "Навпроти нашого багатоквартирного будинку є продуктовий магазин.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "half-price",
+          "translate": "за пів ціни; зі знижкою п’ятдесят відсотків",
+          "sentence": "I bought a half-price ticket for the concert.",
+          "sentence_translate": "Я купив квиток на концерт за пів ціни.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "inexpensive",
+          "translate": "недорогий",
+          "sentence": "We found an inexpensive restaurant near the station.",
+          "sentence_translate": "Ми знайшли недорогий ресторан біля вокзалу.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "mall",
+          "translate": "торговельний центр",
+          "sentence": "The mall has a cinema and several restaurants.",
+          "sentence_translate": "У торговельному центрі є кінотеатр і кілька ресторанів.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "on sale",
+          "translate": "у продажу; на розпродажі",
+          "sentence": "Tickets for the concert go on sale next week.",
+          "sentence_translate": "Квитки на концерт надійдуть у продаж наступного тижня.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "order",
+          "translate": "порядок; замовлення; наказ; замовляти; наказувати",
+          "sentence": "We ordered a meal before the concert began.",
+          "sentence_translate": "Ми замовили їжу перед початком концерту.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "price",
+          "translate": "ціна",
+          "sentence": "The price includes breakfast and use of the swimming pool.",
+          "sentence_translate": "У ціну входять сніданок і користування басейном.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "product",
+          "translate": "продукт; виріб; товар",
+          "sentence": "This product is made from recycled plastic.",
+          "sentence_translate": "Цей виріб зроблений із переробленого пластику.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "range",
+          "translate": "асортимент; діапазон; низка; гірський хребет",
+          "sentence": "The shop offers a wide range of walking boots.",
+          "sentence_translate": "Магазин пропонує широкий асортимент туристичних черевиків.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "receipt",
+          "translate": "чек; квитанція",
+          "sentence": "Keep the receipt in case you need to return the jacket.",
+          "sentence_translate": "Збережи чек на випадок, якщо потрібно буде повернути куртку.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "reduced",
+          "translate": "знижений; зменшений",
+          "sentence": "Students can buy tickets at a reduced price.",
+          "sentence_translate": "Студенти можуть купити квитки за зниженою ціною.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "refund",
+          "translate": "повернення коштів",
+          "sentence": "I asked for a refund because the headphones were broken.",
+          "sentence_translate": "Я попросив повернути гроші, бо навушники були зламані.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "repair",
+          "translate": "ремонт; ремонтувати",
+          "sentence": "The repairs took longer than we expected.",
+          "sentence_translate": "Ремонт тривав довше, ніж ми очікували.",
+          "рівень": "B1",
+          "тема": "Послуги"
+        },
+        {
+          "word": "sale",
+          "translate": "продаж; розпродаж",
+          "sentence": "I bought the jacket in the winter sale.",
+          "sentence_translate": "Я купив куртку на зимовому розпродажі.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "second-hand",
+          "translate": "уживаний; із других рук",
+          "sentence": "We bought a second-hand bicycle in good condition.",
+          "sentence_translate": "Ми купили вживаний велосипед у доброму стані.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "shopper",
+          "translate": "покупець; покупчиня",
+          "sentence": "The shopping centre was full of shoppers before the holiday.",
+          "sentence_translate": "Перед святом торговельний центр був повний покупців.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "stall",
+          "translate": "торговельна ятка; прилавок",
+          "sentence": "She bought fresh fruit from a market stall.",
+          "sentence_translate": "Вона купила свіжі фрукти в торговельній ятці на ринку.",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "tip",
+          "translate": "чайові; кінчик; верхівка",
+          "sentence": "We left a tip because the service was excellent.",
+          "sentence_translate": "Ми залишили чайові, бо обслуговування було відмінним.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "try on",
+          "translate": "приміряти",
+          "sentence": "Can I try on this jacket in a larger size?",
+          "sentence_translate": "Можна приміряти цю куртку більшого розміру?",
+          "рівень": "B1",
+          "тема": "Покупки"
+        },
+        {
+          "word": "value",
+          "translate": "цінність; вартість; значення",
+          "sentence": "The hotel offers good value for money.",
+          "sentence_translate": "Готель пропонує гарне співвідношення ціни та якості.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "collect",
+          "translate": "збирати; колекціонувати; забирати",
+          "sentence": "I need to collect my parcel from the post office.",
+          "sentence_translate": "Мені потрібно забрати посилку з пошти.",
+          "рівень": "B1",
+          "тема": "Основні дієслова"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1069 @@
+{
+  "name": "Дім і побут",
+  "sourceTopics": [
+    "Дім і меблі",
+    "Чистота",
+    "Предмети",
+    "Основні дієслова",
+    "Природа",
+    "Рух і дії",
+    "Люди"
+  ],
+  "folders": [
+    {
+      "name": "A1",
+      "words": [
+        {
+          "word": "apartment",
+          "translate": "квартира",
+          "sentence": "We live in a small apartment.",
+          "sentence_translate": "Ми живемо в маленькій квартирі.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "armchair",
+          "translate": "крісло",
+          "sentence": "Grandpa is sitting in an armchair.",
+          "sentence_translate": "Дідусь сидить у кріслі.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "bathroom",
+          "translate": "ванна кімната",
+          "sentence": "The bathroom is next to my bedroom.",
+          "sentence_translate": "Ванна кімната поруч із моєю спальнею.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "bed",
+          "translate": "ліжко",
+          "sentence": "My cat is on the bed.",
+          "sentence_translate": "Мій кіт на ліжку.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "bedroom",
+          "translate": "спальня",
+          "sentence": "My bedroom has two windows.",
+          "sentence_translate": "У моїй спальні два вікна.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "bookcase",
+          "translate": "книжкова шафа",
+          "sentence": "My books are in the bookcase.",
+          "sentence_translate": "Мої книжки в книжковій шафі.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "box",
+          "translate": "коробка",
+          "sentence": "The toy is in the box.",
+          "sentence_translate": "Іграшка в коробці.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "chair",
+          "translate": "стілець",
+          "sentence": "Please sit on this chair.",
+          "sentence_translate": "Будь ласка, сядь на цей стілець.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "cupboard",
+          "translate": "шафа; шафка",
+          "sentence": "The cups are in the cupboard.",
+          "sentence_translate": "Чашки в шафці.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "dining room",
+          "translate": "їдальня; кімната для приймання їжі",
+          "sentence": "We eat dinner in the dining room.",
+          "sentence_translate": "Ми вечеряємо в їдальні.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "door",
+          "translate": "двері",
+          "sentence": "Please open the door.",
+          "sentence_translate": "Будь ласка, відчини двері.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "flat",
+          "translate": "квартира",
+          "sentence": "Our flat has two bedrooms.",
+          "sentence_translate": "У нашій квартирі дві спальні.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "floor",
+          "translate": "підлога; поверх",
+          "sentence": "The ball is on the floor.",
+          "sentence_translate": "М’яч на підлозі.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "hall",
+          "translate": "передпокій; хол; зала",
+          "sentence": "My shoes are in the hall.",
+          "sentence_translate": "Моє взуття в передпокої.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "home",
+          "translate": "дім; додому; вдома",
+          "sentence": "Let’s go home.",
+          "sentence_translate": "Ходімо додому.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "house",
+          "translate": "будинок",
+          "sentence": "Our house has a red door.",
+          "sentence_translate": "У нашого будинку червоні двері.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "kitchen",
+          "translate": "кухня",
+          "sentence": "Mum is cooking in the kitchen.",
+          "sentence_translate": "Мама готує на кухні.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "lamp",
+          "translate": "лампа",
+          "sentence": "There is a lamp on my desk.",
+          "sentence_translate": "На моєму письмовому столі є лампа.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "living room",
+          "translate": "вітальня",
+          "sentence": "We watch TV in the living room.",
+          "sentence_translate": "Ми дивимося телевізор у вітальні.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "mat",
+          "translate": "килимок",
+          "sentence": "Please put your shoes on the mat.",
+          "sentence_translate": "Будь ласка, постав взуття на килимок.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "mirror",
+          "translate": "дзеркало",
+          "sentence": "There is a mirror in the bathroom.",
+          "sentence_translate": "У ванній кімнаті є дзеркало.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "room",
+          "translate": "кімната",
+          "sentence": "My room has a big window.",
+          "sentence_translate": "У моїй кімнаті велике вікно.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "rug",
+          "translate": "килим; килимок",
+          "sentence": "There is a rug next to the bed.",
+          "sentence_translate": "Поруч із ліжком є килимок.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "sofa",
+          "translate": "диван",
+          "sentence": "The cat is sleeping on the sofa.",
+          "sentence_translate": "Кіт спить на дивані.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "table",
+          "translate": "стіл",
+          "sentence": "The plates are on the table.",
+          "sentence_translate": "Тарілки на столі.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "thing",
+          "translate": "річ; предмет",
+          "sentence": "What is that thing on the table?",
+          "sentence_translate": "Що то за річ на столі?",
+          "рівень": "A1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "wall",
+          "translate": "стіна",
+          "sentence": "There is a clock on the wall.",
+          "sentence_translate": "На стіні є годинник.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "window",
+          "translate": "вікно",
+          "sentence": "Please open the window.",
+          "sentence_translate": "Будь ласка, відчини вікно.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "balcony",
+          "translate": "балкон",
+          "sentence": "There are flowers on our balcony.",
+          "sentence_translate": "На нашому балконі є квіти.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "basement",
+          "translate": "підвал; підвальний поверх",
+          "sentence": "We keep our bikes in the basement.",
+          "sentence_translate": "Ми зберігаємо велосипеди в підвалі.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "blanket",
+          "translate": "ковдра; плед",
+          "sentence": "There is a warm blanket on my bed.",
+          "sentence_translate": "На моєму ліжку є тепла ковдра.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "downstairs",
+          "translate": "унизу; вниз сходами; нижній поверх",
+          "sentence": "Dad is downstairs in the kitchen.",
+          "sentence_translate": "Тато внизу на кухні.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "elevator",
+          "translate": "ліфт (американська назва)",
+          "sentence": "We take the elevator to the third floor.",
+          "sentence_translate": "Ми їдемо ліфтом на третій поверх.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "lift",
+          "translate": "ліфт (британська назва)",
+          "sentence": "The lift takes us to the fourth floor.",
+          "sentence_translate": "Ліфт піднімає нас на четвертий поверх.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "roof",
+          "translate": "дах",
+          "sentence": "There is a bird on the roof.",
+          "sentence_translate": "На даху є птах.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "seat",
+          "translate": "сидіння; місце для сидіння",
+          "sentence": "This seat is next to the window.",
+          "sentence_translate": "Це місце біля вікна.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "stairs",
+          "translate": "сходинка; сходи",
+          "sentence": "Be careful on the stairs.",
+          "sentence_translate": "Будь обережний на сходах.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "upstairs",
+          "translate": "нагорі; нагору сходами; верхній поверх",
+          "sentence": "My bedroom is upstairs.",
+          "sentence_translate": "Моя спальня нагорі.",
+          "рівень": "A1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "close",
+          "translate": "зачиняти; закривати",
+          "sentence": "Please close the door.",
+          "sentence_translate": "Будь ласка, зачини двері.",
+          "рівень": "A1",
+          "тема": "Основні дієслова"
+        },
+        {
+          "word": "live",
+          "translate": "жити; мешкати",
+          "sentence": "I live in a small town.",
+          "sentence_translate": "Я живу в маленькому місті.",
+          "рівень": "A1",
+          "тема": "Основні дієслова"
+        },
+        {
+          "word": "open",
+          "translate": "відчинений; відкритий; відчиняти; відкривати",
+          "sentence": "Please open your book.",
+          "sentence_translate": "Будь ласка, відкрий книжку.",
+          "рівень": "A1",
+          "тема": "Основні дієслова"
+        },
+        {
+          "word": "garden",
+          "translate": "сад; садок",
+          "sentence": "There are flowers in our garden.",
+          "sentence_translate": "У нашому саду ростуть квіти.",
+          "рівень": "A1",
+          "тема": "Природа"
+        }
+      ]
+    },
+    {
+      "name": "A2",
+      "words": [
+        {
+          "word": "bin",
+          "translate": "смітник; відро для сміття",
+          "sentence": "Please put the rubbish in the bin.",
+          "sentence_translate": "Будь ласка, викинь сміття в смітник.",
+          "рівень": "A2",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "cooker",
+          "translate": "кухонна плита",
+          "sentence": "There is a new cooker in our kitchen.",
+          "sentence_translate": "На нашій кухні є нова плита.",
+          "рівень": "A2",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "cushion",
+          "translate": "декоративна подушка; подушка для сидіння",
+          "sentence": "There are two cushions on the sofa.",
+          "sentence_translate": "На дивані дві декоративні подушки.",
+          "рівень": "A2",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "fridge",
+          "translate": "холодильник",
+          "sentence": "There is some cheese in the fridge.",
+          "sentence_translate": "У холодильнику є трохи сиру.",
+          "рівень": "A2",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "gate",
+          "translate": "ворота; хвіртка",
+          "sentence": "Please close the gate behind you.",
+          "sentence_translate": "Будь ласка, зачини за собою хвіртку.",
+          "рівень": "A2",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "hole",
+          "translate": "дірка; отвір; яма",
+          "sentence": "There is a small hole in my sock.",
+          "sentence_translate": "У моїй шкарпетці є маленька дірка.",
+          "рівень": "A2",
+          "тема": "Предмети"
+        },
+        {
+          "word": "key",
+          "translate": "ключ",
+          "sentence": "I cannot find the key to the front door.",
+          "sentence_translate": "Я не можу знайти ключ від вхідних дверей.",
+          "рівень": "A2",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "oven",
+          "translate": "духовка; піч",
+          "sentence": "The cake is baking in the oven.",
+          "sentence_translate": "Торт випікається в духовці.",
+          "рівень": "A2",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "shelf",
+          "translate": "полиця",
+          "sentence": "My favourite books are on the top shelf.",
+          "sentence_translate": "Мої улюблені книжки на верхній полиці.",
+          "рівень": "A2",
+          "тема": "Дім і меблі"
+        }
+      ]
+    },
+    {
+      "name": "B1",
+      "words": [
+        {
+          "word": "air conditioning",
+          "translate": "кондиціонування повітря; кондиціонер",
+          "sentence": "The hotel room has air conditioning.",
+          "sentence_translate": "У готельному номері є кондиціонер.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "antique",
+          "translate": "антикварний; старовинний; антикварна річ",
+          "sentence": "They bought an antique table at the market.",
+          "sentence_translate": "Вони купили антикварний стіл на ринку.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "apartment building",
+          "translate": "багатоквартирний будинок",
+          "sentence": "Our apartment building has six floors.",
+          "sentence_translate": "У нашому багатоквартирному будинку шість поверхів.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "bag",
+          "translate": "сумка; пакет",
+          "sentence": "She put the vegetables in a reusable bag.",
+          "sentence_translate": "Вона поклала овочі в багаторазову сумку.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "basin",
+          "translate": "умивальник; таз",
+          "sentence": "Please wash your hands in the basin.",
+          "sentence_translate": "Будь ласка, помий руки в умивальнику.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "basket",
+          "translate": "кошик",
+          "sentence": "She carried the fruit in a large basket.",
+          "sentence_translate": "Вона несла фрукти у великому кошику.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "bathtub",
+          "translate": "ванна (сантехнічний виріб)",
+          "sentence": "The bathroom has a shower and a large bathtub.",
+          "sentence_translate": "У ванній кімнаті є душ і велика ванна.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "bookshelf",
+          "translate": "книжкова полиця",
+          "sentence": "There is a photo of my family on the bookshelf.",
+          "sentence_translate": "На книжковій полиці стоїть фотографія моєї родини.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "bucket",
+          "translate": "відро",
+          "sentence": "We filled a bucket with water to wash the car.",
+          "sentence_translate": "Ми наповнили відро водою, щоб помити машину.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "bulb",
+          "translate": "лампочка; цибулина рослини",
+          "sentence": "The light bulb needs to be replaced.",
+          "sentence_translate": "Лампочку потрібно замінити.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "cabinet",
+          "translate": "шафка; шафа",
+          "sentence": "We keep the cups in the kitchen cabinet.",
+          "sentence_translate": "Ми тримаємо чашки в кухонній шафці.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "candle",
+          "translate": "свічка",
+          "sentence": "We lit a candle when the electricity went off.",
+          "sentence_translate": "Ми запалили свічку, коли зникла електрика.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "carpet",
+          "translate": "килим; килимове покриття",
+          "sentence": "The bedroom has a soft blue carpet.",
+          "sentence_translate": "У спальні м’який синій килим.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "case",
+          "translate": "футляр; валіза; випадок; справа",
+          "sentence": "I keep my glasses in a hard case.",
+          "sentence_translate": "Я тримаю окуляри у твердому футлярі.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "ceiling",
+          "translate": "стеля",
+          "sentence": "There is a small crack in the ceiling.",
+          "sentence_translate": "На стелі є маленька тріщина.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "central heating",
+          "translate": "центральне опалення",
+          "sentence": "We turned on the central heating because it was cold.",
+          "sentence_translate": "Ми ввімкнули центральне опалення, бо було холодно.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "chain",
+          "translate": "ланцюг; мережа",
+          "sentence": "The chain on my bicycle needs repairing.",
+          "sentence_translate": "Ланцюг мого велосипеда потрібно полагодити.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "chest of drawers",
+          "translate": "комод",
+          "sentence": "I keep my socks in the chest of drawers.",
+          "sentence_translate": "Я тримаю шкарпетки в комоді.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "chip",
+          "translate": "шматочок картоплі фрі; чип; скол",
+          "sentence": "There is a chip in the edge of this plate.",
+          "sentence_translate": "На краю цієї тарілки є скол.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "collar",
+          "translate": "комір; нашийник",
+          "sentence": "The dog’s name is written on its collar.",
+          "sentence_translate": "Ім’я собаки написане на його нашийнику.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "cottage",
+          "translate": "котедж; невеликий заміський будинок",
+          "sentence": "We rented a cottage near the coast for a week.",
+          "sentence_translate": "Ми орендували будиночок біля узбережжя на тиждень.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "curtain",
+          "translate": "штора; завіса",
+          "sentence": "She opened the curtains to let in the morning light.",
+          "sentence_translate": "Вона розсунула штори, щоб впустити ранкове світло.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "desk",
+          "translate": "письмовий стіл; парта; стійка",
+          "sentence": "Please leave the form on my desk.",
+          "sentence_translate": "Будь ласка, залиш бланк на моєму письмовому столі.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "dirt",
+          "translate": "бруд; земля",
+          "sentence": "There was dirt on his boots after the walk.",
+          "sentence_translate": "Після прогулянки на його черевиках був бруд.",
+          "рівень": "B1",
+          "тема": "Чистота"
+        },
+        {
+          "word": "dirty",
+          "translate": "брудний",
+          "sentence": "Please put your dirty clothes in the basket.",
+          "sentence_translate": "Будь ласка, поклади брудний одяг у кошик.",
+          "рівень": "B1",
+          "тема": "Чистота"
+        },
+        {
+          "word": "dishwasher",
+          "translate": "посудомийна машина",
+          "sentence": "Please put the dirty plates in the dishwasher.",
+          "sentence_translate": "Будь ласка, постав брудні тарілки в посудомийну машину.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "drawer",
+          "translate": "шухляда",
+          "sentence": "The keys are in the top drawer of my desk.",
+          "sentence_translate": "Ключі у верхній шухляді мого письмового столу.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "dust",
+          "translate": "пил",
+          "sentence": "There was a thick layer of dust on the shelf.",
+          "sentence_translate": "На полиці був товстий шар пилу.",
+          "рівень": "B1",
+          "тема": "Чистота"
+        },
+        {
+          "word": "dustbin",
+          "translate": "сміттєве відро; сміттєвий бак (британська назва)",
+          "sentence": "Please put the rubbish in the dustbin outside.",
+          "sentence_translate": "Будь ласка, викинь сміття в бак надворі.",
+          "рівень": "B1",
+          "тема": "Чистота"
+        },
+        {
+          "word": "dusty",
+          "translate": "запилений; курний",
+          "sentence": "The old books were dusty after years in the attic.",
+          "sentence_translate": "Після років на горищі старі книжки були запилені.",
+          "рівень": "B1",
+          "тема": "Чистота"
+        },
+        {
+          "word": "duvet",
+          "translate": "пухова або стьобана ковдра",
+          "sentence": "The hotel bed had a warm duvet and soft pillows.",
+          "sentence_translate": "На готельному ліжку були тепла ковдра й м’які подушки.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "equipment",
+          "translate": "обладнання; спорядження",
+          "sentence": "You can hire skiing equipment at the resort.",
+          "sentence_translate": "На курорті можна орендувати лижне спорядження.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "frame",
+          "translate": "рама; рамка; каркас",
+          "sentence": "She put the photograph in a wooden frame.",
+          "sentence_translate": "Вона вставила фотографію в дерев’яну рамку.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "freezer",
+          "translate": "морозильна камера",
+          "sentence": "Put the ice cream in the freezer before it melts.",
+          "sentence_translate": "Поклади морозиво в морозильну камеру, перш ніж воно розтане.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "furniture",
+          "translate": "меблі",
+          "sentence": "We bought some second-hand furniture for the flat.",
+          "sentence_translate": "Ми купили вживані меблі для квартири.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "ground",
+          "translate": "земля; ґрунт; наземний; нижній (про поверх)",
+          "sentence": "Our room is on the ground floor.",
+          "sentence_translate": "Наша кімната розташована на першому, наземному поверсі.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "heater",
+          "translate": "обігрівач; нагрівач",
+          "sentence": "We turned on the heater because the room was cold.",
+          "sentence_translate": "Ми ввімкнули обігрівач, бо в кімнаті було холодно.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "heating",
+          "translate": "опалення; нагрівання",
+          "sentence": "The rent includes the cost of heating.",
+          "sentence_translate": "В орендну плату входить вартість опалення.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "hut",
+          "translate": "хатина; хижка",
+          "sentence": "We sheltered from the rain in a small wooden hut.",
+          "sentence_translate": "Ми сховалися від дощу в маленькій дерев’яній хатині.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "item",
+          "translate": "предмет; річ; пункт; товар",
+          "sentence": "Each item in the shop has a price label.",
+          "sentence_translate": "На кожному товарі в магазині є цінник.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "kettle",
+          "translate": "чайник для кип’ятіння води",
+          "sentence": "She filled the kettle and switched it on.",
+          "sentence_translate": "Вона наповнила чайник і ввімкнула його.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "ladder",
+          "translate": "драбина",
+          "sentence": "He used a ladder to reach the top shelf.",
+          "sentence_translate": "Він скористався драбиною, щоб дістатися до верхньої полиці.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "leg",
+          "translate": "нога; ніжка предмета",
+          "sentence": "One leg of the chair is broken.",
+          "sentence_translate": "Одна ніжка стільця зламана.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "light",
+          "translate": "світло; легкий; світлий; запалювати",
+          "sentence": "We lit a candle when the electricity went off.",
+          "sentence_translate": "Ми запалили свічку, коли зникла електрика.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "lighter",
+          "translate": "запальничка",
+          "sentence": "He used a lighter to light the candle.",
+          "sentence_translate": "Він скористався запальничкою, щоб запалити свічку.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "locker",
+          "translate": "шафка із замком",
+          "sentence": "You can leave your bag in a locker at the gym.",
+          "sentence_translate": "Ти можеш залишити сумку в шафці із замком у спортзалі.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "mess",
+          "translate": "безлад; плутанина",
+          "sentence": "The kitchen was a mess after we baked the cake.",
+          "sentence_translate": "Після того як ми спекли торт, на кухні був безлад.",
+          "рівень": "B1",
+          "тема": "Чистота"
+        },
+        {
+          "word": "messy",
+          "translate": "неохайний; безладний; брудний",
+          "sentence": "His desk is messy, but he knows where everything is.",
+          "sentence_translate": "На його столі безлад, але він знає, де що лежить.",
+          "рівень": "B1",
+          "тема": "Чистота"
+        },
+        {
+          "word": "microwave",
+          "translate": "мікрохвильова піч",
+          "sentence": "I heated the soup in the microwave.",
+          "sentence_translate": "Я розігрів суп у мікрохвильовій печі.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "model",
+          "translate": "модель; зразок; манекенник або манекенниця",
+          "sentence": "The architect showed us a model of the new building.",
+          "sentence_translate": "Архітектор показав нам модель нової будівлі.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "notepaper",
+          "translate": "папір для нотаток або листів",
+          "sentence": "She wrote the address on a piece of notepaper.",
+          "sentence_translate": "Вона записала адресу на аркуші паперу для нотаток.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "object",
+          "translate": "предмет; об’єкт",
+          "sentence": "Visitors must not touch the objects on display.",
+          "sentence_translate": "Відвідувачам не можна торкатися виставлених предметів.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "packet",
+          "translate": "пачка; пакет; пакунок",
+          "sentence": "She bought a packet of biscuits for the journey.",
+          "sentence_translate": "Вона купила пачку печива в дорогу.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "pillow",
+          "translate": "подушка для сну",
+          "sentence": "The hotel provided an extra pillow on request.",
+          "sentence_translate": "Готель надав додаткову подушку на прохання.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "pin",
+          "translate": "шпилька; кнопка; приколювати",
+          "sentence": "She used a pin to attach the notice to the board.",
+          "sentence_translate": "Вона прикріпила оголошення до дошки кнопкою.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "pipe",
+          "translate": "труба; люлька",
+          "sentence": "A broken pipe caused water to flood the kitchen.",
+          "sentence_translate": "Через зламану трубу кухню затопило водою.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "purse",
+          "translate": "гаманець (переважно жіночий)",
+          "sentence": "She put the receipt in her purse.",
+          "sentence_translate": "Вона поклала чек у гаманець.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "refrigerator",
+          "translate": "холодильник",
+          "sentence": "Store the food in the refrigerator after opening the packet.",
+          "sentence_translate": "Після відкриття упаковки зберігай їжу в холодильнику.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "rent",
+          "translate": "орендна плата; орендувати; здавати в оренду",
+          "sentence": "We rented a small cottage near the lake.",
+          "sentence_translate": "Ми орендували маленький будиночок біля озера.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "rope",
+          "translate": "мотузка; канат",
+          "sentence": "The climbers used a rope to cross the difficult section.",
+          "sentence_translate": "Альпіністи використали мотузку, щоб пройти складну ділянку.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "rubbish",
+          "translate": "сміття; нісенітниця",
+          "sentence": "Please take your rubbish home after the picnic.",
+          "sentence_translate": "Будь ласка, забери сміття додому після пікніка.",
+          "рівень": "B1",
+          "тема": "Чистота"
+        },
+        {
+          "word": "scissors",
+          "translate": "ножиці",
+          "sentence": "Use scissors to cut out the picture carefully.",
+          "sentence_translate": "Обережно виріж малюнок ножицями.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "sheet",
+          "translate": "простирадло; аркуш; лист матеріалу",
+          "sentence": "Please write your answers on a separate sheet of paper.",
+          "sentence_translate": "Будь ласка, напиши відповіді на окремому аркуші паперу.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "sitting room",
+          "translate": "вітальня",
+          "sentence": "We spent the evening reading in the sitting room.",
+          "sentence_translate": "Ми провели вечір за читанням у вітальні.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "stuff",
+          "translate": "речі; матеріал; усяке",
+          "sentence": "Put your stuff in the locker before the lesson.",
+          "sentence_translate": "Поклади свої речі в шафку перед уроком.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "table-cloth",
+          "translate": "скатертина",
+          "sentence": "She put a clean table-cloth on the dining table.",
+          "sentence_translate": "Вона постелила чисту скатертину на обідній стіл.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "tap",
+          "translate": "водопровідний кран; легкий удар",
+          "sentence": "Please turn off the tap to avoid wasting water.",
+          "sentence_translate": "Будь ласка, закрий кран, щоб не марнувати воду.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "toilet",
+          "translate": "туалет; унітаз",
+          "sentence": "The nearest toilet is beside the entrance.",
+          "sentence_translate": "Найближчий туалет розташований біля входу.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "trash can",
+          "translate": "смітник; сміттєве відро (американська назва)",
+          "sentence": "Please put the empty packet in the trash can.",
+          "sentence_translate": "Будь ласка, викинь порожню упаковку в смітник.",
+          "рівень": "B1",
+          "тема": "Чистота"
+        },
+        {
+          "word": "tube",
+          "translate": "тюбик; трубка; метро (the Tube, Лондон)",
+          "sentence": "She bought a tube of toothpaste for the trip.",
+          "sentence_translate": "Вона купила тюбик зубної пасти для поїздки.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "untidy",
+          "translate": "неохайний; неприбраний",
+          "sentence": "His desk was untidy after a busy day.",
+          "sentence_translate": "Після напруженого дня на його столі був безлад.",
+          "рівень": "B1",
+          "тема": "Чистота"
+        },
+        {
+          "word": "vase",
+          "translate": "ваза",
+          "sentence": "She put the flowers in a glass vase.",
+          "sentence_translate": "Вона поставила квіти у скляну вазу.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "wallet",
+          "translate": "гаманець",
+          "sentence": "I kept my ticket and some cash in my wallet.",
+          "sentence_translate": "Я тримав квиток і трохи готівки в гаманці.",
+          "рівень": "B1",
+          "тема": "Предмети"
+        },
+        {
+          "word": "wardrobe",
+          "translate": "шафа для одягу; гардероб",
+          "sentence": "The hotel room had a large wardrobe beside the bed.",
+          "sentence_translate": "У готельному номері біля ліжка була велика шафа для одягу.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "washing machine",
+          "translate": "пральна машина",
+          "sentence": "The washing machine stopped in the middle of the cycle.",
+          "sentence_translate": "Пральна машина зупинилася посеред циклу прання.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
+          "word": "knock",
+          "translate": "стукати; вдаряти",
+          "sentence": "Someone knocked on the door during the meeting.",
+          "sentence_translate": "Хтось постукав у двері під час зустрічі.",
+          "рівень": "B1",
+          "тема": "Рух і дії"
+        },
+        {
+          "word": "replace",
+          "translate": "замінювати; ставити на місце",
+          "sentence": "We need to replace the broken window.",
+          "sentence_translate": "Нам потрібно замінити розбите вікно.",
+          "рівень": "B1",
+          "тема": "Основні дієслова"
+        },
+        {
+          "word": "shut",
+          "translate": "зачинений; зачиняти",
+          "sentence": "Please shut the window because it is getting cold.",
+          "sentence_translate": "Будь ласка, зачини вікно, бо стає холодно.",
+          "рівень": "B1",
+          "тема": "Основні дієслова"
+        },
+        {
+          "word": "roommate",
+          "translate": "сусід або сусідка по кімнаті",
+          "sentence": "My roommate and I share the housework.",
+          "sentence_translate": "Ми з сусідом по кімнаті ділимо хатню роботу.",
+          "рівень": "B1",
+          "тема": "Люди"
+        }
+      ]
+    }
+  ]
+}

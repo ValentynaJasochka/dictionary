@@ -1,0 +1,1148 @@
+{
+  "name": "Наука й технології",
+  "sourceTopics": [
+    "Наука",
+    "Наука і техніка",
+    "Техніка та пристрої",
+    "Космос",
+    "Енергія",
+    "Основні дієслова"
+  ],
+  "folders": [
+    {
+      "name": "A1",
+      "words": [
+        {
+          "word": "camera",
+          "translate": "фотоапарат; камера",
+          "sentence": "I take photos with my camera.",
+          "sentence_translate": "Я фотографую своїм фотоапаратом.",
+          "рівень": "A1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "clock",
+          "translate": "годинник (настінний або настільний)",
+          "sentence": "There is a clock on the wall.",
+          "sentence_translate": "На стіні є годинник.",
+          "рівень": "A1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "computer",
+          "translate": "комп’ютер",
+          "sentence": "I do my homework on the computer.",
+          "sentence_translate": "Я роблю домашнє завдання на комп’ютері.",
+          "рівень": "A1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "keyboard",
+          "translate": "клавіатура",
+          "sentence": "The keyboard is next to the mouse.",
+          "sentence_translate": "Клавіатура поруч із мишкою.",
+          "рівень": "A1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "mouse",
+          "translate": "комп’ютерна миша",
+          "sentence": "Click the picture with the mouse.",
+          "sentence_translate": "Клацни на зображенні мишкою.",
+          "рівень": "A1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "phone",
+          "translate": "телефон; телефонувати",
+          "sentence": "I phone my grandma on Sundays.",
+          "sentence_translate": "Я телефоную бабусі щонеділі.",
+          "рівень": "A1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "radio",
+          "translate": "радіо; радіоприймач",
+          "sentence": "My dad listens to the radio in the car.",
+          "sentence_translate": "Мій тато слухає радіо в машині.",
+          "рівень": "A1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "robot",
+          "translate": "робот",
+          "sentence": "My toy robot can walk.",
+          "sentence_translate": "Мій іграшковий робот уміє ходити.",
+          "рівень": "A1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "tablet",
+          "translate": "планшет",
+          "sentence": "I read stories on my tablet.",
+          "sentence_translate": "Я читаю оповідання на своєму планшеті.",
+          "рівень": "A1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "television/TV",
+          "translate": "телевізор; телебачення",
+          "sentence": "We watch television in the evening.",
+          "sentence_translate": "Ми дивимося телевізор увечері.",
+          "рівень": "A1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "TV /television",
+          "translate": "телевізор; телебачення",
+          "sentence": "I watch TV after dinner.",
+          "sentence_translate": "Я дивлюся телевізор після вечері.",
+          "рівень": "A1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "app",
+          "translate": "застосунок; додаток",
+          "sentence": "This app helps me learn English.",
+          "sentence_translate": "Цей застосунок допомагає мені вивчати англійську.",
+          "рівень": "A1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "CD",
+          "translate": "компакт-диск",
+          "sentence": "This CD has ten songs.",
+          "sentence_translate": "На цьому компакт-диску десять пісень.",
+          "рівень": "A1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "DVD",
+          "translate": "DVD-диск; цифровий відеодиск",
+          "sentence": "We watch a film on DVD.",
+          "sentence_translate": "Ми дивимося фільм на DVD.",
+          "рівень": "A1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "email",
+          "translate": "електронний лист; електронна пошта; надсилати електронний лист",
+          "sentence": "I send an email to my teacher.",
+          "sentence_translate": "Я надсилаю електронного листа своїй учительці.",
+          "рівень": "A1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "internet",
+          "translate": "інтернет",
+          "sentence": "We use the internet to find information.",
+          "sentence_translate": "Ми користуємося інтернетом, щоб знаходити інформацію.",
+          "рівень": "A1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "laptop",
+          "translate": "ноутбук",
+          "sentence": "I do my homework on my laptop.",
+          "sentence_translate": "Я роблю домашнє завдання на ноутбуці.",
+          "рівень": "A1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "machine",
+          "translate": "машина; механізм; апарат",
+          "sentence": "This machine makes ice cream.",
+          "sentence_translate": "Цей апарат робить морозиво.",
+          "рівень": "A1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "video",
+          "translate": "відео; відеозапис; знімати на відео",
+          "sentence": "I watch a video about dolphins.",
+          "sentence_translate": "Я дивлюся відео про дельфінів.",
+          "рівень": "A1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "website",
+          "translate": "вебсайт; сайт",
+          "sentence": "This website has games for children.",
+          "sentence_translate": "На цьому сайті є ігри для дітей.",
+          "рівень": "A1",
+          "тема": "Техніка та пристрої"
+        }
+      ]
+    },
+    {
+      "name": "A2",
+      "words": [
+        {
+          "word": "channel",
+          "translate": "канал (телевізійний)",
+          "sentence": "This channel shows programmes about animals.",
+          "sentence_translate": "Цей канал показує програми про тварин.",
+          "рівень": "A2",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "Earth",
+          "translate": "Земля (планета)",
+          "sentence": "The Earth moves around the Sun.",
+          "sentence_translate": "Земля обертається навколо Сонця.",
+          "рівень": "A2",
+          "тема": "Космос"
+        },
+        {
+          "word": "file",
+          "translate": "файл (комп’ютерний)",
+          "sentence": "Save the file before you close the program.",
+          "sentence_translate": "Збережи файл, перш ніж закрити програму.",
+          "рівень": "A2",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "flashlight",
+          "translate": "ліхтарик (американська назва)",
+          "sentence": "We used a flashlight to see inside the cave.",
+          "sentence_translate": "Ми скористалися ліхтариком, щоб роздивитися печеру зсередини.",
+          "рівень": "A2",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "online",
+          "translate": "онлайн; доступний через інтернет",
+          "sentence": "This online game is very popular.",
+          "sentence_translate": "Ця онлайн-гра дуже популярна.",
+          "рівень": "A2",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "planet",
+          "translate": "планета",
+          "sentence": "Earth is the planet where we live.",
+          "sentence_translate": "Земля — планета, на якій ми живемо.",
+          "рівень": "A2",
+          "тема": "Космос"
+        },
+        {
+          "word": "rocket",
+          "translate": "ракета",
+          "sentence": "The rocket flew into space.",
+          "sentence_translate": "Ракета полетіла в космос.",
+          "рівень": "A2",
+          "тема": "Космос"
+        },
+        {
+          "word": "screen",
+          "translate": "екран",
+          "sentence": "The picture on the screen is very clear.",
+          "sentence_translate": "Зображення на екрані дуже чітке.",
+          "рівень": "A2",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "space",
+          "translate": "космос; простір; місце",
+          "sentence": "Astronauts travel into space.",
+          "sentence_translate": "Астронавти подорожують у космос.",
+          "рівень": "A2",
+          "тема": "Космос"
+        },
+        {
+          "word": "spaceship",
+          "translate": "космічний корабель",
+          "sentence": "The spaceship landed on a strange planet.",
+          "sentence_translate": "Космічний корабель приземлився на дивній планеті.",
+          "рівень": "A2",
+          "тема": "Космос"
+        },
+        {
+          "word": "telephone",
+          "translate": "телефон",
+          "sentence": "The telephone is ringing in the hall.",
+          "sentence_translate": "У передпокої дзвонить телефон.",
+          "рівень": "A2",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "torch",
+          "translate": "ліхтарик (британська назва)",
+          "sentence": "Take a torch when you explore the cave.",
+          "sentence_translate": "Візьми ліхтарик, коли досліджуватимеш печеру.",
+          "рівень": "A2",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "turn off",
+          "translate": "вимикати",
+          "sentence": "Please turn off the light before you leave.",
+          "sentence_translate": "Будь ласка, вимкни світло перед виходом.",
+          "рівень": "A2",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "turn on",
+          "translate": "вмикати",
+          "sentence": "Can you turn on the radio?",
+          "sentence_translate": "Можеш увімкнути радіо?",
+          "рівень": "A2",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "wifi",
+          "translate": "вайфай; бездротовий доступ до мережі",
+          "sentence": "The hotel has free wifi.",
+          "sentence_translate": "У готелі є безкоштовний вайфай.",
+          "рівень": "A2",
+          "тема": "Техніка та пристрої"
+        }
+      ]
+    },
+    {
+      "name": "B1",
+      "words": [
+        {
+          "word": "answerphone",
+          "translate": "автовідповідач",
+          "sentence": "I left a message on her answerphone.",
+          "sentence_translate": "Я залишив повідомлення на її автовідповідачі.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "app",
+          "translate": "застосунок; додаток",
+          "sentence": "This app helps me keep track of my spending.",
+          "sentence_translate": "Цей застосунок допомагає мені стежити за витратами.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "at / @",
+          "translate": "символ @ в електронній адресі; ет",
+          "sentence": "The @ symbol is read as at in an email address.",
+          "sentence_translate": "Символ @ в електронній адресі англійською читається як at.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "attach",
+          "translate": "прикріплювати; додавати вкладення",
+          "sentence": "Please attach a photo to your application.",
+          "sentence_translate": "Будь ласка, додай фотографію до своєї заявки.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "battery",
+          "translate": "батарейка; акумулятор",
+          "sentence": "My phone battery is almost empty.",
+          "sentence_translate": "Акумулятор мого телефона майже розрядився.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "bug",
+          "translate": "жучок; комаха; помилка в програмі; вірусне захворювання",
+          "sentence": "There is a bug in the app that stops it from opening.",
+          "sentence_translate": "У застосунку є помилка, через яку він не відкривається.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "button",
+          "translate": "ґудзик; кнопка",
+          "sentence": "Press the green button to start the machine.",
+          "sentence_translate": "Натисни зелену кнопку, щоб запустити апарат.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "cable",
+          "translate": "кабель; трос",
+          "sentence": "Connect the cable to the back of the computer.",
+          "sentence_translate": "Під’єднай кабель до задньої частини комп’ютера.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "camera",
+          "translate": "фотоапарат; камера",
+          "sentence": "I borrowed a camera to take photos of the festival.",
+          "sentence_translate": "Я позичив фотоапарат, щоб фотографувати фестиваль.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "CD player",
+          "translate": "програвач компакт-дисків",
+          "sentence": "My grandfather still uses his old CD player.",
+          "sentence_translate": "Мій дідусь досі користується своїм старим програвачем компакт-дисків.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "cell phone",
+          "translate": "мобільний телефон (американська назва)",
+          "sentence": "Please turn off your cell phone during the performance.",
+          "sentence_translate": "Будь ласка, вимкни мобільний телефон під час вистави.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "chatroom",
+          "translate": "чат-кімната; онлайн-чат",
+          "sentence": "Students can discuss the course in a private chatroom.",
+          "sentence_translate": "Студенти можуть обговорювати курс у закритому онлайн-чаті.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "click",
+          "translate": "клацання; клацати; натискати",
+          "sentence": "Click on the link to open the application form.",
+          "sentence_translate": "Натисни на посилання, щоб відкрити форму заявки.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "computer",
+          "translate": "комп’ютер",
+          "sentence": "I use my computer to attend online classes.",
+          "sentence_translate": "Я користуюся комп’ютером, щоб відвідувати онлайн-заняття.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "connect",
+          "translate": "з’єднувати; підключати",
+          "sentence": "Connect your phone to the hotel wifi.",
+          "sentence_translate": "Підключи телефон до готельного вайфаю.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "connection",
+          "translate": "зв’язок; з’єднання; пересадка",
+          "sentence": "The internet connection is slow this evening.",
+          "sentence_translate": "Сьогодні ввечері інтернет-з’єднання повільне.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "delete",
+          "translate": "видаляти; стирати",
+          "sentence": "Do not delete the file until you have saved a copy.",
+          "sentence_translate": "Не видаляй файл, доки не збережеш копію.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "dial",
+          "translate": "набирати номер телефону",
+          "sentence": "Dial the number shown on the screen.",
+          "sentence_translate": "Набери номер, показаний на екрані.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "dial up",
+          "translate": "підключатися до мережі через телефонну лінію",
+          "sentence": "The old computer had to dial up to connect to the internet.",
+          "sentence_translate": "Старому комп’ютеру доводилося підключатися до інтернету через телефонну лінію.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "digital",
+          "translate": "цифровий",
+          "sentence": "She bought a digital camera for her photography course.",
+          "sentence_translate": "Вона купила цифровий фотоапарат для курсу фотографії.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "disc/disk",
+          "translate": "диск; носій даних",
+          "sentence": "Save a copy of the file on a separate disk.",
+          "sentence_translate": "Збережи копію файлу на окремому диску.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "discovery",
+          "translate": "відкриття; знахідка",
+          "sentence": "The discovery of the old coins excited the researchers.",
+          "sentence_translate": "Знахідка старовинних монет схвилювала дослідників.",
+          "рівень": "B1",
+          "тема": "Наука"
+        },
+        {
+          "word": "disk",
+          "translate": "диск; носій даних",
+          "sentence": "I saved a copy of the photos on an external disk.",
+          "sentence_translate": "Я зберіг копію фотографій на зовнішньому диску.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "dot",
+          "translate": "крапка; цятка",
+          "sentence": "The website address ends with dot com.",
+          "sentence_translate": "Адреса сайту закінчується на «крапка ком».",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "download",
+          "translate": "завантаження; завантажувати з мережі",
+          "sentence": "You can download the timetable from the website.",
+          "sentence_translate": "Ти можеш завантажити розклад із сайту.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "drag",
+          "translate": "тягнути; волочити; перетягувати",
+          "sentence": "Drag the file into the folder on your screen.",
+          "sentence_translate": "Перетягни файл у папку на екрані.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "DVD",
+          "translate": "DVD-диск; цифровий відеодиск",
+          "sentence": "The documentary is available on DVD.",
+          "sentence_translate": "Цей документальний фільм доступний на DVD.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "DVD player",
+          "translate": "DVD-програвач",
+          "sentence": "Our old DVD player still works well.",
+          "sentence_translate": "Наш старий DVD-програвач досі добре працює.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "electric",
+          "translate": "електричний (пристрій, живлення)",
+          "sentence": "We use an electric kettle to boil water.",
+          "sentence_translate": "Ми користуємося електрочайником, щоб кип’ятити воду.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "electrical",
+          "translate": "електричний; пов’язаний з електрикою",
+          "sentence": "The shop sells electrical equipment for the home.",
+          "sentence_translate": "Магазин продає електрообладнання для дому.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "electricity",
+          "translate": "електрика; електроенергія",
+          "sentence": "The storm left the village without electricity.",
+          "sentence_translate": "Через бурю село залишилося без електрики.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "electronic",
+          "translate": "електронний",
+          "sentence": "Please turn off all electronic devices before the exam.",
+          "sentence_translate": "Будь ласка, вимкни всі електронні пристрої перед іспитом.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "enter",
+          "translate": "входити; вступати; вводити; брати участь",
+          "sentence": "Enter your password to open the account.",
+          "sentence_translate": "Введи пароль, щоб увійти в обліковий запис.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "experiment",
+          "translate": "дослід; експеримент",
+          "sentence": "We carried out an experiment to test our idea.",
+          "sentence_translate": "Ми провели дослід, щоб перевірити нашу ідею.",
+          "рівень": "B1",
+          "тема": "Наука"
+        },
+        {
+          "word": "fax",
+          "translate": "факс; надсилати факсом",
+          "sentence": "The office asked us to fax a copy of the document.",
+          "sentence_translate": "В офісі нас попросили надіслати копію документа факсом.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "folder",
+          "translate": "папка (зокрема комп’ютерна)",
+          "sentence": "Save the photographs in a separate folder.",
+          "sentence_translate": "Збережи фотографії в окремій папці.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "graphics",
+          "translate": "графіка; графічні зображення",
+          "sentence": "The game has impressive graphics and realistic sound.",
+          "sentence_translate": "У гри вражаюча графіка й реалістичний звук.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "hairdryer",
+          "translate": "фен",
+          "sentence": "There is a hairdryer in the hotel bathroom.",
+          "sentence_translate": "У ванній кімнаті готелю є фен.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "hand-held",
+          "translate": "ручний; портативний; такий, що тримають у руці",
+          "sentence": "The guide used a hand-held microphone during the tour.",
+          "sentence_translate": "Під час екскурсії гід користувався ручним мікрофоном.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "hardware",
+          "translate": "комп’ютерне обладнання; апаратне забезпечення",
+          "sentence": "The company sells computer hardware and software.",
+          "sentence_translate": "Компанія продає комп’ютерне обладнання й програмне забезпечення.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "headphones",
+          "translate": "навушники",
+          "sentence": "I use headphones to listen to lessons on the train.",
+          "sentence_translate": "Я користуюся навушниками, щоб слухати уроки в поїзді.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "homepage",
+          "translate": "головна сторінка сайту",
+          "sentence": "You can find the timetable on the college homepage.",
+          "sentence_translate": "Розклад можна знайти на головній сторінці сайту коледжу.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "ink",
+          "translate": "чорнило",
+          "sentence": "The printer has run out of black ink.",
+          "sentence_translate": "У принтері закінчилося чорне чорнило.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "install",
+          "translate": "встановлювати; монтувати",
+          "sentence": "You need to install the app before using the service.",
+          "sentence_translate": "Перш ніж користуватися сервісом, потрібно встановити застосунок.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "internet",
+          "translate": "інтернет",
+          "sentence": "I use the internet to compare prices before booking flights.",
+          "sentence_translate": "Я користуюся інтернетом, щоб порівняти ціни перед бронюванням авіаквитків.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "invention",
+          "translate": "винахід; вигадка",
+          "sentence": "The telephone was an invention that changed communication.",
+          "sentence_translate": "Телефон був винаходом, який змінив спілкування.",
+          "рівень": "B1",
+          "тема": "Наука і техніка"
+        },
+        {
+          "word": "IT (Information Technology)",
+          "translate": "інформаційні технології; ІТ",
+          "sentence": "She works in IT for an international company.",
+          "sentence_translate": "Вона працює у сфері ІТ в міжнародній компанії.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "keyboard",
+          "translate": "клавіатура; клавішний інструмент",
+          "sentence": "The keyboard stopped working after I spilled water on it.",
+          "sentence_translate": "Клавіатура перестала працювати після того, як я розлив на неї воду.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "laboratory (lab)",
+          "translate": "лабораторія",
+          "sentence": "The students carried out an experiment in the laboratory.",
+          "sentence_translate": "Учні провели дослід у лабораторії.",
+          "рівень": "B1",
+          "тема": "Наука"
+        },
+        {
+          "word": "laptop (computer)",
+          "translate": "ноутбук; портативний комп’ютер",
+          "sentence": "I use a laptop to work while travelling.",
+          "sentence_translate": "Я користуюся ноутбуком, щоб працювати під час подорожей.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "link",
+          "translate": "посилання; зв’язок",
+          "sentence": "Click the link to open the booking form.",
+          "sentence_translate": "Натисни на посилання, щоб відкрити форму бронювання.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "machine",
+          "translate": "машина; механізм; апарат",
+          "sentence": "The ticket machine accepts both cash and cards.",
+          "sentence_translate": "Квитковий автомат приймає і готівку, і картки.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "microphone",
+          "translate": "мікрофон",
+          "sentence": "Please speak into the microphone so everyone can hear you.",
+          "sentence_translate": "Будь ласка, говори в мікрофон, щоб усі могли тебе почути.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "mobile (phone)",
+          "translate": "мобільний телефон",
+          "sentence": "My mobile phone ran out of battery during the journey.",
+          "sentence_translate": "Під час поїздки мій мобільний телефон розрядився.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "moon",
+          "translate": "місяць (небесне тіло)",
+          "sentence": "The moon was bright enough to light the path.",
+          "sentence_translate": "Місяць був достатньо яскравим, щоб освітлювати стежку.",
+          "рівень": "B1",
+          "тема": "Космос"
+        },
+        {
+          "word": "mouse",
+          "translate": "миша; комп’ютерна миша",
+          "sentence": "Click the left button on the mouse.",
+          "sentence_translate": "Натисни ліву кнопку миші.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "network",
+          "translate": "мережа",
+          "sentence": "The office computers are connected to the same network.",
+          "sentence_translate": "Офісні комп’ютери підключені до однієї мережі.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "online",
+          "translate": "онлайн; через інтернет; мережевий",
+          "sentence": "You can complete the application online.",
+          "sentence_translate": "Ти можеш заповнити заявку онлайн.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "operate",
+          "translate": "керувати; працювати; оперувати",
+          "sentence": "Only trained staff may operate this machine.",
+          "sentence_translate": "Лише навчені працівники можуть керувати цим апаратом.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "out of order",
+          "translate": "несправний; не працює",
+          "sentence": "The lift is out of order, so we must use the stairs.",
+          "sentence_translate": "Ліфт не працює, тому ми мусимо йти сходами.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "password",
+          "translate": "пароль",
+          "sentence": "Choose a password that is difficult to guess.",
+          "sentence_translate": "Вибери пароль, який важко вгадати.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "PC (personal computer)",
+          "translate": "персональний комп’ютер; ПК",
+          "sentence": "I use a PC at work and a laptop at home.",
+          "sentence_translate": "На роботі я користуюся персональним комп’ютером, а вдома — ноутбуком.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "planet",
+          "translate": "планета",
+          "sentence": "Scientists are searching for water on other planets.",
+          "sentence_translate": "Науковці шукають воду на інших планетах.",
+          "рівень": "B1",
+          "тема": "Космос"
+        },
+        {
+          "word": "plug",
+          "translate": "штепсель; пробка; підключати",
+          "sentence": "Make sure the plug is firmly in the socket.",
+          "sentence_translate": "Переконайся, що штепсель щільно вставлений у розетку.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "power",
+          "translate": "сила; влада; потужність; електроенергія",
+          "sentence": "The storm cut off the power to several villages.",
+          "sentence_translate": "Через бурю кілька сіл залишилися без електрики.",
+          "рівень": "B1",
+          "тема": "Енергія"
+        },
+        {
+          "word": "print",
+          "translate": "друкувати; роздруковувати",
+          "sentence": "Please print a copy of your booking confirmation.",
+          "sentence_translate": "Будь ласка, роздрукуй копію підтвердження бронювання.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "printer",
+          "translate": "принтер",
+          "sentence": "The printer has run out of paper.",
+          "sentence_translate": "У принтері закінчився папір.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "program(me)",
+          "translate": "програма; передача; план заходів",
+          "sentence": "Install the program before connecting the camera.",
+          "sentence_translate": "Установи програму, перш ніж підключати фотоапарат.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "prove",
+          "translate": "доводити; підтверджувати",
+          "sentence": "The experiment proved that our idea was correct.",
+          "sentence_translate": "Експеримент довів, що наша ідея була правильною.",
+          "рівень": "B1",
+          "тема": "Наука"
+        },
+        {
+          "word": "pump",
+          "translate": "насос; помпа",
+          "sentence": "I used a bicycle pump to put air in the tyre.",
+          "sentence_translate": "Я скористався велосипедним насосом, щоб накачати шину.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "record",
+          "translate": "запис; рекорд; записувати",
+          "sentence": "The teacher recorded the lesson for absent students.",
+          "sentence_translate": "Учитель записав урок для відсутніх учнів.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "remote control",
+          "translate": "пульт дистанційного керування",
+          "sentence": "The remote control needs new batteries.",
+          "sentence_translate": "Для пульта дистанційного керування потрібні нові батарейки.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "research",
+          "translate": "дослідження; досліджувати",
+          "sentence": "We did some research before choosing a language school.",
+          "sentence_translate": "Ми зібрали й вивчили інформацію, перш ніж вибрати мовну школу.",
+          "рівень": "B1",
+          "тема": "Наука"
+        },
+        {
+          "word": "robot",
+          "translate": "робот",
+          "sentence": "The factory uses a robot to move heavy objects.",
+          "sentence_translate": "Фабрика використовує робота для переміщення важких предметів.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "rocket",
+          "translate": "ракета",
+          "sentence": "The rocket carried equipment to the space station.",
+          "sentence_translate": "Ракета доправила обладнання на космічну станцію.",
+          "рівень": "B1",
+          "тема": "Космос"
+        },
+        {
+          "word": "science",
+          "translate": "наука; природничі науки",
+          "sentence": "The exhibition explains the science behind everyday machines.",
+          "sentence_translate": "Виставка пояснює наукові принципи роботи повсякденних машин.",
+          "рівень": "B1",
+          "тема": "Наука"
+        },
+        {
+          "word": "scientific",
+          "translate": "науковий",
+          "sentence": "The article describes a recent scientific discovery.",
+          "sentence_translate": "Стаття описує нещодавнє наукове відкриття.",
+          "рівень": "B1",
+          "тема": "Наука"
+        },
+        {
+          "word": "screen",
+          "translate": "екран",
+          "sentence": "The information appeared on the screen above the platform.",
+          "sentence_translate": "Інформація з’явилася на екрані над платформою.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "server",
+          "translate": "сервер; офіціант (американське)",
+          "sentence": "The website is unavailable because the server is down.",
+          "sentence_translate": "Сайт недоступний, бо сервер не працює.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "smartphone",
+          "translate": "смартфон",
+          "sentence": "You can use your smartphone to check the train times.",
+          "sentence_translate": "Ти можеш перевірити розклад поїздів на смартфоні.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "software",
+          "translate": "програмне забезпечення",
+          "sentence": "You need special software to edit these videos.",
+          "sentence_translate": "Для редагування цих відео потрібне спеціальне програмне забезпечення.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "spaceship",
+          "translate": "космічний корабель",
+          "sentence": "The spaceship in the film travels to a distant planet.",
+          "sentence_translate": "Космічний корабель у фільмі летить до далекої планети.",
+          "рівень": "B1",
+          "тема": "Космос"
+        },
+        {
+          "word": "study",
+          "translate": "навчання; дослідження; кабінет; вивчати",
+          "sentence": "The study shows that regular exercise improves sleep.",
+          "sentence_translate": "Дослідження показує, що регулярні фізичні вправи покращують сон.",
+          "рівень": "B1",
+          "тема": "Наука"
+        },
+        {
+          "word": "switch",
+          "translate": "вимикач; перемикач; перемикати",
+          "sentence": "Press the switch beside the door to turn on the light.",
+          "sentence_translate": "Натисни вимикач біля дверей, щоб увімкнути світло.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "system",
+          "translate": "система; порядок",
+          "sentence": "The new booking system is easy to use.",
+          "sentence_translate": "Новою системою бронювання легко користуватися.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "tablet",
+          "translate": "планшет; таблетка",
+          "sentence": "I use a tablet to read books while travelling.",
+          "sentence_translate": "Я користуюся планшетом, щоб читати книжки під час подорожей.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "technology",
+          "translate": "технологія; техніка",
+          "sentence": "New technology has changed the way we communicate.",
+          "sentence_translate": "Нові технології змінили спосіб нашого спілкування.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "torch",
+          "translate": "ліхтарик (британська назва)",
+          "sentence": "We used a torch to find the path in the dark.",
+          "sentence_translate": "Ми скористалися ліхтариком, щоб знайти стежку в темряві.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "turn down",
+          "translate": "зменшувати гучність; відхиляти",
+          "sentence": "Please turn down the music so we can talk.",
+          "sentence_translate": "Будь ласка, зроби музику тихішою, щоб ми могли поговорити.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "turn off",
+          "translate": "вимикати; звертати з дороги",
+          "sentence": "Turn off the lights when you leave the room.",
+          "sentence_translate": "Вимкни світло, коли виходитимеш із кімнати.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "turn on",
+          "translate": "вмикати",
+          "sentence": "Could you turn on the heating, please?",
+          "sentence_translate": "Можеш увімкнути опалення, будь ласка?",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "type",
+          "translate": "тип; вид; друкувати на клавіатурі",
+          "sentence": "Please type your name in the box below.",
+          "sentence_translate": "Будь ласка, введи своє ім’я в полі нижче.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "universe",
+          "translate": "Всесвіт",
+          "sentence": "Scientists study how the universe began.",
+          "sentence_translate": "Науковці досліджують, як виник Всесвіт.",
+          "рівень": "B1",
+          "тема": "Космос"
+        },
+        {
+          "word": "update",
+          "translate": "оновлення; оновлювати",
+          "sentence": "Please update the app before using the new feature.",
+          "sentence_translate": "Будь ласка, онови застосунок перед використанням нової функції.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "upload",
+          "translate": "завантаження на сервер; завантажувати в мережу",
+          "sentence": "You need to upload a photo with your application.",
+          "sentence_translate": "До заявки потрібно завантажити фотографію.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "user",
+          "translate": "користувач; користувачка",
+          "sentence": "Each user needs a separate password.",
+          "sentence_translate": "Кожному користувачеві потрібен окремий пароль.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "version",
+          "translate": "версія; варіант",
+          "sentence": "Make sure you have the latest version of the program.",
+          "sentence_translate": "Переконайся, що маєш найновішу версію програми.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "video",
+          "translate": "відео; відеозапис; знімати на відео",
+          "sentence": "She recorded a short video of the performance.",
+          "sentence_translate": "Вона записала коротке відео виступу.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "virus",
+          "translate": "вірус; комп’ютерний вірус",
+          "sentence": "The software protects your computer from viruses.",
+          "sentence_translate": "Програмне забезпечення захищає комп’ютер від вірусів.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "web",
+          "translate": "павутина; всесвітня мережа",
+          "sentence": "I found some useful advice on the web.",
+          "sentence_translate": "Я знайшов корисні поради в інтернеті.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "web page",
+          "translate": "вебсторінка",
+          "sentence": "The web page explains how to register for the course.",
+          "sentence_translate": "Вебсторінка пояснює, як зареєструватися на курс.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "webcam",
+          "translate": "вебкамера",
+          "sentence": "My webcam stopped working during the online lesson.",
+          "sentence_translate": "Моя вебкамера перестала працювати під час онлайн-уроку.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "website",
+          "translate": "вебсайт; сайт",
+          "sentence": "Visit our website for the latest information.",
+          "sentence_translate": "Відвідай наш сайт, щоб отримати найновішу інформацію.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "press",
+          "translate": "натискати; тиснути",
+          "sentence": "Press the green button to print your ticket.",
+          "sentence_translate": "Натисни зелену кнопку, щоб роздрукувати квиток.",
+          "рівень": "B1",
+          "тема": "Основні дієслова"
+        },
+        {
+          "word": "save",
+          "translate": "рятувати; заощаджувати; зберігати",
+          "sentence": "Remember to save your work before closing the file.",
+          "sentence_translate": "Не забудь зберегти роботу, перш ніж закрити файл.",
+          "рівень": "B1",
+          "тема": "Основні дієслова"
+        }
+      ]
+    }
+  ]
+}

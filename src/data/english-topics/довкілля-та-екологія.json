@@ -1,0 +1,257 @@
+{
+  "name": "Довкілля та екологія",
+  "sourceTopics": [
+    "Природа",
+    "Довкілля",
+    "Зміни"
+  ],
+  "folders": [
+    {
+      "name": "A1",
+      "words": [
+        {
+          "word": "flower",
+          "translate": "квітка",
+          "sentence": "This flower is pink.",
+          "sentence_translate": "Ця квітка рожева.",
+          "рівень": "A1",
+          "тема": "Природа"
+        },
+        {
+          "word": "tree",
+          "translate": "дерево",
+          "sentence": "There is a big tree in our garden.",
+          "sentence_translate": "У нашому саду є велике дерево.",
+          "рівень": "A1",
+          "тема": "Природа"
+        },
+        {
+          "word": "grass",
+          "translate": "трава",
+          "sentence": "The children are sitting on the grass.",
+          "sentence_translate": "Діти сидять на траві.",
+          "рівень": "A1",
+          "тема": "Природа"
+        },
+        {
+          "word": "grow",
+          "translate": "рости; вирощувати",
+          "sentence": "We grow tomatoes in our garden.",
+          "sentence_translate": "Ми вирощуємо помідори в нашому саду.",
+          "рівень": "A1",
+          "тема": "Природа"
+        },
+        {
+          "word": "leaf/leaves",
+          "translate": "листок / листя",
+          "sentence": "The leaves are yellow in autumn.",
+          "sentence_translate": "Восени листя жовте.",
+          "рівень": "A1",
+          "тема": "Природа"
+        },
+        {
+          "word": "plant",
+          "translate": "рослина; саджати",
+          "sentence": "We plant flowers in spring.",
+          "sentence_translate": "Ми саджаємо квіти навесні.",
+          "рівень": "A1",
+          "тема": "Природа"
+        }
+      ]
+    },
+    {
+      "name": "A2",
+      "words": [
+        {
+          "word": "air",
+          "translate": "повітря",
+          "sentence": "The air is fresh in the forest.",
+          "sentence_translate": "У лісі свіже повітря.",
+          "рівень": "A2",
+          "тема": "Природа"
+        },
+        {
+          "word": "environment",
+          "translate": "довкілля; навколишнє середовище",
+          "sentence": "We should keep our environment clean.",
+          "sentence_translate": "Нам слід підтримувати чистоту довкілля.",
+          "рівень": "A2",
+          "тема": "Природа"
+        }
+      ]
+    },
+    {
+      "name": "B1",
+      "words": [
+        {
+          "word": "bottle bank",
+          "translate": "контейнер для збору скляних пляшок на переробку",
+          "sentence": "We took the empty glass bottles to the bottle bank.",
+          "sentence_translate": "Ми віднесли порожні скляні пляшки до контейнера для переробки.",
+          "рівень": "B1",
+          "тема": "Довкілля"
+        },
+        {
+          "word": "branch",
+          "translate": "гілка; відділення; філія",
+          "sentence": "A bird was sitting on the highest branch of the tree.",
+          "sentence_translate": "На найвищій гілці дерева сидів птах.",
+          "рівень": "B1",
+          "тема": "Природа"
+        },
+        {
+          "word": "bush",
+          "translate": "кущ",
+          "sentence": "A small bird was hiding in the bush.",
+          "sentence_translate": "Маленький птах ховався в кущі.",
+          "рівень": "B1",
+          "тема": "Природа"
+        },
+        {
+          "word": "climate change",
+          "translate": "зміна клімату",
+          "sentence": "Scientists study how climate change affects wildlife.",
+          "sentence_translate": "Науковці досліджують, як зміна клімату впливає на дику природу.",
+          "рівень": "B1",
+          "тема": "Довкілля"
+        },
+        {
+          "word": "die",
+          "translate": "помирати; гинути; засихати",
+          "sentence": "The plants will die if we do not water them.",
+          "sentence_translate": "Рослини загинуть, якщо ми не поливатимемо їх.",
+          "рівень": "B1",
+          "тема": "Природа"
+        },
+        {
+          "word": "environmental",
+          "translate": "екологічний; пов’язаний із довкіллям",
+          "sentence": "We discussed several environmental problems in class.",
+          "sentence_translate": "На уроці ми обговорили кілька екологічних проблем.",
+          "рівень": "B1",
+          "тема": "Довкілля"
+        },
+        {
+          "word": "global warming",
+          "translate": "глобальне потепління",
+          "sentence": "Scientists study the effects of global warming on the oceans.",
+          "sentence_translate": "Науковці вивчають вплив глобального потепління на океани.",
+          "рівень": "B1",
+          "тема": "Довкілля"
+        },
+        {
+          "word": "green",
+          "translate": "зелений; зелений колір; екологічний",
+          "sentence": "The company is trying to use more green energy.",
+          "sentence_translate": "Компанія намагається використовувати більше екологічно чистої енергії.",
+          "рівень": "B1",
+          "тема": "Довкілля"
+        },
+        {
+          "word": "kill",
+          "translate": "убивати; знищувати",
+          "sentence": "The cold weather killed several plants in the garden.",
+          "sentence_translate": "Холодна погода знищила кілька рослин у саду.",
+          "рівень": "B1",
+          "тема": "Природа"
+        },
+        {
+          "word": "litter",
+          "translate": "сміття, залишене в громадському місці",
+          "sentence": "Volunteers collected litter from the beach.",
+          "sentence_translate": "Волонтери зібрали сміття на пляжі.",
+          "рівень": "B1",
+          "тема": "Довкілля"
+        },
+        {
+          "word": "natural",
+          "translate": "природний; натуральний",
+          "sentence": "The park protects the natural environment of many animals.",
+          "sentence_translate": "Парк захищає природне середовище багатьох тварин.",
+          "рівень": "B1",
+          "тема": "Природа"
+        },
+        {
+          "word": "nature",
+          "translate": "природа; сутність; характер",
+          "sentence": "We enjoy spending time in nature at the weekend.",
+          "sentence_translate": "Нам подобається проводити час на природі у вихідні.",
+          "рівень": "B1",
+          "тема": "Природа"
+        },
+        {
+          "word": "pollution",
+          "translate": "забруднення",
+          "sentence": "The city is trying to reduce air pollution.",
+          "sentence_translate": "Місто намагається зменшити забруднення повітря.",
+          "рівень": "B1",
+          "тема": "Довкілля"
+        },
+        {
+          "word": "recycle",
+          "translate": "переробляти відходи",
+          "sentence": "We recycle paper, glass and plastic at home.",
+          "sentence_translate": "Ми здаємо папір, скло й пластик із дому на переробку.",
+          "рівень": "B1",
+          "тема": "Довкілля"
+        },
+        {
+          "word": "recycled",
+          "translate": "перероблений; виготовлений із вторинної сировини",
+          "sentence": "These notebooks are made from recycled paper.",
+          "sentence_translate": "Ці зошити виготовлені з переробленого паперу.",
+          "рівень": "B1",
+          "тема": "Довкілля"
+        },
+        {
+          "word": "recycling",
+          "translate": "переробка відходів",
+          "sentence": "The school encourages recycling by providing separate bins.",
+          "sentence_translate": "Школа заохочує переробку відходів, установлюючи окремі контейнери.",
+          "рівень": "B1",
+          "тема": "Довкілля"
+        },
+        {
+          "word": "rose",
+          "translate": "троянда",
+          "sentence": "He gave her a red rose for her birthday.",
+          "sentence_translate": "Він подарував їй червону троянду на день народження.",
+          "рівень": "B1",
+          "тема": "Природа"
+        },
+        {
+          "word": "waste",
+          "translate": "відходи; марнування; марнувати; відпрацьований",
+          "sentence": "Do not waste water while brushing your teeth.",
+          "sentence_translate": "Не марнуй воду, коли чистиш зуби.",
+          "рівень": "B1",
+          "тема": "Довкілля"
+        },
+        {
+          "word": "wild",
+          "translate": "дикий; бурхливий",
+          "sentence": "We saw wild animals during our walk in the forest.",
+          "sentence_translate": "Під час прогулянки в лісі ми побачили диких тварин.",
+          "рівень": "B1",
+          "тема": "Природа"
+        },
+        {
+          "word": "wildlife",
+          "translate": "дика природа; дикі тварини",
+          "sentence": "The reserve protects local wildlife.",
+          "sentence_translate": "Заповідник захищає місцевих диких тварин.",
+          "рівень": "B1",
+          "тема": "Довкілля"
+        },
+        {
+          "word": "reduce",
+          "translate": "зменшувати; скорочувати",
+          "sentence": "Taking public transport can reduce air pollution.",
+          "sentence_translate": "Користування громадським транспортом може зменшити забруднення повітря.",
+          "рівень": "B1",
+          "тема": "Зміни"
+        }
+      ]
+    }
+  ]
+}

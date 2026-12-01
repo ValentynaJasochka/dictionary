@@ -1,0 +1,1490 @@
+{
+  "sourceTopics": [
+    "Географія",
+    "Місто",
+    "Країни та символи",
+    "Відпочинок і подорожі",
+    "Відпочинок",
+    "Зимові розваги",
+    "Дозвілля",
+    "Ігри та іграшки",
+    "Ігри та розваги",
+    "Пригоди",
+    "Свята",
+    "Гроші",
+    "Покупки",
+    "Магазини",
+    "Послуги",
+    "Послуги та можливості",
+    "Доступність",
+    "Дім і меблі",
+    "Чистота",
+    "Щоденні справи",
+    "Предмети",
+    "Люди",
+    "Зовнішність",
+    "Тіло людини",
+    "Етапи життя",
+    "Імена",
+    "Особисті дані",
+    "Одяг та аксесуари",
+    "Здоров’я",
+    "Гігієна",
+    "Догляд за собою",
+    "Самопочуття",
+    "Сон і відпочинок",
+    "Сон і мрії",
+    "Стан і відчуття",
+    "Температура та відчуття",
+    "Основні дієслова",
+    "Рух і дії",
+    "Зміни",
+    "Спосіб дії",
+    "Природа",
+    "Довкілля",
+    "Сільське господарство"
+  ],
+  "topics": {
+    "Місто та місцевість": {
+      "A1": [
+        "street",
+        "building",
+        "café",
+        "city/town centre",
+        "city",
+        "country",
+        "town",
+        "village"
+      ],
+      "A2": [
+        "bank",
+        "bridge",
+        "fire station",
+        "police station",
+        "post office",
+        "skyscraper",
+        "hotel"
+      ],
+      "B1": [
+        "area",
+        "block",
+        "cathedral",
+        "district",
+        "fountain",
+        "harbour",
+        "knock down",
+        "pavement",
+        "rebuild",
+        "square",
+        "tower"
+      ]
+    },
+    "Світ та географія": {
+      "A1": [
+        "island",
+        "mountain",
+        "world",
+        "map"
+      ],
+      "A2": [
+        "desert",
+        "east",
+        "flag",
+        "hill",
+        "London",
+        "north",
+        "ocean",
+        "south",
+        "west",
+        "castle",
+        "view"
+      ],
+      "B1": [
+        "Australia",
+        "bay",
+        "border",
+        "canal",
+        "cliff",
+        "coast",
+        "continent",
+        "eastern",
+        "mouth of a river",
+        "neighbourhood",
+        "northeast",
+        "northern",
+        "northwest",
+        "peak",
+        "region",
+        "shore",
+        "southeast",
+        "southern",
+        "southwest",
+        "steep",
+        "valley",
+        "western",
+        "abroad",
+        "seaside"
+      ]
+    },
+    "Подорожі": {
+      "A1": [
+        "holiday",
+        "sail",
+        "ticket",
+        "travel",
+        "trip"
+      ],
+      "A2": [
+        "adventure",
+        "airport",
+        "arrive",
+        "camp",
+        "explore",
+        "hotel",
+        "journey",
+        "museum",
+        "stay",
+        "suitcase",
+        "tent",
+        "tour"
+      ],
+      "B1": [
+        "accommodation",
+        "admission",
+        "airline",
+        "arrival",
+        "attraction",
+        "backpack",
+        "backpacker",
+        "backpacking",
+        "baggage",
+        "boarding pass",
+        "booking",
+        "booking office",
+        "brochure",
+        "cabin",
+        "camping",
+        "campsite",
+        "check in",
+        "check out",
+        "check-in",
+        "cruise",
+        "customs",
+        "departure",
+        "destination",
+        "discover",
+        "embassy",
+        "entry",
+        "expedition",
+        "flight",
+        "gate",
+        "guest",
+        "guest-house",
+        "guide",
+        "guidebook",
+        "guided",
+        "hike",
+        "hitchhike",
+        "hostel",
+        "immigration",
+        "luggage",
+        "on board",
+        "on holiday",
+        "on vacation",
+        "pack",
+        "put up",
+        "reservation",
+        "reserve",
+        "resort",
+        "set off",
+        "set out",
+        "sightseeing",
+        "single",
+        "souvenir",
+        "sunbathe",
+        "tourism",
+        "tourist",
+        "tourist information centre",
+        "unpack",
+        "visit"
+      ]
+    },
+    "Дозвілля": {
+      "A1": [
+        "balloon",
+        "birthday",
+        "board game",
+        "doll",
+        "fishing",
+        "fun",
+        "game",
+        "hobby",
+        "kite",
+        "photo",
+        "play",
+        "playground",
+        "story",
+        "take a photo/picture",
+        "teddy (bear)",
+        "toy",
+        "watch",
+        "cinema",
+        "circus",
+        "clown",
+        "comic book",
+        "comic",
+        "dress up",
+        "film",
+        "fish",
+        "funfair",
+        "model",
+        "party",
+        "picnic",
+        "pirate",
+        "present",
+        "treasure",
+        "walk"
+      ],
+      "A2": [
+        "card",
+        "chess",
+        "club",
+        "collect",
+        "costume",
+        "festival",
+        "go out",
+        "invitation",
+        "join",
+        "magazine",
+        "puzzle",
+        "sledge",
+        "snowball",
+        "snowman",
+        "swing"
+      ],
+      "B1": [
+        "activity",
+        "anniversary",
+        "bride",
+        "celebrate",
+        "celebration",
+        "ceremony",
+        "chill out",
+        "collection",
+        "dancing",
+        "deal",
+        "disco(theque)",
+        "entertain",
+        "entertainment",
+        "firework",
+        "go",
+        "groom",
+        "hang out",
+        "leisure",
+        "lottery",
+        "mystery",
+        "nightclub",
+        "nightlife",
+        "outdoor",
+        "relax",
+        "relaxation",
+        "rest",
+        "spy",
+        "take up",
+        "trick",
+        "video game",
+        "wedding"
+      ]
+    },
+    "Фінанси та валюти": {
+      "A1": [],
+      "A2": [
+        "money",
+        "save"
+      ],
+      "B1": [
+        "account",
+        "bank account",
+        "banking",
+        "card",
+        "cash",
+        "cash machine",
+        "cashpoint",
+        "cent",
+        "cheque",
+        "coin",
+        "credit",
+        "credit card",
+        "currency",
+        "deposit",
+        "dollar",
+        "earn",
+        "euro",
+        "exchange",
+        "exchange rate",
+        "fee",
+        "financial",
+        "grant",
+        "loan",
+        "owe",
+        "pay",
+        "pence",
+        "penny",
+        "pocket money",
+        "pound (£)",
+        "salary",
+        "sum",
+        "tax",
+        "transfer",
+        "wage(s)"
+      ]
+    },
+    "Шопінг": {
+      "A1": [
+        "bookshop",
+        "shop",
+        "store",
+        "buy",
+        "go shopping",
+        "market",
+        "shopping centre",
+        "shopping",
+        "supermarket"
+      ],
+      "A2": [
+        "cheap",
+        "expensive",
+        "sell"
+      ],
+      "B1": [
+        "afford",
+        "bargain",
+        "bill",
+        "bookstore",
+        "buyer",
+        "change",
+        "changing room",
+        "charge",
+        "checkout",
+        "cost",
+        "customer",
+        "deliver",
+        "delivery",
+        "department store",
+        "discount",
+        "drugstore",
+        "duty-free",
+        "for sale",
+        "goods",
+        "grocery store",
+        "half-price",
+        "inexpensive",
+        "mall",
+        "on sale",
+        "order",
+        "price",
+        "product",
+        "range",
+        "receipt",
+        "reduced",
+        "refund",
+        "repair",
+        "sale",
+        "second-hand",
+        "shopper",
+        "stall",
+        "tip",
+        "try on",
+        "value"
+      ]
+    },
+    "Дім і побут": {
+      "A1": [
+        "apartment",
+        "armchair",
+        "bathroom",
+        "bed",
+        "bedroom",
+        "bookcase",
+        "box",
+        "chair",
+        "cupboard",
+        "dining room",
+        "door",
+        "flat",
+        "floor",
+        "hall",
+        "home",
+        "house",
+        "kitchen",
+        "lamp",
+        "living room",
+        "mat",
+        "mirror",
+        "room",
+        "rug",
+        "sofa",
+        "table",
+        "thing",
+        "wall",
+        "window",
+        "balcony",
+        "basement",
+        "blanket",
+        "downstairs",
+        "elevator",
+        "lift",
+        "roof",
+        "seat",
+        "stairs",
+        "upstairs"
+      ],
+      "A2": [
+        "bin",
+        "cooker",
+        "cushion",
+        "fridge",
+        "gate",
+        "hole",
+        "key",
+        "oven",
+        "shelf"
+      ],
+      "B1": [
+        "air conditioning",
+        "antique",
+        "apartment building",
+        "bag",
+        "basin",
+        "basket",
+        "bathtub",
+        "bookshelf",
+        "bucket",
+        "bulb",
+        "cabinet",
+        "candle",
+        "carpet",
+        "case",
+        "ceiling",
+        "central heating",
+        "chain",
+        "chest of drawers",
+        "chip",
+        "collar",
+        "cottage",
+        "curtain",
+        "desk",
+        "dirt",
+        "dirty",
+        "dishwasher",
+        "drawer",
+        "dust",
+        "dustbin",
+        "dusty",
+        "duvet",
+        "equipment",
+        "frame",
+        "freezer",
+        "furniture",
+        "ground",
+        "heater",
+        "heating",
+        "hut",
+        "item",
+        "kettle",
+        "ladder",
+        "leg",
+        "light",
+        "lighter",
+        "locker",
+        "mess",
+        "messy",
+        "microwave",
+        "model",
+        "notepaper",
+        "object",
+        "packet",
+        "pillow",
+        "pin",
+        "pipe",
+        "purse",
+        "refrigerator",
+        "rent",
+        "rope",
+        "rubbish",
+        "scissors",
+        "sheet",
+        "sitting room",
+        "stuff",
+        "table-cloth",
+        "tap",
+        "toilet",
+        "trash can",
+        "tube",
+        "untidy",
+        "vase",
+        "wallet",
+        "wardrobe",
+        "washing machine"
+      ]
+    },
+    "Розпорядок дня та рутина": {
+      "A1": [
+        "bath",
+        "clean",
+        "go to bed",
+        "go to sleep",
+        "sleep",
+        "asleep",
+        "awake",
+        "busy",
+        "dry",
+        "get dressed",
+        "get undressed",
+        "get up",
+        "shower",
+        "wake (up)"
+      ],
+      "A2": [
+        "diary",
+        "tidy"
+      ],
+      "B1": [
+        "break",
+        "housework",
+        "iron",
+        "ironing",
+        "laundry",
+        "lay",
+        "put away",
+        "routine",
+        "throw away",
+        "tidy up",
+        "undress",
+        "wash up",
+        "washing-up"
+      ]
+    },
+    "Людина та зовнішність": {
+      "A1": [
+        "arm",
+        "baby",
+        "body",
+        "boy",
+        "child/ children",
+        "ear",
+        "eye",
+        "face",
+        "foot/feet",
+        "girl",
+        "hair",
+        "hand",
+        "head",
+        "kid",
+        "leg",
+        "man/men",
+        "mouth",
+        "nose",
+        "person/people",
+        "woman/women",
+        "address",
+        "age",
+        "back",
+        "beard",
+        "blond(e)",
+        "curly",
+        "everyone",
+        "fair",
+        "fat",
+        "grown-up",
+        "moustache",
+        "neck",
+        "shoulder",
+        "stomach",
+        "straight",
+        "tooth/teeth"
+      ],
+      "A2": [
+        "alone",
+        "elbow",
+        "finger",
+        "group",
+        "knee",
+        "look like",
+        "member",
+        "poor",
+        "rich",
+        "surname",
+        "toe"
+      ],
+      "B1": [
+        "adult",
+        "aged",
+        "ankle",
+        "appearance",
+        "bald",
+        "bone",
+        "born",
+        "brain",
+        "breath",
+        "celebrity",
+        "cheek",
+        "childhood",
+        "chin",
+        "crowd",
+        "death",
+        "elderly",
+        "first name",
+        "fool",
+        "foreigner",
+        "good-looking",
+        "grow up",
+        "guy",
+        "haircut",
+        "handsome",
+        "heart",
+        "human",
+        "initial",
+        "lady",
+        "life",
+        "lip",
+        "make-up",
+        "middle-aged",
+        "nationality",
+        "neighbour",
+        "pale",
+        "personal",
+        "skin",
+        "slim",
+        "smart",
+        "stranger",
+        "stylish",
+        "teenager",
+        "throat",
+        "thumb",
+        "tongue",
+        "ugly",
+        "visitor",
+        "well-dressed",
+        "young",
+        "youth"
+      ]
+    },
+    "Одяг та аксесуари": {
+      "A1": [
+        "bag",
+        "baseball cap",
+        "boots",
+        "clothes",
+        "dress",
+        "glasses",
+        "handbag",
+        "hat",
+        "jacket",
+        "jeans",
+        "shirt",
+        "shoe",
+        "shorts",
+        "skirt",
+        "sock",
+        "T-shirt",
+        "trousers",
+        "wear",
+        "coat",
+        "put on",
+        "scarf",
+        "sweater",
+        "swimsuit",
+        "take off"
+      ],
+      "A2": [
+        "backpack",
+        "belt",
+        "bracelet",
+        "glove",
+        "necklace",
+        "pyjamas / pajamas",
+        "pocket",
+        "ring",
+        "sunglasses",
+        "trainers",
+        "umbrella",
+        "uniform"
+      ],
+      "B1": [
+        "bathing suit",
+        "blouse",
+        "cap",
+        "casual",
+        "clothing",
+        "dressed",
+        "earring",
+        "fashion",
+        "fashionable",
+        "fit",
+        "go (with/together)",
+        "handkerchief",
+        "heel",
+        "hoodie",
+        "jewellery",
+        "jumper",
+        "pants",
+        "pullover",
+        "raincoat",
+        "sandal",
+        "sleeve",
+        "sleeveless",
+        "sweatshirt",
+        "swimming costume",
+        "tie",
+        "tights",
+        "tracksuit",
+        "underpants",
+        "underwear",
+        "wear out"
+      ]
+    },
+    "Здоров’я та догляд за собою": {
+      "A1": [
+        "cold",
+        "cough",
+        "dentist",
+        "doctor",
+        "dream",
+        "earache",
+        "fine",
+        "headache",
+        "hospital",
+        "hungry",
+        "hurt",
+        "ill",
+        "nurse",
+        "sick",
+        "stomach-ache",
+        "temperature",
+        "thirsty",
+        "tired",
+        "toothache",
+        "toothbrush",
+        "toothpaste",
+        "towel",
+        "wash",
+        "weak"
+      ],
+      "A2": [
+        "ambulance",
+        "bandage",
+        "brush",
+        "chemist('s)",
+        "comb",
+        "feel",
+        "medicine",
+        "shampoo",
+        "soap",
+        "sore",
+        "x-ray"
+      ],
+      "B1": [
+        "ache",
+        "aspirin",
+        "awake",
+        "bath",
+        "benefit",
+        "bleed",
+        "blind",
+        "blood",
+        "breathe",
+        "clinic",
+        "cure",
+        "cut",
+        "deaf",
+        "disease",
+        "energy",
+        "exhausted",
+        "fever",
+        "flu",
+        "health",
+        "healthy",
+        "hunger",
+        "illness",
+        "injure",
+        "lie down",
+        "nightmare",
+        "operation",
+        "pain",
+        "painful",
+        "peace",
+        "perfume",
+        "pharmacy",
+        "pill",
+        "prescription",
+        "recover",
+        "shave",
+        "sleep",
+        "sleepy",
+        "smoking",
+        "stress",
+        "suffer",
+        "tissue",
+        "unfit",
+        "unhealthy",
+        "unwell",
+        "wake up",
+        "warm"
+      ]
+    },
+    "Дії та рух": {
+      "A1": [
+        "be",
+        "can",
+        "do",
+        "find",
+        "get",
+        "give",
+        "have got",
+        "have",
+        "hold",
+        "look at",
+        "look",
+        "make",
+        "point",
+        "put",
+        "see",
+        "sit",
+        "stand",
+        "start",
+        "stop",
+        "try",
+        "want",
+        "bring",
+        "carry",
+        "drop",
+        "look for",
+        "lose",
+        "move",
+        "need",
+        "take",
+        "wait"
+      ],
+      "A2": [
+        "begin",
+        "borrow",
+        "break",
+        "end",
+        "finish",
+        "keep",
+        "let",
+        "lie",
+        "lift",
+        "pull",
+        "push",
+        "search",
+        "touch"
+      ],
+      "B1": [
+        "become",
+        "carry on",
+        "come",
+        "continue",
+        "exist",
+        "give back",
+        "go on",
+        "grab",
+        "hand",
+        "hang",
+        "keep in",
+        "leave",
+        "lend",
+        "pause",
+        "receive",
+        "remain",
+        "sit down",
+        "stay behind",
+        "step forward/back(wards)/out",
+        "step over/in/on/out of (sth)",
+        "tear"
+      ]
+    },
+    "Довкілля та екологія": {
+      "A1": [
+        "flower",
+        "tree",
+        "grass",
+        "grow",
+        "leaf/leaves",
+        "plant"
+      ],
+      "A2": [
+        "air",
+        "environment"
+      ],
+      "B1": [
+        "bottle bank",
+        "branch",
+        "bush",
+        "climate change",
+        "die",
+        "environmental",
+        "global warming",
+        "green",
+        "kill",
+        "litter",
+        "natural",
+        "nature",
+        "pollution",
+        "recycle",
+        "recycled",
+        "recycling",
+        "rose",
+        "waste",
+        "wild",
+        "wildlife"
+      ]
+    }
+  },
+  "aliases": {},
+  "edits": {},
+  "scopes": [
+    {
+      "sourceTopics": [
+        "Географія",
+        "Місто",
+        "Країни та символи",
+        "Відпочинок і подорожі",
+        "Відпочинок",
+        "Зимові розваги",
+        "Дозвілля",
+        "Ігри та іграшки",
+        "Ігри та розваги",
+        "Пригоди",
+        "Свята"
+      ],
+      "topicNames": [
+        "Місто та місцевість",
+        "Світ та географія",
+        "Подорожі",
+        "Дозвілля"
+      ],
+      "aliases": {
+        "city /town centre": "city/town centre",
+        "town/ city centre": "city/town centre",
+        "mouth": "mouth of a river"
+      },
+      "edits": {
+        "mouth of a river": {
+          "translate": "гирло річки"
+        }
+      }
+    },
+    {
+      "sourceTopics": [
+        "Гроші",
+        "Покупки",
+        "Магазини",
+        "Послуги",
+        "Послуги та можливості",
+        "Доступність"
+      ],
+      "topicNames": [
+        "Фінанси та валюти",
+        "Шопінг"
+      ],
+      "relocations": {
+        "Подорожі": {
+          "B1": [
+            "agency",
+            "available",
+            "hire",
+            "offer",
+            "on request",
+            "provide",
+            "reception",
+            "service"
+          ]
+        },
+        "Спорт і змагання": {
+          "B1": [
+            "facilities",
+            "membership"
+          ]
+        },
+        "Здоров’я та догляд за собою": {
+          "B1": [
+            "disabled",
+            "wheelchair"
+          ]
+        },
+        "Місто та місцевість": {
+          "B1": [
+            "access",
+            "waiting room"
+          ]
+        },
+        "Транспорт і пересування": {
+          "B1": [
+            "fare"
+          ]
+        },
+        "Їжа та напої": {
+          "B1": [
+            "serve",
+            "self-service"
+          ]
+        }
+      },
+      "edits": {
+        "card": {
+          "translate": "платіжна картка; банківська картка"
+        },
+        "shop": {
+          "translate": "магазин; крамниця; купувати; ходити за покупками"
+        }
+      }
+    },
+    {
+      "sourceTopics": [
+        "Дім і меблі",
+        "Чистота",
+        "Щоденні справи",
+        "Предмети"
+      ],
+      "topicNames": [
+        "Дім і побут",
+        "Розпорядок дня та рутина"
+      ],
+      "aliases": {
+        "stair(s)": "stairs"
+      },
+      "edits": {
+        "floor": {
+          "translate": "підлога; поверх"
+        }
+      }
+    },
+    {
+      "sourceTopics": [
+        "Люди",
+        "Зовнішність",
+        "Тіло людини",
+        "Етапи життя",
+        "Імена",
+        "Особисті дані"
+      ],
+      "topicNames": [
+        "Людина та зовнішність"
+      ],
+      "aliases": {
+        "child": "child/ children",
+        "foot": "foot/feet",
+        "man": "man/men",
+        "woman": "woman/women",
+        "person": "person/people",
+        "people": "person/people"
+      },
+      "relocations": {
+        "Подорожі": {
+          "B1": [
+            "queue"
+          ]
+        },
+        "Робота та професії": {
+          "B1": [
+            "retirement"
+          ]
+        },
+        "Дім і побут": {
+          "B1": [
+            "roommate"
+          ]
+        },
+        "Здоров’я та догляд за собою": {
+          "B1": [
+            "sex"
+          ]
+        }
+      }
+    },
+    {
+      "sourceTopics": [
+        "Одяг та аксесуари"
+      ],
+      "topicNames": [
+        "Одяг та аксесуари"
+      ],
+      "aliases": {
+        "pajamas": "pyjamas / pajamas",
+        "pyjamas": "pyjamas / pajamas"
+      },
+      "edits": {
+        "pyjamas / pajamas": {
+          "translate": "піжама (британське pyjamas; американське pajamas)"
+        }
+      }
+    },
+    {
+      "sourceTopics": [
+        "Здоров’я",
+        "Гігієна",
+        "Догляд за собою",
+        "Самопочуття",
+        "Сон і відпочинок",
+        "Сон і мрії",
+        "Стан і відчуття",
+        "Температура та відчуття"
+      ],
+      "topicNames": [
+        "Здоров’я та догляд за собою"
+      ],
+      "aliases": {
+        "stomach ache": "stomach-ache",
+        "wake": "wake up"
+      }
+    },
+    {
+      "sourceTopics": [
+        "Основні дієслова",
+        "Рух і дії",
+        "Зміни",
+        "Спосіб дії"
+      ],
+      "topicNames": [
+        "Дії та рух"
+      ],
+      "relocations": {
+        "Їжа та напої": {
+          "A1": [
+            "add"
+          ],
+          "A2": [
+            "cut"
+          ],
+          "B1": [
+            "cover",
+            "fill",
+            "spill",
+            "take away"
+          ]
+        },
+        "Думки, рішення та плани": {
+          "A1": [
+            "choose"
+          ],
+          "A2": [
+            "make sure"
+          ],
+          "B1": [
+            "work out"
+          ]
+        },
+        "Дім і побут": {
+          "A1": [
+            "close",
+            "live",
+            "open"
+          ],
+          "B1": [
+            "knock",
+            "replace",
+            "shut"
+          ]
+        },
+        "Дозвілля": {
+          "A1": [
+            "jump",
+            "hop"
+          ],
+          "B1": [
+            "attract",
+            "spoil",
+            "wrap (up)"
+          ]
+        },
+        "Навчання та знання": {
+          "A1": [
+            "know"
+          ],
+          "A2": [
+            "prepare",
+            "use"
+          ],
+          "B1": [
+            "carry out",
+            "check",
+            "hand out",
+            "put down",
+            "return"
+          ]
+        },
+        "Розпорядок дня та рутина": {
+          "A1": [
+            "pick up"
+          ],
+          "A2": [
+            "fetch"
+          ],
+          "B1": [
+            "get rid of",
+            "set",
+            "dig",
+            "pick"
+          ]
+        },
+        "Спорт і змагання": {
+          "A1": [
+            "run",
+            "throw"
+          ]
+        },
+        "Місто та місцевість": {
+          "A1": [
+            "build"
+          ],
+          "A2": [
+            "step"
+          ],
+          "B1": [
+            "grow",
+            "turn into"
+          ]
+        },
+        "Одяг та аксесуари": {
+          "A1": [
+            "change"
+          ],
+          "B1": [
+            "mend",
+            "remove"
+          ]
+        },
+        "Подорожі": {
+          "A1": [
+            "climb"
+          ],
+          "A2": [
+            "follow",
+            "hurry"
+          ],
+          "B1": [
+            "approach",
+            "avoid",
+            "cross",
+            "get back",
+            "give out",
+            "keep up",
+            "lead (to)",
+            "miss",
+            "reach",
+            "sink"
+          ]
+        },
+        "Транспорт і пересування": {
+          "A1": [
+            "fix"
+          ],
+          "A2": [
+            "repair"
+          ]
+        },
+        "Сім’я та стосунки": {
+          "A1": [
+            "help"
+          ]
+        },
+        "Тварини": {
+          "A1": [
+            "hide"
+          ],
+          "B1": [
+            "bite",
+            "bury",
+            "escape",
+            "get down"
+          ]
+        },
+        "Час, кількість і простір": {
+          "A1": [
+            "quickly",
+            "slowly"
+          ],
+          "A2": [
+            "fast"
+          ],
+          "B1": [
+            "backwards",
+            "forward(s)"
+          ]
+        },
+        "Здоров’я та догляд за собою": {
+          "A2": [
+            "fall over"
+          ],
+          "B1": [
+            "slip"
+          ]
+        },
+        "Спілкування та інформація": {
+          "B1": [
+            "accept",
+            "refuse",
+            "shake"
+          ]
+        },
+        "Мистецтво та культура": {
+          "B1": [
+            "by hand",
+            "fold",
+            "stick"
+          ]
+        },
+        "Шопінг": {
+          "B1": [
+            "collect"
+          ]
+        },
+        "Наука й технології": {
+          "B1": [
+            "press",
+            "save"
+          ]
+        },
+        "Робота та професії": {
+          "B1": [
+            "quit",
+            "trend"
+          ]
+        },
+        "Фінанси та валюти": {
+          "B1": [
+            "rise"
+          ]
+        },
+        "Опис, властивості та оцінка": {
+          "B1": [
+            "somehow",
+            "specially"
+          ]
+        },
+        "Погода та пори року": {
+          "A1": [
+            "fall"
+          ]
+        },
+        "Світ та географія": {
+          "A2": [
+            "appear",
+            "disappear"
+          ],
+          "B1": [
+            "float"
+          ]
+        },
+        "Довкілля та екологія": {
+          "B1": [
+            "reduce"
+          ]
+        }
+      }
+    },
+    {
+      "sourceTopics": [
+        "Природа",
+        "Довкілля",
+        "Сільське господарство"
+      ],
+      "topicNames": [
+        "Довкілля та екологія"
+      ],
+      "relocations": {
+        "Світ та географія": {
+          "A1": [
+            "beach",
+            "sand",
+            "sea",
+            "sun",
+            "countryside",
+            "farm",
+            "field",
+            "forest",
+            "ground",
+            "ice",
+            "jungle",
+            "lake",
+            "moon",
+            "river",
+            "rock",
+            "sky",
+            "star",
+            "waterfall",
+            "wave"
+          ],
+          "A2": [
+            "cave",
+            "path",
+            "pond",
+            "stone",
+            "stream"
+          ],
+          "B1": [
+            "river bank",
+            "earth",
+            "farmland",
+            "flow",
+            "landscape",
+            "rainforest",
+            "scenery",
+            "shade",
+            "shadow",
+            "shine",
+            "sunrise",
+            "sunset",
+            "underwater"
+          ]
+        },
+        "Дім і побут": {
+          "A1": [
+            "garden"
+          ]
+        },
+        "Транспорт і пересування": {
+          "A1": [
+            "tractor"
+          ]
+        },
+        "Розпорядок дня та рутина": {
+          "A1": [
+            "water"
+          ]
+        },
+        "Їжа та напої": {
+          "B1": [
+            "crop"
+          ]
+        },
+        "Робота та професії": {
+          "B1": [
+            "farming"
+          ]
+        },
+        "Місто та місцевість": {
+          "A1": [
+            "park"
+          ]
+        },
+        "Тварини": {
+          "A1": [
+            "shell"
+          ]
+        }
+      },
+      "aliases": {
+        "leaf": "leaf/leaves",
+        "bank": "river bank"
+      },
+      "edits": {
+        "river bank": {
+          "translate": "берег річки"
+        }
+      }
+    }
+  ]
+}

@@ -1,7 +1,10 @@
+import { ENGLISH_TOPICS } from "../components/Dictionary/Cards/utils/enums";
+
 export const WORDS = [
   {
     language: "en",
     topics: [
+      ...ENGLISH_TOPICS,
       {
         name: "Business & Economics",
         folders: [
@@ -181,6 +184,12 @@ export const WORDS = [
                 sentence: "Such comments insult everyone involved.",
                 sentence_translate: "Такі коментарі ображають усіх причетних.",
               },
+              {
+                word: "coherence",
+                translate: "зв’язність, узгодженість",
+                sentence: "The report lacks coherence.",
+                sentence_translate: "У звіті відсутня зв’язність.",
+              },
             ],
           },
         ],
@@ -221,6 +230,18 @@ export const WORDS = [
                 translate: "жалюгідний",
                 sentence: "His excuse sounded pathetic.",
                 sentence_translate: "Його виправдання звучало жалюгідно.",
+              },
+               {
+                word: "significance",
+                translate: "важливість",
+                sentence: "The discovery had great significance.",
+                sentence_translate: "Відкриття мало велику важливість.",
+              },
+               {
+                word: "survey",
+                translate: "опитування",
+                sentence: "The survey revealed interesting insights.",
+                sentence_translate: "Опитування виявило цікаві висновки.",
               },
             ],
           },

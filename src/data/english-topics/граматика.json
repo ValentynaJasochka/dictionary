@@ -1,0 +1,1713 @@
+{
+  "name": "Граматика",
+  "sourceTopics": [
+    "Граматика",
+    "Запитання",
+    "Належність"
+  ],
+  "folders": [
+    {
+      "name": "A1",
+      "words": [
+        {
+          "word": "a",
+          "translate": "неозначений артикль (один, якийсь)",
+          "sentence": "I have a dog.",
+          "sentence_translate": "У мене є собака.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "an",
+          "translate": "неозначений артикль перед голосним звуком",
+          "sentence": "I eat an apple every day.",
+          "sentence_translate": "Я їм яблуко щодня.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "and",
+          "translate": "і; та",
+          "sentence": "I like apples and bananas.",
+          "sentence_translate": "Я люблю яблука та банани.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "but",
+          "translate": "але",
+          "sentence": "I like apples, but I do not like bananas.",
+          "sentence_translate": "Я люблю яблука, але не люблю банани.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "he",
+          "translate": "він",
+          "sentence": "He is my brother.",
+          "sentence_translate": "Він мій брат.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "her",
+          "translate": "її; їй",
+          "sentence": "I give her a book.",
+          "sentence_translate": "Я даю їй книжку.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "hers",
+          "translate": "її (той, що належить їй)",
+          "sentence": "This red bike is hers.",
+          "sentence_translate": "Цей червоний велосипед — її.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "him",
+          "translate": "його; йому",
+          "sentence": "I play football with him.",
+          "sentence_translate": "Я граю з ним у футбол.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "his",
+          "translate": "його (належність)",
+          "sentence": "His dog is very small.",
+          "sentence_translate": "Його собака дуже маленький.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "how",
+          "translate": "як",
+          "sentence": "How do you spell your name?",
+          "sentence_translate": "Як пишеться твоє ім’я?",
+          "рівень": "A1",
+          "тема": "Запитання"
+        },
+        {
+          "word": "how old",
+          "translate": "скільки років",
+          "sentence": "How old is your sister?",
+          "sentence_translate": "Скільки років твоїй сестрі?",
+          "рівень": "A1",
+          "тема": "Запитання"
+        },
+        {
+          "word": "I",
+          "translate": "я",
+          "sentence": "I like apples.",
+          "sentence_translate": "Я люблю яблука.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "it",
+          "translate": "воно; він; вона (про предмет або тварину)",
+          "sentence": "It is a red ball.",
+          "sentence_translate": "Це червоний м’яч.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "its",
+          "translate": "його; її (належність предмету або тварині)",
+          "sentence": "The cat is washing its face.",
+          "sentence_translate": "Кіт умиває свою мордочку.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "me",
+          "translate": "мене; мені; мною",
+          "sentence": "Please help me with this box.",
+          "sentence_translate": "Будь ласка, допоможи мені з цією коробкою.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "mine",
+          "translate": "мій; моя; моє; мої (той, що належить мені)",
+          "sentence": "This blue bag is mine.",
+          "sentence_translate": "Ця синя сумка — моя.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "my",
+          "translate": "мій; моя; моє; мої",
+          "sentence": "My favourite colour is green.",
+          "sentence_translate": "Мій улюблений колір — зелений.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "no",
+          "translate": "ні; жоден; ніякий",
+          "sentence": "No, I do not want any juice.",
+          "sentence_translate": "Ні, я не хочу соку.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "not",
+          "translate": "не",
+          "sentence": "I am not tired.",
+          "sentence_translate": "Я не втомлений.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "of",
+          "translate": "з; від; прийменник належності або частини цілого",
+          "sentence": "I would like a glass of water.",
+          "sentence_translate": "Я хотів би склянку води.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "or",
+          "translate": "або; чи",
+          "sentence": "Would you like milk or juice?",
+          "sentence_translate": "Ти хочеш молока чи соку?",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "our",
+          "translate": "наш; наша; наше; наші",
+          "sentence": "Our garden is small.",
+          "sentence_translate": "Наш сад маленький.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "ours",
+          "translate": "наш; наша; наше; наші (той, що належить нам)",
+          "sentence": "This house is ours.",
+          "sentence_translate": "Цей будинок — наш.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "she",
+          "translate": "вона",
+          "sentence": "She is my sister.",
+          "sentence_translate": "Вона моя сестра.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "that",
+          "translate": "той; та; те; то",
+          "sentence": "That house has a blue door.",
+          "sentence_translate": "У того будинку сині двері.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "the",
+          "translate": "означений артикль (вказує на відомий або конкретний предмет)",
+          "sentence": "Please close the door.",
+          "sentence_translate": "Будь ласка, зачини двері.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "their",
+          "translate": "їхній; їхня; їхнє; їхні",
+          "sentence": "Their dog is very friendly.",
+          "sentence_translate": "Їхній собака дуже дружелюбний.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "theirs",
+          "translate": "їхній; їхня; їхнє; їхні (той, що належить їм)",
+          "sentence": "This garden is theirs.",
+          "sentence_translate": "Цей сад — їхній.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "them",
+          "translate": "їх; їм; ними",
+          "sentence": "I play with them after school.",
+          "sentence_translate": "Я граюся з ними після школи.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "these",
+          "translate": "ці",
+          "sentence": "These apples are sweet.",
+          "sentence_translate": "Ці яблука солодкі.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "they",
+          "translate": "вони",
+          "sentence": "They are playing in the garden.",
+          "sentence_translate": "Вони граються в саду.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "this",
+          "translate": "цей; ця; це",
+          "sentence": "This is my favourite book.",
+          "sentence_translate": "Це моя улюблена книжка.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "those",
+          "translate": "ті",
+          "sentence": "Those birds are very small.",
+          "sentence_translate": "Ті птахи дуже маленькі.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "too",
+          "translate": "теж; також; занадто",
+          "sentence": "I like this game too.",
+          "sentence_translate": "Мені теж подобається ця гра.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "us",
+          "translate": "нас; нам; нами",
+          "sentence": "Please come with us.",
+          "sentence_translate": "Будь ласка, ходімо з нами.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "we",
+          "translate": "ми",
+          "sentence": "We are in the same class.",
+          "sentence_translate": "Ми навчаємося в одному класі.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "what",
+          "translate": "що; який",
+          "sentence": "What is in your bag?",
+          "sentence_translate": "Що у твоїй сумці?",
+          "рівень": "A1",
+          "тема": "Запитання"
+        },
+        {
+          "word": "where",
+          "translate": "де; куди",
+          "sentence": "Where is my pencil?",
+          "sentence_translate": "Де мій олівець?",
+          "рівень": "A1",
+          "тема": "Запитання"
+        },
+        {
+          "word": "which",
+          "translate": "який; котрий",
+          "sentence": "Which book do you want?",
+          "sentence_translate": "Яку книжку ти хочеш?",
+          "рівень": "A1",
+          "тема": "Запитання"
+        },
+        {
+          "word": "who",
+          "translate": "хто",
+          "sentence": "Who is that boy?",
+          "sentence_translate": "Хто той хлопчик?",
+          "рівень": "A1",
+          "тема": "Запитання"
+        },
+        {
+          "word": "whose",
+          "translate": "чий; чия; чиє; чиї",
+          "sentence": "Whose bag is this?",
+          "sentence_translate": "Чия це сумка?",
+          "рівень": "A1",
+          "тема": "Запитання"
+        },
+        {
+          "word": "with",
+          "translate": "з; із; разом із",
+          "sentence": "I play with my brother.",
+          "sentence_translate": "Я граюся зі своїм братом.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "you",
+          "translate": "ти; ви; тебе; вас; тобі; вам",
+          "sentence": "You are my best friend.",
+          "sentence_translate": "Ти мій найкращий друг.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "your",
+          "translate": "твій; твоя; твоє; твої; ваш",
+          "sentence": "What is your favourite colour?",
+          "sentence_translate": "Який твій улюблений колір?",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "yours",
+          "translate": "твій; ваш (той, що належить тобі або вам)",
+          "sentence": "This pencil is yours.",
+          "sentence_translate": "Цей олівець — твій.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "because",
+          "translate": "тому що; бо",
+          "sentence": "I am happy because it is my birthday.",
+          "sentence_translate": "Я щасливий, бо сьогодні мій день народження.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "by",
+          "translate": "біля; поруч із; на (про спосіб пересування)",
+          "sentence": "We go to school by bus.",
+          "sentence_translate": "Ми їздимо до школи автобусом.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "could",
+          "translate": "міг; могла; могли (уміння в минулому)",
+          "sentence": "I could swim when I was five.",
+          "sentence_translate": "Я вмів плавати, коли мені було п’ять років.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "every",
+          "translate": "кожний; кожна; кожне",
+          "sentence": "I read a book every evening.",
+          "sentence_translate": "Я читаю книжку щовечора.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "everything",
+          "translate": "усе",
+          "sentence": "Everything is ready for the party.",
+          "sentence_translate": "Усе готове до вечірки.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "have (got) to",
+          "translate": "мусити; бути змушеним; мати обов’язок",
+          "sentence": "I have to do my homework now.",
+          "sentence_translate": "Я мушу зараз зробити домашнє завдання.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "how",
+          "translate": "як; наскільки",
+          "sentence": "I know how to make a paper boat.",
+          "sentence_translate": "Я знаю, як зробити паперовий човен.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "must",
+          "translate": "мусити; бути зобов’язаним",
+          "sentence": "You must wear a helmet on your bike.",
+          "sentence_translate": "Ти мусиш носити шолом, коли їздиш на велосипеді.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "shall",
+          "translate": "допоміжне модальне дієслово для пропозиції або запитання про спільну дію",
+          "sentence": "Shall we go to the park?",
+          "sentence_translate": "Може, підемо до парку?",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "someone",
+          "translate": "хтось",
+          "sentence": "Someone is at the door.",
+          "sentence_translate": "Хтось біля дверей.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "something",
+          "translate": "щось",
+          "sentence": "There is something in my shoe.",
+          "sentence_translate": "У моєму черевику щось є.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "where",
+          "translate": "де; куди (у підрядному реченні)",
+          "sentence": "This is where my friend lives.",
+          "sentence_translate": "Ось де живе мій друг.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "which",
+          "translate": "який; яка; яке; які (відносний займенник)",
+          "sentence": "This is the book which I like best.",
+          "sentence_translate": "Це книжка, яка мені подобається найбільше.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "who",
+          "translate": "який; яка; які; хто (відносний займенник)",
+          "sentence": "She is the teacher who helps me with English.",
+          "sentence_translate": "Вона та вчителька, яка допомагає мені з англійською.",
+          "рівень": "A1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "why",
+          "translate": "чому",
+          "sentence": "Why are you laughing?",
+          "sentence_translate": "Чому ти смієшся?",
+          "рівень": "A1",
+          "тема": "Запитання"
+        },
+        {
+          "word": "would",
+          "translate": "модальне дієслово для ввічливих пропозицій, прохань або бажань",
+          "sentence": "Would you like some tea?",
+          "sentence_translate": "Хочеш трохи чаю?",
+          "рівень": "A1",
+          "тема": "Граматика"
+        }
+      ]
+    },
+    {
+      "name": "A2",
+      "words": [
+        {
+          "word": "also",
+          "translate": "також; теж",
+          "sentence": "My sister plays tennis, and she also swims.",
+          "sentence_translate": "Моя сестра грає в теніс, а також плаває.",
+          "рівень": "A2",
+          "тема": "Граматика"
+        },
+        {
+          "word": "anyone",
+          "translate": "хтось; хто-небудь; будь-хто",
+          "sentence": "Does anyone know the answer?",
+          "sentence_translate": "Хтось знає відповідь?",
+          "рівень": "A2",
+          "тема": "Граматика"
+        },
+        {
+          "word": "anything",
+          "translate": "щось; що-небудь; будь-що",
+          "sentence": "Do you need anything from the shop?",
+          "sentence_translate": "Тобі щось потрібно з магазину?",
+          "рівень": "A2",
+          "тема": "Граматика"
+        },
+        {
+          "word": "could",
+          "translate": "міг би; могла б; можливо (можливість)",
+          "sentence": "We could go to the park after lunch.",
+          "sentence_translate": "Ми могли б піти до парку після обіду.",
+          "рівень": "A2",
+          "тема": "Граматика"
+        },
+        {
+          "word": "else",
+          "translate": "ще; інший",
+          "sentence": "Would you like anything else?",
+          "sentence_translate": "Ти хочеш ще щось?",
+          "рівень": "A2",
+          "тема": "Граматика"
+        },
+        {
+          "word": "if",
+          "translate": "якщо; чи",
+          "sentence": "We will go to the park if it is sunny.",
+          "sentence_translate": "Ми підемо до парку, якщо буде сонячно.",
+          "рівень": "A2",
+          "тема": "Граматика"
+        },
+        {
+          "word": "may",
+          "translate": "може; можливо; можна (дозвіл або ймовірність)",
+          "sentence": "May I open the window?",
+          "sentence_translate": "Можна відчинити вікно?",
+          "рівень": "A2",
+          "тема": "Граматика"
+        },
+        {
+          "word": "might",
+          "translate": "може; міг би (можливість)",
+          "sentence": "It might rain this afternoon.",
+          "sentence_translate": "Сьогодні після полудня може піти дощ.",
+          "рівень": "A2",
+          "тема": "Граматика"
+        },
+        {
+          "word": "no-one",
+          "translate": "ніхто",
+          "sentence": "No-one was in the classroom when I arrived.",
+          "sentence_translate": "Коли я прийшов, у класі нікого не було.",
+          "рівень": "A2",
+          "тема": "Граматика"
+        },
+        {
+          "word": "other",
+          "translate": "інший; інші",
+          "sentence": "Where is my other shoe?",
+          "sentence_translate": "Де мій другий черевик?",
+          "рівень": "A2",
+          "тема": "Граматика"
+        },
+        {
+          "word": "should",
+          "translate": "слід; варто; повинен (порада)",
+          "sentence": "You should drink more water in hot weather.",
+          "sentence_translate": "У спеку тобі слід пити більше води.",
+          "рівень": "A2",
+          "тема": "Граматика"
+        },
+        {
+          "word": "so",
+          "translate": "так; настільки; тому; тож",
+          "sentence": "It was raining, so we stayed inside.",
+          "sentence_translate": "Ішов дощ, тому ми залишилися в приміщенні.",
+          "рівень": "A2",
+          "тема": "Граматика"
+        },
+        {
+          "word": "such",
+          "translate": "такий; така; таке; такі",
+          "sentence": "It was such a lovely day that we went to the beach.",
+          "sentence_translate": "День був такий чудовий, що ми пішли на пляж.",
+          "рівень": "A2",
+          "тема": "Граматика"
+        },
+        {
+          "word": "while",
+          "translate": "поки; у той час як",
+          "sentence": "I listened to music while I cleaned my room.",
+          "sentence_translate": "Я слухав музику, поки прибирав свою кімнату.",
+          "рівень": "A2",
+          "тема": "Граматика"
+        },
+        {
+          "word": "will",
+          "translate": "допоміжне модальне дієслово для майбутнього часу; буду; буде",
+          "sentence": "I will help you with your homework.",
+          "sentence_translate": "Я допоможу тобі з домашнім завданням.",
+          "рівень": "A2",
+          "тема": "Граматика"
+        },
+        {
+          "word": "without",
+          "translate": "без",
+          "sentence": "I cannot read this small text without my glasses.",
+          "sentence_translate": "Я не можу прочитати цей дрібний текст без окулярів.",
+          "рівень": "A2",
+          "тема": "Граматика"
+        }
+      ]
+    },
+    {
+      "name": "B1",
+      "words": [
+        {
+          "word": "a/an",
+          "translate": "неозначений артикль (один із; якийсь)",
+          "sentence": "She bought a notebook and an umbrella.",
+          "sentence_translate": "Вона купила зошит і парасольку.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "addition",
+          "translate": "додавання; доповнення",
+          "sentence": "In addition to English, she studies Spanish.",
+          "sentence_translate": "Крім англійської, вона вивчає іспанську.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "also",
+          "translate": "також; теж",
+          "sentence": "The course includes grammar and also speaking practice.",
+          "sentence_translate": "Курс включає граматику, а також практику усного мовлення.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "although",
+          "translate": "хоча; незважаючи на те що",
+          "sentence": "Although it was raining, we enjoyed our walk.",
+          "sentence_translate": "Хоча йшов дощ, ми отримали задоволення від прогулянки.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "an",
+          "translate": "неозначений артикль перед голосним звуком",
+          "sentence": "She works as an engineer for a local company.",
+          "sentence_translate": "Вона працює інженеркою в місцевій компанії.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "and",
+          "translate": "і; та; а",
+          "sentence": "He opened the window and let in some fresh air.",
+          "sentence_translate": "Він відчинив вікно й впустив трохи свіжого повітря.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "any",
+          "translate": "будь-який; якийсь; жоден (у запереченнях)",
+          "sentence": "You can choose any book from this shelf.",
+          "sentence_translate": "Ти можеш вибрати будь-яку книжку з цієї полиці.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "anybody",
+          "translate": "хтось; будь-хто; ніхто (у запереченнях)",
+          "sentence": "Does anybody know where the meeting is?",
+          "sentence_translate": "Хтось знає, де відбудеться зустріч?",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "anyone",
+          "translate": "хтось; будь-хто; ніхто (у запереченнях)",
+          "sentence": "Anyone can join the club, even beginners.",
+          "sentence_translate": "Будь-хто може вступити до клубу, навіть початківці.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "anything",
+          "translate": "щось; будь-що; нічого (у запереченнях)",
+          "sentence": "I did not buy anything at the market.",
+          "sentence_translate": "Я нічого не купив на ринку.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "apart from",
+          "translate": "крім; окрім; за винятком",
+          "sentence": "Apart from English, she also speaks Italian.",
+          "sentence_translate": "Крім англійської, вона також розмовляє італійською.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "as",
+          "translate": "як; оскільки; коли; у ролі",
+          "sentence": "She works as a guide at the museum.",
+          "sentence_translate": "Вона працює екскурсоводкою в музеї.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "as long as",
+          "translate": "за умови що; доки; якщо тільки",
+          "sentence": "You can borrow my bike as long as you return it tonight.",
+          "sentence_translate": "Можеш позичити мій велосипед, якщо повернеш його сьогодні ввечері.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "as well (as)",
+          "translate": "також; а також; крім того",
+          "sentence": "She speaks French as well as English.",
+          "sentence_translate": "Вона розмовляє французькою, а також англійською.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "at",
+          "translate": "у; біля; о; на (залежно від контексту)",
+          "sentence": "We agreed to meet at the station at six.",
+          "sentence_translate": "Ми домовилися зустрітися на вокзалі о шостій.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "at all",
+          "translate": "зовсім; узагалі; анітрохи",
+          "sentence": "I did not understand the instructions at all.",
+          "sentence_translate": "Я зовсім не зрозумів інструкцій.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "be",
+          "translate": "бути (також допоміжне дієслово)",
+          "sentence": "I hope to be a doctor in the future.",
+          "sentence_translate": "Я сподіваюся стати лікарем у майбутньому.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "because",
+          "translate": "тому що; бо",
+          "sentence": "We took a taxi because we were running late.",
+          "sentence_translate": "Ми взяли таксі, бо запізнювалися.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "belong",
+          "translate": "належати",
+          "sentence": "Does this notebook belong to you?",
+          "sentence_translate": "Цей зошит належить тобі?",
+          "рівень": "B1",
+          "тема": "Належність"
+        },
+        {
+          "word": "besides",
+          "translate": "крім; окрім",
+          "sentence": "Besides English, he speaks two other languages.",
+          "sentence_translate": "Крім англійської, він розмовляє ще двома мовами.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "but",
+          "translate": "але; крім; окрім",
+          "sentence": "The hotel was small, but the rooms were comfortable.",
+          "sentence_translate": "Готель був маленький, але номери були зручні.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "by",
+          "translate": "біля; до (термін); за допомогою; від (авторство)",
+          "sentence": "Please finish the report by Friday.",
+          "sentence_translate": "Будь ласка, закінчи звіт до п’ятниці.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "could",
+          "translate": "міг; міг би; можна було б",
+          "sentence": "Could you tell me where the station is?",
+          "sentence_translate": "Можеш сказати мені, де вокзал?",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "despite",
+          "translate": "попри; незважаючи на",
+          "sentence": "We enjoyed the trip despite the bad weather.",
+          "sentence_translate": "Ми отримали задоволення від поїздки попри погану погоду.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "do",
+          "translate": "робити; виконувати; допоміжне дієслово",
+          "sentence": "What do you usually do after work?",
+          "sentence_translate": "Що ти зазвичай робиш після роботи?",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "either",
+          "translate": "будь-який із двох; той чи інший; теж (у запереченнях)",
+          "sentence": "Either answer is acceptable in this exercise.",
+          "sentence_translate": "У цій вправі прийнятна будь-яка з двох відповідей.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "else",
+          "translate": "ще; інший",
+          "sentence": "Is there anything else you would like to ask?",
+          "sentence_translate": "Ти хотів би запитати ще щось?",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "even",
+          "translate": "навіть; ще (для підсилення порівняння)",
+          "sentence": "The water was cold even in summer.",
+          "sentence_translate": "Вода була холодною навіть улітку.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "even though",
+          "translate": "хоча; навіть попри те що",
+          "sentence": "We went swimming even though the water was cold.",
+          "sentence_translate": "Ми пішли плавати, хоча вода була холодною.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "everybody",
+          "translate": "усі; кожен",
+          "sentence": "Everybody enjoyed the performance.",
+          "sentence_translate": "Усім сподобалася вистава.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "everyone",
+          "translate": "усі; кожен",
+          "sentence": "Everyone in the group received a certificate.",
+          "sentence_translate": "Кожен у групі отримав сертифікат.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "everything",
+          "translate": "усе",
+          "sentence": "Everything we need is in this bag.",
+          "sentence_translate": "Усе, що нам потрібно, є в цій сумці.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "except",
+          "translate": "крім; за винятком; хіба що",
+          "sentence": "The shop is open every day except Sunday.",
+          "sentence_translate": "Магазин відчинений щодня, крім неділі.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "for",
+          "translate": "для; за; протягом; на",
+          "sentence": "We stayed in the village for three days.",
+          "sentence_translate": "Ми пробули в селі три дні.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "from",
+          "translate": "з; від; із",
+          "sentence": "The train from London arrives at six.",
+          "sentence_translate": "Поїзд із Лондона прибуває о шостій.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "have",
+          "translate": "мати; їсти; переживати; допоміжне дієслово",
+          "sentence": "We have already booked our accommodation.",
+          "sentence_translate": "Ми вже забронювали житло.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "have got to",
+          "translate": "мусити; бути зобов’язаним",
+          "sentence": "I have got to finish this report today.",
+          "sentence_translate": "Я мушу закінчити цей звіт сьогодні.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "have to",
+          "translate": "мусити; бути змушеним",
+          "sentence": "You have to show your ticket before boarding.",
+          "sentence_translate": "Перед посадкою потрібно показати квиток.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "he",
+          "translate": "він",
+          "sentence": "He offered to help us carry our luggage.",
+          "sentence_translate": "Він запропонував допомогти нам нести багаж.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "her",
+          "translate": "її; їй; нею",
+          "sentence": "I sent her the details of the meeting.",
+          "sentence_translate": "Я надіслав їй подробиці зустрічі.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "hers",
+          "translate": "її (той, що належить їй)",
+          "sentence": "My suitcase is black, but hers is blue.",
+          "sentence_translate": "Моя валіза чорна, а її — синя.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "herself",
+          "translate": "себе; собі; сама (про жінку)",
+          "sentence": "She designed the website herself.",
+          "sentence_translate": "Вона сама розробила вебсайт.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "him",
+          "translate": "його; йому; ним",
+          "sentence": "I asked him to explain the instructions again.",
+          "sentence_translate": "Я попросив його пояснити інструкції ще раз.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "himself",
+          "translate": "себе; собі; сам (про чоловіка)",
+          "sentence": "He repaired the bicycle himself.",
+          "sentence_translate": "Він сам полагодив велосипед.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "his",
+          "translate": "його (належність чоловікові)",
+          "sentence": "This coat is his, not mine.",
+          "sentence_translate": "Це його пальто, а не моє.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "how",
+          "translate": "як; наскільки",
+          "sentence": "Can you explain how this machine works?",
+          "sentence_translate": "Можеш пояснити, як працює цей апарат?",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "however",
+          "translate": "однак; проте; як би не",
+          "sentence": "The room was small; however, it was comfortable.",
+          "sentence_translate": "Кімната була маленькою, проте зручною.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "I",
+          "translate": "я",
+          "sentence": "I would like to apply for the course starting in September.",
+          "sentence_translate": "Я хотів би подати заявку на курс, який починається у вересні.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "if",
+          "translate": "якщо; чи",
+          "sentence": "Please let me know if you need any help.",
+          "sentence_translate": "Будь ласка, повідом мені, якщо потрібна допомога.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "in case",
+          "translate": "на випадок; про всяк випадок",
+          "sentence": "Take an umbrella in case it rains.",
+          "sentence_translate": "Візьми парасольку на випадок дощу.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "in order to",
+          "translate": "щоб; для того щоб",
+          "sentence": "She took an evening course in order to improve her English.",
+          "sentence_translate": "Вона записалася на вечірній курс, щоб покращити англійську.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "into",
+          "translate": "у; в; усередину; на (при зміні)",
+          "sentence": "She divided the class into small groups.",
+          "sentence_translate": "Вона розділила клас на невеликі групи.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "it",
+          "translate": "воно; він; вона (про предмет або тварину); це",
+          "sentence": "I bought a new laptop because it was on sale.",
+          "sentence_translate": "Я купив новий ноутбук, бо на нього була знижка.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "its",
+          "translate": "його; її (належність предмету або тварині)",
+          "sentence": "The hotel is famous for its excellent restaurant.",
+          "sentence_translate": "Готель відомий своїм чудовим рестораном.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "itself",
+          "translate": "себе; собі; сам; сама (про предмет або тварину)",
+          "sentence": "The door closed by itself when the wind blew.",
+          "sentence_translate": "Двері зачинилися самі, коли подув вітер.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "may",
+          "translate": "може; можна; можливо",
+          "sentence": "The museum may close early during the winter.",
+          "sentence_translate": "Узимку музей може зачинятися раніше.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "me",
+          "translate": "мене; мені; мною",
+          "sentence": "Could you send me the details of the course?",
+          "sentence_translate": "Можеш надіслати мені подробиці курсу?",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "might",
+          "translate": "може; можливо; міг би",
+          "sentence": "We might visit the gallery if we have time.",
+          "sentence_translate": "Ми, можливо, відвідаємо галерею, якщо матимемо час.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "mine",
+          "translate": "мій; моя; моє; мої (належність мовцеві)",
+          "sentence": "Your suitcase is lighter than mine.",
+          "sentence_translate": "Твоя валіза легша за мою.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "must",
+          "translate": "мусити; бути зобов’язаним; мабуть (висновок)",
+          "sentence": "You must show your ID before entering the examination room.",
+          "sentence_translate": "Перед входом до екзаменаційної аудиторії потрібно показати посвідчення особи.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "my",
+          "translate": "мій; моя; моє; мої",
+          "sentence": "My main goal is to improve my speaking skills.",
+          "sentence_translate": "Моя головна мета — покращити навички усного мовлення.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "myself",
+          "translate": "себе; собі; сам; сама (про мовця)",
+          "sentence": "I repaired the chair myself instead of buying a new one.",
+          "sentence_translate": "Я сам полагодив стілець замість того, щоб купувати новий.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "neither",
+          "translate": "жоден із двох; ні той ні інший; теж не",
+          "sentence": "Neither of the two hotels had a room available.",
+          "sentence_translate": "У жодному з двох готелів не було вільного номера.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "no",
+          "translate": "ні; жоден; ніякий",
+          "sentence": "There were no seats available on the train.",
+          "sentence_translate": "У поїзді не було вільних місць.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "no one",
+          "translate": "ніхто",
+          "sentence": "No one knew why the museum was closed.",
+          "sentence_translate": "Ніхто не знав, чому музей зачинений.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "nobody",
+          "translate": "ніхто",
+          "sentence": "Nobody answered when I called the office.",
+          "sentence_translate": "Ніхто не відповів, коли я зателефонував до офісу.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "none",
+          "translate": "ніхто; жоден; нічого",
+          "sentence": "None of the shops were open when we arrived.",
+          "sentence_translate": "Жоден магазин не був відчинений, коли ми приїхали.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "not",
+          "translate": "не",
+          "sentence": "The tickets are not included in the price.",
+          "sentence_translate": "Квитки не включені у вартість.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "nothing",
+          "translate": "нічого",
+          "sentence": "There was nothing we could do about the delay.",
+          "sentence_translate": "Ми нічого не могли вдіяти із затримкою.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "of",
+          "translate": "з; від; прийменник належності, частини або складу",
+          "sentence": "The roof of the building needs repairing.",
+          "sentence_translate": "Дах будівлі потребує ремонту.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "of the school",
+          "translate": "школи; цієї школи (вираз належності)",
+          "sentence": "The entrance of the school faces the park.",
+          "sentence_translate": "Вхід до школи виходить у бік парку.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "on",
+          "translate": "на; у; в; увімкнений",
+          "sentence": "The museum is closed on Mondays.",
+          "sentence_translate": "У понеділок музей зачинений.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "one",
+          "translate": "один; одна; одне; той (замінник іменника)",
+          "sentence": "I prefer the blue jacket to the black one.",
+          "sentence_translate": "Я віддаю перевагу синій куртці, а не чорній.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "or",
+          "translate": "або; чи; інакше",
+          "sentence": "Would you prefer to travel by train or by bus?",
+          "sentence_translate": "Ти волів би подорожувати поїздом чи автобусом?",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "other",
+          "translate": "інший; інші",
+          "sentence": "Do you have any other questions about the course?",
+          "sentence_translate": "У тебе є ще якісь запитання про курс?",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "otherwise",
+          "translate": "інакше; в іншому разі",
+          "sentence": "We should leave now; otherwise, we will miss the train.",
+          "sentence_translate": "Нам слід вирушати зараз, інакше ми пропустимо поїзд.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "ought",
+          "translate": "слід; варто (з to)",
+          "sentence": "You ought to check the timetable before leaving.",
+          "sentence_translate": "Тобі варто перевірити розклад перед виходом.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "our",
+          "translate": "наш; наша; наше; наші",
+          "sentence": "Our guide recommended a restaurant near the harbour.",
+          "sentence_translate": "Наш екскурсовод порекомендував ресторан біля гавані.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "ours",
+          "translate": "наш; наша; наше; наші (належність нам)",
+          "sentence": "Their room is larger than ours.",
+          "sentence_translate": "Їхня кімната більша за нашу.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "ourselves",
+          "translate": "себе; собі; самі (про нас)",
+          "sentence": "We prepared all the food ourselves.",
+          "sentence_translate": "Ми самі приготували всю їжу.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "out of",
+          "translate": "з; із; поза; без запасу чогось",
+          "sentence": "The shop has run out of fresh bread.",
+          "sentence_translate": "У магазині закінчився свіжий хліб.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "own",
+          "translate": "власний; свій; володіти",
+          "sentence": "She hopes to own a small café one day.",
+          "sentence_translate": "Вона сподівається колись мати власне маленьке кафе.",
+          "рівень": "B1",
+          "тема": "Належність"
+        },
+        {
+          "word": "owner",
+          "translate": "власник; власниця",
+          "sentence": "The owner of the guest-house welcomed us warmly.",
+          "sentence_translate": "Власник гостьового будинку тепло нас привітав.",
+          "рівень": "B1",
+          "тема": "Належність"
+        },
+        {
+          "word": "property",
+          "translate": "власність; майно; нерухомість",
+          "sentence": "Please take care of your personal property during the trip.",
+          "sentence_translate": "Будь ласка, бережи свої особисті речі під час поїздки.",
+          "рівень": "B1",
+          "тема": "Належність"
+        },
+        {
+          "word": "shall",
+          "translate": "допоміжне модальне дієслово для пропозицій або запитань",
+          "sentence": "Shall we meet outside the station at five?",
+          "sentence_translate": "Може, зустрінемося біля вокзалу о п’ятій?",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "she",
+          "translate": "вона",
+          "sentence": "She has already confirmed the booking.",
+          "sentence_translate": "Вона вже підтвердила бронювання.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "should",
+          "translate": "слід; варто; має (очікування)",
+          "sentence": "You should check the opening hours before you visit.",
+          "sentence_translate": "Тобі варто перевірити години роботи перед відвідуванням.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "since",
+          "translate": "з; відтоді як; оскільки",
+          "sentence": "I have lived here since I started university.",
+          "sentence_translate": "Я живу тут відтоді, як почав навчатися в університеті.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "so",
+          "translate": "так; настільки; тому; отже",
+          "sentence": "The train was delayed, so we arrived late.",
+          "sentence_translate": "Поїзд затримали, тому ми запізнилися.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "somebody",
+          "translate": "хтось; хто-небудь",
+          "sentence": "Somebody left a jacket in the classroom.",
+          "sentence_translate": "Хтось залишив куртку в класі.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "someone",
+          "translate": "хтось; хто-небудь",
+          "sentence": "I need someone to help me carry this box.",
+          "sentence_translate": "Мені потрібен хтось, хто допоможе понести цю коробку.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "something",
+          "translate": "щось; дещо",
+          "sentence": "There is something wrong with the printer.",
+          "sentence_translate": "Із принтером щось не так.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "something",
+          "translate": "щось; дещо",
+          "sentence": "Would you like something to drink while you wait?",
+          "sentence_translate": "Хочеш щось випити, поки чекаєш?",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "spite",
+          "translate": "злість; досада; у виразі in spite of — попри",
+          "sentence": "We enjoyed the picnic in spite of the cold weather.",
+          "sentence_translate": "Ми отримали задоволення від пікніка попри холодну погоду.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "such",
+          "translate": "такий; така; таке; такі",
+          "sentence": "We had such a good time that we decided to return.",
+          "sentence_translate": "Ми так добре провели час, що вирішили повернутися.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "that",
+          "translate": "той; та; те; що; який",
+          "sentence": "She explained that the course was already full.",
+          "sentence_translate": "Вона пояснила, що всі місця на курсі вже зайняті.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "the",
+          "translate": "означений артикль для конкретного або відомого предмета",
+          "sentence": "The guide showed us the oldest part of the town.",
+          "sentence_translate": "Екскурсовод показав нам найстарішу частину міста.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "their",
+          "translate": "їхній; їхня; їхнє; їхні",
+          "sentence": "Their flight was delayed because of fog.",
+          "sentence_translate": "Їхній рейс затримали через туман.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "theirs",
+          "translate": "їхній; їхня; їхнє; їхні (належність їм)",
+          "sentence": "Our room is smaller than theirs.",
+          "sentence_translate": "Наша кімната менша за їхню.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "them",
+          "translate": "їх; їм; ними",
+          "sentence": "We sent them the details of the meeting.",
+          "sentence_translate": "Ми надіслали їм подробиці зустрічі.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "themselves",
+          "translate": "себе; собі; самі (про них)",
+          "sentence": "They organised the whole event themselves.",
+          "sentence_translate": "Вони самі організували весь захід.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "therefore",
+          "translate": "тому; отже; через це",
+          "sentence": "The road was closed; therefore, we took a different route.",
+          "sentence_translate": "Дорогу перекрили, тому ми поїхали іншим маршрутом.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "these",
+          "translate": "ці",
+          "sentence": "These instructions are easier to follow than the old ones.",
+          "sentence_translate": "Ці інструкції легше виконувати, ніж старі.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "they",
+          "translate": "вони",
+          "sentence": "They have already completed the application.",
+          "sentence_translate": "Вони вже заповнили заявку.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "this",
+          "translate": "цей; ця; це",
+          "sentence": "This is the first time I have visited the city.",
+          "sentence_translate": "Це перший раз, коли я відвідую це місто.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "those",
+          "translate": "ті",
+          "sentence": "Those seats are reserved for passengers who need assistance.",
+          "sentence_translate": "Ті місця зарезервовані для пасажирів, яким потрібна допомога.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "though",
+          "translate": "хоча; проте; однак",
+          "sentence": "Though the journey was long, the scenery was beautiful.",
+          "sentence_translate": "Хоча дорога була довгою, краєвиди були гарні.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "to",
+          "translate": "до; у; в; прийменник напрямку або адресата",
+          "sentence": "Please send the documents to the main office.",
+          "sentence_translate": "Будь ласка, надішли документи до головного офісу.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "too",
+          "translate": "теж; також; занадто",
+          "sentence": "The suitcase is too heavy to lift alone.",
+          "sentence_translate": "Валіза надто важка, щоб підняти її самому.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "under",
+          "translate": "під; менше ніж; у процесі",
+          "sentence": "Children under twelve must be accompanied by an adult.",
+          "sentence_translate": "Дітей до дванадцяти років має супроводжувати дорослий.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "unless",
+          "translate": "якщо не; хіба що",
+          "sentence": "We will miss the train unless we leave now.",
+          "sentence_translate": "Ми пропустимо поїзд, якщо не вирушимо зараз.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "upon",
+          "translate": "на; після; у відповідь на",
+          "sentence": "The hotel asks guests to pay upon arrival.",
+          "sentence_translate": "Готель просить гостей платити після прибуття.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "us",
+          "translate": "нас; нам; нами",
+          "sentence": "The guide showed us the oldest part of the city.",
+          "sentence_translate": "Екскурсовод показав нам найстарішу частину міста.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "used to",
+          "translate": "раніше регулярно робив; колись мав звичку",
+          "sentence": "I used to live in a village near the coast.",
+          "sentence_translate": "Раніше я жив у селі біля узбережжя.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "we",
+          "translate": "ми",
+          "sentence": "We have already booked our accommodation.",
+          "sentence_translate": "Ми вже забронювали житло.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "what",
+          "translate": "що; який; яка; яке",
+          "sentence": "What information do you need for the booking?",
+          "sentence_translate": "Яка інформація тобі потрібна для бронювання?",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "whatever",
+          "translate": "будь-що; що б не; який би не",
+          "sentence": "You can choose whatever you like from the menu.",
+          "sentence_translate": "Ти можеш вибрати з меню все, що тобі подобається.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "whenever",
+          "translate": "щоразу коли; коли завгодно",
+          "sentence": "Call me whenever you need help.",
+          "sentence_translate": "Телефонуй мені щоразу, коли потрібна допомога.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "where",
+          "translate": "де; куди",
+          "sentence": "Do you know where the meeting will take place?",
+          "sentence_translate": "Ти знаєш, де відбудеться зустріч?",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "wherever",
+          "translate": "де б не; куди б не",
+          "sentence": "Take your passport with you wherever you travel.",
+          "sentence_translate": "Бери паспорт із собою, куди б ти не подорожував.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "whether",
+          "translate": "чи; незалежно від того, чи",
+          "sentence": "I have not decided whether to travel by train or bus.",
+          "sentence_translate": "Я ще не вирішив, чи їхати поїздом, чи автобусом.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "which",
+          "translate": "який; котрий; що",
+          "sentence": "Which course would suit your level best?",
+          "sentence_translate": "Який курс найкраще підійшов би для твого рівня?",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "while, whilst",
+          "translate": "поки; у той час як; хоча",
+          "sentence": "I listened to a podcast while I was cooking.",
+          "sentence_translate": "Я слухав подкаст, поки готував їжу.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "who",
+          "translate": "хто; який; яка; які (про людей)",
+          "sentence": "The person who answered the phone was very helpful.",
+          "sentence_translate": "Людина, яка відповіла на дзвінок, дуже допомогла.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "whose",
+          "translate": "чий; чия; чиє; чиї",
+          "sentence": "Whose suitcase is blocking the door?",
+          "sentence_translate": "Чия валіза загороджує двері?",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "why",
+          "translate": "чому",
+          "sentence": "Could you explain why the price has changed?",
+          "sentence_translate": "Можеш пояснити, чому ціна змінилася?",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "will",
+          "translate": "допоміжне модальне дієслово для майбутнього; волевиявлення",
+          "sentence": "I will send you the details as soon as possible.",
+          "sentence_translate": "Я надішлю тобі подробиці якнайшвидше.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "with",
+          "translate": "з; із; разом із; за допомогою",
+          "sentence": "I discussed the plan with my colleagues.",
+          "sentence_translate": "Я обговорив план із колегами.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "without",
+          "translate": "без; не роблячи чогось",
+          "sentence": "He left without saying goodbye.",
+          "sentence_translate": "Він пішов, не попрощавшись.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "would",
+          "translate": "модальне дієслово для умовної дії, ввічливого прохання або бажання",
+          "sentence": "Would you mind sending me the details by email?",
+          "sentence_translate": "Ти не проти надіслати мені подробиці електронною поштою?",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "you",
+          "translate": "ти; ви; тебе; вас; тобі; вам",
+          "sentence": "You can find more information on our website.",
+          "sentence_translate": "Ти можеш знайти більше інформації на нашому сайті.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "your",
+          "translate": "твій; твоя; твоє; твої; ваш",
+          "sentence": "Please check your details before sending the application.",
+          "sentence_translate": "Будь ласка, перевір свої дані перед надсиланням заявки.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "yours",
+          "translate": "твій; ваш (той, що належить тобі або вам)",
+          "sentence": "My suitcase is smaller than yours.",
+          "sentence_translate": "Моя валіза менша за твою.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        },
+        {
+          "word": "yourself",
+          "translate": "себе; собі; сам; сама (про співрозмовника)",
+          "sentence": "You should give yourself enough time to prepare.",
+          "sentence_translate": "Тобі слід дати собі достатньо часу на підготовку.",
+          "рівень": "B1",
+          "тема": "Граматика"
+        }
+      ]
+    }
+  ]
+}

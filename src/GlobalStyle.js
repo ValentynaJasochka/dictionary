@@ -1,25 +1,26 @@
-import { createGlobalStyle } from "styled-components";
-import 'modern-normalize'
-export const GlobalStyle = createGlobalStyle`
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  
-}
+import { createGlobalStyle } from 'styled-components';
+import 'modern-normalize';
+import '@fontsource-variable/inter';
+import { tokens as t } from './designTokens';
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
-}
-ul,li {
-  list-style: none;
-}
-img {
-  display:block;
-  max-width: 100%;
-  object-fit: cover;
-}
-`
+export const GlobalStyle = createGlobalStyle`
+  *, *::before, *::after { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: ${t.color.background};
+    color: ${t.color.text};
+    font-family: 'Inter Variable', 'Segoe UI', system-ui, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  button, input, select, textarea { font: inherit; }
+  button { touch-action: manipulation; }
+  :focus-visible { outline: 3px solid ${t.color.accent}; outline-offset: 4px; }
+  svg { flex-shrink: 0; }
+  img { max-width: 100%; }
+  button:disabled { cursor: default; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { scroll-behavior: auto !important; }
+  }
+`;

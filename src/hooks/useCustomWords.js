@@ -1,0 +1,33 @@
+import { useState } from 'react';
+
+export const CUSTOM_WORDS_KEY = 'dictionary.custom-words.v1';
+export const wordGroupKey = (language, topic, folder) => JSON.stringify([language, topic, folder]);
+
+const readWords = () => {
+  try {
+    const stored = JSON.parse(localStorage.getItem(CUSTOM_WORDS_KEY) || '{}');
+    if (!stored || typeof stored !== 'object' || Array.isArray(stored)) return {};
+    return Object.fromEntries(Object.entries(stored).filter(([, entries]) =>
+      Array.isArray(entries) && entries.every(entry => entry &&
+        typeof entry.id === 'string' && typeof entry.word === 'string' && entry.word.trim() &&
+        typeof entry.translate === 'string' && entry.translate.trim() &&
+        (!entry.sentence || typeof entry.sentence === 'string') &&
+        (!entry.sentence_translate || typeof entry.sentence_translate === 'string'))
+    ));
+  } catch { return {}; }
+};
+
+export const useCustomWords = () => {
+  const [customWords, setCustomWords] = useState(readWords);
+  const addWord = (groupKey, fields) => {
+    const word = Object.fromEntries(Object.entries(fields).map(([key, value]) => [key, value.trim()]));
+    if (!word.word || !word.translate) throw new Error('Введіть слово та переклад.');
+    const entry = { ...word, id: window.crypto?.randomUUID?.() || `custom-${Date.now()}-${Math.random().toString(36).slice(2)}` };
+    const next = { ...customWords, [groupKey]: [...(customWords[groupKey] || []), entry] };
+    // Persist before closing the editor so a storage failure cannot look like success.
+    localStorage.setItem(CUSTOM_WORDS_KEY, JSON.stringify(next));
+    setCustomWords(next);
+    return entry.id;
+  };
+  return { customWords, addWord };
+};

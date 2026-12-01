@@ -1,0 +1,703 @@
+{
+  "name": "Дозвілля",
+  "sourceTopics": [
+    "Відпочинок",
+    "Зимові розваги",
+    "Дозвілля",
+    "Ігри та іграшки",
+    "Ігри та розваги",
+    "Пригоди",
+    "Свята",
+    "Рух і дії",
+    "Основні дієслова"
+  ],
+  "folders": [
+    {
+      "name": "A1",
+      "words": [
+        {
+          "word": "balloon",
+          "translate": "повітряна кулька",
+          "sentence": "She has a yellow balloon.",
+          "sentence_translate": "У неї є жовта повітряна кулька.",
+          "рівень": "A1",
+          "тема": "Ігри та іграшки"
+        },
+        {
+          "word": "birthday",
+          "translate": "день народження",
+          "sentence": "Today is my birthday.",
+          "sentence_translate": "Сьогодні мій день народження.",
+          "рівень": "A1",
+          "тема": "Свята"
+        },
+        {
+          "word": "board game",
+          "translate": "настільна гра",
+          "sentence": "We play a board game after dinner.",
+          "sentence_translate": "Ми граємо в настільну гру після вечері.",
+          "рівень": "A1",
+          "тема": "Ігри та іграшки"
+        },
+        {
+          "word": "doll",
+          "translate": "лялька",
+          "sentence": "The girl has a new doll.",
+          "sentence_translate": "У дівчинки є нова лялька.",
+          "рівень": "A1",
+          "тема": "Ігри та іграшки"
+        },
+        {
+          "word": "fishing",
+          "translate": "риболовля",
+          "sentence": "My grandpa likes fishing.",
+          "sentence_translate": "Мій дідусь любить риболовлю.",
+          "рівень": "A1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "fun",
+          "translate": "веселощі; веселий; цікавий",
+          "sentence": "This game is fun.",
+          "sentence_translate": "Ця гра весела.",
+          "рівень": "A1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "game",
+          "translate": "гра",
+          "sentence": "Let’s play a game.",
+          "sentence_translate": "Пограймо в гру.",
+          "рівень": "A1",
+          "тема": "Ігри та іграшки"
+        },
+        {
+          "word": "hobby",
+          "translate": "хобі; захоплення",
+          "sentence": "My hobby is drawing.",
+          "sentence_translate": "Моє хобі — малювання.",
+          "рівень": "A1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "kite",
+          "translate": "повітряний змій",
+          "sentence": "My kite is flying high.",
+          "sentence_translate": "Мій повітряний змій летить високо.",
+          "рівень": "A1",
+          "тема": "Ігри та іграшки"
+        },
+        {
+          "word": "photo",
+          "translate": "фотографія",
+          "sentence": "This is a photo of my family.",
+          "sentence_translate": "Це фотографія моєї родини.",
+          "рівень": "A1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "play",
+          "translate": "грати; гратися",
+          "sentence": "We play games after school.",
+          "sentence_translate": "Ми граємо в ігри після школи.",
+          "рівень": "A1",
+          "тема": "Ігри та іграшки"
+        },
+        {
+          "word": "playground",
+          "translate": "ігровий майданчик",
+          "sentence": "The children are in the playground.",
+          "sentence_translate": "Діти на ігровому майданчику.",
+          "рівень": "A1",
+          "тема": "Ігри та іграшки"
+        },
+        {
+          "word": "story",
+          "translate": "історія; оповідання; казка",
+          "sentence": "Dad reads me a story before bed.",
+          "sentence_translate": "Тато читає мені казку перед сном.",
+          "рівень": "A1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "take a photo/picture",
+          "translate": "фотографувати; робити фотографію",
+          "sentence": "Can you take a photo of us?",
+          "sentence_translate": "Можеш нас сфотографувати?",
+          "рівень": "A1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "teddy (bear)",
+          "translate": "плюшевий ведмедик",
+          "sentence": "My teddy bear is on my bed.",
+          "sentence_translate": "Мій плюшевий ведмедик на ліжку.",
+          "рівень": "A1",
+          "тема": "Ігри та іграшки"
+        },
+        {
+          "word": "toy",
+          "translate": "іграшка",
+          "sentence": "This is my favourite toy.",
+          "sentence_translate": "Це моя улюблена іграшка.",
+          "рівень": "A1",
+          "тема": "Ігри та іграшки"
+        },
+        {
+          "word": "watch",
+          "translate": "наручний годинник; дивитися; спостерігати",
+          "sentence": "I watch cartoons with my sister.",
+          "sentence_translate": "Я дивлюся мультфільми зі своєю сестрою.",
+          "рівень": "A1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "cinema",
+          "translate": "кінотеатр",
+          "sentence": "We go to the cinema on Saturday.",
+          "sentence_translate": "Ми йдемо до кінотеатру в суботу.",
+          "рівень": "A1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "circus",
+          "translate": "цирк",
+          "sentence": "We can see clowns at the circus.",
+          "sentence_translate": "У цирку ми можемо побачити клоунів.",
+          "рівень": "A1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "clown",
+          "translate": "клоун",
+          "sentence": "The clown is wearing a funny hat.",
+          "sentence_translate": "На клоуні кумедний капелюх.",
+          "рівень": "A1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "comic book",
+          "translate": "книжка коміксів; комікс",
+          "sentence": "I read a comic book after lunch.",
+          "sentence_translate": "Я читаю книжку коміксів після обіду.",
+          "рівень": "A1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "comic",
+          "translate": "комікс; журнал коміксів",
+          "sentence": "This comic has funny pictures.",
+          "sentence_translate": "У цьому коміксі смішні малюнки.",
+          "рівень": "A1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "dress up",
+          "translate": "перевдягатися в костюм; святково вбиратися",
+          "sentence": "We dress up as pirates for the party.",
+          "sentence_translate": "Ми перевдягаємося в піратів на вечірку.",
+          "рівень": "A1",
+          "тема": "Свята"
+        },
+        {
+          "word": "film",
+          "translate": "фільм; знімати на відео",
+          "sentence": "We watch a funny film together.",
+          "sentence_translate": "Ми разом дивимося смішний фільм.",
+          "рівень": "A1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "fish",
+          "translate": "ловити рибу; рибалити",
+          "sentence": "We fish in the lake on Sundays.",
+          "sentence_translate": "Ми рибалимо на озері щонеділі.",
+          "рівень": "A1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "funfair",
+          "translate": "парк атракціонів; ярмарок з атракціонами",
+          "sentence": "We go to the funfair on Saturday.",
+          "sentence_translate": "У суботу ми йдемо до парку атракціонів.",
+          "рівень": "A1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "model",
+          "translate": "модель; зменшена копія",
+          "sentence": "I have a model of a plane.",
+          "sentence_translate": "У мене є модель літака.",
+          "рівень": "A1",
+          "тема": "Ігри та іграшки"
+        },
+        {
+          "word": "party",
+          "translate": "вечірка; святкування",
+          "sentence": "My birthday party is on Saturday.",
+          "sentence_translate": "Моя вечірка до дня народження буде в суботу.",
+          "рівень": "A1",
+          "тема": "Свята"
+        },
+        {
+          "word": "picnic",
+          "translate": "пікнік",
+          "sentence": "We have a picnic by the lake.",
+          "sentence_translate": "Ми влаштовуємо пікнік біля озера.",
+          "рівень": "A1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "pirate",
+          "translate": "пірат",
+          "sentence": "The pirate has a big ship.",
+          "sentence_translate": "У пірата великий корабель.",
+          "рівень": "A1",
+          "тема": "Пригоди"
+        },
+        {
+          "word": "present",
+          "translate": "подарунок",
+          "sentence": "This present is for you.",
+          "sentence_translate": "Цей подарунок для тебе.",
+          "рівень": "A1",
+          "тема": "Свята"
+        },
+        {
+          "word": "treasure",
+          "translate": "скарб",
+          "sentence": "The pirates are looking for treasure.",
+          "sentence_translate": "Пірати шукають скарб.",
+          "рівень": "A1",
+          "тема": "Пригоди"
+        },
+        {
+          "word": "walk",
+          "translate": "прогулянка; ходьба",
+          "sentence": "We go for a walk after dinner.",
+          "sentence_translate": "Ми йдемо на прогулянку після вечері.",
+          "рівень": "A1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "jump",
+          "translate": "стрибати",
+          "sentence": "I can jump very high.",
+          "sentence_translate": "Я вмію стрибати дуже високо.",
+          "рівень": "A1",
+          "тема": "Рух і дії"
+        },
+        {
+          "word": "hop",
+          "translate": "стрибати на одній нозі; підстрибувати",
+          "sentence": "Can you hop on one foot?",
+          "sentence_translate": "Ти вмієш стрибати на одній нозі?",
+          "рівень": "A1",
+          "тема": "Рух і дії"
+        }
+      ]
+    },
+    {
+      "name": "A2",
+      "words": [
+        {
+          "word": "card",
+          "translate": "листівка; картка",
+          "sentence": "I made a birthday card for my friend.",
+          "sentence_translate": "Я зробив для друга листівку до дня народження.",
+          "рівень": "A2",
+          "тема": "Свята"
+        },
+        {
+          "word": "chess",
+          "translate": "шахи",
+          "sentence": "I play chess with my grandfather.",
+          "sentence_translate": "Я граю в шахи зі своїм дідусем.",
+          "рівень": "A2",
+          "тема": "Ігри та іграшки"
+        },
+        {
+          "word": "club",
+          "translate": "клуб; гурток",
+          "sentence": "I joined the school chess club.",
+          "sentence_translate": "Я записався до шкільного шахового гуртка.",
+          "рівень": "A2",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "collect",
+          "translate": "збирати; колекціонувати",
+          "sentence": "I collect postcards from different countries.",
+          "sentence_translate": "Я колекціоную листівки з різних країн.",
+          "рівень": "A2",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "costume",
+          "translate": "костюм (маскарадний або сценічний)",
+          "sentence": "I wore a pirate costume to the party.",
+          "sentence_translate": "Я одягнув піратський костюм на вечірку.",
+          "рівень": "A2",
+          "тема": "Свята"
+        },
+        {
+          "word": "festival",
+          "translate": "фестиваль; свято",
+          "sentence": "There is a music festival in our town this weekend.",
+          "sentence_translate": "Цими вихідними в нашому місті проходить музичний фестиваль.",
+          "рівень": "A2",
+          "тема": "Свята"
+        },
+        {
+          "word": "go out",
+          "translate": "виходити; іти кудись розважатися",
+          "sentence": "We often go out for a walk after dinner.",
+          "sentence_translate": "Ми часто виходимо на прогулянку після вечері.",
+          "рівень": "A2",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "invitation",
+          "translate": "запрошення",
+          "sentence": "I sent an invitation to my birthday party.",
+          "sentence_translate": "Я надіслав запрошення на свою вечірку до дня народження.",
+          "рівень": "A2",
+          "тема": "Свята"
+        },
+        {
+          "word": "join",
+          "translate": "приєднуватися; вступати (до клубу)",
+          "sentence": "I want to join the school chess club.",
+          "sentence_translate": "Я хочу вступити до шкільного шахового гуртка.",
+          "рівень": "A2",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "magazine",
+          "translate": "журнал",
+          "sentence": "This magazine has interesting stories about animals.",
+          "sentence_translate": "У цьому журналі є цікаві розповіді про тварин.",
+          "рівень": "A2",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "puzzle",
+          "translate": "головоломка; пазл",
+          "sentence": "We finished a puzzle with a hundred pieces.",
+          "sentence_translate": "Ми склали пазл зі ста деталей.",
+          "рівень": "A2",
+          "тема": "Ігри та іграшки"
+        },
+        {
+          "word": "sledge",
+          "translate": "санчата; кататися на санчатах",
+          "sentence": "We took our sledge to the snowy hill.",
+          "sentence_translate": "Ми взяли санчата й пішли на засніжений пагорб.",
+          "рівень": "A2",
+          "тема": "Зимові розваги"
+        },
+        {
+          "word": "snowball",
+          "translate": "сніжка",
+          "sentence": "He threw a snowball at the tree.",
+          "sentence_translate": "Він кинув сніжку в дерево.",
+          "рівень": "A2",
+          "тема": "Зимові розваги"
+        },
+        {
+          "word": "snowman",
+          "translate": "сніговик",
+          "sentence": "We built a snowman in the garden.",
+          "sentence_translate": "Ми зліпили сніговика в саду.",
+          "рівень": "A2",
+          "тема": "Зимові розваги"
+        },
+        {
+          "word": "swing",
+          "translate": "гойдалка; гойдатися",
+          "sentence": "The children are playing on the swing.",
+          "sentence_translate": "Діти граються на гойдалці.",
+          "рівень": "A2",
+          "тема": "Ігри та іграшки"
+        }
+      ]
+    },
+    {
+      "name": "B1",
+      "words": [
+        {
+          "word": "activity",
+          "translate": "діяльність; заняття; захід",
+          "sentence": "Swimming is my favourite outdoor activity.",
+          "sentence_translate": "Плавання — моє улюблене заняття на свіжому повітрі.",
+          "рівень": "B1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "anniversary",
+          "translate": "річниця",
+          "sentence": "My parents celebrated their wedding anniversary yesterday.",
+          "sentence_translate": "Учора мої батьки святкували річницю весілля.",
+          "рівень": "B1",
+          "тема": "Свята"
+        },
+        {
+          "word": "bride",
+          "translate": "наречена",
+          "sentence": "The bride carried a small bunch of white flowers.",
+          "sentence_translate": "Наречена тримала невеликий букет білих квітів.",
+          "рівень": "B1",
+          "тема": "Свята"
+        },
+        {
+          "word": "celebrate",
+          "translate": "святкувати; відзначати",
+          "sentence": "We went out for dinner to celebrate her success.",
+          "sentence_translate": "Ми пішли вечеряти в ресторан, щоб відсвяткувати її успіх.",
+          "рівень": "B1",
+          "тема": "Свята"
+        },
+        {
+          "word": "celebration",
+          "translate": "святкування; урочистість",
+          "sentence": "The whole family came to the birthday celebration.",
+          "sentence_translate": "Уся родина прийшла на святкування дня народження.",
+          "рівень": "B1",
+          "тема": "Свята"
+        },
+        {
+          "word": "ceremony",
+          "translate": "церемонія; урочистість",
+          "sentence": "The opening ceremony will take place on Friday.",
+          "sentence_translate": "Церемонія відкриття відбудеться в п’ятницю.",
+          "рівень": "B1",
+          "тема": "Свята"
+        },
+        {
+          "word": "chill out",
+          "translate": "розслаблятися; відпочивати (неформально)",
+          "sentence": "I like to chill out with some music after work.",
+          "sentence_translate": "Я люблю розслабитися під музику після роботи.",
+          "рівень": "B1",
+          "тема": "Відпочинок"
+        },
+        {
+          "word": "collection",
+          "translate": "колекція; збір; зібрання",
+          "sentence": "The museum has an impressive collection of old coins.",
+          "sentence_translate": "У музеї є вражаюча колекція старовинних монет.",
+          "рівень": "B1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "dancing",
+          "translate": "танці; танцювання",
+          "sentence": "She enjoys dancing because it helps her relax.",
+          "sentence_translate": "Вона любить танці, бо вони допомагають їй розслабитися.",
+          "рівень": "B1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "deal",
+          "translate": "роздавати (карти); мати справу",
+          "sentence": "It is your turn to deal the cards.",
+          "sentence_translate": "Твоя черга роздавати карти.",
+          "рівень": "B1",
+          "тема": "Ігри та іграшки"
+        },
+        {
+          "word": "disco(theque)",
+          "translate": "дискотека; танцювальний клуб",
+          "sentence": "We went to a disco after the school celebration.",
+          "sentence_translate": "Ми пішли на дискотеку після шкільного свята.",
+          "рівень": "B1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "entertain",
+          "translate": "розважати; приймати гостей",
+          "sentence": "The musician entertained the guests during dinner.",
+          "sentence_translate": "Музикант розважав гостей під час вечері.",
+          "рівень": "B1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "entertainment",
+          "translate": "розваги; розважальна програма",
+          "sentence": "The hotel provides evening entertainment for guests.",
+          "sentence_translate": "Готель пропонує гостям вечірню розважальну програму.",
+          "рівень": "B1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "firework",
+          "translate": "феєрверк; піротехнічний виріб",
+          "sentence": "A bright firework lit up the sky.",
+          "sentence_translate": "Яскравий феєрверк освітив небо.",
+          "рівень": "B1",
+          "тема": "Свята"
+        },
+        {
+          "word": "go",
+          "translate": "іти; їхати; спроба; черга",
+          "sentence": "Let me have a go at solving the puzzle.",
+          "sentence_translate": "Дай мені спробувати розв’язати головоломку.",
+          "рівень": "B1",
+          "тема": "Ігри та іграшки"
+        },
+        {
+          "word": "groom",
+          "translate": "наречений",
+          "sentence": "The groom thanked the guests after the ceremony.",
+          "sentence_translate": "Наречений подякував гостям після церемонії.",
+          "рівень": "B1",
+          "тема": "Свята"
+        },
+        {
+          "word": "hang out",
+          "translate": "проводити час; тусуватися",
+          "sentence": "We often hang out at the café after classes.",
+          "sentence_translate": "Ми часто проводимо час у кафе після занять.",
+          "рівень": "B1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "leisure",
+          "translate": "дозвілля; вільний час",
+          "sentence": "What do you enjoy doing in your leisure time?",
+          "sentence_translate": "Що тобі подобається робити у вільний час?",
+          "рівень": "B1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "lottery",
+          "translate": "лотерея",
+          "sentence": "He bought a lottery ticket on his way home.",
+          "sentence_translate": "Він купив лотерейний квиток дорогою додому.",
+          "рівень": "B1",
+          "тема": "Ігри та розваги"
+        },
+        {
+          "word": "mystery",
+          "translate": "таємниця; загадка; детективна історія",
+          "sentence": "The disappearance of the painting remains a mystery.",
+          "sentence_translate": "Зникнення картини залишається загадкою.",
+          "рівень": "B1",
+          "тема": "Пригоди"
+        },
+        {
+          "word": "nightclub",
+          "translate": "нічний клуб",
+          "sentence": "The nightclub is popular with students.",
+          "sentence_translate": "Нічний клуб популярний серед студентів.",
+          "рівень": "B1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "nightlife",
+          "translate": "нічне життя; вечірні та нічні розваги",
+          "sentence": "The city is famous for its lively nightlife.",
+          "sentence_translate": "Місто відоме своїм жвавим нічним життям.",
+          "рівень": "B1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "outdoor",
+          "translate": "на відкритому повітрі; призначений для вулиці",
+          "sentence": "The hotel offers several outdoor activities.",
+          "sentence_translate": "Готель пропонує кілька видів відпочинку на свіжому повітрі.",
+          "рівень": "B1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "relax",
+          "translate": "розслаблятися; відпочивати",
+          "sentence": "I like to relax with a book after work.",
+          "sentence_translate": "Я люблю відпочивати з книжкою після роботи.",
+          "рівень": "B1",
+          "тема": "Відпочинок"
+        },
+        {
+          "word": "relaxation",
+          "translate": "відпочинок; розслаблення",
+          "sentence": "The holiday gave us plenty of time for relaxation.",
+          "sentence_translate": "Під час відпустки в нас було багато часу для відпочинку.",
+          "рівень": "B1",
+          "тема": "Відпочинок"
+        },
+        {
+          "word": "rest",
+          "translate": "відпочинок; решта; відпочивати",
+          "sentence": "We stopped for a rest after climbing the hill.",
+          "sentence_translate": "Ми зупинилися відпочити після підйому на пагорб.",
+          "рівень": "B1",
+          "тема": "Відпочинок"
+        },
+        {
+          "word": "spy",
+          "translate": "шпигун; шпигунка",
+          "sentence": "The novel follows a spy travelling across Europe.",
+          "sentence_translate": "Роман розповідає про шпигуна, який подорожує Європою.",
+          "рівень": "B1",
+          "тема": "Пригоди"
+        },
+        {
+          "word": "take up",
+          "translate": "починати займатися; займати час або місце",
+          "sentence": "She decided to take up photography after retiring.",
+          "sentence_translate": "Після виходу на пенсію вона вирішила зайнятися фотографією.",
+          "рівень": "B1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "trick",
+          "translate": "трюк; хитрість; витівка",
+          "sentence": "The magician performed a clever card trick.",
+          "sentence_translate": "Фокусник показав майстерний картковий трюк.",
+          "рівень": "B1",
+          "тема": "Дозвілля"
+        },
+        {
+          "word": "video game",
+          "translate": "відеогра",
+          "sentence": "The video game allows players to build their own city.",
+          "sentence_translate": "Відеогра дозволяє гравцям будувати власне місто.",
+          "рівень": "B1",
+          "тема": "Ігри та іграшки"
+        },
+        {
+          "word": "wedding",
+          "translate": "весілля",
+          "sentence": "They invited all their relatives to the wedding.",
+          "sentence_translate": "Вони запросили на весілля всіх родичів.",
+          "рівень": "B1",
+          "тема": "Свята"
+        },
+        {
+          "word": "attract",
+          "translate": "приваблювати; привертати",
+          "sentence": "The festival attracts visitors from many countries.",
+          "sentence_translate": "Фестиваль приваблює відвідувачів із багатьох країн.",
+          "рівень": "B1",
+          "тема": "Основні дієслова"
+        },
+        {
+          "word": "spoil",
+          "translate": "псувати; зіпсувати; розпещувати",
+          "sentence": "The rain did not spoil our holiday.",
+          "sentence_translate": "Дощ не зіпсував нам відпочинку.",
+          "рівень": "B1",
+          "тема": "Основні дієслова"
+        },
+        {
+          "word": "wrap (up)",
+          "translate": "загортати; обгортати; закутувати",
+          "sentence": "She wrapped the present in colourful paper.",
+          "sentence_translate": "Вона загорнула подарунок у барвистий папір.",
+          "рівень": "B1",
+          "тема": "Основні дієслова"
+        }
+      ]
+    }
+  ]
+}

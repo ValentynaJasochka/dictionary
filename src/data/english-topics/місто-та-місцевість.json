@@ -1,0 +1,294 @@
+{
+  "name": "Місто та місцевість",
+  "sourceTopics": [
+    "Місто",
+    "Географія",
+    "Природа",
+    "Рух і дії",
+    "Відпочинок і подорожі",
+    "Зміни",
+    "Послуги та можливості",
+    "Послуги"
+  ],
+  "folders": [
+    {
+      "name": "A1",
+      "words": [
+        {
+          "word": "street",
+          "translate": "вулиця",
+          "sentence": "My friend lives on this street.",
+          "sentence_translate": "Мій друг живе на цій вулиці.",
+          "рівень": "A1",
+          "тема": "Місто"
+        },
+        {
+          "word": "building",
+          "translate": "будівля",
+          "sentence": "Our school is a big building.",
+          "sentence_translate": "Наша школа — велика будівля.",
+          "рівень": "A1",
+          "тема": "Місто"
+        },
+        {
+          "word": "café",
+          "translate": "кафе",
+          "sentence": "We have lunch at a small café.",
+          "sentence_translate": "Ми обідаємо в маленькому кафе.",
+          "рівень": "A1",
+          "тема": "Місто"
+        },
+        {
+          "word": "city/town centre",
+          "translate": "центр міста",
+          "sentence": "The library is in the town centre.",
+          "sentence_translate": "Бібліотека в центрі міста.",
+          "рівень": "A1",
+          "тема": "Місто"
+        },
+        {
+          "word": "city",
+          "translate": "місто (велике)",
+          "sentence": "My aunt lives in a big city.",
+          "sentence_translate": "Моя тітка живе у великому місті.",
+          "рівень": "A1",
+          "тема": "Місто"
+        },
+        {
+          "word": "country",
+          "translate": "країна",
+          "sentence": "What country are you from?",
+          "sentence_translate": "З якої ти країни?",
+          "рівень": "A1",
+          "тема": "Географія"
+        },
+        {
+          "word": "town",
+          "translate": "місто; містечко",
+          "sentence": "Our town has a small cinema.",
+          "sentence_translate": "У нашому містечку є маленький кінотеатр.",
+          "рівень": "A1",
+          "тема": "Місто"
+        },
+        {
+          "word": "village",
+          "translate": "село",
+          "sentence": "My grandparents live in a small village.",
+          "sentence_translate": "Мої дідусь і бабуся живуть у маленькому селі.",
+          "рівень": "A1",
+          "тема": "Географія"
+        },
+        {
+          "word": "park",
+          "translate": "парк",
+          "sentence": "We walk in the park every day.",
+          "sentence_translate": "Ми гуляємо в парку щодня.",
+          "рівень": "A1",
+          "тема": "Природа"
+        },
+        {
+          "word": "build",
+          "translate": "будувати",
+          "sentence": "Let’s build a house with these blocks.",
+          "sentence_translate": "Давай побудуємо будинок із цих кубиків.",
+          "рівень": "A1",
+          "тема": "Рух і дії"
+        }
+      ]
+    },
+    {
+      "name": "A2",
+      "words": [
+        {
+          "word": "bank",
+          "translate": "банк",
+          "sentence": "My mum went to the bank this morning.",
+          "sentence_translate": "Моя мама ходила до банку сьогодні вранці.",
+          "рівень": "A2",
+          "тема": "Місто"
+        },
+        {
+          "word": "bridge",
+          "translate": "міст",
+          "sentence": "We crossed the bridge over the river.",
+          "sentence_translate": "Ми перейшли міст через річку.",
+          "рівень": "A2",
+          "тема": "Місто"
+        },
+        {
+          "word": "fire station",
+          "translate": "пожежна станція; пожежна частина",
+          "sentence": "The fire station is opposite the hospital.",
+          "sentence_translate": "Пожежна частина навпроти лікарні.",
+          "рівень": "A2",
+          "тема": "Місто"
+        },
+        {
+          "word": "police station",
+          "translate": "відділок поліції",
+          "sentence": "The police station is opposite the bank.",
+          "sentence_translate": "Відділок поліції навпроти банку.",
+          "рівень": "A2",
+          "тема": "Місто"
+        },
+        {
+          "word": "post office",
+          "translate": "поштове відділення; пошта",
+          "sentence": "I bought some stamps at the post office.",
+          "sentence_translate": "Я купив марки на пошті.",
+          "рівень": "A2",
+          "тема": "Місто"
+        },
+        {
+          "word": "skyscraper",
+          "translate": "хмарочос",
+          "sentence": "There is a tall skyscraper in the city centre.",
+          "sentence_translate": "У центрі міста є високий хмарочос.",
+          "рівень": "A2",
+          "тема": "Місто"
+        },
+        {
+          "word": "hotel",
+          "translate": "готель",
+          "sentence": "We stayed in a small hotel near the sea.",
+          "sentence_translate": "Ми зупинилися в маленькому готелі біля моря.",
+          "рівень": "A2",
+          "тема": "Відпочинок і подорожі"
+        },
+        {
+          "word": "step",
+          "translate": "крок; сходинка",
+          "sentence": "Be careful on the last step.",
+          "sentence_translate": "Будь обережний на останній сходинці.",
+          "рівень": "A2",
+          "тема": "Рух і дії"
+        }
+      ]
+    },
+    {
+      "name": "B1",
+      "words": [
+        {
+          "word": "area",
+          "translate": "район; місцевість; площа; ділянка",
+          "sentence": "This area is popular with tourists.",
+          "sentence_translate": "Ця місцевість популярна серед туристів.",
+          "рівень": "B1",
+          "тема": "Географія"
+        },
+        {
+          "word": "block",
+          "translate": "квартал; блок; багатоквартирний будинок",
+          "sentence": "She lives in a block of flats near the park.",
+          "sentence_translate": "Вона живе в багатоквартирному будинку біля парку.",
+          "рівень": "B1",
+          "тема": "Місто"
+        },
+        {
+          "word": "cathedral",
+          "translate": "кафедральний собор",
+          "sentence": "The cathedral is the oldest building in the city.",
+          "sentence_translate": "Кафедральний собор — найстаріша будівля міста.",
+          "рівень": "B1",
+          "тема": "Місто"
+        },
+        {
+          "word": "district",
+          "translate": "район; округ",
+          "sentence": "She lives in a quiet district near the river.",
+          "sentence_translate": "Вона живе в тихому районі біля річки.",
+          "рівень": "B1",
+          "тема": "Місто"
+        },
+        {
+          "word": "fountain",
+          "translate": "фонтан",
+          "sentence": "We agreed to meet beside the fountain in the square.",
+          "sentence_translate": "Ми домовилися зустрітися біля фонтана на площі.",
+          "рівень": "B1",
+          "тема": "Місто"
+        },
+        {
+          "word": "harbour",
+          "translate": "гавань; порт",
+          "sentence": "Small fishing boats were returning to the harbour.",
+          "sentence_translate": "Маленькі рибальські човни поверталися до гавані.",
+          "рівень": "B1",
+          "тема": "Географія"
+        },
+        {
+          "word": "knock down",
+          "translate": "зносити; збивати",
+          "sentence": "They knocked down the old factory to build new flats.",
+          "sentence_translate": "Вони знесли стару фабрику, щоб побудувати нові квартири.",
+          "рівень": "B1",
+          "тема": "Місто"
+        },
+        {
+          "word": "pavement",
+          "translate": "тротуар (британська назва)",
+          "sentence": "Please keep your bicycle off the pavement.",
+          "sentence_translate": "Будь ласка, не їзди велосипедом по тротуару.",
+          "рівень": "B1",
+          "тема": "Місто"
+        },
+        {
+          "word": "rebuild",
+          "translate": "відбудовувати; перебудовувати",
+          "sentence": "The town plans to rebuild the bridge after the flood.",
+          "sentence_translate": "Місто планує відбудувати міст після повені.",
+          "рівень": "B1",
+          "тема": "Місто"
+        },
+        {
+          "word": "square",
+          "translate": "квадрат; площа; квадратний",
+          "sentence": "The concert took place in the main square.",
+          "sentence_translate": "Концерт відбувся на головній площі.",
+          "рівень": "B1",
+          "тема": "Місто"
+        },
+        {
+          "word": "tower",
+          "translate": "вежа; башта",
+          "sentence": "We climbed the tower to enjoy the view.",
+          "sentence_translate": "Ми піднялися на вежу, щоб помилуватися краєвидом.",
+          "рівень": "B1",
+          "тема": "Місто"
+        },
+        {
+          "word": "grow",
+          "translate": "рости; вирощувати; збільшуватися",
+          "sentence": "The town has grown rapidly in recent years.",
+          "sentence_translate": "Останніми роками місто швидко розрослося.",
+          "рівень": "B1",
+          "тема": "Зміни"
+        },
+        {
+          "word": "turn into",
+          "translate": "перетворюватися на; перетворювати на",
+          "sentence": "The old factory was turned into a museum.",
+          "sentence_translate": "Стару фабрику перетворили на музей.",
+          "рівень": "B1",
+          "тема": "Зміни"
+        },
+        {
+          "word": "access",
+          "translate": "доступ",
+          "sentence": "Students have access to the library after school.",
+          "sentence_translate": "Учні мають доступ до бібліотеки після уроків.",
+          "рівень": "B1",
+          "тема": "Послуги та можливості"
+        },
+        {
+          "word": "waiting room",
+          "translate": "кімната очікування; зал очікування",
+          "sentence": "Please take a seat in the waiting room.",
+          "sentence_translate": "Будь ласка, сядь у кімнаті очікування.",
+          "рівень": "B1",
+          "тема": "Послуги"
+        }
+      ]
+    }
+  ]
+}

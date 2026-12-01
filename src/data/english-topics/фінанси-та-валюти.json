@@ -1,0 +1,315 @@
+{
+  "name": "Фінанси та валюти",
+  "sourceTopics": [
+    "Гроші",
+    "Зміни"
+  ],
+  "folders": [
+    {
+      "name": "A2",
+      "words": [
+        {
+          "word": "money",
+          "translate": "гроші",
+          "sentence": "I am saving money for a new bicycle.",
+          "sentence_translate": "Я відкладаю гроші на новий велосипед.",
+          "рівень": "A2",
+          "тема": "Гроші"
+        },
+        {
+          "word": "save",
+          "translate": "рятувати; заощаджувати; зберігати",
+          "sentence": "I save a little money every week.",
+          "sentence_translate": "Я заощаджую трохи грошей щотижня.",
+          "рівень": "A2",
+          "тема": "Гроші"
+        }
+      ]
+    },
+    {
+      "name": "B1",
+      "words": [
+        {
+          "word": "account",
+          "translate": "рахунок; обліковий запис",
+          "sentence": "I opened a bank account last month.",
+          "sentence_translate": "Минулого місяця я відкрив банківський рахунок.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "bank account",
+          "translate": "банківський рахунок",
+          "sentence": "I opened a bank account when I started my first job.",
+          "sentence_translate": "Я відкрив банківський рахунок, коли почав працювати на своїй першій роботі.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "banking",
+          "translate": "банківська справа; банківські послуги",
+          "sentence": "Online banking allows you to check your balance at home.",
+          "sentence_translate": "Онлайн-банкінг дозволяє перевіряти залишок на рахунку вдома.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "card",
+          "translate": "платіжна картка; банківська картка",
+          "sentence": "Can I pay by card, or do I need cash?",
+          "sentence_translate": "Можна заплатити карткою, чи потрібна готівка?",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "cash",
+          "translate": "готівка",
+          "sentence": "The market stall only accepts cash.",
+          "sentence_translate": "Ця торговельна ятка приймає лише готівку.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "cash machine",
+          "translate": "банкомат",
+          "sentence": "There is a cash machine outside the bank.",
+          "sentence_translate": "Біля банку є банкомат.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "cashpoint",
+          "translate": "банкомат (британська назва)",
+          "sentence": "I need to find a cashpoint before we go to the market.",
+          "sentence_translate": "Мені потрібно знайти банкомат, перш ніж ми підемо на ринок.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "cent",
+          "translate": "цент",
+          "sentence": "The postcard costs fifty cents.",
+          "sentence_translate": "Листівка коштує п’ятдесят центів.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "cheque",
+          "translate": "чек (банківський платіжний документ)",
+          "sentence": "He paid for the repairs by cheque.",
+          "sentence_translate": "Він оплатив ремонт чеком.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "coin",
+          "translate": "монета",
+          "sentence": "He put a coin into the ticket machine.",
+          "sentence_translate": "Він опустив монету в квитковий автомат.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "credit",
+          "translate": "кредит; кошти на рахунку; визнання заслуг",
+          "sentence": "I need to add more credit to my phone.",
+          "sentence_translate": "Мені потрібно поповнити рахунок телефона.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "credit card",
+          "translate": "кредитна картка",
+          "sentence": "You can pay for the booking with a credit card.",
+          "sentence_translate": "Ти можеш оплатити бронювання кредитною карткою.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "currency",
+          "translate": "валюта; грошова одиниця",
+          "sentence": "You can exchange foreign currency at the airport.",
+          "sentence_translate": "В аеропорту можна обміняти іноземну валюту.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "deposit",
+          "translate": "завдаток; депозит; внесок",
+          "sentence": "We paid a deposit to reserve the holiday cottage.",
+          "sentence_translate": "Ми внесли завдаток, щоб забронювати будиночок для відпочинку.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "dollar",
+          "translate": "долар",
+          "sentence": "The entrance ticket costs fifteen dollars.",
+          "sentence_translate": "Вхідний квиток коштує п’ятнадцять доларів.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "earn",
+          "translate": "заробляти; заслужити",
+          "sentence": "He earns extra money by giving music lessons.",
+          "sentence_translate": "Він заробляє додаткові гроші, даючи уроки музики.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "euro",
+          "translate": "євро",
+          "sentence": "The entrance ticket costs twelve euros.",
+          "sentence_translate": "Вхідний квиток коштує дванадцять євро.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "exchange",
+          "translate": "обмінювати",
+          "sentence": "You can exchange foreign currency at the bank.",
+          "sentence_translate": "У банку можна обміняти іноземну валюту.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "exchange rate",
+          "translate": "обмінний курс; валютний курс",
+          "sentence": "Check the exchange rate before changing your money.",
+          "sentence_translate": "Перевір обмінний курс, перш ніж міняти гроші.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "fee",
+          "translate": "плата; внесок; гонорар",
+          "sentence": "The course fee includes all the learning materials.",
+          "sentence_translate": "У плату за курс входять усі навчальні матеріали.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "financial",
+          "translate": "фінансовий",
+          "sentence": "Students can apply for financial support.",
+          "sentence_translate": "Студенти можуть подати заявку на фінансову підтримку.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "grant",
+          "translate": "грант; цільова фінансова допомога",
+          "sentence": "She received a grant to continue her studies.",
+          "sentence_translate": "Вона отримала грант на продовження навчання.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "loan",
+          "translate": "позика; кредит",
+          "sentence": "She took out a loan to start her business.",
+          "sentence_translate": "Вона взяла кредит, щоб відкрити власну справу.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "owe",
+          "translate": "бути винним гроші; завдячувати",
+          "sentence": "I still owe you ten pounds for the tickets.",
+          "sentence_translate": "Я досі винен тобі десять фунтів за квитки.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "pay",
+          "translate": "платити; оплата; заробітна плата",
+          "sentence": "You can pay for the tickets by card.",
+          "sentence_translate": "Ти можеш оплатити квитки карткою.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "pence",
+          "translate": "пенси; пенсів (множина penny про суму)",
+          "sentence": "The postcard costs fifty pence.",
+          "sentence_translate": "Листівка коштує п’ятдесят пенсів.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "penny",
+          "translate": "пенні; пенс (одиниця валюти)",
+          "sentence": "I found a penny on the pavement.",
+          "sentence_translate": "Я знайшов пенні на тротуарі.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "pocket money",
+          "translate": "кишенькові гроші",
+          "sentence": "She saves some of her pocket money every week.",
+          "sentence_translate": "Вона щотижня відкладає частину кишенькових грошей.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "pound (£)",
+          "translate": "фунт стерлінгів; фунт (міра ваги)",
+          "sentence": "The ticket costs twenty pounds.",
+          "sentence_translate": "Квиток коштує двадцять фунтів стерлінгів.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "salary",
+          "translate": "заробітна плата; оклад",
+          "sentence": "The job offers a good salary and flexible hours.",
+          "sentence_translate": "Робота передбачає добру зарплату й гнучкий графік.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "sum",
+          "translate": "сума; арифметична задача",
+          "sentence": "They donated a large sum of money to the charity.",
+          "sentence_translate": "Вони пожертвували велику суму грошей благодійній організації.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "tax",
+          "translate": "податок; збір",
+          "sentence": "The price includes all local taxes.",
+          "sentence_translate": "У ціну входять усі місцеві податки.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "transfer",
+          "translate": "переводити; переносити; пересідати",
+          "sentence": "You can transfer money using the banking app.",
+          "sentence_translate": "Ти можеш переказувати гроші через банківський застосунок.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "wage(s)",
+          "translate": "заробітна плата; заробіток",
+          "sentence": "He saves part of his wages every month.",
+          "sentence_translate": "Він щомісяця відкладає частину заробітку.",
+          "рівень": "B1",
+          "тема": "Гроші"
+        },
+        {
+          "word": "rise",
+          "translate": "підніматися; зростати; сходити",
+          "sentence": "The price of fuel has risen this month.",
+          "sentence_translate": "Ціна на пальне цього місяця зросла.",
+          "рівень": "B1",
+          "тема": "Зміни"
+        }
+      ]
+    }
+  ]
+}

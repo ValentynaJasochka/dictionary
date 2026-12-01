@@ -1,0 +1,803 @@
+{
+  "name": "Людина та зовнішність",
+  "sourceTopics": [
+    "Люди",
+    "Зовнішність",
+    "Тіло людини",
+    "Етапи життя",
+    "Особисті дані"
+  ],
+  "folders": [
+    {
+      "name": "A1",
+      "words": [
+        {
+          "word": "arm",
+          "translate": "рука (від плеча до кисті)",
+          "sentence": "My arm hurts.",
+          "sentence_translate": "У мене болить рука.",
+          "рівень": "A1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "baby",
+          "translate": "немовля; малюк",
+          "sentence": "The baby is sleeping.",
+          "sentence_translate": "Немовля спить.",
+          "рівень": "A1",
+          "тема": "Люди"
+        },
+        {
+          "word": "body",
+          "translate": "тіло",
+          "sentence": "Exercise is good for your body.",
+          "sentence_translate": "Фізичні вправи корисні для твого тіла.",
+          "рівень": "A1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "boy",
+          "translate": "хлопчик",
+          "sentence": "The boy is playing in the park.",
+          "sentence_translate": "Хлопчик грається в парку.",
+          "рівень": "A1",
+          "тема": "Люди"
+        },
+        {
+          "word": "child/ children",
+          "translate": "дитина / діти",
+          "sentence": "The children are playing outside.",
+          "sentence_translate": "Діти граються надворі.",
+          "рівень": "A1",
+          "тема": "Люди"
+        },
+        {
+          "word": "ear",
+          "translate": "вухо",
+          "sentence": "My left ear hurts.",
+          "sentence_translate": "У мене болить ліве вухо.",
+          "рівень": "A1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "eye",
+          "translate": "око",
+          "sentence": "The baby has blue eyes.",
+          "sentence_translate": "У немовляти блакитні очі.",
+          "рівень": "A1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "face",
+          "translate": "обличчя",
+          "sentence": "Wash your face in the morning.",
+          "sentence_translate": "Умивай обличчя вранці.",
+          "рівень": "A1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "foot/feet",
+          "translate": "ступня / ступні",
+          "sentence": "My feet are cold.",
+          "sentence_translate": "Мої ступні холодні.",
+          "рівень": "A1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "girl",
+          "translate": "дівчинка; дівчина",
+          "sentence": "The girl is reading a book.",
+          "sentence_translate": "Дівчинка читає книжку.",
+          "рівень": "A1",
+          "тема": "Люди"
+        },
+        {
+          "word": "hair",
+          "translate": "волосся",
+          "sentence": "She has long hair.",
+          "sentence_translate": "У неї довге волосся.",
+          "рівень": "A1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "hand",
+          "translate": "рука; кисть руки",
+          "sentence": "Put your hand up, please.",
+          "sentence_translate": "Підніми руку, будь ласка.",
+          "рівень": "A1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "head",
+          "translate": "голова",
+          "sentence": "Put your hands on your head.",
+          "sentence_translate": "Поклади руки собі на голову.",
+          "рівень": "A1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "kid",
+          "translate": "дитина; малюк",
+          "sentence": "That kid is in my class.",
+          "sentence_translate": "Та дитина навчається в моєму класі.",
+          "рівень": "A1",
+          "тема": "Люди"
+        },
+        {
+          "word": "leg",
+          "translate": "нога",
+          "sentence": "My left leg hurts.",
+          "sentence_translate": "У мене болить ліва нога.",
+          "рівень": "A1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "man/men",
+          "translate": "чоловік / чоловіки",
+          "sentence": "Two men are playing chess.",
+          "sentence_translate": "Двоє чоловіків грають у шахи.",
+          "рівень": "A1",
+          "тема": "Люди"
+        },
+        {
+          "word": "mouth",
+          "translate": "рот",
+          "sentence": "Open your mouth, please.",
+          "sentence_translate": "Відкрий рот, будь ласка.",
+          "рівень": "A1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "nose",
+          "translate": "ніс",
+          "sentence": "The rabbit has a small nose.",
+          "sentence_translate": "У кролика маленький ніс.",
+          "рівень": "A1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "person/people",
+          "translate": "людина / люди",
+          "sentence": "There are five people in the room.",
+          "sentence_translate": "У кімнаті п’ятеро людей.",
+          "рівень": "A1",
+          "тема": "Люди"
+        },
+        {
+          "word": "woman/women",
+          "translate": "жінка / жінки",
+          "sentence": "Two women are sitting on the bench.",
+          "sentence_translate": "Дві жінки сидять на лавці.",
+          "рівень": "A1",
+          "тема": "Люди"
+        },
+        {
+          "word": "address",
+          "translate": "адреса",
+          "sentence": "Please write your address on this form.",
+          "sentence_translate": "Будь ласка, напиши свою адресу в цій анкеті.",
+          "рівень": "A1",
+          "тема": "Особисті дані"
+        },
+        {
+          "word": "age",
+          "translate": "вік",
+          "sentence": "What age is your brother?",
+          "sentence_translate": "Скільки років твоєму братові?",
+          "рівень": "A1",
+          "тема": "Особисті дані"
+        },
+        {
+          "word": "back",
+          "translate": "спина; задня частина; задній; назад",
+          "sentence": "My back hurts.",
+          "sentence_translate": "У мене болить спина.",
+          "рівень": "A1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "beard",
+          "translate": "борода",
+          "sentence": "My grandfather has a white beard.",
+          "sentence_translate": "У мого дідуся біла борода.",
+          "рівень": "A1",
+          "тема": "Зовнішність"
+        },
+        {
+          "word": "blond(e)",
+          "translate": "білявий; світловолосий",
+          "sentence": "My sister has blonde hair.",
+          "sentence_translate": "У моєї сестри світле волосся.",
+          "рівень": "A1",
+          "тема": "Зовнішність"
+        },
+        {
+          "word": "curly",
+          "translate": "кучерявий",
+          "sentence": "My brother has curly hair.",
+          "sentence_translate": "У мого брата кучеряве волосся.",
+          "рівень": "A1",
+          "тема": "Зовнішність"
+        },
+        {
+          "word": "everyone",
+          "translate": "усі; кожен",
+          "sentence": "Everyone in my class likes this game.",
+          "sentence_translate": "Усім у моєму класі подобається ця гра.",
+          "рівень": "A1",
+          "тема": "Люди"
+        },
+        {
+          "word": "fair",
+          "translate": "світлий (про волосся)",
+          "sentence": "My sister has fair hair.",
+          "sentence_translate": "У моєї сестри світле волосся.",
+          "рівень": "A1",
+          "тема": "Зовнішність"
+        },
+        {
+          "word": "fat",
+          "translate": "товстий; гладкий",
+          "sentence": "The cat in the picture is fat.",
+          "sentence_translate": "Кіт на малюнку товстий.",
+          "рівень": "A1",
+          "тема": "Зовнішність"
+        },
+        {
+          "word": "grown-up",
+          "translate": "дорослий; доросла людина",
+          "sentence": "Ask a grown-up to help you.",
+          "sentence_translate": "Попроси когось із дорослих допомогти тобі.",
+          "рівень": "A1",
+          "тема": "Люди"
+        },
+        {
+          "word": "moustache",
+          "translate": "вуса",
+          "sentence": "My uncle has a black moustache.",
+          "sentence_translate": "У мого дядька чорні вуса.",
+          "рівень": "A1",
+          "тема": "Зовнішність"
+        },
+        {
+          "word": "neck",
+          "translate": "шия",
+          "sentence": "The giraffe has a long neck.",
+          "sentence_translate": "У жирафи довга шия.",
+          "рівень": "A1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "shoulder",
+          "translate": "плече",
+          "sentence": "The parrot is sitting on his shoulder.",
+          "sentence_translate": "Папуга сидить у нього на плечі.",
+          "рівень": "A1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "stomach",
+          "translate": "живіт; шлунок",
+          "sentence": "My stomach hurts after lunch.",
+          "sentence_translate": "Після обіду в мене болить живіт.",
+          "рівень": "A1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "straight",
+          "translate": "прямий",
+          "sentence": "My sister has straight hair.",
+          "sentence_translate": "У моєї сестри пряме волосся.",
+          "рівень": "A1",
+          "тема": "Зовнішність"
+        },
+        {
+          "word": "tooth/teeth",
+          "translate": "зуб / зуби",
+          "sentence": "Brush your teeth before bed.",
+          "sentence_translate": "Почисть зуби перед сном.",
+          "рівень": "A1",
+          "тема": "Тіло людини"
+        }
+      ]
+    },
+    {
+      "name": "A2",
+      "words": [
+        {
+          "word": "alone",
+          "translate": "сам; сама; наодинці",
+          "sentence": "I do not like being alone at home.",
+          "sentence_translate": "Я не люблю бути вдома наодинці.",
+          "рівень": "A2",
+          "тема": "Люди"
+        },
+        {
+          "word": "elbow",
+          "translate": "лікоть",
+          "sentence": "I hurt my elbow when I fell.",
+          "sentence_translate": "Я забив лікоть, коли впав.",
+          "рівень": "A2",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "finger",
+          "translate": "палець руки",
+          "sentence": "I have a small cut on my finger.",
+          "sentence_translate": "У мене невеликий поріз на пальці руки.",
+          "рівень": "A2",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "group",
+          "translate": "група",
+          "sentence": "We worked in a small group during the lesson.",
+          "sentence_translate": "Під час уроку ми працювали в маленькій групі.",
+          "рівень": "A2",
+          "тема": "Люди"
+        },
+        {
+          "word": "knee",
+          "translate": "коліно",
+          "sentence": "I hurt my knee when I fell off my bike.",
+          "sentence_translate": "Я забив коліно, коли впав із велосипеда.",
+          "рівень": "A2",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "look like",
+          "translate": "бути схожим на; мати вигляд",
+          "sentence": "This cloud looks like a rabbit.",
+          "sentence_translate": "Ця хмара схожа на кролика.",
+          "рівень": "A2",
+          "тема": "Зовнішність"
+        },
+        {
+          "word": "member",
+          "translate": "член; учасник",
+          "sentence": "I am a member of the school music club.",
+          "sentence_translate": "Я учасник шкільного музичного гуртка.",
+          "рівень": "A2",
+          "тема": "Люди"
+        },
+        {
+          "word": "poor",
+          "translate": "бідний; нещасний",
+          "sentence": "The poor family needed food and warm clothes.",
+          "sentence_translate": "Бідній родині були потрібні їжа й теплий одяг.",
+          "рівень": "A2",
+          "тема": "Люди"
+        },
+        {
+          "word": "rich",
+          "translate": "багатий; заможний",
+          "sentence": "The rich man lived in a large house.",
+          "sentence_translate": "Багатий чоловік жив у великому будинку.",
+          "рівень": "A2",
+          "тема": "Люди"
+        },
+        {
+          "word": "surname",
+          "translate": "прізвище",
+          "sentence": "Please write your name and surname here.",
+          "sentence_translate": "Будь ласка, напиши тут своє ім’я та прізвище.",
+          "рівень": "A2",
+          "тема": "Особисті дані"
+        },
+        {
+          "word": "toe",
+          "translate": "палець ноги",
+          "sentence": "I hurt my toe on a stone.",
+          "sentence_translate": "Я вдарив палець ноги об камінь.",
+          "рівень": "A2",
+          "тема": "Тіло людини"
+        }
+      ]
+    },
+    {
+      "name": "B1",
+      "words": [
+        {
+          "word": "adult",
+          "translate": "дорослий; доросла людина",
+          "sentence": "Children must travel with an adult.",
+          "sentence_translate": "Діти мають подорожувати з дорослим.",
+          "рівень": "B1",
+          "тема": "Люди"
+        },
+        {
+          "word": "aged",
+          "translate": "віком; у віці",
+          "sentence": "The competition is for children aged ten to fourteen.",
+          "sentence_translate": "Конкурс призначений для дітей віком від десяти до чотирнадцяти років.",
+          "рівень": "B1",
+          "тема": "Особисті дані"
+        },
+        {
+          "word": "ankle",
+          "translate": "щиколотка; гомілковостопний суглоб",
+          "sentence": "I hurt my ankle while playing basketball.",
+          "sentence_translate": "Я травмував щиколотку під час гри в баскетбол.",
+          "рівень": "B1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "appearance",
+          "translate": "зовнішність; зовнішній вигляд; поява",
+          "sentence": "The building has changed its appearance since the repairs.",
+          "sentence_translate": "Після ремонту будівля змінила свій зовнішній вигляд.",
+          "рівень": "B1",
+          "тема": "Зовнішність"
+        },
+        {
+          "word": "bald",
+          "translate": "лисий",
+          "sentence": "My uncle is bald, so he wears a hat in the sun.",
+          "sentence_translate": "Мій дядько лисий, тому на сонці він носить капелюх.",
+          "рівень": "B1",
+          "тема": "Зовнішність"
+        },
+        {
+          "word": "bone",
+          "translate": "кістка",
+          "sentence": "He broke a bone in his hand while playing tennis.",
+          "sentence_translate": "Він зламав кістку в руці під час гри в теніс.",
+          "рівень": "B1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "born",
+          "translate": "народжений",
+          "sentence": "She was born in a small town near the sea.",
+          "sentence_translate": "Вона народилася в маленькому місті біля моря.",
+          "рівень": "B1",
+          "тема": "Особисті дані"
+        },
+        {
+          "word": "brain",
+          "translate": "мозок",
+          "sentence": "Learning new skills helps keep your brain active.",
+          "sentence_translate": "Вивчення нових навичок допомагає підтримувати активність мозку.",
+          "рівень": "B1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "breath",
+          "translate": "подих; дихання",
+          "sentence": "Take a deep breath before you start speaking.",
+          "sentence_translate": "Зроби глибокий вдих, перш ніж почати говорити.",
+          "рівень": "B1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "celebrity",
+          "translate": "знаменитість; відома особа",
+          "sentence": "A local celebrity opened the new sports centre.",
+          "sentence_translate": "Місцева знаменитість відкрила новий спортивний центр.",
+          "рівень": "B1",
+          "тема": "Люди"
+        },
+        {
+          "word": "cheek",
+          "translate": "щока",
+          "sentence": "The cold wind made her cheeks red.",
+          "sentence_translate": "Від холодного вітру її щоки почервоніли.",
+          "рівень": "B1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "childhood",
+          "translate": "дитинство",
+          "sentence": "She spent most of her childhood in the countryside.",
+          "sentence_translate": "Більшу частину дитинства вона провела в сільській місцевості.",
+          "рівень": "B1",
+          "тема": "Етапи життя"
+        },
+        {
+          "word": "chin",
+          "translate": "підборіддя",
+          "sentence": "He rested his chin on his hand while he listened.",
+          "sentence_translate": "Він підпер підборіддя рукою, поки слухав.",
+          "рівень": "B1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "crowd",
+          "translate": "натовп",
+          "sentence": "A large crowd gathered outside the stadium.",
+          "sentence_translate": "Біля стадіону зібрався великий натовп.",
+          "рівень": "B1",
+          "тема": "Люди"
+        },
+        {
+          "word": "death",
+          "translate": "смерть",
+          "sentence": "The book describes the life and death of a famous explorer.",
+          "sentence_translate": "Книжка описує життя і смерть відомого дослідника.",
+          "рівень": "B1",
+          "тема": "Етапи життя"
+        },
+        {
+          "word": "elderly",
+          "translate": "літній; похилого віку",
+          "sentence": "An elderly neighbour offered to look after our cat.",
+          "sentence_translate": "Літній сусід запропонував доглянути за нашим котом.",
+          "рівень": "B1",
+          "тема": "Люди"
+        },
+        {
+          "word": "first name",
+          "translate": "ім’я (на відміну від прізвища)",
+          "sentence": "Please write your first name and surname on the form.",
+          "sentence_translate": "Будь ласка, напиши своє ім’я та прізвище в бланку.",
+          "рівень": "B1",
+          "тема": "Особисті дані"
+        },
+        {
+          "word": "fool",
+          "translate": "дурень; нерозумна людина",
+          "sentence": "I felt like a fool when I realised my mistake.",
+          "sentence_translate": "Я відчув себе дурнем, коли усвідомив свою помилку.",
+          "рівень": "B1",
+          "тема": "Люди"
+        },
+        {
+          "word": "foreigner",
+          "translate": "іноземець; іноземка",
+          "sentence": "As a foreigner, he needed help understanding the local customs.",
+          "sentence_translate": "Як іноземець, він потребував допомоги, щоб зрозуміти місцеві звичаї.",
+          "рівень": "B1",
+          "тема": "Люди"
+        },
+        {
+          "word": "good-looking",
+          "translate": "гарний; привабливий (про зовнішність)",
+          "sentence": "The good-looking actor smiled at the audience.",
+          "sentence_translate": "Привабливий актор усміхнувся глядачам.",
+          "рівень": "B1",
+          "тема": "Зовнішність"
+        },
+        {
+          "word": "grow up",
+          "translate": "виростати; дорослішати",
+          "sentence": "She grew up in a village near the coast.",
+          "sentence_translate": "Вона виросла в селі біля узбережжя.",
+          "рівень": "B1",
+          "тема": "Етапи життя"
+        },
+        {
+          "word": "guy",
+          "translate": "хлопець; чоловік (розмовне)",
+          "sentence": "The guy at reception helped us find a taxi.",
+          "sentence_translate": "Хлопець на рецепції допоміг нам знайти таксі.",
+          "рівень": "B1",
+          "тема": "Люди"
+        },
+        {
+          "word": "haircut",
+          "translate": "стрижка",
+          "sentence": "I need a haircut before the interview.",
+          "sentence_translate": "Мені потрібно підстригтися перед співбесідою.",
+          "рівень": "B1",
+          "тема": "Зовнішність"
+        },
+        {
+          "word": "handsome",
+          "translate": "вродливий; гарний (переважно про чоловіка)",
+          "sentence": "The handsome actor smiled for the photographers.",
+          "sentence_translate": "Вродливий актор усміхнувся фотографам.",
+          "рівень": "B1",
+          "тема": "Зовнішність"
+        },
+        {
+          "word": "heart",
+          "translate": "серце",
+          "sentence": "Regular exercise helps keep your heart healthy.",
+          "sentence_translate": "Регулярні фізичні вправи допомагають підтримувати здоров’я серця.",
+          "рівень": "B1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "human",
+          "translate": "людський; людина",
+          "sentence": "The exhibition explores the history of human communication.",
+          "sentence_translate": "Виставка досліджує історію людського спілкування.",
+          "рівень": "B1",
+          "тема": "Люди"
+        },
+        {
+          "word": "initial",
+          "translate": "ініціал; початкова літера імені",
+          "sentence": "Please write your initials next to the correction.",
+          "sentence_translate": "Будь ласка, напиши свої ініціали біля виправлення.",
+          "рівень": "B1",
+          "тема": "Особисті дані"
+        },
+        {
+          "word": "lady",
+          "translate": "пані; жінка; леді",
+          "sentence": "The lady at the information desk gave us a map.",
+          "sentence_translate": "Пані за інформаційною стійкою дала нам карту.",
+          "рівень": "B1",
+          "тема": "Люди"
+        },
+        {
+          "word": "life",
+          "translate": "життя",
+          "sentence": "Living abroad changed her life in many ways.",
+          "sentence_translate": "Життя за кордоном багато в чому змінило її життя.",
+          "рівень": "B1",
+          "тема": "Етапи життя"
+        },
+        {
+          "word": "lip",
+          "translate": "губа",
+          "sentence": "She bit her lip while thinking about the answer.",
+          "sentence_translate": "Вона прикусила губу, обмірковуючи відповідь.",
+          "рівень": "B1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "make-up",
+          "translate": "макіяж; косметика",
+          "sentence": "She put on a little make-up before the performance.",
+          "sentence_translate": "Вона трохи нафарбувалася перед виступом.",
+          "рівень": "B1",
+          "тема": "Зовнішність"
+        },
+        {
+          "word": "middle-aged",
+          "translate": "середнього віку",
+          "sentence": "A middle-aged man helped us carry the suitcase.",
+          "sentence_translate": "Чоловік середнього віку допоміг нам нести валізу.",
+          "рівень": "B1",
+          "тема": "Люди"
+        },
+        {
+          "word": "nationality",
+          "translate": "національність; громадянство",
+          "sentence": "Please write your nationality on the application form.",
+          "sentence_translate": "Будь ласка, зазнач своє громадянство у формі заявки.",
+          "рівень": "B1",
+          "тема": "Особисті дані"
+        },
+        {
+          "word": "neighbour",
+          "translate": "сусід; сусідка",
+          "sentence": "Our neighbour offered to look after the cat.",
+          "sentence_translate": "Наш сусід запропонував доглянути за котом.",
+          "рівень": "B1",
+          "тема": "Люди"
+        },
+        {
+          "word": "pale",
+          "translate": "блідий; світлий",
+          "sentence": "She looked pale after the long journey.",
+          "sentence_translate": "Після довгої поїздки вона мала блідий вигляд.",
+          "рівень": "B1",
+          "тема": "Зовнішність"
+        },
+        {
+          "word": "personal",
+          "translate": "особистий; персональний",
+          "sentence": "Do not share your personal information with strangers.",
+          "sentence_translate": "Не ділися особистою інформацією з незнайомцями.",
+          "рівень": "B1",
+          "тема": "Особисті дані"
+        },
+        {
+          "word": "skin",
+          "translate": "шкіра; шкірка",
+          "sentence": "Use sun cream to protect your skin.",
+          "sentence_translate": "Користуйся сонцезахисним кремом, щоб захистити шкіру.",
+          "рівень": "B1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "slim",
+          "translate": "стрункий; тонкий",
+          "sentence": "He is tall and slim, like his father.",
+          "sentence_translate": "Він високий і стрункий, як його батько.",
+          "рівень": "B1",
+          "тема": "Зовнішність"
+        },
+        {
+          "word": "smart",
+          "translate": "розумний; ошатний; елегантний; технологічно розумний",
+          "sentence": "Wear something smart for the interview.",
+          "sentence_translate": "Одягни щось ошатне на співбесіду.",
+          "рівень": "B1",
+          "тема": "Зовнішність"
+        },
+        {
+          "word": "stranger",
+          "translate": "незнайомець; незнайомка",
+          "sentence": "A stranger helped us find the right platform.",
+          "sentence_translate": "Незнайомець допоміг нам знайти потрібну платформу.",
+          "рівень": "B1",
+          "тема": "Люди"
+        },
+        {
+          "word": "stylish",
+          "translate": "стильний; елегантний",
+          "sentence": "She wore a stylish jacket to the event.",
+          "sentence_translate": "Вона одягнула стильну куртку на захід.",
+          "рівень": "B1",
+          "тема": "Зовнішність"
+        },
+        {
+          "word": "teenager",
+          "translate": "підліток",
+          "sentence": "The course is designed for teenagers aged thirteen to sixteen.",
+          "sentence_translate": "Курс розроблений для підлітків віком від тринадцяти до шістнадцяти років.",
+          "рівень": "B1",
+          "тема": "Люди"
+        },
+        {
+          "word": "throat",
+          "translate": "горло",
+          "sentence": "I could not sing because my throat was sore.",
+          "sentence_translate": "Я не міг співати, бо в мене боліло горло.",
+          "рівень": "B1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "thumb",
+          "translate": "великий палець руки",
+          "sentence": "He hurt his thumb while repairing the chair.",
+          "sentence_translate": "Він травмував великий палець руки, коли ремонтував стілець.",
+          "рівень": "B1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "tongue",
+          "translate": "язик; мова",
+          "sentence": "I burned my tongue on the hot soup.",
+          "sentence_translate": "Я обпік язик гарячим супом.",
+          "рівень": "B1",
+          "тема": "Тіло людини"
+        },
+        {
+          "word": "ugly",
+          "translate": "негарний; потворний",
+          "sentence": "The old building was considered ugly by some residents.",
+          "sentence_translate": "Деякі мешканці вважали стару будівлю потворною.",
+          "рівень": "B1",
+          "тема": "Зовнішність"
+        },
+        {
+          "word": "visitor",
+          "translate": "відвідувач; відвідувачка; гість",
+          "sentence": "Visitors must leave their bags in the lockers.",
+          "sentence_translate": "Відвідувачі мають залишати сумки в шафках із замками.",
+          "рівень": "B1",
+          "тема": "Люди"
+        },
+        {
+          "word": "well-dressed",
+          "translate": "добре вдягнений; елегантно одягнений",
+          "sentence": "A well-dressed man greeted us at the entrance.",
+          "sentence_translate": "Елегантно вдягнений чоловік привітав нас біля входу.",
+          "рівень": "B1",
+          "тема": "Зовнішність"
+        },
+        {
+          "word": "young",
+          "translate": "молодий; юний",
+          "sentence": "The competition is open to young artists from the region.",
+          "sentence_translate": "Конкурс відкритий для молодих митців із цього регіону.",
+          "рівень": "B1",
+          "тема": "Люди"
+        },
+        {
+          "word": "youth",
+          "translate": "молодість; юність; молодь",
+          "sentence": "He spent his youth in a small coastal town.",
+          "sentence_translate": "Він провів юність у маленькому прибережному місті.",
+          "рівень": "B1",
+          "тема": "Етапи життя"
+        }
+      ]
+    }
+  ]
+}

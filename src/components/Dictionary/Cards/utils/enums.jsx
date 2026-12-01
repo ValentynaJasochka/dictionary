@@ -1,3 +1,7 @@
+import { ENGLISH_TOPICS } from "../../../../data/english-topics";
+
+export { ENGLISH_TOPICS };
+
 export const pl_words = [];
 export const eng_words = [
   { word: "profitability", translate: "прибутковість" },
@@ -43,6 +47,7 @@ export const WORDS = [
   {
     language: "en",
     topics: [
+      ...ENGLISH_TOPICS,
       {
         name: "Business & Economics",
         folders: [
