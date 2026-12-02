@@ -1,13 +1,14 @@
 const fs = require('fs');
 const path = require('path');
-const { rules, curateEntry } = require('./manual-topic-rules.cjs');
+const { rules, curateEntry, isManagedEntry } = require('./manual-topic-rules.cjs');
+const customVocabulary = require('./custom-vocabulary.json');
 const topicGroups = require('./english-topic-groups.json');
 const output = path.resolve(__dirname, '../src/data/english-topics');
 const filenameFor = name => `${name.toLocaleLowerCase('uk').replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '')}.json`;
 const originals = fs.readdirSync(output).filter(file => file.endsWith('.json')).map(file => ({
   file, topic: JSON.parse(fs.readFileSync(path.join(output, file), 'utf8')),
 }));
-const affected = originals.filter(({ topic }) => topic.folders.some(folder => folder.words.some(entry => rules.sourceTopics.includes(entry['тема']))));
+const affected = originals.filter(({ topic }) => topic.folders.some(folder => folder.words.some(isManagedEntry)));
 const entries = new Map();
 for (const { topic } of affected) {
   for (const entry of topic.folders.flatMap(folder => folder.words)) {
@@ -17,6 +18,12 @@ for (const { topic } of affected) {
       const key = JSON.stringify([destination, curated.entry['рівень'], curated.entry.word]);
       if (!entries.has(key)) entries.set(key, curated.entry);
     }
+  }
+}
+for (const { topic, words } of customVocabulary) {
+  for (const entry of words) {
+    const key = JSON.stringify([topic, entry['рівень'], entry.word]);
+    entries.set(key, entry);
   }
 }
 // Validate the full result before replacing any existing files.
@@ -47,7 +54,7 @@ for (const name of extraDestinations) {
   const original = originals.find(item => item.topic.name === name)?.topic;
   if (!original) throw new Error(`Missing destination topic: ${name}`);
   // Keep unrelated manually edited entries in destination topics intact.
-  let retained = original.folders.flatMap(folder => folder.words).filter(entry => !rules.sourceTopics.includes(entry['тема']));
+  let retained = original.folders.flatMap(folder => folder.words).filter(entry => !isManagedEntry(entry));
   for (const incoming of levelOrder.flatMap(level => additional(name, level))) {
     const sameWord = entry => entry.word.toLowerCase() === incoming.word.toLowerCase();
     const rank = levelOrder.indexOf(incoming['рівень']);
@@ -61,7 +68,7 @@ for (const name of extraDestinations) {
 }
 const filenames = new Set(topics.map(topic => filenameFor(topic.name)));
 for (const { file, topic } of affected) {
-  if (!filenames.has(file) && topic.folders.some(folder => folder.words.some(entry => !rules.sourceTopics.includes(entry['тема'])))) {
+  if (!filenames.has(file) && topic.folders.some(folder => folder.words.some(entry => !isManagedEntry(entry)))) {
     throw new Error(`Cannot remove a topic with unmanaged entries: ${topic.name}`);
   }
 }

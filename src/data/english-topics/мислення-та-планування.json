@@ -1,5 +1,5 @@
 {
-  "name": "Думки, рішення та плани",
+  "name": "Мислення та планування",
   "sourceTopics": [
     "Думки та ідеї",
     "Пам’ять",
@@ -29,8 +29,8 @@
           "тема": "Думки та ідеї"
         },
         {
-          "word": "matter",
-          "translate": "проблема; причина занепокоєння",
+          "word": "what is the matter?",
+          "translate": "що сталося?; у чому проблема?",
           "sentence": "What is the matter with your bike?",
           "sentence_translate": "Що сталося з твоїм велосипедом?",
           "рівень": "A1",
@@ -175,8 +175,8 @@
           "тема": "Дії та рішення"
         },
         {
-          "word": "advance",
-          "translate": "випередження; завчасність (in advance — заздалегідь)",
+          "word": "in advance",
+          "translate": "заздалегідь; наперед",
           "sentence": "We booked our tickets in advance.",
           "sentence_translate": "Ми забронювали квитки заздалегідь.",
           "рівень": "B1",
@@ -263,18 +263,10 @@
           "тема": "Причини й наслідки"
         },
         {
-          "word": "believe",
-          "translate": "вірити; вважати",
-          "sentence": "I believe that regular practice makes a difference.",
-          "sentence_translate": "Я вважаю, що регулярна практика має значення.",
-          "рівень": "B1",
-          "тема": "Думки та ідеї"
-        },
-        {
-          "word": "book",
-          "translate": "книжка; бронювати",
-          "sentence": "We need to book a table at the restaurant.",
-          "sentence_translate": "Нам потрібно забронювати столик у ресторані.",
+          "word": "make a booking",
+          "translate": "робити бронювання; бронювати",
+          "sentence": "We need to make a booking at the restaurant.",
+          "sentence_translate": "Нам потрібно зробити бронювання в ресторані.",
           "рівень": "B1",
           "тема": "Планування"
         },
@@ -351,14 +343,6 @@
           "тема": "Проблеми"
         },
         {
-          "word": "decide",
-          "translate": "вирішувати; ухвалювати рішення",
-          "sentence": "We need to decide where to stay before booking our flights.",
-          "sentence_translate": "Нам потрібно вирішити, де зупинитися, перш ніж бронювати авіаквитки.",
-          "рівень": "B1",
-          "тема": "Думки та ідеї"
-        },
-        {
           "word": "decision",
           "translate": "рішення",
           "sentence": "Moving abroad was a difficult decision for the family.",
@@ -373,14 +357,6 @@
           "sentence_translate": "Наші плани залежать від погоди.",
           "рівень": "B1",
           "тема": "Причини й наслідки"
-        },
-        {
-          "word": "diary",
-          "translate": "щоденник; щоденник-планувальник",
-          "sentence": "I wrote the date of the interview in my diary.",
-          "sentence_translate": "Я записав дату співбесіди у своєму щоденнику-планувальнику.",
-          "рівень": "B1",
-          "тема": "Планування"
         },
         {
           "word": "difficulty",
@@ -455,14 +431,6 @@
           "тема": "Увага"
         },
         {
-          "word": "forget",
-          "translate": "забувати",
-          "sentence": "Do not forget to attach your CV to the email.",
-          "sentence_translate": "Не забудь додати резюме до електронного листа.",
-          "рівень": "B1",
-          "тема": "Пам’ять"
-        },
-        {
           "word": "fortunately",
           "translate": "на щастя",
           "sentence": "Fortunately, we found a hotel with a room available.",
@@ -495,26 +463,10 @@
           "тема": "Вибір"
         },
         {
-          "word": "guess",
-          "translate": "здогадка; вгадувати; припускати",
-          "sentence": "I had to guess the answer to the last question.",
-          "sentence_translate": "Мені довелося вгадувати відповідь на останнє запитання.",
-          "рівень": "B1",
-          "тема": "Думки та ідеї"
-        },
-        {
           "word": "hopefully",
           "translate": "сподіваюся; будемо сподіватися; з надією",
           "sentence": "Hopefully, the weather will improve before our trip.",
           "sentence_translate": "Сподіваюся, погода покращиться до нашої поїздки.",
-          "рівень": "B1",
-          "тема": "Думки та ідеї"
-        },
-        {
-          "word": "idea",
-          "translate": "ідея; думка; уявлення",
-          "sentence": "She suggested an idea for improving the school website.",
-          "sentence_translate": "Вона запропонувала ідею для покращення шкільного сайту.",
           "рівень": "B1",
           "тема": "Думки та ідеї"
         },
@@ -543,14 +495,6 @@
           "тема": "Досягнення"
         },
         {
-          "word": "in advance",
-          "translate": "заздалегідь; наперед",
-          "sentence": "You should book the tickets in advance.",
-          "sentence_translate": "Тобі слід забронювати квитки заздалегідь.",
-          "рівень": "B1",
-          "тема": "Планування"
-        },
-        {
           "word": "influence",
           "translate": "вплив; впливати",
           "sentence": "His teacher had a strong influence on his career choice.",
@@ -559,8 +503,8 @@
           "тема": "Причини й наслідки"
         },
         {
-          "word": "instead (of)",
-          "translate": "натомість; замість",
+          "word": "instead of",
+          "translate": "замість (когось або чогось)",
           "sentence": "We walked instead of waiting for the bus.",
           "sentence_translate": "Ми пішли пішки замість того, щоб чекати на автобус.",
           "рівень": "B1",
@@ -611,14 +555,6 @@
           "translate": "на щастя",
           "sentence": "Luckily, someone found my bag and handed it in.",
           "sentence_translate": "На щастя, хтось знайшов мою сумку й здав її працівникам.",
-          "рівень": "B1",
-          "тема": "Удача"
-        },
-        {
-          "word": "lucky",
-          "translate": "везучий; щасливий",
-          "sentence": "We were lucky to find the last available room.",
-          "sentence_translate": "Нам пощастило знайти останній вільний номер.",
           "рівень": "B1",
           "тема": "Удача"
         },
@@ -679,14 +615,6 @@
           "тема": "Досягнення"
         },
         {
-          "word": "perhaps",
-          "translate": "можливо; мабуть",
-          "sentence": "Perhaps we should call the hotel before leaving.",
-          "sentence_translate": "Можливо, нам слід зателефонувати до готелю перед виїздом.",
-          "рівень": "B1",
-          "тема": "Імовірність"
-        },
-        {
           "word": "personally",
           "translate": "особисто; на мою думку",
           "sentence": "Personally, I prefer travelling by train.",
@@ -743,28 +671,12 @@
           "тема": "Планування"
         },
         {
-          "word": "prepare",
-          "translate": "готувати; підготовляти; готуватися",
-          "sentence": "We need to prepare for the interview.",
-          "sentence_translate": "Нам потрібно підготуватися до співбесіди.",
-          "рівень": "B1",
-          "тема": "Планування"
-        },
-        {
           "word": "probably",
           "translate": "імовірно; мабуть",
           "sentence": "We will probably arrive before six.",
           "sentence_translate": "Ми, мабуть, прибудемо до шостої.",
           "рівень": "B1",
           "тема": "Імовірність"
-        },
-        {
-          "word": "problem",
-          "translate": "проблема; задача",
-          "sentence": "The mechanic quickly found the problem with the engine.",
-          "sentence_translate": "Механік швидко знайшов несправність двигуна.",
-          "рівень": "B1",
-          "тема": "Проблеми"
         },
         {
           "word": "progress",
@@ -815,14 +727,6 @@
           "тема": "Причини й наслідки"
         },
         {
-          "word": "remember",
-          "translate": "пам’ятати; згадувати",
-          "sentence": "Remember to bring your identification to the interview.",
-          "sentence_translate": "Не забудь принести посвідчення особи на співбесіду.",
-          "рівень": "B1",
-          "тема": "Пам’ять"
-        },
-        {
           "word": "remind",
           "translate": "нагадувати",
           "sentence": "Please remind me to book the tickets tomorrow.",
@@ -847,10 +751,10 @@
           "тема": "Досягнення"
         },
         {
-          "word": "score",
-          "translate": "рахунок; бал; забивати; набирати очки",
-          "sentence": "She achieved the highest score in the class.",
-          "sentence_translate": "Вона отримала найвищий бал у класі.",
+          "word": "exam score",
+          "translate": "бал за іспит; результат іспиту",
+          "sentence": "She achieved the highest exam score in the class.",
+          "sentence_translate": "Вона отримала найвищий бал за іспит у класі.",
           "рівень": "B1",
           "тема": "Досягнення"
         },
@@ -907,22 +811,6 @@
           "translate": "припускати; вважати",
           "sentence": "I suppose we should check the timetable again.",
           "sentence_translate": "Гадаю, нам слід ще раз перевірити розклад.",
-          "рівень": "B1",
-          "тема": "Думки та ідеї"
-        },
-        {
-          "word": "sure",
-          "translate": "упевнений; певний; звичайно",
-          "sentence": "Are you sure this is the right address?",
-          "sentence_translate": "Ти впевнений, що це правильна адреса?",
-          "рівень": "B1",
-          "тема": "Думки та ідеї"
-        },
-        {
-          "word": "think",
-          "translate": "думати; вважати; обмірковувати",
-          "sentence": "I think we should book our tickets today.",
-          "sentence_translate": "Думаю, нам слід забронювати квитки сьогодні.",
           "рівень": "B1",
           "тема": "Думки та ідеї"
         },

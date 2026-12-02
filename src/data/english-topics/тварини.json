@@ -3,7 +3,7 @@
   "sourceTopics": [
     "Тварини",
     "Природа",
-    "Рух і дії"
+    "Безпека"
   ],
   "folders": [
     {
@@ -392,14 +392,6 @@
           "sentence_translate": "Я знайшов мушлю на пляжі.",
           "рівень": "A1",
           "тема": "Природа"
-        },
-        {
-          "word": "hide",
-          "translate": "ховати; ховатися",
-          "sentence": "The kitten likes to hide under the bed.",
-          "sentence_translate": "Кошеня любить ховатися під ліжком.",
-          "рівень": "A1",
-          "тема": "Рух і дії"
         }
       ]
     },
@@ -540,42 +532,10 @@
       "name": "B1",
       "words": [
         {
-          "word": "animal",
-          "translate": "тварина",
-          "sentence": "This animal is usually active at night.",
-          "sentence_translate": "Ця тварина зазвичай активна вночі.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
           "word": "ant",
           "translate": "мураха",
           "sentence": "An ant was carrying a tiny piece of food.",
           "sentence_translate": "Мураха несла крихітний шматочок їжі.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "bear",
-          "translate": "ведмідь",
-          "sentence": "We saw a bear near the edge of the forest.",
-          "sentence_translate": "Ми побачили ведмедя біля узлісся.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "bee",
-          "translate": "бджола",
-          "sentence": "Bees collect food from flowers.",
-          "sentence_translate": "Бджоли збирають їжу з квітів.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "bird",
-          "translate": "птах",
-          "sentence": "We watched the birds building a nest in the tree.",
-          "sentence_translate": "Ми спостерігали, як птахи вили гніздо на дереві.",
           "рівень": "B1",
           "тема": "Тварини"
         },
@@ -588,34 +548,10 @@
           "тема": "Тварини"
         },
         {
-          "word": "butterfly",
-          "translate": "метелик",
-          "sentence": "A butterfly landed on the flowers beside the path.",
-          "sentence_translate": "Метелик сів на квіти біля стежки.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
           "word": "calf",
           "translate": "теля; литка ноги",
           "sentence": "The calf stayed close to its mother in the field.",
           "sentence_translate": "Теля трималося біля матері на пасовищі.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "camel",
-          "translate": "верблюд",
-          "sentence": "The guide led a camel across the desert.",
-          "sentence_translate": "Провідник вів верблюда через пустелю.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "cat",
-          "translate": "кіт; кішка",
-          "sentence": "Our cat likes sleeping beside the window.",
-          "sentence_translate": "Наш кіт любить спати біля вікна.",
           "рівень": "B1",
           "тема": "Тварини"
         },
@@ -628,122 +564,10 @@
           "тема": "Тварини"
         },
         {
-          "word": "cow",
-          "translate": "корова",
-          "sentence": "The farmer feeds the cows early every morning.",
-          "sentence_translate": "Фермер годує корів рано щоранку.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "creature",
-          "translate": "істота; створіння",
-          "sentence": "The documentary showed unusual creatures from the deep ocean.",
-          "sentence_translate": "У документальному фільмі показали незвичайних істот із глибин океану.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "dog",
-          "translate": "собака",
-          "sentence": "Their dog is trained to help people who cannot see.",
-          "sentence_translate": "Їхній собака навчений допомагати людям, які не бачать.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "dolphin",
-          "translate": "дельфін",
-          "sentence": "We saw dolphins swimming beside the boat.",
-          "sentence_translate": "Ми побачили дельфінів, які пливли біля човна.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "donkey",
-          "translate": "осел",
-          "sentence": "The donkey carried supplies along the narrow path.",
-          "sentence_translate": "Осел ніс припаси вузькою стежкою.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "duck",
-          "translate": "качка; качатина",
-          "sentence": "A duck was swimming across the pond with her young.",
-          "sentence_translate": "Качка пливла через ставок зі своїми каченятами.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "elephant",
-          "translate": "слон",
-          "sentence": "The elephant used its trunk to pick up the food.",
-          "sentence_translate": "Слон підняв їжу хоботом.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "feed",
-          "translate": "годувати",
-          "sentence": "Please feed the cat while we are away.",
-          "sentence_translate": "Будь ласка, годуй кота, поки нас не буде.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
           "word": "female",
           "translate": "жіночий; жінка; самиця",
           "sentence": "The female bird stays near the nest.",
           "sentence_translate": "Самиця птаха тримається біля гнізда.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "fish",
-          "translate": "риба; ловити рибу",
-          "sentence": "We watched people fish from the bridge.",
-          "sentence_translate": "Ми спостерігали, як люди ловили рибу з мосту.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "frog",
-          "translate": "жаба",
-          "sentence": "We heard frogs near the pond after sunset.",
-          "sentence_translate": "Після заходу сонця ми чули жаб біля ставка.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "fur",
-          "translate": "хутро; шерсть",
-          "sentence": "The animal’s thick fur protects it from the cold.",
-          "sentence_translate": "Густе хутро захищає тварину від холоду.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "giraffe",
-          "translate": "жирафа",
-          "sentence": "The giraffe reached the leaves at the top of the tree.",
-          "sentence_translate": "Жирафа дотягнулася до листя на верхівці дерева.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "goat",
-          "translate": "коза; козел",
-          "sentence": "The farmer keeps goats for their milk.",
-          "sentence_translate": "Фермер тримає кіз заради молока.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "horse",
-          "translate": "кінь",
-          "sentence": "The guide rode a horse along the narrow path.",
-          "sentence_translate": "Провідник їхав верхи на коні вузькою стежкою.",
           "рівень": "B1",
           "тема": "Тварини"
         },
@@ -756,50 +580,10 @@
           "тема": "Тварини"
         },
         {
-          "word": "insect",
-          "translate": "комаха",
-          "sentence": "Many insects are attracted to bright lights at night.",
-          "sentence_translate": "Уночі яскраве світло приваблює багатьох комах.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "kangaroo",
-          "translate": "кенгуру",
-          "sentence": "We saw kangaroos during our trip to Australia.",
-          "sentence_translate": "Ми побачили кенгуру під час поїздки до Австралії.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "kitten",
-          "translate": "кошеня",
-          "sentence": "We found a kitten hiding beneath the car.",
-          "sentence_translate": "Ми знайшли кошеня, яке ховалося під машиною.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "lion",
-          "translate": "лев",
-          "sentence": "The lion rested in the shade during the hottest part of the day.",
-          "sentence_translate": "Лев відпочивав у затінку в найспекотніший час дня.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
           "word": "male",
           "translate": "чоловічий; чоловік; самець",
           "sentence": "The male bird has brighter feathers than the female.",
           "sentence_translate": "Самець птаха має яскравіше пір’я, ніж самиця.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "monkey",
-          "translate": "мавпа",
-          "sentence": "The monkey climbed onto a branch above the path.",
-          "sentence_translate": "Мавпа вилізла на гілку над стежкою.",
           "рівень": "B1",
           "тема": "Тварини"
         },
@@ -812,82 +596,10 @@
           "тема": "Тварини"
         },
         {
-          "word": "nest",
-          "translate": "гніздо",
-          "sentence": "The birds built their nest beneath the roof.",
-          "sentence_translate": "Птахи звили гніздо під дахом.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "parrot",
-          "translate": "папуга",
-          "sentence": "The parrot repeated the words it heard.",
-          "sentence_translate": "Папуга повторював слова, які чув.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "penguin",
-          "translate": "пінгвін",
-          "sentence": "The documentary showed penguins caring for their young.",
-          "sentence_translate": "У документальному фільмі показали, як пінгвіни доглядають за пташенятами.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "pet",
-          "translate": "домашній улюбленець",
-          "sentence": "The hotel allows guests to bring a small pet.",
-          "sentence_translate": "Готель дозволяє гостям привозити маленького домашнього улюбленця.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
           "word": "pig",
           "translate": "свиня",
           "sentence": "The farmer keeps pigs in a large field.",
           "sentence_translate": "Фермер тримає свиней на великій ділянці.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "puppy",
-          "translate": "цуценя",
-          "sentence": "The puppy followed us around the garden.",
-          "sentence_translate": "Цуценя ходило за нами по саду.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "rabbit",
-          "translate": "кролик",
-          "sentence": "The rabbit disappeared into a hole beneath the tree.",
-          "sentence_translate": "Кролик зник у норі під деревом.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "shark",
-          "translate": "акула",
-          "sentence": "The documentary explains how sharks find their food.",
-          "sentence_translate": "Документальний фільм пояснює, як акули знаходять їжу.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "sheep",
-          "translate": "вівця; вівці",
-          "sentence": "The sheep were grazing in a field beside the road.",
-          "sentence_translate": "Вівці паслися на полі біля дороги.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "snake",
-          "translate": "змія",
-          "sentence": "The snake disappeared into the long grass.",
-          "sentence_translate": "Змія зникла у високій траві.",
           "рівень": "B1",
           "тема": "Тварини"
         },
@@ -900,76 +612,12 @@
           "тема": "Тварини"
         },
         {
-          "word": "tiger",
-          "translate": "тигр",
-          "sentence": "The tiger moved quietly through the long grass.",
-          "sentence_translate": "Тигр тихо рухався у високій траві.",
+          "word": "attack",
+          "translate": "напад; атака; нападати",
+          "sentence": "The dog may attack if it feels threatened.",
+          "sentence_translate": "Собака може напасти, якщо відчує загрозу.",
           "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "whale",
-          "translate": "кит",
-          "sentence": "We watched a whale rise to the surface near the boat.",
-          "sentence_translate": "Ми спостерігали, як кит піднявся на поверхню біля човна.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "wing",
-          "translate": "крило",
-          "sentence": "The bird stretched its wings before taking off.",
-          "sentence_translate": "Птах розправив крила перед зльотом.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "zebra",
-          "translate": "зебра",
-          "sentence": "The zebra’s stripes help it blend in with the herd.",
-          "sentence_translate": "Смуги зебри допомагають їй зливатися зі стадом.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "zoo",
-          "translate": "зоопарк",
-          "sentence": "The zoo provides information about protecting endangered animals.",
-          "sentence_translate": "Зоопарк надає інформацію про захист тварин, яким загрожує зникнення.",
-          "рівень": "B1",
-          "тема": "Тварини"
-        },
-        {
-          "word": "bite",
-          "translate": "кусати; вкусити",
-          "sentence": "Be careful, because that dog may bite.",
-          "sentence_translate": "Будь обережний, бо той собака може вкусити.",
-          "рівень": "B1",
-          "тема": "Рух і дії"
-        },
-        {
-          "word": "bury",
-          "translate": "закопувати; ховати; поховати",
-          "sentence": "The dog tried to bury a bone in the garden.",
-          "sentence_translate": "Собака намагався закопати кістку в саду.",
-          "рівень": "B1",
-          "тема": "Рух і дії"
-        },
-        {
-          "word": "escape",
-          "translate": "тікати; рятуватися; уникати",
-          "sentence": "The cat managed to escape through an open window.",
-          "sentence_translate": "Котові вдалося втекти через відчинене вікно.",
-          "рівень": "B1",
-          "тема": "Рух і дії"
-        },
-        {
-          "word": "get down",
-          "translate": "спускатися; пригинатися",
-          "sentence": "The cat climbed the tree but could not get down.",
-          "sentence_translate": "Кіт виліз на дерево, але не зміг спуститися.",
-          "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Безпека"
         }
       ]
     }

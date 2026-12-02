@@ -465,14 +465,6 @@
           "тема": "Навчання"
         },
         {
-          "word": "science",
-          "translate": "наука; природничі науки",
-          "sentence": "In science, we learn how plants grow.",
-          "sentence_translate": "На уроці природничих наук ми вивчаємо, як ростуть рослини.",
-          "рівень": "A2",
-          "тема": "Навчання"
-        },
-        {
           "word": "student",
           "translate": "учень; учениця; студент",
           "sentence": "Every student needs a notebook for this lesson.",
@@ -708,14 +700,6 @@
           "sentence_translate": "У класній кімнаті є великий екран і зручні стільці.",
           "рівень": "B1",
           "тема": "Навчання"
-        },
-        {
-          "word": "clever",
-          "translate": "розумний; кмітливий",
-          "sentence": "That was a clever solution to a difficult problem.",
-          "sentence_translate": "Це було кмітливе розв’язання складної проблеми.",
-          "рівень": "B1",
-          "тема": "Здібності"
         },
         {
           "word": "college",

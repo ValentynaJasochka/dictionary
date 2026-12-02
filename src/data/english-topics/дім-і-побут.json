@@ -4,10 +4,12 @@
     "Дім і меблі",
     "Чистота",
     "Предмети",
+    "Щоденні справи",
     "Основні дієслова",
     "Природа",
     "Рух і дії",
-    "Люди"
+    "Люди",
+    "Безпека"
   ],
   "folders": [
     {
@@ -316,6 +318,14 @@
           "sentence_translate": "Моя спальня нагорі.",
           "рівень": "A1",
           "тема": "Дім і меблі"
+        },
+        {
+          "word": "shower",
+          "translate": "душ",
+          "sentence": "I have a shower every morning.",
+          "sentence_translate": "Я приймаю душ щоранку.",
+          "рівень": "A1",
+          "тема": "Щоденні справи"
         },
         {
           "word": "close",
@@ -712,14 +722,6 @@
           "тема": "Дім і меблі"
         },
         {
-          "word": "ground",
-          "translate": "земля; ґрунт; наземний; нижній (про поверх)",
-          "sentence": "Our room is on the ground floor.",
-          "sentence_translate": "Наша кімната розташована на першому, наземному поверсі.",
-          "рівень": "B1",
-          "тема": "Дім і меблі"
-        },
-        {
           "word": "heater",
           "translate": "обігрівач; нагрівач",
           "sentence": "We turned on the heater because the room was cold.",
@@ -1032,6 +1034,14 @@
           "тема": "Дім і меблі"
         },
         {
+          "word": "ground floor",
+          "translate": "перший, наземний поверх (британська назва)",
+          "sentence": "Our room is on the ground floor.",
+          "sentence_translate": "Наша кімната розташована на першому, наземному поверсі.",
+          "рівень": "B1",
+          "тема": "Дім і меблі"
+        },
+        {
           "word": "knock",
           "translate": "стукати; вдаряти",
           "sentence": "Someone knocked on the door during the meeting.",
@@ -1062,6 +1072,14 @@
           "sentence_translate": "Ми з сусідом по кімнаті ділимо хатню роботу.",
           "рівень": "B1",
           "тема": "Люди"
+        },
+        {
+          "word": "lock",
+          "translate": "замок; замикати",
+          "sentence": "Remember to lock the door before you leave.",
+          "sentence_translate": "Не забудь замкнути двері перед виходом.",
+          "рівень": "B1",
+          "тема": "Безпека"
         }
       ]
     }

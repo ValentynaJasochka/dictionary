@@ -8,7 +8,7 @@
     "Ігри та розваги",
     "Пригоди",
     "Свята",
-    "Рух і дії",
+    "Змагання",
     "Основні дієслова"
   ],
   "folders": [
@@ -278,22 +278,6 @@
           "sentence_translate": "Ми йдемо на прогулянку після вечері.",
           "рівень": "A1",
           "тема": "Дозвілля"
-        },
-        {
-          "word": "jump",
-          "translate": "стрибати",
-          "sentence": "I can jump very high.",
-          "sentence_translate": "Я вмію стрибати дуже високо.",
-          "рівень": "A1",
-          "тема": "Рух і дії"
-        },
-        {
-          "word": "hop",
-          "translate": "стрибати на одній нозі; підстрибувати",
-          "sentence": "Can you hop on one foot?",
-          "sentence_translate": "Ти вмієш стрибати на одній нозі?",
-          "рівень": "A1",
-          "тема": "Рух і дії"
         }
       ]
     },
@@ -389,14 +373,6 @@
           "тема": "Ігри та іграшки"
         },
         {
-          "word": "sledge",
-          "translate": "санчата; кататися на санчатах",
-          "sentence": "We took our sledge to the snowy hill.",
-          "sentence_translate": "Ми взяли санчата й пішли на засніжений пагорб.",
-          "рівень": "A2",
-          "тема": "Зимові розваги"
-        },
-        {
           "word": "snowball",
           "translate": "сніжка",
           "sentence": "He threw a snowball at the tree.",
@@ -419,6 +395,30 @@
           "sentence_translate": "Діти граються на гойдалці.",
           "рівень": "A2",
           "тема": "Ігри та іграшки"
+        },
+        {
+          "word": "competition",
+          "translate": "змагання; конкурс",
+          "sentence": "Our school is having a drawing competition.",
+          "sentence_translate": "У нашій школі проходить конкурс малюнків.",
+          "рівень": "A2",
+          "тема": "Змагання"
+        },
+        {
+          "word": "enter a competition",
+          "translate": "брати участь у конкурсі; подавати заявку на конкурс",
+          "sentence": "I want to enter the drawing competition.",
+          "sentence_translate": "Я хочу взяти участь у конкурсі малюнків.",
+          "рівень": "A2",
+          "тема": "Змагання"
+        },
+        {
+          "word": "prize",
+          "translate": "приз; нагорода",
+          "sentence": "She won first prize in the drawing competition.",
+          "sentence_translate": "Вона здобула першу нагороду на конкурсі малюнків.",
+          "рівень": "A2",
+          "тема": "Змагання"
         }
       ]
     },
@@ -696,6 +696,22 @@
           "sentence_translate": "Вона загорнула подарунок у барвистий папір.",
           "рівень": "B1",
           "тема": "Основні дієслова"
+        },
+        {
+          "word": "contest",
+          "translate": "конкурс; змагання",
+          "sentence": "She won a singing contest at school.",
+          "sentence_translate": "Вона виграла шкільний конкурс співу.",
+          "рівень": "B1",
+          "тема": "Змагання"
+        },
+        {
+          "word": "competition judge",
+          "translate": "суддя змагання; член журі",
+          "sentence": "The judges chose the winner of the photography competition.",
+          "sentence_translate": "Судді обрали переможця фотоконкурсу.",
+          "рівень": "B1",
+          "тема": "Змагання"
         }
       ]
     }

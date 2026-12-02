@@ -9,7 +9,12 @@
     "Основні дієслова",
     "Люди",
     "Послуги та можливості",
-    "Послуги"
+    "Послуги",
+    "Безпека",
+    "Закон і порядок",
+    "Правила",
+    "Документи",
+    "Транспорт і пересування"
   ],
   "folders": [
     {
@@ -650,6 +655,14 @@
           "тема": "Відпочинок і подорожі"
         },
         {
+          "word": "abroad",
+          "translate": "за кордоном; за кордон",
+          "sentence": "My sister hopes to study abroad next year.",
+          "sentence_translate": "Моя сестра сподівається навчатися за кордоном наступного року.",
+          "рівень": "B1",
+          "тема": "Відпочинок і подорожі"
+        },
+        {
           "word": "approach",
           "translate": "наближатися; підходити",
           "sentence": "We slowed down as we approached the village.",
@@ -800,6 +813,94 @@
           "sentence_translate": "Ми були задоволені обслуговуванням у готелі.",
           "рівень": "B1",
           "тема": "Послуги"
+        },
+        {
+          "word": "danger",
+          "translate": "небезпека",
+          "sentence": "The warning sign tells visitors about the danger.",
+          "sentence_translate": "Попереджувальний знак повідомляє відвідувачам про небезпеку.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "declare",
+          "translate": "оголошувати; заявляти; декларувати",
+          "sentence": "You must declare certain goods at customs.",
+          "sentence_translate": "Деякі товари потрібно декларувати на митниці.",
+          "рівень": "B1",
+          "тема": "Закон і порядок"
+        },
+        {
+          "word": "limit",
+          "translate": "межа; обмеження; обмежувати",
+          "sentence": "There is a limit of two bags per passenger.",
+          "sentence_translate": "Кожен пасажир може взяти не більше двох сумок.",
+          "рівень": "B1",
+          "тема": "Правила"
+        },
+        {
+          "word": "passport",
+          "translate": "паспорт; закордонний паспорт",
+          "sentence": "Check that your passport is still valid before booking.",
+          "sentence_translate": "Перевір, чи твій паспорт досі чинний, перш ніж бронювати.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "rescue",
+          "translate": "порятунок; рятувати",
+          "sentence": "The team rescued two climbers during the storm.",
+          "sentence_translate": "Команда врятувала двох альпіністів під час бурі.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "safely",
+          "translate": "безпечно; благополучно",
+          "sentence": "Please let us know when you arrive safely.",
+          "sentence_translate": "Будь ласка, повідом нам, коли благополучно дістанешся.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "security",
+          "translate": "безпека; охорона",
+          "sentence": "Airport security checked our bags before the flight.",
+          "sentence_translate": "Служба безпеки аеропорту перевірила наші сумки перед польотом.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "visa",
+          "translate": "віза",
+          "sentence": "You may need a visa to visit that country.",
+          "sentence_translate": "Для відвідування тієї країни тобі може знадобитися віза.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "warn",
+          "translate": "попереджати; застерігати",
+          "sentence": "The guide warned us not to go too close to the cliff.",
+          "sentence_translate": "Провідник застеріг нас не підходити надто близько до урвища.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "delay",
+          "translate": "затримка; затримувати; відкладати",
+          "sentence": "Heavy snow caused a delay of two hours.",
+          "sentence_translate": "Сильний сніг спричинив затримку на дві години.",
+          "рівень": "B1",
+          "тема": "Транспорт і пересування"
+        },
+        {
+          "word": "delayed",
+          "translate": "затриманий; відкладений",
+          "sentence": "Our flight was delayed because of thick fog.",
+          "sentence_translate": "Наш рейс затримали через густий туман.",
+          "рівень": "B1",
+          "тема": "Транспорт і пересування"
         }
       ]
     }

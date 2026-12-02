@@ -11,7 +11,9 @@
     "Температура та відчуття",
     "Рух і дії",
     "Доступність",
-    "Особисті дані"
+    "Особисті дані",
+    "Безпека",
+    "Техніка та пристрої"
   ],
   "folders": [
     {
@@ -714,6 +716,30 @@
           "sentence_translate": "В анкеті запитують твій вік і стать.",
           "рівень": "B1",
           "тема": "Особисті дані"
+        },
+        {
+          "word": "emergency",
+          "translate": "надзвичайна ситуація; невідкладний випадок",
+          "sentence": "Keep this number in case of an emergency.",
+          "sentence_translate": "Збережи цей номер на випадок надзвичайної ситуації.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "prevent",
+          "translate": "запобігати; перешкоджати",
+          "sentence": "A helmet can help prevent serious head injuries.",
+          "sentence_translate": "Шолом може допомогти запобігти серйозним травмам голови.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "hairdryer",
+          "translate": "фен",
+          "sentence": "There is a hairdryer in the hotel bathroom.",
+          "sentence_translate": "У ванній кімнаті готелю є фен.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
         }
       ]
     }

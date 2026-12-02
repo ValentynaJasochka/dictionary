@@ -144,14 +144,6 @@
           "тема": "Музика"
         },
         {
-          "word": "film star",
-          "translate": "кінозірка",
-          "sentence": "My favourite film star is in this film.",
-          "sentence_translate": "У цьому фільмі знімається моя улюблена кінозірка.",
-          "рівень": "A1",
-          "тема": "Кіно"
-        },
-        {
           "word": "movie",
           "translate": "фільм (американська назва)",
           "sentence": "We watch a funny movie together.",
@@ -166,6 +158,14 @@
           "sentence_translate": "Моя сестра хоче стати попзіркою.",
           "рівень": "A1",
           "тема": "Музика"
+        },
+        {
+          "word": "film star",
+          "translate": "кінозірка",
+          "sentence": "My favourite film star is in this film.",
+          "sentence_translate": "У цьому фільмі знімається моя улюблена кінозірка.",
+          "рівень": "A1",
+          "тема": "Кіно"
         }
       ]
     },
@@ -456,22 +456,6 @@
           "sentence_translate": "Мультфільм розповідає історію сміливого молодого лева.",
           "рівень": "B1",
           "тема": "Кіно"
-        },
-        {
-          "word": "castle",
-          "translate": "замок; фортеця",
-          "sentence": "The castle was built more than five hundred years ago.",
-          "sentence_translate": "Замок побудували понад п’ятсот років тому.",
-          "рівень": "B1",
-          "тема": "Історія"
-        },
-        {
-          "word": "CD",
-          "translate": "компакт-диск",
-          "sentence": "She bought a CD of her favourite band’s new album.",
-          "sentence_translate": "Вона купила компакт-диск із новим альбомом улюбленого гурту.",
-          "рівень": "B1",
-          "тема": "Музика"
         },
         {
           "word": "chapter",
@@ -1280,14 +1264,6 @@
           "sentence_translate": "У фільму незабутній саундтрек.",
           "рівень": "B1",
           "тема": "Музика"
-        },
-        {
-          "word": "star",
-          "translate": "зірка; зоря; знаменитість",
-          "sentence": "The film stars answered questions after the performance.",
-          "sentence_translate": "Кінозірки відповідали на запитання після показу.",
-          "рівень": "B1",
-          "тема": "Кіно"
         },
         {
           "word": "statue",

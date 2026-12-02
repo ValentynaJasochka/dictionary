@@ -4,7 +4,8 @@
     "Основні дієслова",
     "Рух і дії",
     "Зміни",
-    "Спосіб дії"
+    "Спосіб дії",
+    "Техніка та пристрої"
   ],
   "folders": [
     {
@@ -249,6 +250,22 @@
           "sentence_translate": "Будь ласка, почекай мене біля дверей.",
           "рівень": "A1",
           "тема": "Основні дієслова"
+        },
+        {
+          "word": "hide",
+          "translate": "ховати; ховатися",
+          "sentence": "The kitten likes to hide under the bed.",
+          "sentence_translate": "Кошеня любить ховатися під ліжком.",
+          "рівень": "A1",
+          "тема": "Рух і дії"
+        },
+        {
+          "word": "fall",
+          "translate": "падати",
+          "sentence": "Leaves fall from the trees in autumn.",
+          "sentence_translate": "Восени листя падає з дерев.",
+          "рівень": "A1",
+          "тема": "Рух і дії"
         }
       ]
     },
@@ -358,6 +375,38 @@
           "sentence_translate": "Не торкайся гарячої духовки.",
           "рівень": "A2",
           "тема": "Рух і дії"
+        },
+        {
+          "word": "appear",
+          "translate": "з’являтися",
+          "sentence": "Stars appear in the sky at night.",
+          "sentence_translate": "Уночі на небі з’являються зорі.",
+          "рівень": "A2",
+          "тема": "Основні дієслова"
+        },
+        {
+          "word": "disappear",
+          "translate": "зникати",
+          "sentence": "The sun disappeared behind a cloud.",
+          "sentence_translate": "Сонце зникло за хмарою.",
+          "рівень": "A2",
+          "тема": "Основні дієслова"
+        },
+        {
+          "word": "turn off",
+          "translate": "вимикати",
+          "sentence": "Please turn off the light before you leave.",
+          "sentence_translate": "Будь ласка, вимкни світло перед виходом.",
+          "рівень": "A2",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "turn on",
+          "translate": "вмикати",
+          "sentence": "Can you turn on the radio?",
+          "sentence_translate": "Можеш увімкнути радіо?",
+          "рівень": "A2",
+          "тема": "Техніка та пристрої"
         }
       ]
     },
@@ -531,6 +580,70 @@
           "sentence_translate": "Будь обережний, щоб не порвати сторінку.",
           "рівень": "B1",
           "тема": "Рух і дії"
+        },
+        {
+          "word": "bite",
+          "translate": "кусати; вкусити",
+          "sentence": "Be careful, because that dog may bite.",
+          "sentence_translate": "Будь обережний, бо той собака може вкусити.",
+          "рівень": "B1",
+          "тема": "Рух і дії"
+        },
+        {
+          "word": "bury",
+          "translate": "закопувати; ховати; поховати",
+          "sentence": "The dog tried to bury a bone in the garden.",
+          "sentence_translate": "Собака намагався закопати кістку в саду.",
+          "рівень": "B1",
+          "тема": "Рух і дії"
+        },
+        {
+          "word": "escape",
+          "translate": "тікати; рятуватися; уникати",
+          "sentence": "The cat managed to escape through an open window.",
+          "sentence_translate": "Котові вдалося втекти через відчинене вікно.",
+          "рівень": "B1",
+          "тема": "Рух і дії"
+        },
+        {
+          "word": "get down",
+          "translate": "спускатися; пригинатися",
+          "sentence": "The cat climbed the tree but could not get down.",
+          "sentence_translate": "Кіт виліз на дерево, але не зміг спуститися.",
+          "рівень": "B1",
+          "тема": "Рух і дії"
+        },
+        {
+          "word": "float",
+          "translate": "плавати на поверхні; триматися на воді",
+          "sentence": "The empty bottle floated on the surface of the lake.",
+          "sentence_translate": "Порожня пляшка плавала на поверхні озера.",
+          "рівень": "B1",
+          "тема": "Рух і дії"
+        },
+        {
+          "word": "delete",
+          "translate": "видаляти; стирати",
+          "sentence": "Do not delete the file until you have saved a copy.",
+          "sentence_translate": "Не видаляй файл, доки не збережеш копію.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "dial",
+          "translate": "набирати номер телефону",
+          "sentence": "Dial the number shown on the screen.",
+          "sentence_translate": "Набери номер, показаний на екрані.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
+        },
+        {
+          "word": "dial up",
+          "translate": "підключатися до мережі через телефонну лінію",
+          "sentence": "The old computer had to dial up to connect to the internet.",
+          "sentence_translate": "Старому комп’ютеру доводилося підключатися до інтернету через телефонну лінію.",
+          "рівень": "B1",
+          "тема": "Техніка та пристрої"
         }
       ]
     }

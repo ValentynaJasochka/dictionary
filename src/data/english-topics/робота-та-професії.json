@@ -192,14 +192,6 @@
           "тема": "Професії"
         },
         {
-          "word": "actor",
-          "translate": "актор",
-          "sentence": "The actor answered questions after the performance.",
-          "sentence_translate": "Актор відповідав на запитання після вистави.",
-          "рівень": "B1",
-          "тема": "Професії"
-        },
-        {
           "word": "actress",
           "translate": "акторка",
           "sentence": "The actress played the queen in the film.",
@@ -240,26 +232,10 @@
           "тема": "Професії"
         },
         {
-          "word": "artist",
-          "translate": "митець; художник; художниця",
-          "sentence": "The artist uses bright colours in her paintings.",
-          "sentence_translate": "Художниця використовує яскраві кольори у своїх картинах.",
-          "рівень": "B1",
-          "тема": "Професії"
-        },
-        {
           "word": "assistant",
           "translate": "помічник; помічниця; продавець-консультант",
           "sentence": "The shop assistant helped me choose a jacket.",
           "sentence_translate": "Продавець-консультант допоміг мені вибрати куртку.",
-          "рівень": "B1",
-          "тема": "Професії"
-        },
-        {
-          "word": "astronaut",
-          "translate": "астронавт; космонавт",
-          "sentence": "The astronaut described life on the space station.",
-          "sentence_translate": "Астронавт розповів про життя на космічній станції.",
           "рівень": "B1",
           "тема": "Професії"
         },
@@ -316,14 +292,6 @@
           "translate": "керівник; керівниця; начальник",
           "sentence": "My boss agreed to let me leave early.",
           "sentence_translate": "Мій керівник дозволив мені піти раніше.",
-          "рівень": "B1",
-          "тема": "Робота"
-        },
-        {
-          "word": "business",
-          "translate": "бізнес; справа; підприємство",
-          "sentence": "She wants to start her own business after university.",
-          "sentence_translate": "Вона хоче відкрити власну справу після університету.",
           "рівень": "B1",
           "тема": "Робота"
         },
@@ -472,14 +440,6 @@
           "тема": "Робота"
         },
         {
-          "word": "designer",
-          "translate": "дизайнер; дизайнерка",
-          "sentence": "The designer showed us her latest collection.",
-          "sentence_translate": "Дизайнерка показала нам свою найновішу колекцію.",
-          "рівень": "B1",
-          "тема": "Професії"
-        },
-        {
           "word": "detective",
           "translate": "детектив; слідчий",
           "sentence": "The detective asked witnesses about the missing painting.",
@@ -504,26 +464,10 @@
           "тема": "Професії"
         },
         {
-          "word": "DJ (disc jockey)",
-          "translate": "діджей; диск-жокей",
-          "sentence": "The DJ played music from several different countries.",
-          "sentence_translate": "Діджей ставив музику з кількох різних країн.",
-          "рівень": "B1",
-          "тема": "Професії"
-        },
-        {
           "word": "doctor / Dr",
           "translate": "лікар; доктор (також титул Dr)",
           "sentence": "Dr Smith is the doctor who treated my ankle.",
           "sentence_translate": "Доктор Сміт — лікар, який лікував мою щиколотку.",
-          "рівень": "B1",
-          "тема": "Професії"
-        },
-        {
-          "word": "Dr / doctor",
-          "translate": "доктор; лікар (Dr — скорочений титул)",
-          "sentence": "Dr Brown works as a doctor at the local hospital.",
-          "sentence_translate": "Доктор Браун працює лікарем у місцевій лікарні.",
           "рівень": "B1",
           "тема": "Професії"
         },
@@ -568,14 +512,6 @@
           "тема": "Робота"
         },
         {
-          "word": "engineer",
-          "translate": "інженер; інженерка",
-          "sentence": "The engineer explained how the new system works.",
-          "sentence_translate": "Інженер пояснив, як працює нова система.",
-          "рівень": "B1",
-          "тема": "Професії"
-        },
-        {
           "word": "experience",
           "translate": "досвід; враження; переживати; зазнавати",
           "sentence": "She has experience of working with young children.",
@@ -600,42 +536,10 @@
           "тема": "Професії"
         },
         {
-          "word": "factory",
-          "translate": "фабрика; завод",
-          "sentence": "The factory produces electrical equipment.",
-          "sentence_translate": "Завод виготовляє електрообладнання.",
-          "рівень": "B1",
-          "тема": "Робота"
-        },
-        {
-          "word": "farmer",
-          "translate": "фермер; фермерка",
-          "sentence": "The farmer grows vegetables for the local market.",
-          "sentence_translate": "Фермер вирощує овочі для місцевого ринку.",
-          "рівень": "B1",
-          "тема": "Професії"
-        },
-        {
-          "word": "field",
-          "translate": "поле; галузь; сфера діяльності",
-          "sentence": "She wants to work in the field of education.",
-          "sentence_translate": "Вона хоче працювати у сфері освіти.",
-          "рівень": "B1",
-          "тема": "Робота"
-        },
-        {
           "word": "film maker",
           "translate": "кінорежисер; кінематографіст",
           "sentence": "The film maker spent a year studying life in the desert.",
           "sentence_translate": "Кінематографіст провів рік, вивчаючи життя в пустелі.",
-          "рівень": "B1",
-          "тема": "Професії"
-        },
-        {
-          "word": "firefighter",
-          "translate": "пожежник; пожежниця",
-          "sentence": "The firefighter rescued a dog from the burning house.",
-          "sentence_translate": "Пожежник урятував собаку з палаючого будинку.",
           "рівень": "B1",
           "тема": "Професії"
         },
@@ -648,18 +552,10 @@
           "тема": "Робота"
         },
         {
-          "word": "full time",
+          "word": "full-time",
           "translate": "повний робочий день; на повну ставку",
           "sentence": "She works full time and studies in the evenings.",
           "sentence_translate": "Вона працює повний робочий день і навчається вечорами.",
-          "рівень": "B1",
-          "тема": "Робота"
-        },
-        {
-          "word": "full-time",
-          "translate": "штатний; із повною зайнятістю; очний",
-          "sentence": "He is looking for a full-time job near his home.",
-          "sentence_translate": "Він шукає роботу на повний робочий день поблизу дому.",
           "рівень": "B1",
           "тема": "Робота"
         },
@@ -744,34 +640,10 @@
           "тема": "Робота"
         },
         {
-          "word": "job",
-          "translate": "робота; посада; завдання",
-          "sentence": "He applied for a job at the local library.",
-          "sentence_translate": "Він подав заявку на роботу в місцевій бібліотеці.",
-          "рівень": "B1",
-          "тема": "Робота"
-        },
-        {
-          "word": "journalist",
-          "translate": "журналіст; журналістка",
-          "sentence": "The journalist interviewed local people about the new railway.",
-          "sentence_translate": "Журналіст розпитав місцевих жителів про нову залізницю.",
-          "рівень": "B1",
-          "тема": "Професії"
-        },
-        {
           "word": "keeper",
           "translate": "доглядач; охоронець; воротар",
           "sentence": "The keeper explained how the animals are fed.",
           "sentence_translate": "Доглядач пояснив, як годують тварин.",
-          "рівень": "B1",
-          "тема": "Професії"
-        },
-        {
-          "word": "lawyer",
-          "translate": "юрист; юристка; адвокат",
-          "sentence": "She asked a lawyer to check the contract.",
-          "sentence_translate": "Вона попросила юриста перевірити договір.",
           "рівень": "B1",
           "тема": "Професії"
         },
@@ -796,22 +668,6 @@
           "translate": "бібліотекар; бібліотекарка",
           "sentence": "The librarian helped me find a book about architecture.",
           "sentence_translate": "Бібліотекар допоміг мені знайти книжку про архітектуру.",
-          "рівень": "B1",
-          "тема": "Професії"
-        },
-        {
-          "word": "manager",
-          "translate": "керівник; менеджер",
-          "sentence": "The manager apologised for the delay.",
-          "sentence_translate": "Керівник вибачився за затримку.",
-          "рівень": "B1",
-          "тема": "Професії"
-        },
-        {
-          "word": "mechanic",
-          "translate": "механік; автомеханік",
-          "sentence": "The mechanic found a problem with the brakes.",
-          "sentence_translate": "Механік виявив несправність гальм.",
           "рівень": "B1",
           "тема": "Професії"
         },
@@ -856,14 +712,6 @@
           "тема": "Робота"
         },
         {
-          "word": "office",
-          "translate": "офіс; кабінет; контора",
-          "sentence": "The office is closed during the lunch break.",
-          "sentence_translate": "Офіс зачинений під час обідньої перерви.",
-          "рівень": "B1",
-          "тема": "Робота"
-        },
-        {
           "word": "officer",
           "translate": "службовець; офіцер; посадова особа",
           "sentence": "A police officer helped us find the station.",
@@ -904,18 +752,10 @@
           "тема": "Професії"
         },
         {
-          "word": "part time",
+          "word": "part-time",
           "translate": "неповний робочий день; на неповну ставку",
           "sentence": "She works part time while studying at college.",
           "sentence_translate": "Вона працює неповний робочий день під час навчання в коледжі.",
-          "рівень": "B1",
-          "тема": "Робота"
-        },
-        {
-          "word": "part-time",
-          "translate": "з неповною зайнятістю; неповного дня",
-          "sentence": "He found a part-time job at the local café.",
-          "sentence_translate": "Він знайшов роботу з неповною зайнятістю в місцевому кафе.",
           "рівень": "B1",
           "тема": "Робота"
         },
@@ -928,34 +768,10 @@
           "тема": "Професії"
         },
         {
-          "word": "photographer",
-          "translate": "фотограф; фотографка",
-          "sentence": "The photographer asked everyone to stand closer together.",
-          "sentence_translate": "Фотограф попросив усіх стати ближче одне до одного.",
-          "рівень": "B1",
-          "тема": "Професії"
-        },
-        {
-          "word": "pilot",
-          "translate": "пілот; пілотеса",
-          "sentence": "The pilot announced that we would land soon.",
-          "sentence_translate": "Пілот оголосив, що ми скоро приземлимося.",
-          "рівень": "B1",
-          "тема": "Професії"
-        },
-        {
           "word": "poet",
           "translate": "поет; поетеса",
           "sentence": "The poet wrote about life in the countryside.",
           "sentence_translate": "Поет писав про життя в сільській місцевості.",
-          "рівень": "B1",
-          "тема": "Професії"
-        },
-        {
-          "word": "police officer",
-          "translate": "поліцейський; поліцейська",
-          "sentence": "A police officer directed traffic near the accident.",
-          "sentence_translate": "Поліцейський регулював рух біля місця аварії.",
           "рівень": "B1",
           "тема": "Професії"
         },
@@ -1108,14 +924,6 @@
           "translate": "виходити на пенсію; завершувати кар’єру",
           "sentence": "He plans to retire next year and travel more.",
           "sentence_translate": "Він планує вийти на пенсію наступного року й більше подорожувати.",
-          "рівень": "B1",
-          "тема": "Робота"
-        },
-        {
-          "word": "run",
-          "translate": "бігти; бігати; керувати; працювати",
-          "sentence": "Her family runs a small guest-house near the beach.",
-          "sentence_translate": "Її родина керує маленьким гостьовим будинком біля пляжу.",
           "рівень": "B1",
           "тема": "Робота"
         },
@@ -1296,28 +1104,12 @@
           "тема": "Професії"
         },
         {
-          "word": "waiter",
-          "translate": "офіціант",
-          "sentence": "The waiter recommended a local dish.",
-          "sentence_translate": "Офіціант порекомендував місцеву страву.",
-          "рівень": "B1",
-          "тема": "Професії"
-        },
-        {
           "word": "waitress",
           "translate": "офіціантка",
           "sentence": "The waitress brought us the menu and some water.",
           "sentence_translate": "Офіціантка принесла нам меню й воду.",
           "рівень": "B1",
           "тема": "Професії"
-        },
-        {
-          "word": "work",
-          "translate": "робота; праця; працювати; діяти",
-          "sentence": "The new booking system works well.",
-          "sentence_translate": "Нова система бронювання добре працює.",
-          "рівень": "B1",
-          "тема": "Робота"
         },
         {
           "word": "worker",
@@ -1342,6 +1134,22 @@
           "sentence_translate": "Письменниця відповіла на запитання про свій найновіший роман.",
           "рівень": "B1",
           "тема": "Професії"
+        },
+        {
+          "word": "run a business",
+          "translate": "керувати бізнесом; вести справу",
+          "sentence": "Her family runs a small guest-house near the beach.",
+          "sentence_translate": "Її родина керує маленьким гостьовим будинком біля пляжу.",
+          "рівень": "B1",
+          "тема": "Робота"
+        },
+        {
+          "word": "field of work",
+          "translate": "сфера діяльності; професійна галузь",
+          "sentence": "She wants to work in the field of education.",
+          "sentence_translate": "Вона хоче працювати у сфері освіти.",
+          "рівень": "B1",
+          "тема": "Робота"
         },
         {
           "word": "farming",

@@ -1,14 +1,11 @@
 {
-  "name": "Світ та географія",
+  "name": "Географія та ландшафти",
   "sourceTopics": [
     "Географія",
     "Країни та символи",
     "Сільське господарство",
     "Відпочинок і подорожі",
-    "Природа",
-    "Основні дієслова",
-    "Місто",
-    "Рух і дії"
+    "Природа"
   ],
   "folders": [
     {
@@ -71,14 +68,6 @@
           "тема": "Природа"
         },
         {
-          "word": "sun",
-          "translate": "сонце",
-          "sentence": "The sun is shining.",
-          "sentence_translate": "Сонце світить.",
-          "рівень": "A1",
-          "тема": "Природа"
-        },
-        {
           "word": "countryside",
           "translate": "сільська місцевість",
           "sentence": "My grandparents live in the countryside.",
@@ -119,14 +108,6 @@
           "тема": "Природа"
         },
         {
-          "word": "ice",
-          "translate": "лід",
-          "sentence": "There is ice on the lake.",
-          "sentence_translate": "На озері є лід.",
-          "рівень": "A1",
-          "тема": "Природа"
-        },
-        {
           "word": "jungle",
           "translate": "джунглі",
           "sentence": "Monkeys live in the jungle.",
@@ -139,14 +120,6 @@
           "translate": "озеро",
           "sentence": "We swim in the lake in summer.",
           "sentence_translate": "Ми плаваємо в озері влітку.",
-          "рівень": "A1",
-          "тема": "Природа"
-        },
-        {
-          "word": "moon",
-          "translate": "місяць (небесне тіло)",
-          "sentence": "The moon is bright tonight.",
-          "sentence_translate": "Сьогодні вночі місяць яскравий.",
           "рівень": "A1",
           "тема": "Природа"
         },
@@ -167,22 +140,6 @@
           "тема": "Природа"
         },
         {
-          "word": "sky",
-          "translate": "небо",
-          "sentence": "There are no clouds in the sky.",
-          "sentence_translate": "На небі немає хмар.",
-          "рівень": "A1",
-          "тема": "Природа"
-        },
-        {
-          "word": "star",
-          "translate": "зірка; зоря",
-          "sentence": "I can see a bright star in the sky.",
-          "sentence_translate": "Я бачу яскраву зорю на небі.",
-          "рівень": "A1",
-          "тема": "Природа"
-        },
-        {
           "word": "waterfall",
           "translate": "водоспад",
           "sentence": "We can see a waterfall in the forest.",
@@ -195,6 +152,22 @@
           "translate": "хвиля; помах рукою",
           "sentence": "A big wave hits the boat.",
           "sentence_translate": "Велика хвиля б’є в човен.",
+          "рівень": "A1",
+          "тема": "Природа"
+        },
+        {
+          "word": "moon",
+          "translate": "місяць (небесне тіло)",
+          "sentence": "The moon is bright tonight.",
+          "sentence_translate": "Сьогодні вночі місяць яскравий.",
+          "рівень": "A1",
+          "тема": "Природа"
+        },
+        {
+          "word": "star",
+          "translate": "зірка; зоря",
+          "sentence": "I can see a bright star in the sky.",
+          "sentence_translate": "Я бачу яскраву зорю на небі.",
           "рівень": "A1",
           "тема": "Природа"
         }
@@ -276,14 +249,6 @@
           "тема": "Географія"
         },
         {
-          "word": "castle",
-          "translate": "замок; фортеця",
-          "sentence": "We visited an old castle on our trip.",
-          "sentence_translate": "Під час поїздки ми відвідали старий замок.",
-          "рівень": "A2",
-          "тема": "Відпочинок і подорожі"
-        },
-        {
           "word": "view",
           "translate": "краєвид; вид",
           "sentence": "There is a beautiful view from our hotel window.",
@@ -330,22 +295,6 @@
           "sentence_translate": "Через ліс тече маленький струмок.",
           "рівень": "A2",
           "тема": "Природа"
-        },
-        {
-          "word": "appear",
-          "translate": "з’являтися",
-          "sentence": "Stars appear in the sky at night.",
-          "sentence_translate": "Уночі на небі з’являються зорі.",
-          "рівень": "A2",
-          "тема": "Основні дієслова"
-        },
-        {
-          "word": "disappear",
-          "translate": "зникати",
-          "sentence": "The sun disappeared behind a cloud.",
-          "sentence_translate": "Сонце зникло за хмарою.",
-          "рівень": "A2",
-          "тема": "Основні дієслова"
         }
       ]
     },
@@ -423,14 +372,6 @@
           "sentence_translate": "Село розташоване біля гирла річки.",
           "рівень": "B1",
           "тема": "Географія"
-        },
-        {
-          "word": "neighbourhood",
-          "translate": "район; околиця; сусідство",
-          "sentence": "The neighbourhood has several parks and good public transport.",
-          "sentence_translate": "У районі є кілька парків і добре працює громадський транспорт.",
-          "рівень": "B1",
-          "тема": "Місто"
         },
         {
           "word": "northeast",
@@ -529,14 +470,6 @@
           "тема": "Географія"
         },
         {
-          "word": "abroad",
-          "translate": "за кордоном; за кордон",
-          "sentence": "My sister hopes to study abroad next year.",
-          "sentence_translate": "Моя сестра сподівається навчатися за кордоном наступного року.",
-          "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
-        },
-        {
           "word": "seaside",
           "translate": "морське узбережжя; приморська місцевість",
           "sentence": "We spent a relaxing weekend at the seaside.",
@@ -549,14 +482,6 @@
           "translate": "берег річки",
           "sentence": "We sat on the bank of the river and had a picnic.",
           "sentence_translate": "Ми сіли на березі річки й влаштували пікнік.",
-          "рівень": "B1",
-          "тема": "Природа"
-        },
-        {
-          "word": "earth",
-          "translate": "земля; ґрунт; Земля (планета)",
-          "sentence": "The earth was too dry to plant the flowers.",
-          "sentence_translate": "Ґрунт був надто сухий, щоб саджати квіти.",
           "рівень": "B1",
           "тема": "Природа"
         },
@@ -601,60 +526,12 @@
           "тема": "Природа"
         },
         {
-          "word": "shade",
-          "translate": "тінь; затінок; відтінок",
-          "sentence": "We sat in the shade of a large tree.",
-          "sentence_translate": "Ми сіли в затінку великого дерева.",
-          "рівень": "B1",
-          "тема": "Природа"
-        },
-        {
-          "word": "shadow",
-          "translate": "тінь від предмета або людини",
-          "sentence": "The building cast a long shadow across the road.",
-          "sentence_translate": "Будівля відкидала довгу тінь через дорогу.",
-          "рівень": "B1",
-          "тема": "Природа"
-        },
-        {
-          "word": "shine",
-          "translate": "сяяти; світити; блищати",
-          "sentence": "The sun was shining when we reached the coast.",
-          "sentence_translate": "Коли ми дісталися узбережжя, світило сонце.",
-          "рівень": "B1",
-          "тема": "Природа"
-        },
-        {
-          "word": "sunrise",
-          "translate": "схід сонця; світанок",
-          "sentence": "We got up early to watch the sunrise over the sea.",
-          "sentence_translate": "Ми встали рано, щоб подивитися на схід сонця над морем.",
-          "рівень": "B1",
-          "тема": "Природа"
-        },
-        {
-          "word": "sunset",
-          "translate": "захід сонця",
-          "sentence": "The view from the hill was beautiful at sunset.",
-          "sentence_translate": "Краєвид із пагорба був гарним на заході сонця.",
-          "рівень": "B1",
-          "тема": "Природа"
-        },
-        {
           "word": "underwater",
           "translate": "підводний",
           "sentence": "The documentary includes beautiful underwater scenes.",
           "sentence_translate": "Документальний фільм містить гарні підводні сцени.",
           "рівень": "B1",
           "тема": "Природа"
-        },
-        {
-          "word": "float",
-          "translate": "плавати на поверхні; триматися на воді",
-          "sentence": "The empty bottle floated on the surface of the lake.",
-          "sentence_translate": "Порожня пляшка плавала на поверхні озера.",
-          "рівень": "B1",
-          "тема": "Рух і дії"
         }
       ]
     }

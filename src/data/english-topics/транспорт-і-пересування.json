@@ -4,6 +4,8 @@
     "Транспорт і пересування",
     "Сільське господарство",
     "Основні дієслова",
+    "Безпека",
+    "Документи",
     "Гроші"
   ],
   "folders": [
@@ -52,7 +54,7 @@
         },
         {
           "word": "drive",
-          "translate": "керувати автомобілем; їхати за кермом",
+          "translate": "керувати автомобілем; їхати за кермом; поїздка автомобілем",
           "sentence": "My mum can drive a car.",
           "sentence_translate": "Моя мама вміє керувати автомобілем.",
           "рівень": "A1",
@@ -108,7 +110,7 @@
         },
         {
           "word": "ride",
-          "translate": "їздити; кататися",
+          "translate": "їздити; кататися; поїздка; катання",
           "sentence": "I can ride a bike.",
           "sentence_translate": "Я вмію їздити на велосипеді.",
           "рівень": "A1",
@@ -139,22 +141,6 @@
           "тема": "Транспорт і пересування"
         },
         {
-          "word": "bus station",
-          "translate": "автостанція; автовокзал",
-          "sentence": "We meet at the bus station.",
-          "sentence_translate": "Ми зустрічаємося на автостанції.",
-          "рівень": "A1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "bus stop",
-          "translate": "автобусна зупинка",
-          "sentence": "The bus stop is next to the shop.",
-          "sentence_translate": "Автобусна зупинка поруч із магазином.",
-          "рівень": "A1",
-          "тема": "Транспорт і пересування"
-        },
-        {
           "word": "car park",
           "translate": "автостоянка; паркувальний майданчик",
           "sentence": "Our car is in the car park.",
@@ -167,14 +153,6 @@
           "translate": "встигнути на; сісти на (автобус, поїзд)",
           "sentence": "We catch the bus at eight.",
           "sentence_translate": "Ми сідаємо на автобус о восьмій.",
-          "рівень": "A1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "drive",
-          "translate": "поїздка автомобілем",
-          "sentence": "We go for a drive in the countryside.",
-          "sentence_translate": "Ми їдемо покататися автомобілем сільською місцевістю.",
           "рівень": "A1",
           "тема": "Транспорт і пересування"
         },
@@ -199,14 +177,6 @@
           "translate": "сідати (у транспорт)",
           "sentence": "We get on the bus at eight.",
           "sentence_translate": "Ми сідаємо в автобус о восьмій.",
-          "рівень": "A1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "ride",
-          "translate": "поїздка; катання",
-          "sentence": "We go for a bike ride in the park.",
-          "sentence_translate": "Ми їдемо кататися на велосипедах у парку.",
           "рівень": "A1",
           "тема": "Транспорт і пересування"
         },
@@ -413,34 +383,10 @@
           "тема": "Транспорт і пересування"
         },
         {
-          "word": "bicycle",
-          "translate": "велосипед",
-          "sentence": "Travelling by bicycle is good for the environment.",
-          "sentence_translate": "Пересування велосипедом корисне для довкілля.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "bike",
-          "translate": "велосипед; мотоцикл (розмовне)",
-          "sentence": "I bought a second-hand bike for my journey to work.",
-          "sentence_translate": "Я купив уживаний велосипед для поїздок на роботу.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
           "word": "board",
           "translate": "дошка; борт; сідати на транспорт",
           "sentence": "Passengers can board the plane in ten minutes.",
           "sentence_translate": "Пасажири зможуть сісти в літак за десять хвилин.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "boat",
-          "translate": "човен; судно",
-          "sentence": "We hired a boat to explore the lake.",
-          "sentence_translate": "Ми орендували човен, щоб дослідити озеро.",
           "рівень": "B1",
           "тема": "Транспорт і пересування"
         },
@@ -469,58 +415,10 @@
           "тема": "Транспорт і пересування"
         },
         {
-          "word": "bus",
-          "translate": "автобус",
-          "sentence": "We missed the last bus and had to take a taxi.",
-          "sentence_translate": "Ми пропустили останній автобус і мусили взяти таксі.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "bus station",
-          "translate": "автостанція; автовокзал",
-          "sentence": "The bus station is a ten-minute walk from here.",
-          "sentence_translate": "До автовокзалу звідси десять хвилин пішки.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "bus stop",
-          "translate": "автобусна зупинка",
-          "sentence": "There is a timetable at the bus stop.",
-          "sentence_translate": "На автобусній зупинці є розклад.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
           "word": "cab",
           "translate": "таксі",
           "sentence": "We took a cab because we were late.",
           "sentence_translate": "Ми взяли таксі, бо запізнювалися.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "car",
-          "translate": "автомобіль; машина",
-          "sentence": "We hired a car to explore the island.",
-          "sentence_translate": "Ми орендували автомобіль, щоб дослідити острів.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "car park",
-          "translate": "автостоянка; паркувальний майданчик (британська назва)",
-          "sentence": "There is a large car park behind the shopping centre.",
-          "sentence_translate": "За торговельним центром є велика автостоянка.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "catch",
-          "translate": "ловити; встигати на; підхоплювати",
-          "sentence": "We left early to catch the first train.",
-          "sentence_translate": "Ми вирушили рано, щоб встигнути на перший поїзд.",
           "рівень": "B1",
           "тема": "Транспорт і пересування"
         },
@@ -549,34 +447,10 @@
           "тема": "Транспорт і пересування"
         },
         {
-          "word": "cycle",
-          "translate": "велосипед; цикл; їздити на велосипеді",
-          "sentence": "We cycle to work when the weather is good.",
-          "sentence_translate": "Ми їздимо на роботу велосипедами, коли гарна погода.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
           "word": "cyclist",
           "translate": "велосипедист; велосипедистка",
           "sentence": "The cyclist stopped at the red light.",
           "sentence_translate": "Велосипедист зупинився на червоне світло.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "delay",
-          "translate": "затримка; затримувати; відкладати",
-          "sentence": "Heavy snow caused a delay of two hours.",
-          "sentence_translate": "Сильний сніг спричинив затримку на дві години.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "delayed",
-          "translate": "затриманий; відкладений",
-          "sentence": "Our flight was delayed because of thick fog.",
-          "sentence_translate": "Наш рейс затримали через густий туман.",
           "рівень": "B1",
           "тема": "Транспорт і пересування"
         },
@@ -597,30 +471,6 @@
           "тема": "Транспорт і пересування"
         },
         {
-          "word": "drive",
-          "translate": "їздити за кермом; керувати; поїздка автомобілем",
-          "sentence": "The drive to the coast took three hours.",
-          "sentence_translate": "Поїздка автомобілем до узбережжя зайняла три години.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "driver",
-          "translate": "водій",
-          "sentence": "The driver stopped to let the passengers off.",
-          "sentence_translate": "Водій зупинився, щоб висадити пасажирів.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "engine",
-          "translate": "двигун",
-          "sentence": "The mechanic checked the engine before our journey.",
-          "sentence_translate": "Механік перевірив двигун перед нашою поїздкою.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
           "word": "ferry",
           "translate": "пором",
           "sentence": "We took a ferry to the island.",
@@ -633,14 +483,6 @@
           "translate": "наповнювати повністю; заправляти",
           "sentence": "We stopped to fill up the car with petrol.",
           "sentence_translate": "Ми зупинилися, щоб повністю заправити машину бензином.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "fly",
-          "translate": "муха; літати; летіти",
-          "sentence": "We are going to fly to London next month.",
-          "sentence_translate": "Наступного місяця ми полетимо до Лондона.",
           "рівень": "B1",
           "тема": "Транспорт і пересування"
         },
@@ -669,34 +511,10 @@
           "тема": "Транспорт і пересування"
         },
         {
-          "word": "gas station",
-          "translate": "автозаправна станція (американська назва)",
-          "sentence": "There is a gas station just beyond the bridge.",
-          "sentence_translate": "Відразу за мостом є автозаправна станція.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
           "word": "get in",
           "translate": "заходити; сідати в автомобіль; прибувати",
           "sentence": "What time does your train get in?",
           "sentence_translate": "О котрій прибуває твій поїзд?",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "get off",
-          "translate": "виходити; сходити з транспорту",
-          "sentence": "We should get off the bus at the next stop.",
-          "sentence_translate": "Нам слід вийти з автобуса на наступній зупинці.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "get on",
-          "translate": "сідати в транспорт; одягати",
-          "sentence": "We got on the train just before the doors closed.",
-          "sentence_translate": "Ми сіли в поїзд перед самим зачиненням дверей.",
           "рівень": "B1",
           "тема": "Транспорт і пересування"
         },
@@ -713,14 +531,6 @@
           "translate": "кермо велосипеда або мотоцикла",
           "sentence": "Keep both hands on the handlebars while cycling.",
           "sentence_translate": "Під час їзди на велосипеді тримай обидві руки на кермі.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "helicopter",
-          "translate": "гелікоптер; вертоліт",
-          "sentence": "A helicopter carried the injured climber to hospital.",
-          "sentence_translate": "Гелікоптер доправив травмованого альпініста до лікарні.",
           "рівень": "B1",
           "тема": "Транспорт і пересування"
         },
@@ -749,42 +559,10 @@
           "тема": "Транспорт і пересування"
         },
         {
-          "word": "land",
-          "translate": "земля; суходіл; приземлятися",
-          "sentence": "The plane landed safely despite the strong wind.",
-          "sentence_translate": "Літак безпечно приземлився попри сильний вітер.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "lift",
-          "translate": "ліфт; підвезення; піднімати",
-          "sentence": "My colleague offered me a lift to the station.",
-          "sentence_translate": "Мій колега запропонував підвезти мене до вокзалу.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
           "word": "load",
           "translate": "вантаж; навантаження; велика кількість",
           "sentence": "The truck was carrying a heavy load of wood.",
           "sentence_translate": "Вантажівка перевозила важкий вантаж деревини.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "lorry",
-          "translate": "вантажівка (британська назва)",
-          "sentence": "The lorry delivered furniture to the new shop.",
-          "sentence_translate": "Вантажівка доставила меблі до нового магазину.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "motorbike",
-          "translate": "мотоцикл",
-          "sentence": "He wears a helmet whenever he rides his motorbike.",
-          "sentence_translate": "Він носить шолом щоразу, коли їздить на мотоциклі.",
           "рівень": "B1",
           "тема": "Транспорт і пересування"
         },
@@ -797,26 +575,10 @@
           "тема": "Транспорт і пересування"
         },
         {
-          "word": "motorway",
-          "translate": "автомагістраль",
-          "sentence": "We left the motorway at the next exit.",
-          "sentence_translate": "Ми з’їхали з автомагістралі на наступному з’їзді.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
           "word": "on foot",
           "translate": "пішки",
           "sentence": "The station is only ten minutes away on foot.",
           "sentence_translate": "До вокзалу всього десять хвилин пішки.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "park",
-          "translate": "парк; паркувати",
-          "sentence": "You can park your car behind the hotel.",
-          "sentence_translate": "Ти можеш припаркувати машину за готелем.",
           "рівень": "B1",
           "тема": "Транспорт і пересування"
         },
@@ -837,14 +599,6 @@
           "тема": "Транспорт і пересування"
         },
         {
-          "word": "passenger",
-          "translate": "пасажир; пасажирка",
-          "sentence": "Passengers should arrive at the gate thirty minutes before departure.",
-          "sentence_translate": "Пасажирам слід прибути до виходу на посадку за тридцять хвилин до вильоту.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
           "word": "pedestrian",
           "translate": "пішохід",
           "sentence": "Drivers must stop for pedestrians at this crossing.",
@@ -861,42 +615,10 @@
           "тема": "Транспорт і пересування"
         },
         {
-          "word": "petrol station",
-          "translate": "автозаправна станція (британська назва)",
-          "sentence": "The nearest petrol station is five kilometres away.",
-          "sentence_translate": "Найближча автозаправна станція за п’ять кілометрів звідси.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
           "word": "pick up",
           "translate": "піднімати; забирати когось або щось",
           "sentence": "I will pick you up outside the station at six.",
           "sentence_translate": "Я заберу тебе біля вокзалу о шостій.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "plane",
-          "translate": "літак",
-          "sentence": "The plane landed safely despite the fog.",
-          "sentence_translate": "Літак безпечно приземлився попри туман.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "platform",
-          "translate": "платформа; перон",
-          "sentence": "The train to London leaves from platform two.",
-          "sentence_translate": "Поїзд до Лондона вирушає з другої платформи.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "port",
-          "translate": "порт",
-          "sentence": "The ship arrived at the port early in the morning.",
-          "sentence_translate": "Корабель прибув до порту рано-вранці.",
           "рівень": "B1",
           "тема": "Транспорт і пересування"
         },
@@ -925,30 +647,6 @@
           "тема": "Транспорт і пересування"
         },
         {
-          "word": "railway",
-          "translate": "залізниця (британська назва)",
-          "sentence": "A new railway will make the journey much quicker.",
-          "sentence_translate": "Нова залізниця значно скоротить час поїздки.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "ride",
-          "translate": "поїздка; катання; їздити; їхати верхи",
-          "sentence": "We went for a bike ride along the coast.",
-          "sentence_translate": "Ми поїхали кататися на велосипедах уздовж узбережжя.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "road",
-          "translate": "дорога; шлях",
-          "sentence": "The road was closed because of the flood.",
-          "sentence_translate": "Дорогу перекрили через повінь.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
           "word": "roundabout",
           "translate": "кільцева розв’язка; круговий рух",
           "sentence": "Take the second exit at the roundabout.",
@@ -973,14 +671,6 @@
           "тема": "Транспорт і пересування"
         },
         {
-          "word": "ship",
-          "translate": "корабель; судно",
-          "sentence": "The ship carried passengers to the island.",
-          "sentence_translate": "Корабель перевозив пасажирів на острів.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
           "word": "signal",
           "translate": "сигнал; подавати сигнал",
           "sentence": "The driver signalled before turning left.",
@@ -997,42 +687,10 @@
           "тема": "Транспорт і пересування"
         },
         {
-          "word": "station",
-          "translate": "станція; вокзал",
-          "sentence": "We agreed to meet outside the station at noon.",
-          "sentence_translate": "Ми домовилися зустрітися біля вокзалу опівдні.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "subway",
-          "translate": "метро (американська назва); підземний перехід",
-          "sentence": "We took the subway to the city centre.",
-          "sentence_translate": "Ми поїхали на метро до центру міста.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
           "word": "take off",
           "translate": "злітати; знімати одяг",
           "sentence": "The plane took off an hour late.",
           "sentence_translate": "Літак злетів із запізненням на годину.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "taxi",
-          "translate": "таксі",
-          "sentence": "We shared a taxi to reduce the cost of the journey.",
-          "sentence_translate": "Ми поїхали разом на таксі, щоб зменшити вартість поїздки.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "traffic",
-          "translate": "дорожній рух; транспорт на дорозі",
-          "sentence": "There was heavy traffic near the city centre.",
-          "sentence_translate": "Біля центру міста був інтенсивний дорожній рух.",
           "рівень": "B1",
           "тема": "Транспорт і пересування"
         },
@@ -1069,14 +727,6 @@
           "тема": "Транспорт і пересування"
         },
         {
-          "word": "truck",
-          "translate": "вантажівка (американська назва)",
-          "sentence": "The truck delivered supplies to the village.",
-          "sentence_translate": "Вантажівка доставила припаси до села.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
           "word": "trunk",
           "translate": "багажник автомобіля (американська назва)",
           "sentence": "Put your suitcase in the trunk of the car.",
@@ -1097,14 +747,6 @@
           "translate": "поворот; бічна дорога",
           "sentence": "Take the second turning on the left.",
           "sentence_translate": "Зверни на другому повороті ліворуч.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "tyre",
-          "translate": "шина (британське написання)",
-          "sentence": "The mechanic replaced the damaged tyre.",
-          "sentence_translate": "Механік замінив пошкоджену шину.",
           "рівень": "B1",
           "тема": "Транспорт і пересування"
         },
@@ -1133,28 +775,76 @@
           "тема": "Транспорт і пересування"
         },
         {
-          "word": "way",
-          "translate": "шлях; дорога; спосіб",
-          "sentence": "Can you show me the quickest way to the museum?",
-          "sentence_translate": "Можеш показати мені найкоротший шлях до музею?",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
-          "word": "wheel",
-          "translate": "колесо; кермо",
-          "sentence": "The mechanic checked each wheel before our journey.",
-          "sentence_translate": "Механік перевірив кожне колесо перед нашою поїздкою.",
-          "рівень": "B1",
-          "тема": "Транспорт і пересування"
-        },
-        {
           "word": "windscreen",
           "translate": "лобове скло автомобіля (британська назва)",
           "sentence": "The windscreen was covered with ice in the morning.",
           "sentence_translate": "Уранці лобове скло було вкрите льодом.",
           "рівень": "B1",
           "тема": "Транспорт і пересування"
+        },
+        {
+          "word": "to park",
+          "translate": "паркувати; паркуватися",
+          "sentence": "You can park your car behind the hotel.",
+          "sentence_translate": "Ти можеш припаркувати машину за готелем.",
+          "рівень": "B1",
+          "тема": "Транспорт і пересування"
+        },
+        {
+          "word": "accident",
+          "translate": "нещасний випадок; аварія",
+          "sentence": "There was a car accident near the station.",
+          "sentence_translate": "Біля вокзалу сталася автомобільна аварія.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "seat belt",
+          "translate": "ремінь безпеки",
+          "sentence": "Please fasten your seat belt before we leave.",
+          "sentence_translate": "Будь ласка, пристебни ремінь безпеки, перш ніж ми вирушимо.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "crash",
+          "translate": "аварія; зіткнення; розбиватися; зазнавати збою",
+          "sentence": "No one was injured in the crash.",
+          "sentence_translate": "В аварії ніхто не постраждав.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "driving licence",
+          "translate": "посвідчення водія",
+          "sentence": "You need a valid driver’s licence to rent a car.",
+          "sentence_translate": "Щоб орендувати автомобіль, потрібне чинне посвідчення водія.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "fasten",
+          "translate": "застібати; закріплювати",
+          "sentence": "Please fasten your seat belt before take-off.",
+          "sentence_translate": "Будь ласка, пристебни ремінь безпеки перед зльотом.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "licence",
+          "translate": "ліцензія; дозвіл; посвідчення",
+          "sentence": "You need a licence to drive this type of vehicle.",
+          "sentence_translate": "Щоб керувати таким транспортним засобом, потрібне посвідчення.",
+          "рівень": "B1",
+          "тема": "Документи"
+        },
+        {
+          "word": "look out",
+          "translate": "стерегтися; бути обережним",
+          "sentence": "Look out! There is a bicycle coming behind you.",
+          "sentence_translate": "Обережно! Позаду тебе їде велосипед.",
+          "рівень": "B1",
+          "тема": "Безпека"
         },
         {
           "word": "fare",

@@ -1,7 +1,18 @@
 const rules = require('./manual-topic-rules.json');
 
+const findOverride = entry => (rules.entryOverrides || []).find(rule =>
+  rule.sourceTopics.includes(entry['тема']) && rule.words.includes(entry.word) &&
+  (!rule.levels || rule.levels.includes(entry['рівень'])));
+const isManagedEntry = entry => rules.sourceTopics.includes(entry['тема']) || !!findOverride(entry);
+
 // null excludes an unlisted curated entry; undefined leaves other topics alone.
 function curateEntry(entry) {
+  const override = findOverride(entry);
+  if (override) {
+    if (!override.topic) return null;
+    const level = entry['рівень'] === 'Pre A1' ? 'A1' : entry['рівень'];
+    return { topic: override.topic, additionalTopics: [], entry: { ...entry, 'рівень': level, ...override.entry } };
+  }
   if (!rules.sourceTopics.includes(entry['тема'])) return undefined;
   const scope = rules.scopes.find(scope => scope.sourceTopics.includes(entry['тема']));
   if (!scope) throw new Error(`Missing curation scope: ${entry['тема']}`);
@@ -26,8 +37,10 @@ function curateEntry(entry) {
 // Reconcile moved words with existing entries in the same destination topic.
 // Only relocated words are affected; unrelated senses and other vocabulary stay intact.
 function deduplicateRelocatedWords(topic) {
-  const movedWords = new Set(rules.scopes.flatMap(scope =>
-    Object.values(scope.relocations?.[topic.name] || {}).flat()).map(word => word.toLowerCase()));
+  const movedWords = new Set([
+    ...rules.scopes.flatMap(scope => Object.values(scope.relocations?.[topic.name] || {}).flat()),
+    ...(rules.entryOverrides || []).filter(rule => rule.topic === topic.name && rule.entry?.word).map(rule => rule.entry.word),
+  ].map(word => word.toLowerCase()));
   const seen = new Set();
   topic.folders.forEach(folder => {
     folder.words = folder.words.filter(entry => {
@@ -42,4 +55,4 @@ function deduplicateRelocatedWords(topic) {
   return topic;
 }
 
-module.exports = { rules, curateEntry, deduplicateRelocatedWords };
+module.exports = { rules, curateEntry, deduplicateRelocatedWords, isManagedEntry };

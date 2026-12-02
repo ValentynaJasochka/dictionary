@@ -1,5 +1,5 @@
 {
-  "name": "Характер, емоції та поведінка",
+  "name": "Емоції та особистість",
   "sourceTopics": [
     "Характер",
     "Емоції та вподобання",
@@ -30,7 +30,7 @@
         },
         {
           "word": "favourite",
-          "translate": "улюблений",
+          "translate": "улюблений; улюбленець",
           "sentence": "What is your favourite animal?",
           "sentence_translate": "Яка твоя улюблена тварина?",
           "рівень": "A1",
@@ -46,7 +46,7 @@
         },
         {
           "word": "like",
-          "translate": "подобатися; любити; як; схожий на",
+          "translate": "подобатися; любити",
           "sentence": "I like reading books.",
           "sentence_translate": "Мені подобається читати книжки.",
           "рівень": "A1",
@@ -54,7 +54,7 @@
         },
         {
           "word": "love",
-          "translate": "любити; кохати",
+          "translate": "любити; кохати; любов; кохання",
           "sentence": "I love my family.",
           "sentence_translate": "Я люблю свою родину.",
           "рівень": "A1",
@@ -118,7 +118,7 @@
         },
         {
           "word": "cry",
-          "translate": "плакати",
+          "translate": "плакати; плач; кричати",
           "sentence": "The baby starts to cry.",
           "sentence_translate": "Немовля починає плакати.",
           "рівень": "A1",
@@ -327,26 +327,10 @@
           "тема": "Емоції та вподобання"
         },
         {
-          "word": "afraid",
-          "translate": "наляканий; той, що боїться",
-          "sentence": "She is afraid of flying, but she wants to travel.",
-          "sentence_translate": "Вона боїться літати, але хоче подорожувати.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
-        },
-        {
           "word": "amazed",
           "translate": "вражений; дуже здивований",
           "sentence": "We were amazed by the beautiful view.",
           "sentence_translate": "Ми були вражені гарним краєвидом.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
-        },
-        {
-          "word": "angry",
-          "translate": "сердитий; злий",
-          "sentence": "She was angry because someone had broken her phone.",
-          "sentence_translate": "Вона сердилася, бо хтось зламав її телефон.",
           "рівень": "B1",
           "тема": "Емоції та вподобання"
         },
@@ -407,26 +391,10 @@
           "тема": "Поведінка"
         },
         {
-          "word": "bored",
-          "translate": "знуджений; той, кому нудно",
-          "sentence": "I got bored while waiting for the delayed train.",
-          "sentence_translate": "Мені стало нудно, поки я чекав на поїзд, що запізнювався.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
-        },
-        {
           "word": "bossy",
           "translate": "владний; схильний командувати",
           "sentence": "He can be bossy when we work in a group.",
           "sentence_translate": "Він іноді любить командувати, коли ми працюємо в групі.",
-          "рівень": "B1",
-          "тема": "Характер"
-        },
-        {
-          "word": "brave",
-          "translate": "сміливий; хоробрий",
-          "sentence": "It was brave of her to speak in front of such a large audience.",
-          "sentence_translate": "З її боку було сміливо виступити перед такою великою аудиторією.",
           "рівень": "B1",
           "тема": "Характер"
         },
@@ -437,22 +405,6 @@
           "sentence_translate": "Намагайся зберігати спокій перед співбесідою.",
           "рівень": "B1",
           "тема": "Емоції та вподобання"
-        },
-        {
-          "word": "careful",
-          "translate": "обережний; уважний",
-          "sentence": "Be careful when you cross this busy road.",
-          "sentence_translate": "Будь обережний, коли переходиш цю жваву дорогу.",
-          "рівень": "B1",
-          "тема": "Поведінка"
-        },
-        {
-          "word": "carefully",
-          "translate": "обережно; уважно; ретельно",
-          "sentence": "Read the instructions carefully before you begin.",
-          "sentence_translate": "Уважно прочитай інструкції, перш ніж починати.",
-          "рівень": "B1",
-          "тема": "Поведінка"
         },
         {
           "word": "careless",
@@ -517,14 +469,6 @@
           "sentence_translate": "Жорстоко завдавати тваринам болю заради розваги.",
           "рівень": "B1",
           "тема": "Характер"
-        },
-        {
-          "word": "cry",
-          "translate": "крик; плач; плакати; кричати",
-          "sentence": "We heard a cry for help from the river.",
-          "sentence_translate": "Ми почули крик про допомогу з боку річки.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
         },
         {
           "word": "curious",
@@ -623,22 +567,6 @@
           "тема": "Емоції та вподобання"
         },
         {
-          "word": "enjoy",
-          "translate": "насолоджуватися; отримувати задоволення від",
-          "sentence": "I enjoy learning about other cultures.",
-          "sentence_translate": "Мені подобається дізнаватися про інші культури.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
-        },
-        {
-          "word": "excited",
-          "translate": "схвильований; радісно збуджений",
-          "sentence": "The children were excited about their first flight.",
-          "sentence_translate": "Діти з радісним хвилюванням чекали на свій перший політ.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
-        },
-        {
           "word": "excitement",
           "translate": "хвилювання; захоплення",
           "sentence": "There was great excitement before the final match.",
@@ -651,14 +579,6 @@
           "translate": "хотіти; мати бажання (розмовне)",
           "sentence": "Do you fancy going for a walk after dinner?",
           "sentence_translate": "Хочеш піти на прогулянку після вечері?",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
-        },
-        {
-          "word": "favourite",
-          "translate": "улюблений; улюбленець; фаворит",
-          "sentence": "This café is a favourite with local students.",
-          "sentence_translate": "Це кафе — одне з улюблених місць місцевих студентів.",
           "рівень": "B1",
           "тема": "Емоції та вподобання"
         },
@@ -695,26 +615,10 @@
           "тема": "Емоції та вподобання"
         },
         {
-          "word": "friendly",
-          "translate": "привітний; доброзичливий; дружній",
-          "sentence": "The staff were friendly and answered all our questions.",
-          "sentence_translate": "Працівники були привітні й відповіли на всі наші запитання.",
-          "рівень": "B1",
-          "тема": "Характер"
-        },
-        {
           "word": "frighten",
           "translate": "лякати",
           "sentence": "The sudden noise frightened the children.",
           "sentence_translate": "Раптовий шум налякав дітей.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
-        },
-        {
-          "word": "frightened",
-          "translate": "наляканий",
-          "sentence": "She was frightened when she could not find the path.",
-          "sentence_translate": "Вона злякалася, коли не змогла знайти стежку.",
           "рівень": "B1",
           "тема": "Емоції та вподобання"
         },
@@ -791,36 +695,12 @@
           "тема": "Емоції та вподобання"
         },
         {
-          "word": "happy",
-          "translate": "щасливий; радий; задоволений",
-          "sentence": "I am happy with the progress I have made.",
-          "sentence_translate": "Я задоволений своїм прогресом.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
-        },
-        {
-          "word": "hate",
-          "translate": "ненавидіти; дуже не любити",
-          "sentence": "I hate being late for appointments.",
-          "sentence_translate": "Я дуже не люблю запізнюватися на зустрічі.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
-        },
-        {
           "word": "honest",
           "translate": "чесний; щирий",
           "sentence": "Please give me your honest opinion of my work.",
           "sentence_translate": "Будь ласка, вислови свою чесну думку про мою роботу.",
           "рівень": "B1",
           "тема": "Характер"
-        },
-        {
-          "word": "hope",
-          "translate": "надія; сподіватися",
-          "sentence": "We hope to finish the project by Friday.",
-          "sentence_translate": "Ми сподіваємося закінчити проєкт до п’ятниці.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
         },
         {
           "word": "hopeful",
@@ -839,8 +719,8 @@
           "тема": "Характер"
         },
         {
-          "word": "hurt",
-          "translate": "боліти; травмувати; ображати; травмований",
+          "word": "hurt someone's feelings",
+          "translate": "ображати чиїсь почуття",
           "sentence": "His comment hurt my feelings.",
           "sentence_translate": "Його коментар образив мої почуття.",
           "рівень": "B1",
@@ -879,14 +759,6 @@
           "тема": "Емоції та вподобання"
         },
         {
-          "word": "interested",
-          "translate": "зацікавлений",
-          "sentence": "I am interested in joining the evening course.",
-          "sentence_translate": "Я зацікавлений у тому, щоб записатися на вечірній курс.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
-        },
-        {
           "word": "jealous",
           "translate": "ревнивий; заздрісний",
           "sentence": "He felt jealous of his friend’s success.",
@@ -903,22 +775,6 @@
           "тема": "Емоції та вподобання"
         },
         {
-          "word": "laugh",
-          "translate": "сміх; сміятися",
-          "sentence": "Her funny story made everyone laugh.",
-          "sentence_translate": "Її кумедна історія всіх розсмішила.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
-        },
-        {
-          "word": "lazy",
-          "translate": "лінивий; ледачий; розслаблений",
-          "sentence": "We spent a lazy afternoon reading in the garden.",
-          "sentence_translate": "Ми провели неспішну другу половину дня за читанням у саду.",
-          "рівень": "B1",
-          "тема": "Характер"
-        },
-        {
           "word": "lonely",
           "translate": "самотній",
           "sentence": "He felt lonely when he first moved abroad.",
@@ -931,14 +787,6 @@
           "translate": "з нетерпінням чекати",
           "sentence": "I look forward to meeting your family.",
           "sentence_translate": "Я з нетерпінням чекаю на знайомство з твоєю родиною.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
-        },
-        {
-          "word": "love",
-          "translate": "любов; кохання; любити",
-          "sentence": "Her love of music inspired her to learn the violin.",
-          "sentence_translate": "Любов до музики надихнула її навчитися грати на скрипці.",
           "рівень": "B1",
           "тема": "Емоції та вподобання"
         },
@@ -1007,18 +855,10 @@
           "тема": "Емоції та вподобання"
         },
         {
-          "word": "please",
-          "translate": "будь ласка; радувати; задовольняти",
+          "word": "please someone",
+          "translate": "радувати когось; догоджати комусь",
           "sentence": "The good results pleased both the students and the teacher.",
           "sentence_translate": "Гарні результати порадували і учнів, і вчителя.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
-        },
-        {
-          "word": "pleased",
-          "translate": "задоволений; радий",
-          "sentence": "I am pleased with the progress I have made.",
-          "sentence_translate": "Я задоволений своїм прогресом.",
           "рівень": "B1",
           "тема": "Емоції та вподобання"
         },
@@ -1037,14 +877,6 @@
           "sentence_translate": "Працівник рецепції був ввічливим, навіть коли гості скаржилися.",
           "рівень": "B1",
           "тема": "Характер"
-        },
-        {
-          "word": "prefer",
-          "translate": "віддавати перевагу",
-          "sentence": "I prefer staying in small guest-houses to large hotels.",
-          "sentence_translate": "Я віддаю перевагу проживанню в маленьких гостьових будинках, а не великих готелях.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
         },
         {
           "word": "proud",
@@ -1109,14 +941,6 @@
           "sentence_translate": "Неввічливо перебивати людину, яка говорить.",
           "рівень": "B1",
           "тема": "Поведінка"
-        },
-        {
-          "word": "sad",
-          "translate": "сумний; засмучений",
-          "sentence": "I was sad to hear that the course had ended.",
-          "sentence_translate": "Мені було сумно дізнатися, що курс закінчився.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
         },
         {
           "word": "satisfied",
@@ -1191,28 +1015,12 @@
           "тема": "Характер"
         },
         {
-          "word": "smile",
-          "translate": "усмішка; усміхатися",
-          "sentence": "The receptionist greeted us with a friendly smile.",
-          "sentence_translate": "Працівниця рецепції зустріла нас дружньою усмішкою.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
-        },
-        {
           "word": "sociable",
           "translate": "товариський; комунікабельний",
           "sentence": "She is sociable and enjoys meeting new people.",
           "sentence_translate": "Вона товариська й любить знайомитися з новими людьми.",
           "рівень": "B1",
           "тема": "Характер"
-        },
-        {
-          "word": "sorry",
-          "translate": "той, хто шкодує; засмучений; вибач",
-          "sentence": "I am sorry that I could not attend the meeting.",
-          "sentence_translate": "Мені шкода, що я не зміг бути на зустрічі.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
         },
         {
           "word": "stressed",
@@ -1231,42 +1039,10 @@
           "тема": "Характер"
         },
         {
-          "word": "surprise",
-          "translate": "сюрприз; несподіванка; дивувати",
-          "sentence": "Her visit was a pleasant surprise.",
-          "sentence_translate": "Її візит став приємною несподіванкою.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
-        },
-        {
-          "word": "surprised",
-          "translate": "здивований",
-          "sentence": "We were surprised by how quickly the town had changed.",
-          "sentence_translate": "Ми були здивовані тим, як швидко змінилося місто.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
-        },
-        {
           "word": "terrified",
           "translate": "дуже наляканий; нажаханий",
           "sentence": "She was terrified when she heard the loud crash.",
           "sentence_translate": "Вона дуже злякалася, коли почула гучний гуркіт.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
-        },
-        {
-          "word": "unfriendly",
-          "translate": "непривітний; недружній",
-          "sentence": "The receptionist seemed unfriendly at first.",
-          "sentence_translate": "Спочатку працівник рецепції здавався непривітним.",
-          "рівень": "B1",
-          "тема": "Характер"
-        },
-        {
-          "word": "unhappy",
-          "translate": "нещасний; засмучений; незадоволений",
-          "sentence": "She was unhappy with the quality of the service.",
-          "sentence_translate": "Вона була незадоволена якістю обслуговування.",
           "рівень": "B1",
           "тема": "Емоції та вподобання"
         },
@@ -1279,26 +1055,10 @@
           "тема": "Емоції та вподобання"
         },
         {
-          "word": "unkind",
-          "translate": "недобрий; недоброзичливий",
-          "sentence": "It was unkind to laugh at his mistake.",
-          "sentence_translate": "Було недобре сміятися з його помилки.",
-          "рівень": "B1",
-          "тема": "Характер"
-        },
-        {
           "word": "upset",
           "translate": "засмучений; схвильований",
           "sentence": "He was upset when the trip was cancelled.",
           "sentence_translate": "Він засмутився, коли поїздку скасували.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
-        },
-        {
-          "word": "want",
-          "translate": "хотіти; бажати",
-          "sentence": "I want to improve my English before travelling abroad.",
-          "sentence_translate": "Я хочу покращити англійську перед подорожжю за кордон.",
           "рівень": "B1",
           "тема": "Емоції та вподобання"
         },
@@ -1317,22 +1077,6 @@
           "sentence_translate": "Бронювання заздалегідь було розсудливим рішенням.",
           "рівень": "B1",
           "тема": "Характер"
-        },
-        {
-          "word": "wish",
-          "translate": "бажання; бажати; шкодувати, що щось не так",
-          "sentence": "I wish I could speak English more confidently.",
-          "sentence_translate": "Шкода, що я не можу говорити англійською впевненіше.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
-        },
-        {
-          "word": "worried",
-          "translate": "стурбований; занепокоєний",
-          "sentence": "We were worried when the bus did not arrive.",
-          "sentence_translate": "Ми занепокоїлися, коли автобус не прибув.",
-          "рівень": "B1",
-          "тема": "Емоції та вподобання"
         },
         {
           "word": "worry",

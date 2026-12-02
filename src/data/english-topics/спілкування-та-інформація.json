@@ -247,14 +247,6 @@
           "тема": "Спілкування"
         },
         {
-          "word": "wave",
-          "translate": "махати рукою",
-          "sentence": "We wave to our friends.",
-          "sentence_translate": "Ми махаємо друзям рукою.",
-          "рівень": "A1",
-          "тема": "Спілкування"
-        },
-        {
           "word": "well",
           "translate": "ну; що ж (вступне слово)",
           "sentence": "Well, let’s go home now.",
@@ -371,6 +363,14 @@
           "translate": "текстове повідомлення; надсилати повідомлення",
           "sentence": "I text my dad after school.",
           "sentence_translate": "Я надсилаю татові повідомлення після школи.",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "wave a hand",
+          "translate": "махати рукою",
+          "sentence": "We wave a hand to say hello.",
+          "sentence_translate": "Ми махаємо рукою, щоб привітатися.",
           "рівень": "A1",
           "тема": "Спілкування"
         }
@@ -849,14 +849,6 @@
           "тема": "Спілкування"
         },
         {
-          "word": "channel",
-          "translate": "канал (телевізійний або водний)",
-          "sentence": "This channel shows documentaries about nature.",
-          "sentence_translate": "Цей канал показує документальні фільми про природу.",
-          "рівень": "B1",
-          "тема": "Засоби масової інформації"
-        },
-        {
           "word": "chat",
           "translate": "розмова; чат; розмовляти",
           "sentence": "We had a short chat while waiting for the bus.",
@@ -1053,14 +1045,6 @@
           "translate": "турбувати; заважати; порушувати спокій",
           "sentence": "Please do not disturb me while I am studying.",
           "sentence_translate": "Будь ласка, не заважай мені, поки я навчаюся.",
-          "рівень": "B1",
-          "тема": "Спілкування"
-        },
-        {
-          "word": "email",
-          "translate": "електронна пошта; електронний лист; надсилати електронною поштою",
-          "sentence": "Please email me the details of the meeting.",
-          "sentence_translate": "Будь ласка, надішли мені подробиці зустрічі електронною поштою.",
           "рівень": "B1",
           "тема": "Спілкування"
         },
@@ -1609,14 +1593,6 @@
           "тема": "Спілкування"
         },
         {
-          "word": "phone",
-          "translate": "телефон; телефонувати",
-          "sentence": "Please phone the office if your train is delayed.",
-          "sentence_translate": "Будь ласка, зателефонуй до офісу, якщо твій поїзд затримується.",
-          "рівень": "B1",
-          "тема": "Спілкування"
-        },
-        {
           "word": "podcast",
           "translate": "подкаст",
           "sentence": "I listen to an English podcast on my way to work.",
@@ -1719,14 +1695,6 @@
           "sentence_translate": "Будь ласка, заповни цю анкету про свої враження.",
           "рівень": "B1",
           "тема": "Інформація"
-        },
-        {
-          "word": "radio",
-          "translate": "радіо; радіоприймач",
-          "sentence": "I heard the weather forecast on the radio.",
-          "sentence_translate": "Я почув прогноз погоди по радіо.",
-          "рівень": "B1",
-          "тема": "Засоби масової інформації"
         },
         {
           "word": "recommend",
@@ -1961,14 +1929,6 @@
           "тема": "Засоби масової інформації"
         },
         {
-          "word": "telephone",
-          "translate": "телефон; телефонувати",
-          "sentence": "She telephoned the hotel to confirm the reservation.",
-          "sentence_translate": "Вона зателефонувала до готелю, щоб підтвердити бронювання.",
-          "рівень": "B1",
-          "тема": "Спілкування"
-        },
-        {
           "word": "television (TV)",
           "translate": "телевізор; телебачення",
           "sentence": "We watched the final on television.",
@@ -2077,14 +2037,6 @@
           "translate": "голос",
           "sentence": "I recognised her voice on the phone.",
           "sentence_translate": "Я впізнав її голос у телефоні.",
-          "рівень": "B1",
-          "тема": "Спілкування"
-        },
-        {
-          "word": "wave",
-          "translate": "хвиля; помах; махати рукою",
-          "sentence": "She waved goodbye as the train left the station.",
-          "sentence_translate": "Вона помахала на прощання, коли поїзд вирушив із вокзалу.",
           "рівень": "B1",
           "тема": "Спілкування"
         },

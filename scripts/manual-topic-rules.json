@@ -42,7 +42,56 @@
     "Спосіб дії",
     "Природа",
     "Довкілля",
-    "Сільське господарство"
+    "Сільське господарство",
+    "Суспільство",
+    "Закон і порядок",
+    "Безпека",
+    "Правила",
+    "Справедливість",
+    "Документи",
+    "Сім’я",
+    "Стосунки",
+    "Дружба",
+    "Знайомство",
+    "Допомога",
+    "Підтримка",
+    "Турбота",
+    "Спільні дії",
+    "Погода",
+    "Пори року",
+    "Природні явища",
+    "Температура",
+    "Думки та ідеї",
+    "Пам’ять",
+    "Увага",
+    "Вибір",
+    "Дії та рішення",
+    "Планування",
+    "Цілі та плани",
+    "Досягнення",
+    "Можливості",
+    "Імовірність",
+    "Удача",
+    "Причини й наслідки",
+    "Проблеми",
+    "Наука",
+    "Наука і техніка",
+    "Техніка та пристрої",
+    "Космос",
+    "Енергія",
+    "Спорт",
+    "Змагання",
+    "Характер",
+    "Емоції та вподобання",
+    "Поведінка",
+    "Оцінка вчинків",
+    "Самостійність",
+    "Спосіб життя",
+    "Тварини",
+    "Транспорт і пересування",
+    "Робота",
+    "Професії",
+    "Керування"
   ],
   "topics": {
     "Місто та місцевість": {
@@ -63,7 +112,8 @@
         "police station",
         "post office",
         "skyscraper",
-        "hotel"
+        "hotel",
+        "castle"
       ],
       "B1": [
         "area",
@@ -76,10 +126,11 @@
         "pavement",
         "rebuild",
         "square",
-        "tower"
+        "tower",
+        "neighbourhood"
       ]
     },
-    "Світ та географія": {
+    "Географія та ландшафти": {
       "A1": [
         "island",
         "mountain",
@@ -96,7 +147,6 @@
         "ocean",
         "south",
         "west",
-        "castle",
         "view"
       ],
       "B1": [
@@ -109,7 +159,6 @@
         "continent",
         "eastern",
         "mouth of a river",
-        "neighbourhood",
         "northeast",
         "northern",
         "northwest",
@@ -122,7 +171,6 @@
         "steep",
         "valley",
         "western",
-        "abroad",
         "seaside"
       ]
     },
@@ -206,7 +254,8 @@
         "tourist",
         "tourist information centre",
         "unpack",
-        "visit"
+        "visit",
+        "abroad"
       ]
     },
     "Дозвілля": {
@@ -257,7 +306,6 @@
         "join",
         "magazine",
         "puzzle",
-        "sledge",
         "snowball",
         "snowman",
         "swing"
@@ -437,7 +485,8 @@
         "roof",
         "seat",
         "stairs",
-        "upstairs"
+        "upstairs",
+        "shower"
       ],
       "A2": [
         "bin",
@@ -486,7 +535,6 @@
         "frame",
         "freezer",
         "furniture",
-        "ground",
         "heater",
         "heating",
         "hut",
@@ -525,7 +573,8 @@
         "vase",
         "wallet",
         "wardrobe",
-        "washing machine"
+        "washing machine",
+        "ground floor"
       ]
     },
     "Розпорядок дня та рутина": {
@@ -542,7 +591,6 @@
         "get dressed",
         "get undressed",
         "get up",
-        "shower",
         "wake (up)"
       ],
       "A2": [
@@ -864,7 +912,9 @@
         "move",
         "need",
         "take",
-        "wait"
+        "wait",
+        "hide",
+        "fall"
       ],
       "A2": [
         "begin",
@@ -879,7 +929,9 @@
         "pull",
         "push",
         "search",
-        "touch"
+        "touch",
+        "appear",
+        "disappear"
       ],
       "B1": [
         "become",
@@ -902,21 +954,38 @@
         "stay behind",
         "step forward/back(wards)/out",
         "step over/in/on/out of (sth)",
-        "tear"
+        "tear",
+        "bite",
+        "bury",
+        "escape",
+        "get down",
+        "float"
       ]
     },
-    "Довкілля та екологія": {
+    "Рослини та екологія": {
       "A1": [
         "flower",
         "tree",
         "grass",
-        "grow",
         "leaf/leaves",
-        "plant"
+        "plant",
+        "grow plants",
+        "daisy",
+        "tulip",
+        "sunflower",
+        "lily",
+        "cactus",
+        "palm tree"
       ],
       "A2": [
         "air",
-        "environment"
+        "environment",
+        "oak",
+        "pine",
+        "birch",
+        "maple",
+        "bamboo",
+        "mint"
       ],
       "B1": [
         "bottle bank",
@@ -926,7 +995,6 @@
         "die",
         "environmental",
         "global warming",
-        "green",
         "kill",
         "litter",
         "natural",
@@ -937,8 +1005,1047 @@
         "recycling",
         "rose",
         "waste",
+        "wildlife",
+        "soil",
+        "eco-friendly",
+        "fern",
+        "moss",
+        "willow",
+        "lavender",
+        "orchid",
+        "rosemary"
+      ]
+    },
+    "Закон та суспільство": {
+      "A1": [
+        "dangerous",
+        "helmet",
+        "safe"
+      ],
+      "A2": [
+        "court",
+        "judge",
+        "lawyer",
+        "citizen",
+        "voter",
+        "mayor",
+        "council",
+        "minister",
+        "parliament",
+        "political party",
+        "community",
+        "public service",
+        "legal",
+        "illegal",
+        "election day",
+        "public meeting",
+        "local government",
+        "human rights",
+        "equality",
+        "justice"
+      ],
+      "B1": [
+        "allow",
+        "army",
+        "arrest",
+        "break in",
+        "copy",
+        "crime",
+        "criminal",
+        "document",
+        "election",
+        "fair chance",
+        "fill in",
+        "forbidden",
+        "form",
+        "generation",
+        "government",
+        "ID card",
+        "identification",
+        "international",
+        "jail",
+        "law",
+        "national",
+        "organisation",
+        "permission",
+        "permit",
+        "permitted",
+        "photocopy",
+        "police",
+        "political",
+        "politics",
+        "population",
+        "president",
+        "prison",
+        "prisoner",
+        "prohibited",
+        "public",
+        "register",
+        "registration",
+        "legal right",
+        "rob",
+        "rule",
+        "sign",
+        "signature",
+        "social",
+        "society",
+        "steal",
+        "thief",
+        "unfair",
+        "vote",
+        "written"
+      ]
+    },
+    "Сім’я та стосунки": {
+      "A1": [
+        "brother",
+        "cousin",
+        "dad",
+        "family",
+        "father",
+        "friend",
+        "grandfather",
+        "grandma",
+        "grandmother",
+        "grandpa",
+        "mother",
+        "mum",
+        "name",
+        "sister",
+        "aunt",
+        "be called",
+        "daughter",
+        "granddaughter",
+        "grandparent",
+        "grandson",
+        "parent",
+        "son",
+        "uncle"
+      ],
+      "A2": [
+        "husband",
+        "look after",
+        "married",
+        "together",
+        "wife",
+        "older",
+        "younger",
+        "oldest",
+        "youngest",
+        "same age"
+      ],
+      "B1": [
+        "accompany",
+        "assist",
+        "babysit",
+        "birth",
+        "boyfriend",
+        "break up",
+        "bring up",
+        "by name",
+        "call for",
+        "care",
+        "charity",
+        "elder",
+        "encourage",
+        "enemy",
+        "engaged",
+        "favour",
+        "fight",
+        "forgive",
+        "friendship",
+        "get along (with)",
+        "get on (with)",
+        "girlfriend",
+        "grand(d)ad",
+        "grandchild",
+        "granny",
+        "honeymoon",
+        "hug",
+        "in love",
+        "kiss",
+        "marriage",
+        "marry",
+        "mate",
+        "nephew",
+        "niece",
+        "partner",
+        "penfriend",
+        "pregnant",
+        "raise",
+        "relation",
+        "relationship",
+        "relative",
+        "rely (on)",
+        "respect",
+        "romance",
+        "romantic",
+        "share",
+        "split up",
+        "support",
+        "take care of",
+        "take part (in)",
+        "trust",
+        "twin",
+        "volunteer"
+      ]
+    },
+    "Погода та клімат": {
+      "A1": [
+        "cloud",
+        "cloudy",
+        "hot weather",
+        "rain",
+        "rainbow",
+        "snow",
+        "sunny",
+        "weather",
+        "wind",
+        "windy"
+      ],
+      "A2": [
+        "autumn",
+        "fog",
+        "foggy",
+        "spring",
+        "storm",
+        "summer",
+        "warm weather",
+        "winter"
+      ],
+      "B1": [
+        "blow",
+        "breeze",
+        "climate",
+        "cool weather",
+        "temperature drop",
+        "flood",
+        "weather forecast",
+        "freeze",
+        "freezing",
+        "gale",
+        "heat",
+        "humid",
+        "icy",
+        "lightning",
+        "mild",
+        "snowfall",
+        "sunshine",
+        "air temperature",
+        "thunder",
+        "thunderstorm"
+      ]
+    },
+    "Мислення та планування": {
+      "A1": [
+        "idea",
+        "what is the matter?",
+        "think"
+      ],
+      "A2": [
+        "believe",
+        "decide",
+        "forget",
+        "guess",
+        "instead",
+        "lucky",
+        "perhaps",
+        "problem",
+        "remember",
+        "sure"
+      ],
+      "B1": [
+        "achieve",
+        "achievement",
+        "action",
+        "in advance",
+        "affect",
+        "aim",
+        "ambition",
+        "appointment",
+        "approve",
+        "arrange",
+        "arrangement",
+        "attempt",
+        "base on",
+        "because of",
+        "make a booking",
+        "cancel",
+        "certain",
+        "challenge",
+        "chance",
+        "choice",
+        "conclusion",
+        "confirm",
+        "consider",
+        "damage",
+        "decision",
+        "depend (on/upon)",
+        "difficulty",
+        "doubt",
+        "due to",
+        "effect",
+        "effort",
+        "expect",
+        "fail",
+        "fault",
+        "focus (sth) on/upon sth/sb",
+        "fortunately",
+        "gain",
+        "give up",
+        "go for",
+        "hopefully",
+        "imagine",
+        "impossible",
+        "improvement",
+        "influence",
+        "instead of",
+        "intend",
+        "keep on",
+        "likely",
+        "list",
+        "luck",
+        "luckily",
+        "maybe",
+        "memory",
+        "opinion",
+        "opportunity",
+        "option",
+        "organise",
+        "pass",
+        "personally",
+        "plan",
+        "possibility",
+        "possible",
+        "postpone",
+        "predict",
+        "preparation",
+        "probably",
+        "progress",
+        "purpose",
+        "put off",
+        "realise",
+        "reality",
+        "reason",
+        "remind",
+        "result",
+        "reward",
+        "exam score",
+        "select",
+        "solution",
+        "solve",
+        "succeed",
+        "success",
+        "successful",
+        "suppose",
+        "thought",
+        "trouble",
+        "unable",
+        "unlikely",
+        "unlucky",
+        "unsure",
+        "wonder"
+      ]
+    },
+    "Наука й технології": {
+      "A1": [
+        "camera",
+        "clock",
+        "computer",
+        "keyboard",
+        "computer mouse",
+        "phone",
+        "radio",
+        "robot",
+        "tablet",
+        "television / TV",
+        "app",
+        "CD",
+        "DVD",
+        "email",
+        "internet",
+        "laptop",
+        "machine",
+        "video",
+        "website"
+      ],
+      "A2": [
+        "channel",
+        "Earth",
+        "file",
+        "flashlight",
+        "online",
+        "planet",
+        "rocket",
+        "screen",
+        "outer space",
+        "spaceship",
+        "telephone",
+        "torch",
+        "wifi",
+        "science"
+      ],
+      "B1": [
+        "answerphone",
+        "at / @",
+        "attach",
+        "battery",
+        "bug",
+        "button",
+        "cable",
+        "CD player",
+        "cell phone",
+        "chatroom",
+        "click",
+        "connect",
+        "connection",
+        "digital",
+        "disk",
+        "discovery",
+        "dot",
+        "download",
+        "drag",
+        "DVD player",
+        "electric",
+        "electrical",
+        "electricity",
+        "electronic",
+        "enter a password",
+        "experiment",
+        "fax",
+        "folder",
+        "graphics",
+        "hand-held",
+        "hardware",
+        "headphones",
+        "homepage",
+        "ink",
+        "install",
+        "invention",
+        "IT (Information Technology)",
+        "laboratory (lab)",
+        "link",
+        "microphone",
+        "mobile (phone)",
+        "network",
+        "operate",
+        "out of order",
+        "password",
+        "PC (personal computer)",
+        "plug",
+        "power",
+        "print",
+        "printer",
+        "program(me)",
+        "prove",
+        "pump",
+        "record",
+        "remote control",
+        "research",
+        "scientific",
+        "server",
+        "smartphone",
+        "software",
+        "research study",
+        "switch",
+        "system",
+        "technology",
+        "turn down",
+        "type",
+        "universe",
+        "update",
+        "upload",
+        "user",
+        "version",
+        "virus",
+        "web",
+        "web page",
+        "webcam"
+      ]
+    },
+    "Спорт і змагання": {
+      "A1": [
+        "badminton",
+        "ball",
+        "baseball",
+        "basketball",
+        "baseball bat",
+        "bounce",
+        "catch a ball",
+        "football",
+        "hit",
+        "hockey",
+        "kick",
+        "skateboard",
+        "skateboarding",
+        "soccer",
+        "sport",
+        "swim",
+        "table tennis",
+        "tennis",
+        "tennis racket",
+        "goal",
+        "ice skates",
+        "ice skating",
+        "net",
+        "player",
+        "swimming pool",
+        "roller skates",
+        "roller skating",
+        "score",
+        "skate",
+        "skip",
+        "sports centre"
+      ],
+      "A2": [
+        "golf",
+        "gym",
+        "match",
+        "race",
+        "racing",
+        "ski",
+        "snowboard",
+        "snowboarding",
+        "stadium",
+        "team",
+        "volleyball",
+        "win",
+        "winner"
+      ],
+      "B1": [
+        "athlete",
+        "athletics",
+        "beat",
+        "boxing",
+        "champion",
+        "championship",
+        "climbing",
+        "coach",
+        "compete",
+        "competitor",
+        "cricket",
+        "cycling",
+        "defeat",
+        "defence",
+        "defend",
+        "dive",
+        "diver",
+        "diving",
+        "exercise",
+        "extreme sport",
+        "fan",
+        "final",
+        "fitness",
+        "football player",
+        "footballer",
+        "get fit",
+        "goalkeeper",
+        "gymnastics",
+        "high jump",
+        "horse-riding",
+        "ice hockey",
+        "jog",
+        "jogging",
+        "kit",
+        "league",
+        "long jump",
+        "motor-racing",
+        "pitch",
+        "racket",
+        "rider",
+        "rugby",
+        "runner",
+        "running",
+        "sailing",
+        "skating",
+        "skiing",
+        "squash",
+        "supporter",
+        "surf",
+        "surfboard",
+        "surfing",
+        "swimmer",
+        "swimming",
+        "tournament",
+        "track",
+        "v/versus",
+        "wetsuit/wet suit",
+        "windsurfing",
+        "workout",
+        "yoga",
+        "tennis court"
+      ]
+    },
+    "Емоції та особистість": {
+      "A1": [
+        "angry",
+        "enjoy",
+        "favourite",
+        "happy",
+        "like",
+        "love",
+        "sad",
+        "smile",
+        "afraid",
+        "brave",
+        "careful",
+        "carefully",
+        "clever",
+        "cry",
+        "frightened",
+        "laugh",
+        "naughty",
+        "surprised"
+      ],
+      "A2": [
+        "bored",
+        "by myself",
+        "by yourself",
+        "excited",
+        "friendly",
+        "hate",
+        "hope",
+        "interested",
+        "kind",
+        "lazy",
+        "pleased",
+        "prefer",
+        "surprise",
+        "unfriendly",
+        "unhappy",
+        "unkind",
+        "wish",
+        "worried"
+      ],
+      "B1": [
+        "active",
+        "admire",
+        "amazed",
+        "annoy",
+        "annoyed",
+        "anxious",
+        "ashamed",
+        "attitude",
+        "behave",
+        "behaviour",
+        "bossy",
+        "calm",
+        "careless",
+        "cheat",
+        "cheerful",
+        "confident",
+        "confused",
+        "courage",
+        "creative",
+        "cruel",
+        "curious",
+        "curiously",
+        "delighted",
+        "depressed",
+        "deserve",
+        "disappoint",
+        "disappointed",
+        "disappointment",
+        "dislike",
+        "easygoing",
+        "embarrassed",
+        "embarrassing",
+        "excitement",
+        "fancy",
+        "fear",
+        "feel like",
+        "feeling",
+        "fond",
+        "frighten",
+        "generous",
+        "gentle",
+        "give in",
+        "glad",
+        "grateful",
+        "guilty",
+        "habit",
+        "happily",
+        "happiness",
+        "honest",
+        "hopeful",
+        "humour/humor",
+        "hurt someone's feelings",
+        "ignore",
+        "impressed (by/with)",
+        "independent",
+        "interest",
+        "jealous",
+        "keen",
+        "lonely",
+        "look forward to",
+        "luxury",
+        "mad",
+        "miserable",
+        "mood",
+        "nervous",
+        "on purpose",
+        "patient",
+        "pity",
+        "please someone",
+        "pleasure",
+        "polite",
+        "proud",
+        "punish",
+        "react",
+        "regret",
+        "relaxed",
+        "relieved",
+        "responsible",
+        "rude",
+        "satisfied",
+        "scared",
+        "selfish",
+        "sensible",
+        "seriously",
+        "shame",
+        "shock",
+        "shocked",
+        "shy",
+        "sociable",
+        "stressed",
+        "strict",
+        "terrified",
+        "uninterested",
+        "upset",
+        "willing",
+        "wise",
+        "worry"
+      ]
+    },
+    "Тварини": {
+      "A1": [
+        "animal",
+        "bear",
+        "bee",
+        "bird",
+        "cat",
+        "chicken",
+        "cow",
+        "crocodile",
+        "dog",
+        "donkey",
+        "duck",
+        "elephant",
+        "fish",
+        "frog",
+        "giraffe",
+        "goat",
+        "hippo",
+        "horse",
+        "jellyfish",
+        "lizard",
+        "monkey",
+        "mouse/mice",
+        "pet",
+        "polar bear",
+        "sheep",
+        "snake",
+        "spider",
+        "tail",
+        "tiger",
+        "zebra",
+        "zoo",
+        "bat",
+        "cage",
+        "dolphin",
+        "feed",
+        "fly",
+        "kangaroo",
+        "kitten",
+        "lion",
+        "panda",
+        "parrot",
+        "penguin",
+        "puppy",
+        "rabbit",
+        "shark",
+        "snail",
+        "whale"
+      ],
+      "A2": [
+        "beetle",
+        "butterfly",
+        "camel",
+        "creature",
+        "dinosaur",
+        "eagle",
+        "extinct",
+        "fur",
+        "furry",
+        "insect",
+        "nest",
+        "octopus",
+        "swan",
+        "tortoise",
         "wild",
-        "wildlife"
+        "wing"
+      ],
+      "B1": [
+        "ant",
+        "bull",
+        "calf",
+        "cattle",
+        "female",
+        "hunt",
+        "male",
+        "mosquito",
+        "pig",
+        "species"
+      ]
+    },
+    "Транспорт і пересування": {
+      "A1": [
+        "bike",
+        "boat",
+        "bus",
+        "car",
+        "come",
+        "drive",
+        "fly",
+        "go",
+        "helicopter",
+        "lorry",
+        "motorbike",
+        "plane",
+        "ride",
+        "ship",
+        "train",
+        "truck",
+        "car park",
+        "catch",
+        "driver",
+        "get off",
+        "get on",
+        "road",
+        "station"
+      ],
+      "A2": [
+        "bicycle",
+        "cycle",
+        "engine",
+        "get to",
+        "land",
+        "leave",
+        "lift",
+        "motorway",
+        "passenger",
+        "platform",
+        "railway",
+        "taxi",
+        "traffic",
+        "turn",
+        "tyre",
+        "way",
+        "wheel"
+      ],
+      "B1": [
+        "directly",
+        "aeroplane",
+        "board",
+        "boot",
+        "brake",
+        "break down",
+        "cab",
+        "crew",
+        "crossing",
+        "crossroads",
+        "cyclist",
+        "depart",
+        "direct",
+        "ferry",
+        "fill up",
+        "fuel",
+        "garage",
+        "gas",
+        "get in",
+        "give way",
+        "handlebars",
+        "hold up",
+        "jam",
+        "jet",
+        "load",
+        "motorcycle",
+        "on foot",
+        "parking",
+        "parking lot",
+        "pedestrian",
+        "petrol",
+        "pick up",
+        "public transport",
+        "rail",
+        "railroad",
+        "roundabout",
+        "route",
+        "scooter",
+        "signal",
+        "signpost",
+        "take off",
+        "traffic jam",
+        "traffic light(s)",
+        "tram",
+        "transport",
+        "trunk",
+        "tunnel",
+        "turning",
+        "underground",
+        "van",
+        "vehicle",
+        "windscreen",
+        "to park"
+      ]
+    },
+    "Робота та професії": {
+      "A1": [
+        "farmer",
+        "work"
+      ],
+      "A2": [
+        "actor",
+        "artist",
+        "astronaut",
+        "business",
+        "businessman/woman",
+        "designer",
+        "engineer",
+        "factory",
+        "fire fighter",
+        "job",
+        "journalist",
+        "manager",
+        "mechanic",
+        "office",
+        "photographer",
+        "pilot",
+        "police officer",
+        "waiter"
+      ],
+      "B1": [
+        "accountant",
+        "actress",
+        "air force",
+        "application",
+        "apply",
+        "architect",
+        "assistant",
+        "author",
+        "babysitter",
+        "background",
+        "baker",
+        "banker",
+        "barber",
+        "boss",
+        "businessman",
+        "businesswoman",
+        "butcher",
+        "captain",
+        "career",
+        "chef",
+        "chemist",
+        "cleaner",
+        "colleague",
+        "company",
+        "conference",
+        "contract",
+        "control",
+        "CV (Curriculum Vitae)",
+        "dancer",
+        "deal with (sth/sb)",
+        "demand",
+        "department",
+        "detective",
+        "director",
+        "disc jockey (DJ)",
+        "doctor / Dr",
+        "duty",
+        "employ",
+        "employee",
+        "employer",
+        "employment",
+        "experience",
+        "expert",
+        "explorer",
+        "film maker",
+        "firm",
+        "full-time",
+        "guard",
+        "hairdresser",
+        "headteacher",
+        "housewife",
+        "industry",
+        "instructor",
+        "interview",
+        "interviewer",
+        "inventor",
+        "involve",
+        "keeper",
+        "leader",
+        "lecturer",
+        "librarian",
+        "model",
+        "musician",
+        "novelist",
+        "nurse",
+        "occupation",
+        "officer",
+        "on business",
+        "operator",
+        "out of work",
+        "painter",
+        "part-time",
+        "performer",
+        "poet",
+        "policeman",
+        "policewoman",
+        "politician",
+        "position",
+        "postman",
+        "presenter",
+        "produce",
+        "production",
+        "profession",
+        "professional",
+        "professor",
+        "programmer",
+        "promote",
+        "publisher",
+        "qualification",
+        "receptionist",
+        "reporter",
+        "require",
+        "retire",
+        "sailor",
+        "salesman/saleswoman",
+        "scientist",
+        "secretary",
+        "security guard",
+        "set up",
+        "shop assistant",
+        "singer",
+        "soldier",
+        "staff",
+        "strike",
+        "supply",
+        "teacher",
+        "tour guide",
+        "trade",
+        "trainer",
+        "training",
+        "travel agent",
+        "unemployed",
+        "unemployment",
+        "union",
+        "vet",
+        "waitress",
+        "worker",
+        "working",
+        "writer",
+        "run a business",
+        "field of work"
       ]
     }
   },
@@ -961,7 +2068,7 @@
       ],
       "topicNames": [
         "Місто та місцевість",
-        "Світ та географія",
+        "Географія та ландшафти",
         "Подорожі",
         "Дозвілля"
       ],
@@ -973,6 +2080,13 @@
       "edits": {
         "mouth of a river": {
           "translate": "гирло річки"
+        }
+      },
+      "relocations": {
+        "Спорт і змагання": {
+          "A2": [
+            "sledge"
+          ]
         }
       }
     },
@@ -1053,11 +2167,15 @@
         "Розпорядок дня та рутина"
       ],
       "aliases": {
-        "stair(s)": "stairs"
+        "stair(s)": "stairs",
+        "ground": "ground floor"
       },
       "edits": {
         "floor": {
           "translate": "підлога; поверх"
+        },
+        "ground floor": {
+          "translate": "перший, наземний поверх (британська назва)"
         }
       }
     },
@@ -1165,17 +2283,6 @@
             "take away"
           ]
         },
-        "Думки, рішення та плани": {
-          "A1": [
-            "choose"
-          ],
-          "A2": [
-            "make sure"
-          ],
-          "B1": [
-            "work out"
-          ]
-        },
         "Дім і побут": {
           "A1": [
             "close",
@@ -1189,10 +2296,6 @@
           ]
         },
         "Дозвілля": {
-          "A1": [
-            "jump",
-            "hop"
-          ],
           "B1": [
             "attract",
             "spoil",
@@ -1232,7 +2335,9 @@
         "Спорт і змагання": {
           "A1": [
             "run",
-            "throw"
+            "throw",
+            "jump",
+            "hop"
           ]
         },
         "Місто та місцевість": {
@@ -1290,17 +2395,6 @@
             "help"
           ]
         },
-        "Тварини": {
-          "A1": [
-            "hide"
-          ],
-          "B1": [
-            "bite",
-            "bury",
-            "escape",
-            "get down"
-          ]
-        },
         "Час, кількість і простір": {
           "A1": [
             "quickly",
@@ -1344,7 +2438,7 @@
         "Наука й технології": {
           "B1": [
             "press",
-            "save"
+            "save a file"
           ]
         },
         "Робота та професії": {
@@ -1364,24 +2458,38 @@
             "specially"
           ]
         },
-        "Погода та пори року": {
-          "A1": [
-            "fall"
-          ]
+        "Погода та клімат": {
+          "A1": []
         },
-        "Світ та географія": {
-          "A2": [
-            "appear",
-            "disappear"
-          ],
-          "B1": [
-            "float"
-          ]
+        "Географія та ландшафти": {
+          "A2": [],
+          "B1": []
         },
-        "Довкілля та екологія": {
+        "Рослини та екологія": {
           "B1": [
             "reduce"
           ]
+        },
+        "Мислення та планування": {
+          "A1": [
+            "choose"
+          ],
+          "A2": [
+            "make sure"
+          ],
+          "B1": [
+            "work out"
+          ]
+        }
+      },
+      "aliases": {
+        "save": "save a file"
+      },
+      "edits": {
+        "save a file": {
+          "translate": "зберігати файл",
+          "sentence": "Remember to save your file before closing the program.",
+          "sentence_translate": "Не забудь зберегти файл перед закриттям програми."
         }
       }
     },
@@ -1392,30 +2500,27 @@
         "Сільське господарство"
       ],
       "topicNames": [
-        "Довкілля та екологія"
+        "Рослини та екологія"
       ],
       "relocations": {
-        "Світ та географія": {
+        "Географія та ландшафти": {
           "A1": [
             "beach",
             "sand",
             "sea",
-            "sun",
             "countryside",
             "farm",
             "field",
             "forest",
             "ground",
-            "ice",
             "jungle",
             "lake",
-            "moon",
             "river",
             "rock",
-            "sky",
-            "star",
             "waterfall",
-            "wave"
+            "wave",
+            "moon",
+            "star"
           ],
           "A2": [
             "cave",
@@ -1426,17 +2531,11 @@
           ],
           "B1": [
             "river bank",
-            "earth",
             "farmland",
             "flow",
             "landscape",
             "rainforest",
             "scenery",
-            "shade",
-            "shadow",
-            "shine",
-            "sunrise",
-            "sunset",
             "underwater"
           ]
         },
@@ -1474,16 +2573,823 @@
           "A1": [
             "shell"
           ]
+        },
+        "Погода та клімат": {
+          "A1": [
+            "sun",
+            "sky",
+            "ice"
+          ],
+          "B1": [
+            "shade",
+            "shadow",
+            "shine",
+            "sunrise",
+            "sunset"
+          ]
         }
       },
       "aliases": {
         "leaf": "leaf/leaves",
-        "bank": "river bank"
+        "bank": "river bank",
+        "earth": "soil",
+        "grow": "grow plants",
+        "green": "eco-friendly"
       },
       "edits": {
         "river bank": {
           "translate": "берег річки"
+        },
+        "soil": {
+          "translate": "ґрунт; земля для рослин",
+          "sentence": "The soil was too dry to plant flowers.",
+          "sentence_translate": "Ґрунт був надто сухий, щоб саджати квіти."
+        },
+        "grow plants": {
+          "translate": "вирощувати рослини",
+          "sentence": "We grow plants in our garden.",
+          "sentence_translate": "Ми вирощуємо рослини у своєму саду."
+        },
+        "eco-friendly": {
+          "translate": "екологічний; безпечний для довкілля",
+          "sentence": "We use eco-friendly bags when we shop.",
+          "sentence_translate": "Ми користуємося екологічними сумками, коли йдемо за покупками."
         }
+      }
+    },
+    {
+      "sourceTopics": [
+        "Суспільство",
+        "Закон і порядок",
+        "Безпека",
+        "Правила",
+        "Справедливість",
+        "Документи"
+      ],
+      "topicNames": [
+        "Закон та суспільство"
+      ],
+      "relocations": {
+        "Транспорт і пересування": {
+          "B1": [
+            "accident",
+            "seat belt",
+            "crash",
+            "driving licence",
+            "fasten",
+            "licence",
+            "look out"
+          ]
+        },
+        "Тварини": {
+          "B1": [
+            "attack"
+          ]
+        },
+        "Рослини та екологія": {
+          "A2": [
+            "burn",
+            "fire"
+          ],
+          "B1": [
+            "alarm",
+            "burning",
+            "explode",
+            "on fire",
+            "put out",
+            "smoke"
+          ]
+        },
+        "Подорожі": {
+          "B1": [
+            "danger",
+            "declare",
+            "limit",
+            "passport",
+            "rescue",
+            "safely",
+            "security",
+            "visa",
+            "warn"
+          ]
+        },
+        "Здоров’я та догляд за собою": {
+          "B1": [
+            "emergency",
+            "prevent"
+          ]
+        },
+        "Дім і побут": {
+          "B1": [
+            "lock"
+          ]
+        },
+        "Одяг та аксесуари": {
+          "B1": [
+            "protect"
+          ]
+        },
+        "Погода та клімат": {
+          "B1": [
+            "weather warning"
+          ]
+        }
+      },
+      "aliases": {
+        "belt": "seat belt",
+        "driver’s licence": "driving licence",
+        "ID": "ID card",
+        "identity card (ID)": "ID card",
+        "fair": "fair chance",
+        "right": "legal right",
+        "warning": "weather warning"
+      },
+      "edits": {
+        "seat belt": {
+          "translate": "ремінь безпеки"
+        },
+        "ID card": {
+          "translate": "посвідчення особи; ідентифікаційна картка"
+        },
+        "fair chance": {
+          "translate": "справедливий шанс; рівні можливості"
+        },
+        "legal right": {
+          "translate": "законне право",
+          "sentence": "You have the legal right to ask for information.",
+          "sentence_translate": "Ти маєш законне право попросити інформацію."
+        },
+        "weather warning": {
+          "translate": "попередження про небезпечну погоду"
+        }
+      }
+    },
+    {
+      "sourceTopics": [
+        "Сім’я",
+        "Стосунки",
+        "Дружба",
+        "Знайомство",
+        "Допомога",
+        "Підтримка",
+        "Турбота",
+        "Спільні дії"
+      ],
+      "topicNames": [
+        "Сім’я та стосунки"
+      ]
+    },
+    {
+      "sourceTopics": [
+        "Погода",
+        "Пори року",
+        "Природні явища",
+        "Температура"
+      ],
+      "topicNames": [
+        "Погода та клімат"
+      ],
+      "aliases": {
+        "hot": "hot weather",
+        "warm": "warm weather",
+        "cool": "cool weather",
+        "drop": "temperature drop",
+        "temperature": "air temperature",
+        "forecast": "weather forecast"
+      },
+      "edits": {
+        "hot weather": {
+          "translate": "спекотна погода; спека",
+          "sentence": "We drink more water in hot weather.",
+          "sentence_translate": "У спеку ми п’ємо більше води."
+        },
+        "warm weather": {
+          "translate": "тепла погода",
+          "sentence": "We go for walks in warm weather.",
+          "sentence_translate": "У теплу погоду ми ходимо на прогулянки."
+        },
+        "cool weather": {
+          "translate": "прохолодна погода",
+          "sentence": "We wear jackets in cool weather.",
+          "sentence_translate": "У прохолодну погоду ми носимо куртки."
+        },
+        "temperature drop": {
+          "translate": "зниження температури; похолодання",
+          "sentence": "There was a temperature drop last night.",
+          "sentence_translate": "Минулої ночі температура знизилася."
+        },
+        "air temperature": {
+          "translate": "температура повітря",
+          "sentence": "The air temperature dropped below zero.",
+          "sentence_translate": "Температура повітря опустилася нижче нуля."
+        },
+        "weather forecast": {
+          "translate": "прогноз погоди"
+        }
+      }
+    },
+    {
+      "sourceTopics": [
+        "Думки та ідеї",
+        "Пам’ять",
+        "Увага",
+        "Вибір",
+        "Дії та рішення",
+        "Планування",
+        "Цілі та плани",
+        "Досягнення",
+        "Можливості",
+        "Імовірність",
+        "Удача",
+        "Причини й наслідки",
+        "Проблеми"
+      ],
+      "topicNames": [
+        "Мислення та планування"
+      ],
+      "aliases": {
+        "advance": "in advance",
+        "instead (of)": "instead of",
+        "book": "make a booking",
+        "score": "exam score",
+        "matter": "what is the matter?"
+      },
+      "edits": {
+        "make a booking": {
+          "translate": "робити бронювання; бронювати",
+          "sentence": "We need to make a booking at the restaurant.",
+          "sentence_translate": "Нам потрібно зробити бронювання в ресторані."
+        },
+        "exam score": {
+          "translate": "бал за іспит; результат іспиту",
+          "sentence": "She achieved the highest exam score in the class.",
+          "sentence_translate": "Вона отримала найвищий бал за іспит у класі."
+        },
+        "instead of": {
+          "translate": "замість (когось або чогось)"
+        },
+        "in advance": {
+          "translate": "заздалегідь; наперед"
+        },
+        "what is the matter?": {
+          "translate": "що сталося?; у чому проблема?"
+        }
+      }
+    },
+    {
+      "sourceTopics": [
+        "Наука",
+        "Наука і техніка",
+        "Техніка та пристрої",
+        "Космос",
+        "Енергія"
+      ],
+      "topicNames": [
+        "Наука й технології"
+      ],
+      "relocations": {
+        "Дії та рух": {
+          "A2": [
+            "turn off",
+            "turn on"
+          ],
+          "B1": [
+            "delete",
+            "dial",
+            "dial up"
+          ]
+        },
+        "Здоров’я та догляд за собою": {
+          "B1": [
+            "hairdryer"
+          ]
+        }
+      },
+      "aliases": {
+        "television/TV": "television / TV",
+        "TV /television": "television / TV",
+        "laptop (computer)": "laptop",
+        "disc/disk": "disk",
+        "space": "outer space",
+        "study": "research study",
+        "enter": "enter a password",
+        "mouse": "computer mouse"
+      },
+      "edits": {
+        "television / TV": {
+          "translate": "телевізор; телебачення"
+        },
+        "computer mouse": {
+          "translate": "комп’ютерна миша"
+        },
+        "outer space": {
+          "translate": "космос; космічний простір",
+          "sentence": "Astronauts travel into outer space.",
+          "sentence_translate": "Астронавти подорожують у космос."
+        },
+        "research study": {
+          "translate": "наукове дослідження"
+        },
+        "enter a password": {
+          "translate": "вводити пароль"
+        }
+      }
+    },
+    {
+      "sourceTopics": [
+        "Спорт",
+        "Змагання"
+      ],
+      "topicNames": [
+        "Спорт і змагання"
+      ],
+      "relocations": {
+        "Дозвілля": {
+          "A2": [
+            "competition",
+            "enter a competition",
+            "prize"
+          ],
+          "B1": [
+            "contest",
+            "competition judge"
+          ]
+        }
+      },
+      "aliases": {
+        "bat": "baseball bat",
+        "catch": "catch a ball",
+        "pool": "swimming pool",
+        "prizes": "prize",
+        "riding": "horse-riding",
+        "game": "match",
+        "enter": "enter a competition"
+      },
+      "edits": {
+        "baseball bat": {
+          "translate": "бейсбольна бита"
+        },
+        "catch a ball": {
+          "translate": "ловити м’яч"
+        },
+        "kick": {
+          "translate": "бити ногою; удар ногою"
+        },
+        "swim": {
+          "translate": "плавати; плавання"
+        },
+        "score": {
+          "translate": "забивати гол; набирати очки; рахунок у грі"
+        },
+        "skateboard": {
+          "translate": "скейтборд; кататися на скейтборді"
+        },
+        "enter a competition": {
+          "translate": "брати участь у конкурсі; подавати заявку на конкурс"
+        }
+      }
+    },
+    {
+      "sourceTopics": [
+        "Характер",
+        "Емоції та вподобання",
+        "Поведінка",
+        "Оцінка вчинків",
+        "Самостійність",
+        "Спосіб життя"
+      ],
+      "topicNames": [
+        "Емоції та особистість"
+      ],
+      "aliases": {
+        "hurt": "hurt someone's feelings",
+        "please": "please someone"
+      },
+      "edits": {
+        "like": {
+          "translate": "подобатися; любити"
+        },
+        "love": {
+          "translate": "любити; кохати; любов; кохання"
+        },
+        "cry": {
+          "translate": "плакати; плач; кричати"
+        },
+        "favourite": {
+          "translate": "улюблений; улюбленець"
+        },
+        "hurt someone's feelings": {
+          "translate": "ображати чиїсь почуття"
+        },
+        "please someone": {
+          "translate": "радувати когось; догоджати комусь"
+        }
+      }
+    },
+    {
+      "sourceTopics": [
+        "Тварини"
+      ],
+      "topicNames": [
+        "Тварини"
+      ]
+    },
+    {
+      "label": "Точкові перенесення транспортної лексики",
+      "sourceTopics": [],
+      "topicNames": [],
+      "relocations": {
+        "Місто та місцевість": {
+          "A1": [
+            "bus station",
+            "bus stop"
+          ],
+          "B1": [
+            "gas station",
+            "petrol station",
+            "port",
+            "subway"
+          ]
+        },
+        "Подорожі": {
+          "B1": [
+            "delay",
+            "delayed"
+          ]
+        }
+      }
+    },
+    {
+      "sourceTopics": [
+        "Транспорт і пересування"
+      ],
+      "topicNames": [
+        "Транспорт і пересування"
+      ],
+      "edits": {
+        "drive": {
+          "translate": "керувати автомобілем; їхати за кермом; поїздка автомобілем"
+        },
+        "ride": {
+          "translate": "їздити; кататися; поїздка; катання"
+        }
+      }
+    },
+    {
+      "sourceTopics": [
+        "Робота",
+        "Професії",
+        "Керування"
+      ],
+      "topicNames": [
+        "Робота та професії"
+      ],
+      "aliases": {
+        "Dr / doctor": "doctor / Dr",
+        "DJ (disc jockey)": "disc jockey (DJ)",
+        "full time": "full-time",
+        "part time": "part-time",
+        "firefighter": "fire fighter"
+      }
+    }
+  ],
+  "entryOverrides": [
+    {
+      "sourceTopics": [
+        "Спорт"
+      ],
+      "words": [
+        "court",
+        "tennis court"
+      ],
+      "topic": "Спорт і змагання",
+      "entry": {
+        "word": "tennis court",
+        "translate": "тенісний корт"
+      }
+    },
+    {
+      "sourceTopics": [
+        "Змагання"
+      ],
+      "words": [
+        "judge",
+        "competition judge"
+      ],
+      "topic": "Дозвілля",
+      "entry": {
+        "word": "competition judge",
+        "translate": "суддя змагання; член журі"
+      }
+    },
+    {
+      "sourceTopics": [
+        "Професії"
+      ],
+      "words": [
+        "lawyer"
+      ],
+      "topic": null
+    },
+    {
+      "sourceTopics": [
+        "Робота"
+      ],
+      "words": [
+        "field",
+        "field of work"
+      ],
+      "topic": "Робота та професії",
+      "entry": {
+        "word": "field of work",
+        "translate": "сфера діяльності; професійна галузь"
+      }
+    },
+    {
+      "sourceTopics": [
+        "Кіно"
+      ],
+      "words": [
+        "star",
+        "film star"
+      ],
+      "topic": "Мистецтво та культура",
+      "entry": {
+        "word": "film star",
+        "translate": "кінозірка"
+      }
+    },
+    {
+      "sourceTopics": [
+        "Історія"
+      ],
+      "words": [
+        "castle"
+      ],
+      "topic": null
+    },
+    {
+      "sourceTopics": [
+        "Матеріали"
+      ],
+      "words": [
+        "stone"
+      ],
+      "topic": null
+    },
+    {
+      "sourceTopics": [
+        "Спілкування"
+      ],
+      "words": [
+        "wave",
+        "wave a hand"
+      ],
+      "levels": [
+        "A1",
+        "Pre A1"
+      ],
+      "topic": "Спілкування та інформація",
+      "entry": {
+        "word": "wave a hand",
+        "translate": "махати рукою",
+        "sentence": "We wave a hand to say hello.",
+        "sentence_translate": "Ми махаємо рукою, щоб привітатися."
+      }
+    },
+    {
+      "sourceTopics": [
+        "Спілкування"
+      ],
+      "words": [
+        "wave",
+        "wave a hand"
+      ],
+      "levels": [
+        "B1"
+      ],
+      "topic": null
+    },
+    {
+      "sourceTopics": [
+        "Навчання"
+      ],
+      "words": [
+        "science"
+      ],
+      "levels": [
+        "A2"
+      ],
+      "topic": "Наука й технології",
+      "entry": {}
+    },
+    {
+      "sourceTopics": [
+        "Час"
+      ],
+      "words": [
+        "clock"
+      ],
+      "levels": [
+        "B1"
+      ],
+      "topic": null
+    },
+    {
+      "sourceTopics": [
+        "Музика"
+      ],
+      "words": [
+        "CD"
+      ],
+      "levels": [
+        "B1"
+      ],
+      "topic": null
+    },
+    {
+      "sourceTopics": [
+        "Спілкування"
+      ],
+      "words": [
+        "phone",
+        "email",
+        "telephone"
+      ],
+      "levels": [
+        "B1"
+      ],
+      "topic": null
+    },
+    {
+      "sourceTopics": [
+        "Засоби масової інформації"
+      ],
+      "words": [
+        "radio",
+        "channel"
+      ],
+      "levels": [
+        "B1"
+      ],
+      "topic": null
+    },
+    {
+      "sourceTopics": [
+        "Робота"
+      ],
+      "words": [
+        "run",
+        "run a business"
+      ],
+      "topic": "Робота та професії",
+      "entry": {
+        "word": "run a business",
+        "translate": "керувати бізнесом; вести справу"
+      }
+    },
+    {
+      "sourceTopics": [
+        "Порівняння"
+      ],
+      "words": [
+        "match",
+        "match colours"
+      ],
+      "topic": "Опис, властивості та оцінка",
+      "entry": {
+        "word": "match colours",
+        "translate": "поєднувати кольори; пасувати за кольором"
+      }
+    },
+    {
+      "sourceTopics": [
+        "Здібності"
+      ],
+      "words": [
+        "clever"
+      ],
+      "levels": [
+        "B1"
+      ],
+      "topic": null
+    },
+    {
+      "sourceTopics": [
+        "Порівняння"
+      ],
+      "words": [
+        "like"
+      ],
+      "levels": [
+        "B1"
+      ],
+      "topic": null
+    },
+    {
+      "sourceTopics": [
+        "Види й категорії"
+      ],
+      "words": [
+        "kind",
+        "kind of"
+      ],
+      "levels": [
+        "A1",
+        "Pre A1"
+      ],
+      "topic": "Опис, властивості та оцінка",
+      "entry": {
+        "word": "kind of",
+        "translate": "вид; різновид; тип"
+      }
+    },
+    {
+      "sourceTopics": [
+        "Види й категорії"
+      ],
+      "words": [
+        "kind",
+        "kind of"
+      ],
+      "levels": [
+        "B1"
+      ],
+      "topic": null
+    },
+    {
+      "sourceTopics": [
+        "Транспорт і пересування"
+      ],
+      "words": [
+        "bus station",
+        "bus stop"
+      ],
+      "levels": [
+        "A1",
+        "Pre A1"
+      ],
+      "topic": "Місто та місцевість",
+      "entry": {}
+    },
+    {
+      "sourceTopics": [
+        "Транспорт і пересування"
+      ],
+      "words": [
+        "bus station",
+        "bus stop"
+      ],
+      "levels": [
+        "B1"
+      ],
+      "topic": null
+    },
+    {
+      "sourceTopics": [
+        "Транспорт і пересування"
+      ],
+      "words": [
+        "gas station",
+        "petrol station",
+        "port",
+        "subway"
+      ],
+      "levels": [
+        "B1"
+      ],
+      "topic": "Місто та місцевість",
+      "entry": {}
+    },
+    {
+      "sourceTopics": [
+        "Транспорт і пересування"
+      ],
+      "words": [
+        "delay",
+        "delayed"
+      ],
+      "levels": [
+        "B1"
+      ],
+      "topic": "Подорожі",
+      "entry": {}
+    },
+    {
+      "sourceTopics": [
+        "Транспорт і пересування"
+      ],
+      "words": [
+        "park",
+        "to park"
+      ],
+      "levels": [
+        "B1"
+      ],
+      "topic": "Транспорт і пересування",
+      "entry": {
+        "word": "to park",
+        "translate": "паркувати; паркуватися"
       }
     }
   ]

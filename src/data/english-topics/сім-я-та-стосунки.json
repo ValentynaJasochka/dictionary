@@ -251,6 +251,46 @@
           "sentence_translate": "Його дружина працює в місцевій бібліотеці.",
           "рівень": "A2",
           "тема": "Сім’я"
+        },
+        {
+          "word": "older",
+          "translate": "старший; старша (за віком)",
+          "sentence": "My older brother is sixteen.",
+          "sentence_translate": "Моєму старшому братові шістнадцять років.",
+          "рівень": "A2",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "younger",
+          "translate": "молодший; молодша (за віком)",
+          "sentence": "My younger sister is two years younger than me.",
+          "sentence_translate": "Моя молодша сестра на два роки молодша за мене.",
+          "рівень": "A2",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "oldest",
+          "translate": "найстарший; найстарша (за віком)",
+          "sentence": "He is the oldest child in our family.",
+          "sentence_translate": "Він найстарша дитина в нашій сім’ї.",
+          "рівень": "A2",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "youngest",
+          "translate": "наймолодший; наймолодша (за віком)",
+          "sentence": "Our youngest cousin is three years old.",
+          "sentence_translate": "Нашому наймолодшому двоюрідному братові три роки.",
+          "рівень": "A2",
+          "тема": "Сім’я"
+        },
+        {
+          "word": "same age",
+          "translate": "одного віку; ровесники",
+          "sentence": "My cousin and I are the same age.",
+          "sentence_translate": "Ми з двоюрідним братом одного віку.",
+          "рівень": "A2",
+          "тема": "Сім’я"
         }
       ]
     },
@@ -272,14 +312,6 @@
           "sentence_translate": "Працівник допоможе вам із багажем.",
           "рівень": "B1",
           "тема": "Допомога"
-        },
-        {
-          "word": "aunt",
-          "translate": "тітка",
-          "sentence": "My aunt offered to look after our cat during the holiday.",
-          "sentence_translate": "Моя тітка запропонувала доглянути за нашим котом під час відпустки.",
-          "рівень": "B1",
-          "тема": "Сім’я"
         },
         {
           "word": "babysit",
@@ -322,14 +354,6 @@
           "тема": "Сім’я"
         },
         {
-          "word": "brother",
-          "translate": "брат",
-          "sentence": "My older brother helped me prepare for the interview.",
-          "sentence_translate": "Мій старший брат допоміг мені підготуватися до співбесіди.",
-          "рівень": "B1",
-          "тема": "Сім’я"
-        },
-        {
           "word": "by name",
           "translate": "на ім’я; за назвою",
           "sentence": "The teacher knows every student by name.",
@@ -360,30 +384,6 @@
           "sentence_translate": "Ми зібрали гроші для місцевої благодійної організації.",
           "рівень": "B1",
           "тема": "Допомога"
-        },
-        {
-          "word": "cousin",
-          "translate": "двоюрідний брат; двоюрідна сестра",
-          "sentence": "My cousin is studying medicine at university.",
-          "sentence_translate": "Моя двоюрідна сестра вивчає медицину в університеті.",
-          "рівень": "B1",
-          "тема": "Сім’я"
-        },
-        {
-          "word": "dad",
-          "translate": "тато",
-          "sentence": "My dad taught me how to repair a bicycle.",
-          "sentence_translate": "Мій тато навчив мене ремонтувати велосипед.",
-          "рівень": "B1",
-          "тема": "Сім’я"
-        },
-        {
-          "word": "daughter",
-          "translate": "донька; дочка",
-          "sentence": "Their daughter has just started university.",
-          "sentence_translate": "Їхня донька щойно почала навчатися в університеті.",
-          "рівень": "B1",
-          "тема": "Сім’я"
         },
         {
           "word": "elder",
@@ -418,22 +418,6 @@
           "тема": "Стосунки"
         },
         {
-          "word": "family",
-          "translate": "сім’я; родина",
-          "sentence": "Her family supported her decision to study abroad.",
-          "sentence_translate": "Її родина підтримала її рішення навчатися за кордоном.",
-          "рівень": "B1",
-          "тема": "Сім’я"
-        },
-        {
-          "word": "father",
-          "translate": "батько",
-          "sentence": "My father encouraged me to apply for the course.",
-          "sentence_translate": "Мій батько заохотив мене подати заявку на курс.",
-          "рівень": "B1",
-          "тема": "Сім’я"
-        },
-        {
           "word": "favour",
           "translate": "послуга; прихильність",
           "sentence": "Could you do me a favour and collect my parcel?",
@@ -456,14 +440,6 @@
           "sentence_translate": "Вона пробачила йому запізнення.",
           "рівень": "B1",
           "тема": "Стосунки"
-        },
-        {
-          "word": "friend",
-          "translate": "друг; подруга",
-          "sentence": "A close friend helped me prepare for the exam.",
-          "sentence_translate": "Близький друг допоміг мені підготуватися до іспиту.",
-          "рівень": "B1",
-          "тема": "Дружба"
         },
         {
           "word": "friendship",
@@ -514,62 +490,6 @@
           "тема": "Сім’я"
         },
         {
-          "word": "granddaughter",
-          "translate": "онука",
-          "sentence": "Her granddaughter calls her every weekend.",
-          "sentence_translate": "Її онука телефонує їй кожних вихідних.",
-          "рівень": "B1",
-          "тема": "Сім’я"
-        },
-        {
-          "word": "grandfather",
-          "translate": "дідусь; дід",
-          "sentence": "My grandfather enjoys telling stories about his childhood.",
-          "sentence_translate": "Мій дідусь любить розповідати історії про своє дитинство.",
-          "рівень": "B1",
-          "тема": "Сім’я"
-        },
-        {
-          "word": "grandma",
-          "translate": "бабуся",
-          "sentence": "Grandma showed me how to bake her favourite cake.",
-          "sentence_translate": "Бабуся показала мені, як пекти її улюблений торт.",
-          "рівень": "B1",
-          "тема": "Сім’я"
-        },
-        {
-          "word": "grandmother",
-          "translate": "бабуся",
-          "sentence": "My grandmother has lived in this village all her life.",
-          "sentence_translate": "Моя бабуся прожила в цьому селі все життя.",
-          "рівень": "B1",
-          "тема": "Сім’я"
-        },
-        {
-          "word": "grandpa",
-          "translate": "дідусь",
-          "sentence": "I helped Grandpa repair the garden gate.",
-          "sentence_translate": "Я допоміг дідусеві полагодити садову хвіртку.",
-          "рівень": "B1",
-          "тема": "Сім’я"
-        },
-        {
-          "word": "grandparent",
-          "translate": "дідусь або бабуся",
-          "sentence": "Each child invited a grandparent to the school celebration.",
-          "sentence_translate": "Кожна дитина запросила когось із дідуся чи бабусі на шкільне свято.",
-          "рівень": "B1",
-          "тема": "Сім’я"
-        },
-        {
-          "word": "grandson",
-          "translate": "онук",
-          "sentence": "Their grandson is studying engineering abroad.",
-          "sentence_translate": "Їхній онук вивчає інженерію за кордоном.",
-          "рівень": "B1",
-          "тема": "Сім’я"
-        },
-        {
           "word": "granny",
           "translate": "бабуся; бабуня (розмовне)",
           "sentence": "We spent the afternoon helping Granny in the garden.",
@@ -594,28 +514,12 @@
           "тема": "Стосунки"
         },
         {
-          "word": "husband",
-          "translate": "чоловік (у шлюбі)",
-          "sentence": "Her husband works as an engineer for a local firm.",
-          "sentence_translate": "Її чоловік працює інженером у місцевій фірмі.",
-          "рівень": "B1",
-          "тема": "Сім’я"
-        },
-        {
           "word": "in love",
           "translate": "закоханий; закохана",
           "sentence": "They fell in love while studying at university.",
           "sentence_translate": "Вони закохалися під час навчання в університеті.",
           "рівень": "B1",
           "тема": "Стосунки"
-        },
-        {
-          "word": "join",
-          "translate": "приєднуватися; вступати; з’єднувати",
-          "sentence": "Would you like to join us for dinner?",
-          "sentence_translate": "Хочеш приєднатися до нас на вечерю?",
-          "рівень": "B1",
-          "тема": "Спільні дії"
         },
         {
           "word": "kiss",
@@ -626,26 +530,10 @@
           "тема": "Стосунки"
         },
         {
-          "word": "look after",
-          "translate": "доглядати; піклуватися про",
-          "sentence": "Could you look after our plants while we are away?",
-          "sentence_translate": "Можеш доглядати за нашими рослинами, поки нас не буде?",
-          "рівень": "B1",
-          "тема": "Турбота"
-        },
-        {
           "word": "marriage",
           "translate": "шлюб; подружнє життя",
           "sentence": "They celebrated twenty years of marriage.",
           "sentence_translate": "Вони відсвяткували двадцять років подружнього життя.",
-          "рівень": "B1",
-          "тема": "Сім’я"
-        },
-        {
-          "word": "married",
-          "translate": "одружений; заміжня",
-          "sentence": "My sister has been married for three years.",
-          "sentence_translate": "Моя сестра заміжня вже три роки.",
           "рівень": "B1",
           "тема": "Сім’я"
         },
@@ -666,30 +554,6 @@
           "тема": "Дружба"
         },
         {
-          "word": "mother",
-          "translate": "мати; мама",
-          "sentence": "My mother encouraged me to study abroad.",
-          "sentence_translate": "Моя мама заохотила мене навчатися за кордоном.",
-          "рівень": "B1",
-          "тема": "Сім’я"
-        },
-        {
-          "word": "mum",
-          "translate": "мама (британське розмовне)",
-          "sentence": "My mum helped me prepare for the interview.",
-          "sentence_translate": "Моя мама допомогла мені підготуватися до співбесіди.",
-          "рівень": "B1",
-          "тема": "Сім’я"
-        },
-        {
-          "word": "name",
-          "translate": "ім’я; назва; називати",
-          "sentence": "They named the new library after a local author.",
-          "sentence_translate": "Вони назвали нову бібліотеку на честь місцевого письменника.",
-          "рівень": "B1",
-          "тема": "Знайомство"
-        },
-        {
           "word": "nephew",
           "translate": "племінник; небіж",
           "sentence": "My nephew is learning to ride a bicycle.",
@@ -702,14 +566,6 @@
           "translate": "племінниця; небога",
           "sentence": "My niece is studying art at college.",
           "sentence_translate": "Моя племінниця вивчає мистецтво в коледжі.",
-          "рівень": "B1",
-          "тема": "Сім’я"
-        },
-        {
-          "word": "parent",
-          "translate": "батько або мати; хтось із батьків",
-          "sentence": "A parent must sign the permission form.",
-          "sentence_translate": "Хтось із батьків має підписати бланк дозволу.",
           "рівень": "B1",
           "тема": "Сім’я"
         },
@@ -810,22 +666,6 @@
           "тема": "Спільні дії"
         },
         {
-          "word": "sister",
-          "translate": "сестра",
-          "sentence": "My sister has just qualified as a nurse.",
-          "sentence_translate": "Моя сестра щойно здобула кваліфікацію медсестри.",
-          "рівень": "B1",
-          "тема": "Сім’я"
-        },
-        {
-          "word": "son",
-          "translate": "син",
-          "sentence": "Their son has just started studying engineering.",
-          "sentence_translate": "Їхній син щойно почав вивчати інженерію.",
-          "рівень": "B1",
-          "тема": "Сім’я"
-        },
-        {
           "word": "split up",
           "translate": "розходитися; розлучатися; розділятися",
           "sentence": "They decided to split up after several years together.",
@@ -858,22 +698,6 @@
           "тема": "Спільні дії"
         },
         {
-          "word": "team",
-          "translate": "команда; група",
-          "sentence": "Our team worked together to finish the project.",
-          "sentence_translate": "Наша команда працювала разом, щоб завершити проєкт.",
-          "рівень": "B1",
-          "тема": "Спільні дії"
-        },
-        {
-          "word": "together",
-          "translate": "разом",
-          "sentence": "We worked together to complete the project on time.",
-          "sentence_translate": "Ми працювали разом, щоб завершити проєкт вчасно.",
-          "рівень": "B1",
-          "тема": "Спільні дії"
-        },
-        {
           "word": "trust",
           "translate": "довіряти; покладатися",
           "sentence": "You can trust him to keep his promise.",
@@ -890,28 +714,12 @@
           "тема": "Сім’я"
         },
         {
-          "word": "uncle",
-          "translate": "дядько",
-          "sentence": "My uncle offered to give us a lift to the airport.",
-          "sentence_translate": "Мій дядько запропонував підвезти нас до аеропорту.",
-          "рівень": "B1",
-          "тема": "Сім’я"
-        },
-        {
           "word": "volunteer",
           "translate": "волонтер; волонтерка; добровільно допомагати",
           "sentence": "She volunteers at a local charity shop.",
           "sentence_translate": "Вона працює волонтеркою в місцевій благодійній крамниці.",
           "рівень": "B1",
           "тема": "Допомога"
-        },
-        {
-          "word": "wife",
-          "translate": "дружина",
-          "sentence": "His wife works as a librarian at the university.",
-          "sentence_translate": "Його дружина працює бібліотекаркою в університеті.",
-          "рівень": "B1",
-          "тема": "Сім’я"
         }
       ]
     }

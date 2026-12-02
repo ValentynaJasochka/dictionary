@@ -415,14 +415,6 @@
           "тема": "Опис і оцінка"
         },
         {
-          "word": "kind",
-          "translate": "вид; різновид; тип",
-          "sentence": "What kind of music do you like?",
-          "sentence_translate": "Яка музика тобі подобається?",
-          "рівень": "A1",
-          "тема": "Види й категорії"
-        },
-        {
           "word": "little",
           "translate": "маленький; малий",
           "sentence": "My little sister is three years old.",
@@ -597,6 +589,14 @@
           "sentence_translate": "Ця відповідь неправильна.",
           "рівень": "A1",
           "тема": "Опис і оцінка"
+        },
+        {
+          "word": "kind of",
+          "translate": "вид; різновид; тип",
+          "sentence": "What kind of music do you like?",
+          "sentence_translate": "Яка музика тобі подобається?",
+          "рівень": "A1",
+          "тема": "Види й категорії"
         }
       ]
     },
@@ -1905,14 +1905,6 @@
           "тема": "Опис і оцінка"
         },
         {
-          "word": "kind",
-          "translate": "добрий; люб’язний; вид; різновид",
-          "sentence": "What kind of accommodation are you looking for?",
-          "sentence_translate": "Яке житло ти шукаєш?",
-          "рівень": "B1",
-          "тема": "Види й категорії"
-        },
-        {
           "word": "large",
           "translate": "великий; значний",
           "sentence": "A large number of people attended the festival.",
@@ -1935,14 +1927,6 @@
           "sentence_translate": "Він купив шкіряний ремінь під колір взуття.",
           "рівень": "B1",
           "тема": "Матеріали"
-        },
-        {
-          "word": "like",
-          "translate": "подобатися; любити; як; схожий на",
-          "sentence": "This building looks like a castle.",
-          "sentence_translate": "Ця будівля схожа на замок.",
-          "рівень": "B1",
-          "тема": "Порівняння"
         },
         {
           "word": "line",
@@ -2055,14 +2039,6 @@
           "sentence_translate": "Ми чудово провели час, досліджуючи узбережжя.",
           "рівень": "B1",
           "тема": "Опис і оцінка"
-        },
-        {
-          "word": "match",
-          "translate": "матч; сірник; відповідність; пасувати",
-          "sentence": "Your scarf matches the colour of your coat.",
-          "sentence_translate": "Твій шарф пасує до кольору пальта.",
-          "рівень": "B1",
-          "тема": "Порівняння"
         },
         {
           "word": "material",
@@ -2905,14 +2881,6 @@
           "тема": "Опис і оцінка"
         },
         {
-          "word": "stone",
-          "translate": "камінь; кам’яна порода; стоун (міра ваги)",
-          "sentence": "The old bridge was built from local stone.",
-          "sentence_translate": "Старий міст побудували з місцевого каменю.",
-          "рівень": "B1",
-          "тема": "Матеріали"
-        },
-        {
           "word": "strange",
           "translate": "дивний; незнайомий",
           "sentence": "I heard a strange sound coming from the engine.",
@@ -3335,6 +3303,14 @@
           "sentence_translate": "На оголошенні чорні літери на жовтому тлі.",
           "рівень": "B1",
           "тема": "Кольори"
+        },
+        {
+          "word": "match colours",
+          "translate": "поєднувати кольори; пасувати за кольором",
+          "sentence": "Your scarf matches the colour of your coat.",
+          "sentence_translate": "Твій шарф пасує до кольору пальта.",
+          "рівень": "B1",
+          "тема": "Порівняння"
         },
         {
           "word": "somehow",

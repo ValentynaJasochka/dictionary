@@ -5,6 +5,7 @@
     "Географія",
     "Природа",
     "Рух і дії",
+    "Транспорт і пересування",
     "Відпочинок і подорожі",
     "Зміни",
     "Послуги та можливості",
@@ -93,6 +94,22 @@
           "sentence_translate": "Давай побудуємо будинок із цих кубиків.",
           "рівень": "A1",
           "тема": "Рух і дії"
+        },
+        {
+          "word": "bus station",
+          "translate": "автостанція; автовокзал",
+          "sentence": "We meet at the bus station.",
+          "sentence_translate": "Ми зустрічаємося на автостанції.",
+          "рівень": "A1",
+          "тема": "Транспорт і пересування"
+        },
+        {
+          "word": "bus stop",
+          "translate": "автобусна зупинка",
+          "sentence": "The bus stop is next to the shop.",
+          "sentence_translate": "Автобусна зупинка поруч із магазином.",
+          "рівень": "A1",
+          "тема": "Транспорт і пересування"
         }
       ]
     },
@@ -152,6 +169,14 @@
           "translate": "готель",
           "sentence": "We stayed in a small hotel near the sea.",
           "sentence_translate": "Ми зупинилися в маленькому готелі біля моря.",
+          "рівень": "A2",
+          "тема": "Відпочинок і подорожі"
+        },
+        {
+          "word": "castle",
+          "translate": "замок; фортеця",
+          "sentence": "We visited an old castle on our trip.",
+          "sentence_translate": "Під час поїздки ми відвідали старий замок.",
           "рівень": "A2",
           "тема": "Відпочинок і подорожі"
         },
@@ -257,6 +282,14 @@
           "тема": "Місто"
         },
         {
+          "word": "neighbourhood",
+          "translate": "район; околиця; сусідство",
+          "sentence": "The neighbourhood has several parks and good public transport.",
+          "sentence_translate": "У районі є кілька парків і добре працює громадський транспорт.",
+          "рівень": "B1",
+          "тема": "Місто"
+        },
+        {
           "word": "grow",
           "translate": "рости; вирощувати; збільшуватися",
           "sentence": "The town has grown rapidly in recent years.",
@@ -287,6 +320,38 @@
           "sentence_translate": "Будь ласка, сядь у кімнаті очікування.",
           "рівень": "B1",
           "тема": "Послуги"
+        },
+        {
+          "word": "gas station",
+          "translate": "автозаправна станція (американська назва)",
+          "sentence": "There is a gas station just beyond the bridge.",
+          "sentence_translate": "Відразу за мостом є автозаправна станція.",
+          "рівень": "B1",
+          "тема": "Транспорт і пересування"
+        },
+        {
+          "word": "petrol station",
+          "translate": "автозаправна станція (британська назва)",
+          "sentence": "The nearest petrol station is five kilometres away.",
+          "sentence_translate": "Найближча автозаправна станція за п’ять кілометрів звідси.",
+          "рівень": "B1",
+          "тема": "Транспорт і пересування"
+        },
+        {
+          "word": "port",
+          "translate": "порт",
+          "sentence": "The ship arrived at the port early in the morning.",
+          "sentence_translate": "Корабель прибув до порту рано-вранці.",
+          "рівень": "B1",
+          "тема": "Транспорт і пересування"
+        },
+        {
+          "word": "subway",
+          "translate": "метро (американська назва); підземний перехід",
+          "sentence": "We took the subway to the city centre.",
+          "sentence_translate": "Ми поїхали на метро до центру міста.",
+          "рівень": "B1",
+          "тема": "Транспорт і пересування"
         }
       ]
     }

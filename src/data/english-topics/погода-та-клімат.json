@@ -1,11 +1,12 @@
 {
-  "name": "Погода та пори року",
+  "name": "Погода та клімат",
   "sourceTopics": [
     "Погода",
     "Пори року",
     "Природні явища",
     "Температура",
-    "Рух і дії"
+    "Природа",
+    "Безпека"
   ],
   "folders": [
     {
@@ -28,10 +29,10 @@
           "тема": "Погода"
         },
         {
-          "word": "hot",
-          "translate": "гарячий; спекотний",
-          "sentence": "The soup is very hot.",
-          "sentence_translate": "Суп дуже гарячий.",
+          "word": "hot weather",
+          "translate": "спекотна погода; спека",
+          "sentence": "We drink more water in hot weather.",
+          "sentence_translate": "У спеку ми п’ємо більше води.",
           "рівень": "A1",
           "тема": "Температура"
         },
@@ -92,12 +93,28 @@
           "тема": "Погода"
         },
         {
-          "word": "fall",
-          "translate": "падати",
-          "sentence": "Leaves fall from the trees in autumn.",
-          "sentence_translate": "Восени листя падає з дерев.",
+          "word": "sun",
+          "translate": "сонце",
+          "sentence": "The sun is shining.",
+          "sentence_translate": "Сонце світить.",
           "рівень": "A1",
-          "тема": "Рух і дії"
+          "тема": "Природа"
+        },
+        {
+          "word": "ice",
+          "translate": "лід",
+          "sentence": "There is ice on the lake.",
+          "sentence_translate": "На озері є лід.",
+          "рівень": "A1",
+          "тема": "Природа"
+        },
+        {
+          "word": "sky",
+          "translate": "небо",
+          "sentence": "There are no clouds in the sky.",
+          "sentence_translate": "На небі немає хмар.",
+          "рівень": "A1",
+          "тема": "Природа"
         }
       ]
     },
@@ -153,10 +170,10 @@
           "тема": "Пори року"
         },
         {
-          "word": "warm",
-          "translate": "теплий",
-          "sentence": "The water in the pool is warm.",
-          "sentence_translate": "Вода в басейні тепла.",
+          "word": "warm weather",
+          "translate": "тепла погода",
+          "sentence": "We go for walks in warm weather.",
+          "sentence_translate": "У теплу погоду ми ходимо на прогулянки.",
           "рівень": "A2",
           "тема": "Температура"
         },
@@ -173,14 +190,6 @@
     {
       "name": "B1",
       "words": [
-        {
-          "word": "autumn",
-          "translate": "осінь",
-          "sentence": "We like walking in the forest in autumn.",
-          "sentence_translate": "Ми любимо гуляти в лісі восени.",
-          "рівень": "B1",
-          "тема": "Пори року"
-        },
         {
           "word": "blow",
           "translate": "дути; дмухати; здувати",
@@ -206,34 +215,18 @@
           "тема": "Погода"
         },
         {
-          "word": "cloud",
-          "translate": "хмара",
-          "sentence": "A dark cloud appeared above the hills.",
-          "sentence_translate": "Над пагорбами з’явилася темна хмара.",
-          "рівень": "B1",
-          "тема": "Погода"
-        },
-        {
-          "word": "cloudy",
-          "translate": "хмарний; похмурий",
-          "sentence": "It was cloudy, but the rain stayed away.",
-          "sentence_translate": "Було хмарно, але дощу не було.",
-          "рівень": "B1",
-          "тема": "Погода"
-        },
-        {
-          "word": "cool",
-          "translate": "прохолодний; класний; охолоджувати",
-          "sentence": "Let the cake cool before you add the cream.",
-          "sentence_translate": "Дай торту охолонути, перш ніж додавати крем.",
+          "word": "cool weather",
+          "translate": "прохолодна погода",
+          "sentence": "We wear jackets in cool weather.",
+          "sentence_translate": "У прохолодну погоду ми носимо куртки.",
           "рівень": "B1",
           "тема": "Температура"
         },
         {
-          "word": "drop",
-          "translate": "крапля; падіння; упускати; падати; знижуватися",
-          "sentence": "The temperature may drop below zero tonight.",
-          "sentence_translate": "Цієї ночі температура може впасти нижче нуля.",
+          "word": "temperature drop",
+          "translate": "зниження температури; похолодання",
+          "sentence": "There was a temperature drop last night.",
+          "sentence_translate": "Минулої ночі температура знизилася.",
           "рівень": "B1",
           "тема": "Погода"
         },
@@ -246,24 +239,8 @@
           "тема": "Природні явища"
         },
         {
-          "word": "fog",
-          "translate": "туман",
-          "sentence": "Thick fog made it difficult to see the road.",
-          "sentence_translate": "Через густий туман було важко бачити дорогу.",
-          "рівень": "B1",
-          "тема": "Погода"
-        },
-        {
-          "word": "foggy",
-          "translate": "туманний",
-          "sentence": "It was too foggy to enjoy the view from the hill.",
-          "sentence_translate": "Було надто туманно, щоб насолодитися краєвидом із пагорба.",
-          "рівень": "B1",
-          "тема": "Погода"
-        },
-        {
-          "word": "forecast",
-          "translate": "прогноз",
+          "word": "weather forecast",
+          "translate": "прогноз погоди",
           "sentence": "The weather forecast says it will rain tomorrow.",
           "sentence_translate": "Прогноз погоди обіцяє дощ на завтра.",
           "рівень": "B1",
@@ -334,50 +311,10 @@
           "тема": "Погода"
         },
         {
-          "word": "rain",
-          "translate": "дощ; іти (про дощ)",
-          "sentence": "It rained heavily while we were waiting for the bus.",
-          "sentence_translate": "Поки ми чекали на автобус, ішов сильний дощ.",
-          "рівень": "B1",
-          "тема": "Погода"
-        },
-        {
-          "word": "shower",
-          "translate": "душ; короткочасний дощ",
-          "sentence": "We were caught in a sudden shower on the way home.",
-          "sentence_translate": "Дорогою додому нас застав раптовий короткий дощ.",
-          "рівень": "B1",
-          "тема": "Погода"
-        },
-        {
-          "word": "snow",
-          "translate": "сніг; іти (про сніг)",
-          "sentence": "It snowed heavily during the night.",
-          "sentence_translate": "Уночі йшов сильний сніг.",
-          "рівень": "B1",
-          "тема": "Погода"
-        },
-        {
           "word": "snowfall",
           "translate": "снігопад; кількість снігу, що випав",
           "sentence": "Heavy snowfall caused delays on the roads.",
           "sentence_translate": "Сильний снігопад спричинив затримки на дорогах.",
-          "рівень": "B1",
-          "тема": "Погода"
-        },
-        {
-          "word": "storm",
-          "translate": "буря; гроза; шторм",
-          "sentence": "The storm forced us to change our travel plans.",
-          "sentence_translate": "Буря змусила нас змінити плани подорожі.",
-          "рівень": "B1",
-          "тема": "Погода"
-        },
-        {
-          "word": "sunny",
-          "translate": "сонячний",
-          "sentence": "The forecast promises a sunny weekend.",
-          "sentence_translate": "Прогноз обіцяє сонячні вихідні.",
           "рівень": "B1",
           "тема": "Погода"
         },
@@ -390,10 +327,10 @@
           "тема": "Погода"
         },
         {
-          "word": "temperature",
-          "translate": "температура",
-          "sentence": "The temperature dropped below zero during the night.",
-          "sentence_translate": "Уночі температура опустилася нижче нуля.",
+          "word": "air temperature",
+          "translate": "температура повітря",
+          "sentence": "The air temperature dropped below zero.",
+          "sentence_translate": "Температура повітря опустилася нижче нуля.",
           "рівень": "B1",
           "тема": "Температура"
         },
@@ -414,36 +351,52 @@
           "тема": "Погода"
         },
         {
-          "word": "weather",
-          "translate": "погода",
-          "sentence": "The weather changed suddenly in the mountains.",
-          "sentence_translate": "У горах погода раптово змінилася.",
+          "word": "weather warning",
+          "translate": "попередження про небезпечну погоду",
+          "sentence": "We heard a weather warning before leaving home.",
+          "sentence_translate": "Ми почули попередження про небезпечну погоду перед виходом із дому.",
           "рівень": "B1",
-          "тема": "Погода"
+          "тема": "Безпека"
         },
         {
-          "word": "weather forecast",
-          "translate": "прогноз погоди",
-          "sentence": "Check the weather forecast before planning your walk.",
-          "sentence_translate": "Перевір прогноз погоди, перш ніж планувати прогулянку.",
+          "word": "shade",
+          "translate": "тінь; затінок; відтінок",
+          "sentence": "We sat in the shade of a large tree.",
+          "sentence_translate": "Ми сіли в затінку великого дерева.",
           "рівень": "B1",
-          "тема": "Погода"
+          "тема": "Природа"
         },
         {
-          "word": "wind",
-          "translate": "вітер",
-          "sentence": "The strong wind made it difficult to cycle.",
-          "sentence_translate": "Через сильний вітер було важко їхати на велосипеді.",
+          "word": "shadow",
+          "translate": "тінь від предмета або людини",
+          "sentence": "The building cast a long shadow across the road.",
+          "sentence_translate": "Будівля відкидала довгу тінь через дорогу.",
           "рівень": "B1",
-          "тема": "Погода"
+          "тема": "Природа"
         },
         {
-          "word": "windy",
-          "translate": "вітряний",
-          "sentence": "It was too windy to take the boat out.",
-          "sentence_translate": "Було надто вітряно, щоб виходити в море човном.",
+          "word": "shine",
+          "translate": "сяяти; світити; блищати",
+          "sentence": "The sun was shining when we reached the coast.",
+          "sentence_translate": "Коли ми дісталися узбережжя, світило сонце.",
           "рівень": "B1",
-          "тема": "Погода"
+          "тема": "Природа"
+        },
+        {
+          "word": "sunrise",
+          "translate": "схід сонця; світанок",
+          "sentence": "We got up early to watch the sunrise over the sea.",
+          "sentence_translate": "Ми встали рано, щоб подивитися на схід сонця над морем.",
+          "рівень": "B1",
+          "тема": "Природа"
+        },
+        {
+          "word": "sunset",
+          "translate": "захід сонця",
+          "sentence": "The view from the hill was beautiful at sunset.",
+          "sentence_translate": "Краєвид із пагорба був гарним на заході сонця.",
+          "рівень": "B1",
+          "тема": "Природа"
         }
       ]
     }
