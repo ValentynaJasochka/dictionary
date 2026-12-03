@@ -1,0 +1,1608 @@
+{
+  "name": "Властивості",
+  "sourceTopics": [
+    "Опис і оцінка",
+    "Оцінка і значення",
+    "Порівняння",
+    "Кольори",
+    "Візерунки",
+    "Матеріали",
+    "Розміри",
+    "Форми",
+    "Форми та лінії",
+    "Склад і частини",
+    "Частини й ціле",
+    "Види й категорії",
+    "Зручність",
+    "Звуки",
+    "Сприйняття",
+    "Кількість і лічба",
+    "Час",
+    "Події"
+  ],
+  "folders": [
+    {
+      "name": "A1",
+      "words": [
+        {
+          "word": "beautiful",
+          "translate": "гарний; красивий",
+          "sentence": "This is a beautiful flower.",
+          "sentence_translate": "Це красива квітка.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "big",
+          "translate": "великий",
+          "sentence": "They have a big house.",
+          "sentence_translate": "У них великий будинок.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "black",
+          "translate": "чорний",
+          "sentence": "My cat is black.",
+          "sentence_translate": "Мій кіт чорний.",
+          "рівень": "A1",
+          "тема": "Кольори"
+        },
+        {
+          "word": "blue",
+          "translate": "синій; блакитний",
+          "sentence": "The sky is blue.",
+          "sentence_translate": "Небо блакитне.",
+          "рівень": "A1",
+          "тема": "Кольори"
+        },
+        {
+          "word": "brown",
+          "translate": "коричневий",
+          "sentence": "The dog has brown eyes.",
+          "sentence_translate": "У собаки коричневі очі.",
+          "рівень": "A1",
+          "тема": "Кольори"
+        },
+        {
+          "word": "closed",
+          "translate": "зачинений; закритий",
+          "sentence": "The shop is closed today.",
+          "sentence_translate": "Сьогодні магазин зачинений.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "colour",
+          "translate": "колір; розфарбовувати",
+          "sentence": "What colour is your bag?",
+          "sentence_translate": "Якого кольору твоя сумка?",
+          "рівень": "A1",
+          "тема": "Кольори"
+        },
+        {
+          "word": "cool",
+          "translate": "класний; круто",
+          "sentence": "Your new bike is cool!",
+          "sentence_translate": "Твій новий велосипед класний!",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "fantastic",
+          "translate": "чудовий; фантастичний",
+          "sentence": "Your picture is fantastic!",
+          "sentence_translate": "Твій малюнок чудовий!",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "good",
+          "translate": "добрий; хороший",
+          "sentence": "This is a good book.",
+          "sentence_translate": "Це хороша книжка.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "grey",
+          "translate": "сірий (grey / gray)",
+          "sentence": "The cat has gray fur.",
+          "sentence_translate": "У кота сіре хутро.",
+          "рівень": "A1",
+          "тема": "Кольори"
+        },
+        {
+          "word": "great",
+          "translate": "чудовий; прекрасно",
+          "sentence": "That is a great idea!",
+          "sentence_translate": "Це чудова ідея!",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "green",
+          "translate": "зелений",
+          "sentence": "The grass is green.",
+          "sentence_translate": "Трава зелена.",
+          "рівень": "A1",
+          "тема": "Кольори"
+        },
+        {
+          "word": "long",
+          "translate": "довгий",
+          "sentence": "The snake has a long body.",
+          "sentence_translate": "У змії довге тіло.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "new",
+          "translate": "новий",
+          "sentence": "I have got a new school bag.",
+          "sentence_translate": "У мене є новий шкільний рюкзак.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "nice",
+          "translate": "приємний; гарний; милий",
+          "sentence": "Our new teacher is very nice.",
+          "sentence_translate": "Наша нова вчителька дуже приємна.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "old",
+          "translate": "старий; віком",
+          "sentence": "My grandfather has an old car.",
+          "sentence_translate": "У мого дідуся є стара машина.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "part",
+          "translate": "частина",
+          "sentence": "This is my favourite part of the story.",
+          "sentence_translate": "Це моя улюблена частина історії.",
+          "рівень": "A1",
+          "тема": "Частини й ціле"
+        },
+        {
+          "word": "pink",
+          "translate": "рожевий",
+          "sentence": "She has a pink dress.",
+          "sentence_translate": "У неї є рожева сукня.",
+          "рівень": "A1",
+          "тема": "Кольори"
+        },
+        {
+          "word": "purple",
+          "translate": "фіолетовий",
+          "sentence": "My favourite colour is purple.",
+          "sentence_translate": "Мій улюблений колір — фіолетовий.",
+          "рівень": "A1",
+          "тема": "Кольори"
+        },
+        {
+          "word": "red",
+          "translate": "червоний",
+          "sentence": "The apple is red.",
+          "sentence_translate": "Яблуко червоне.",
+          "рівень": "A1",
+          "тема": "Кольори"
+        },
+        {
+          "word": "right",
+          "translate": "правильний",
+          "sentence": "You have the right answer.",
+          "sentence_translate": "У тебе правильна відповідь.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "short",
+          "translate": "короткий; невисокий",
+          "sentence": "My brother has short hair.",
+          "sentence_translate": "У мого брата коротке волосся.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "small",
+          "translate": "маленький",
+          "sentence": "We have a small garden.",
+          "sentence_translate": "У нас маленький сад.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "white",
+          "translate": "білий",
+          "sentence": "The rabbit has white fur.",
+          "sentence_translate": "У кролика біле хутро.",
+          "рівень": "A1",
+          "тема": "Кольори"
+        },
+        {
+          "word": "yellow",
+          "translate": "жовтий",
+          "sentence": "The banana is yellow.",
+          "sentence_translate": "Банан жовтий.",
+          "рівень": "A1",
+          "тема": "Кольори"
+        },
+        {
+          "word": "bad",
+          "translate": "поганий",
+          "sentence": "The weather is bad today.",
+          "sentence_translate": "Сьогодні погана погода.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "best",
+          "translate": "найкращий; найкраще",
+          "sentence": "This is the best cake in the shop.",
+          "sentence_translate": "Це найкращий торт у магазині.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "better",
+          "translate": "кращий; краще",
+          "sentence": "I feel better today.",
+          "sentence_translate": "Сьогодні я почуваюся краще.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "boring",
+          "translate": "нудний",
+          "sentence": "This film is boring.",
+          "sentence_translate": "Цей фільм нудний.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "brilliant",
+          "translate": "блискучий; чудовий; чудово",
+          "sentence": "That is a brilliant idea!",
+          "sentence_translate": "Це чудова ідея!",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "circle",
+          "translate": "коло; круг",
+          "sentence": "Draw a circle on the paper.",
+          "sentence_translate": "Намалюй коло на папері.",
+          "рівень": "A1",
+          "тема": "Форми"
+        },
+        {
+          "word": "difference",
+          "translate": "відмінність; різниця",
+          "sentence": "Can you find a difference between these pictures?",
+          "sentence_translate": "Можеш знайти відмінність між цими малюнками?",
+          "рівень": "A1",
+          "тема": "Порівняння"
+        },
+        {
+          "word": "different",
+          "translate": "інший; різний; відмінний",
+          "sentence": "My sister and I like different colours.",
+          "sentence_translate": "Ми із сестрою любимо різні кольори.",
+          "рівень": "A1",
+          "тема": "Порівняння"
+        },
+        {
+          "word": "difficult",
+          "translate": "складний; важкий",
+          "sentence": "This question is difficult.",
+          "sentence_translate": "Це запитання складне.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "easy",
+          "translate": "легкий; простий",
+          "sentence": "This question is easy.",
+          "sentence_translate": "Це запитання просте.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "exciting",
+          "translate": "захопливий; хвилюючий",
+          "sentence": "This game is exciting.",
+          "sentence_translate": "Ця гра захоплива.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "huge",
+          "translate": "величезний",
+          "sentence": "The elephant is huge.",
+          "sentence_translate": "Слон величезний.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "little",
+          "translate": "маленький; малий",
+          "sentence": "My little sister is three years old.",
+          "sentence_translate": "Моїй маленькій сестрі три роки.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "loud",
+          "translate": "гучний",
+          "sentence": "The music is too loud.",
+          "sentence_translate": "Музика занадто гучна.",
+          "рівень": "A1",
+          "тема": "Звуки"
+        },
+        {
+          "word": "noise",
+          "translate": "шум; звук",
+          "sentence": "There is a strange noise outside.",
+          "sentence_translate": "Надворі чути дивний шум.",
+          "рівень": "A1",
+          "тема": "Звуки"
+        },
+        {
+          "word": "pretty",
+          "translate": "гарний; вродливий",
+          "sentence": "There is a pretty flower in the garden.",
+          "sentence_translate": "У саду є гарна квітка.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "quick",
+          "translate": "швидкий",
+          "sentence": "Let’s have a quick lunch.",
+          "sentence_translate": "Давай швидко пообідаємо.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "quiet",
+          "translate": "тихий; спокійний",
+          "sentence": "The library is very quiet.",
+          "sentence_translate": "У бібліотеці дуже тихо.",
+          "рівень": "A1",
+          "тема": "Звуки"
+        },
+        {
+          "word": "round",
+          "translate": "круглий",
+          "sentence": "Our kitchen table is round.",
+          "sentence_translate": "Наш кухонний стіл круглий.",
+          "рівень": "A1",
+          "тема": "Форми"
+        },
+        {
+          "word": "shape",
+          "translate": "форма; фігура",
+          "sentence": "What shape is this window?",
+          "sentence_translate": "Якої форми це вікно?",
+          "рівень": "A1",
+          "тема": "Форми"
+        },
+        {
+          "word": "slow",
+          "translate": "повільний",
+          "sentence": "This old bus is very slow.",
+          "sentence_translate": "Цей старий автобус дуже повільний.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "square",
+          "translate": "квадрат; квадратний",
+          "sentence": "Draw a square on the paper.",
+          "sentence_translate": "Намалюй квадрат на папері.",
+          "рівень": "A1",
+          "тема": "Форми"
+        },
+        {
+          "word": "terrible",
+          "translate": "жахливий",
+          "sentence": "The weather is terrible today.",
+          "sentence_translate": "Сьогодні жахлива погода.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "thin",
+          "translate": "тонкий; худий",
+          "sentence": "This book is very thin.",
+          "sentence_translate": "Ця книжка дуже тонка.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "wet",
+          "translate": "мокрий; вологий",
+          "sentence": "My shoes are wet from the rain.",
+          "sentence_translate": "Моє взуття мокре від дощу.",
+          "рівень": "A1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "worse",
+          "translate": "гірший; гірше",
+          "sentence": "The weather is worse today.",
+          "sentence_translate": "Сьогодні погода гірша.",
+          "рівень": "A1",
+          "тема": "Порівняння"
+        },
+        {
+          "word": "worst",
+          "translate": "найгірший; найгірше",
+          "sentence": "This is the worst day of the week.",
+          "sentence_translate": "Це найгірший день тижня.",
+          "рівень": "A1",
+          "тема": "Порівняння"
+        },
+        {
+          "word": "kind of",
+          "translate": "вид; різновид; тип",
+          "sentence": "What kind of music do you like?",
+          "sentence_translate": "Яка музика тобі подобається?",
+          "рівень": "A1",
+          "тема": "Види й категорії"
+        }
+      ]
+    },
+    {
+      "name": "A2",
+      "words": [
+        {
+          "word": "amazing",
+          "translate": "дивовижний; неймовірний",
+          "sentence": "The view from the mountain is amazing.",
+          "sentence_translate": "Краєвид із гори неймовірний.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "broken",
+          "translate": "зламаний; розбитий",
+          "sentence": "My bike is broken, so I cannot ride it.",
+          "sentence_translate": "Мій велосипед зламаний, тому я не можу на ньому їздити.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "dark",
+          "translate": "темний",
+          "sentence": "It is dark outside now.",
+          "sentence_translate": "Зараз надворі темно.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "deep",
+          "translate": "глибокий",
+          "sentence": "This lake is very deep.",
+          "sentence_translate": "Це озеро дуже глибоке.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "empty",
+          "translate": "порожній",
+          "sentence": "The bottle is empty.",
+          "sentence_translate": "Пляшка порожня.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "enormous",
+          "translate": "величезний",
+          "sentence": "We saw an enormous whale in the sea.",
+          "sentence_translate": "Ми побачили величезного кита в морі.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "excellent",
+          "translate": "відмінний; чудовий; чудово",
+          "sentence": "You did an excellent job on this project.",
+          "sentence_translate": "Ти чудово виконав цей проєкт.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "glass",
+          "translate": "скло; скляний",
+          "sentence": "There is a glass door at the entrance.",
+          "sentence_translate": "Біля входу є скляні двері.",
+          "рівень": "A2",
+          "тема": "Матеріали"
+        },
+        {
+          "word": "gold",
+          "translate": "золото; золотий",
+          "sentence": "She is wearing a gold ring.",
+          "sentence_translate": "На ній золота каблучка.",
+          "рівень": "A2",
+          "тема": "Матеріали"
+        },
+        {
+          "word": "hard",
+          "translate": "важкий; твердий; наполегливо",
+          "sentence": "This homework is hard, but I can do it.",
+          "sentence_translate": "Це домашнє завдання складне, але я можу його виконати.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "heavy",
+          "translate": "важкий (за вагою)",
+          "sentence": "This suitcase is too heavy for me to carry.",
+          "sentence_translate": "Ця валіза занадто важка, щоб я міг її нести.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "high",
+          "translate": "високий; розташований високо",
+          "sentence": "There is a high wall around the castle.",
+          "sentence_translate": "Навколо замку є високий мур.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "horrible",
+          "translate": "жахливий; огидний",
+          "sentence": "There was a horrible smell in the room.",
+          "sentence_translate": "У кімнаті був жахливий запах.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "important",
+          "translate": "важливий",
+          "sentence": "It is important to wear a helmet.",
+          "sentence_translate": "Важливо носити шолом.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "interesting",
+          "translate": "цікавий",
+          "sentence": "This book has an interesting story.",
+          "sentence_translate": "У цій книжці цікава історія.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "large",
+          "translate": "великий",
+          "sentence": "There is a large table in the kitchen.",
+          "sentence_translate": "На кухні є великий стіл.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "light",
+          "translate": "легкий (за вагою)",
+          "sentence": "This bag is light enough for me to carry.",
+          "sentence_translate": "Ця сумка достатньо легка, щоб я міг її нести.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "lovely",
+          "translate": "чудовий; гарний; милий",
+          "sentence": "We had a lovely day at the beach.",
+          "sentence_translate": "Ми чудово провели день на пляжі.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "low",
+          "translate": "низький",
+          "sentence": "The wall is low enough to climb over.",
+          "sentence_translate": "Мур достатньо низький, щоб через нього перелізти.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "metal",
+          "translate": "метал; металевий",
+          "sentence": "This box is made of metal.",
+          "sentence_translate": "Ця коробка зроблена з металу.",
+          "рівень": "A2",
+          "тема": "Матеріали"
+        },
+        {
+          "word": "missing",
+          "translate": "зниклий; відсутній; загублений",
+          "sentence": "One piece of the puzzle is missing.",
+          "sentence_translate": "Одного шматочка пазла не вистачає.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "noisy",
+          "translate": "галасливий; шумний",
+          "sentence": "The classroom was noisy during the break.",
+          "sentence_translate": "Під час перерви в класі було шумно.",
+          "рівень": "A2",
+          "тема": "Звуки"
+        },
+        {
+          "word": "plastic",
+          "translate": "пластик; пластмасовий",
+          "sentence": "This bottle is made of plastic.",
+          "sentence_translate": "Ця пляшка зроблена з пластику.",
+          "рівень": "A2",
+          "тема": "Матеріали"
+        },
+        {
+          "word": "same",
+          "translate": "той самий; однаковий",
+          "sentence": "We are in the same class.",
+          "sentence_translate": "Ми навчаємося в одному класі.",
+          "рівень": "A2",
+          "тема": "Порівняння"
+        },
+        {
+          "word": "silver",
+          "translate": "срібло; срібний; сріблястий",
+          "sentence": "My grandmother gave me a silver bracelet.",
+          "sentence_translate": "Моя бабуся подарувала мені срібний браслет.",
+          "рівень": "A2",
+          "тема": "Матеріали"
+        },
+        {
+          "word": "soft",
+          "translate": "м’який",
+          "sentence": "This cushion is very soft.",
+          "sentence_translate": "Ця подушка дуже м’яка.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "sound",
+          "translate": "звук; звучати",
+          "sentence": "I heard a strange sound outside.",
+          "sentence_translate": "Я почув дивний звук надворі.",
+          "рівень": "A2",
+          "тема": "Звуки"
+        },
+        {
+          "word": "special",
+          "translate": "особливий; спеціальний",
+          "sentence": "We made a special cake for Grandma.",
+          "sentence_translate": "Ми приготували особливий торт для бабусі.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "strange",
+          "translate": "дивний; незвичайний",
+          "sentence": "I heard a strange noise in the garden.",
+          "sentence_translate": "Я почув дивний шум у саду.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "unusual",
+          "translate": "незвичайний; незвичний",
+          "sentence": "This bird has an unusual colour.",
+          "sentence_translate": "У цього птаха незвичайне забарвлення.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "wonderful",
+          "translate": "чудовий; прекрасний",
+          "sentence": "We had a wonderful holiday by the sea.",
+          "sentence_translate": "Ми чудово відпочили біля моря.",
+          "рівень": "A2",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "wood",
+          "translate": "деревина; дерево (матеріал); невеликий ліс",
+          "sentence": "This table is made of wood.",
+          "sentence_translate": "Цей стіл зроблений із деревини.",
+          "рівень": "A2",
+          "тема": "Матеріали"
+        },
+        {
+          "word": "full",
+          "translate": "повний; ситий",
+          "sentence": "The bus is full, so we must wait for the next one.",
+          "sentence_translate": "Автобус повний, тому ми мусимо чекати на наступний.",
+          "рівень": "A2",
+          "тема": "Кількість і лічба"
+        }
+      ]
+    },
+    {
+      "name": "B1",
+      "words": [
+        {
+          "word": "acceptable",
+          "translate": "прийнятний; допустимий",
+          "sentence": "This solution is acceptable to everyone.",
+          "sentence_translate": "Це рішення прийнятне для всіх.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "accurate",
+          "translate": "точний; правильний",
+          "sentence": "We need accurate information about the journey.",
+          "sentence_translate": "Нам потрібна точна інформація про подорож.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "alike",
+          "translate": "схоже; однаково",
+          "sentence": "The twins dress alike.",
+          "sentence_translate": "Близнюки одягаються однаково.",
+          "рівень": "B1",
+          "тема": "Порівняння"
+        },
+        {
+          "word": "atmosphere",
+          "translate": "атмосфера; загальний настрій",
+          "sentence": "The café has a warm and friendly atmosphere.",
+          "sentence_translate": "У кафе тепла й привітна атмосфера.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "awesome",
+          "translate": "неймовірний; чудовий; приголомшливий",
+          "sentence": "The view from the top of the mountain was awesome.",
+          "sentence_translate": "Краєвид із вершини гори був неймовірний.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "awful",
+          "translate": "жахливий; дуже поганий",
+          "sentence": "The weather was awful during our trip.",
+          "sentence_translate": "Під час нашої поїздки погода була жахливою.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "beauty",
+          "translate": "краса",
+          "sentence": "We stopped to admire the beauty of the mountains.",
+          "sentence_translate": "Ми зупинилися, щоб помилуватися красою гір.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "blank",
+          "translate": "порожній; незаповнений; чистий",
+          "sentence": "Please write your answer in the blank space.",
+          "sentence_translate": "Будь ласка, напиши відповідь у порожньому місці.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "brand new",
+          "translate": "зовсім новий; новісінький",
+          "sentence": "He arrived at school on a brand new bicycle.",
+          "sentence_translate": "Він приїхав до школи на новісінькому велосипеді.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "bright",
+          "translate": "яскравий; світлий; кмітливий",
+          "sentence": "The room is bright because it has large windows.",
+          "sentence_translate": "Кімната світла, бо в ній великі вікна.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "broad",
+          "translate": "широкий",
+          "sentence": "A broad river flows through the city.",
+          "sentence_translate": "Через місто тече широка річка.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "cardboard",
+          "translate": "картон; картонний",
+          "sentence": "We packed the books in a cardboard box.",
+          "sentence_translate": "Ми спакували книжки в картонну коробку.",
+          "рівень": "B1",
+          "тема": "Матеріали"
+        },
+        {
+          "word": "charming",
+          "translate": "чарівний; приємний; милий",
+          "sentence": "We stayed in a charming village by the sea.",
+          "sentence_translate": "Ми зупинилися в чарівному селі біля моря.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "clear",
+          "translate": "ясний; зрозумілий; чистий; прибирати; розчищати",
+          "sentence": "The teacher gave us clear instructions.",
+          "sentence_translate": "Учитель дав нам зрозумілі інструкції.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "colourful",
+          "translate": "барвистий; різнокольоровий; яскравий",
+          "sentence": "The market was full of colourful fruit and flowers.",
+          "sentence_translate": "Ринок був повний барвистих фруктів і квітів.",
+          "рівень": "B1",
+          "тема": "Кольори"
+        },
+        {
+          "word": "complicated",
+          "translate": "складний; заплутаний",
+          "sentence": "The instructions were too complicated to follow.",
+          "sentence_translate": "Інструкції були надто складними, щоб їх виконати.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "condition",
+          "translate": "стан; умова",
+          "sentence": "The bicycle is old but in good condition.",
+          "sentence_translate": "Велосипед старий, але в доброму стані.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "consist",
+          "translate": "складатися",
+          "sentence": "The course consists of ten weekly lessons.",
+          "sentence_translate": "Курс складається з десяти щотижневих уроків.",
+          "рівень": "B1",
+          "тема": "Склад і частини"
+        },
+        {
+          "word": "contain",
+          "translate": "містити",
+          "sentence": "This drink does not contain any sugar.",
+          "sentence_translate": "Цей напій не містить цукру.",
+          "рівень": "B1",
+          "тема": "Склад і частини"
+        },
+        {
+          "word": "convenient",
+          "translate": "зручний; підхожий",
+          "sentence": "Is Friday a convenient day for our meeting?",
+          "sentence_translate": "П’ятниця — зручний день для нашої зустрічі?",
+          "рівень": "B1",
+          "тема": "Зручність"
+        },
+        {
+          "word": "cute",
+          "translate": "милий; симпатичний",
+          "sentence": "The puppy looked cute in its tiny coat.",
+          "sentence_translate": "Цуценя мало милий вигляд у своєму крихітному пальтечку.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "damaged",
+          "translate": "пошкоджений",
+          "sentence": "We returned the damaged suitcase to the shop.",
+          "sentence_translate": "Ми повернули пошкоджену валізу до магазину.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "disgusting",
+          "translate": "огидний; бридкий",
+          "sentence": "There was a disgusting smell coming from the bin.",
+          "sentence_translate": "Із смітника йшов огидний запах.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "dull",
+          "translate": "нудний; похмурий; тьмяний",
+          "sentence": "The lecture was dull, and I found it hard to concentrate.",
+          "sentence_translate": "Лекція була нудною, і мені було важко зосередитися.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "enjoyable",
+          "translate": "приємний; цікавий; такий, що приносить задоволення",
+          "sentence": "The course was both useful and enjoyable.",
+          "sentence_translate": "Курс був і корисним, і приємним.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "essential",
+          "translate": "необхідний; важливий; обов’язковий",
+          "sentence": "A valid passport is essential for this journey.",
+          "sentence_translate": "Для цієї подорожі необхідний чинний паспорт.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "exact",
+          "translate": "точний",
+          "sentence": "Please tell me the exact time of departure.",
+          "sentence_translate": "Будь ласка, скажи мені точний час відправлення.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "extraordinary",
+          "translate": "надзвичайний; незвичайний",
+          "sentence": "The scientist made an extraordinary discovery.",
+          "sentence_translate": "Науковець зробив надзвичайне відкриття.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "flat",
+          "translate": "плаский; рівний",
+          "sentence": "The road is flat, so cycling is easy here.",
+          "sentence_translate": "Дорога рівна, тому тут легко їздити на велосипеді.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "general",
+          "translate": "загальний; основний; звичайний",
+          "sentence": "The course gives a general introduction to photography.",
+          "sentence_translate": "Курс дає загальне уявлення про фотографію.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "giant",
+          "translate": "гігантський; величезний",
+          "sentence": "A giant screen showed the match in the square.",
+          "sentence_translate": "На величезному екрані на площі показували матч.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "golden",
+          "translate": "золотий; золотавий",
+          "sentence": "The leaves turned golden in the autumn sunshine.",
+          "sentence_translate": "В осінньому сонячному світлі листя стало золотавим.",
+          "рівень": "B1",
+          "тема": "Кольори"
+        },
+        {
+          "word": "gorgeous",
+          "translate": "розкішний; чудовий; надзвичайно гарний",
+          "sentence": "We had a gorgeous view of the mountains from our room.",
+          "sentence_translate": "Із нашої кімнати відкривався чудовий краєвид на гори.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "hidden",
+          "translate": "прихований; захований",
+          "sentence": "We discovered a hidden path behind the waterfall.",
+          "sentence_translate": "Ми знайшли приховану стежку за водоспадом.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "importance",
+          "translate": "важливість; значення",
+          "sentence": "The teacher explained the importance of regular practice.",
+          "sentence_translate": "Учитель пояснив важливість регулярної практики.",
+          "рівень": "B1",
+          "тема": "Оцінка і значення"
+        },
+        {
+          "word": "include",
+          "translate": "включати; містити",
+          "sentence": "The price includes breakfast and airport transport.",
+          "sentence_translate": "У вартість входять сніданок і трансфер до аеропорту.",
+          "рівень": "B1",
+          "тема": "Склад і частини"
+        },
+        {
+          "word": "including",
+          "translate": "включно з; зокрема",
+          "sentence": "Ten people joined the trip, including our teacher.",
+          "sentence_translate": "До поїздки приєдналися десятеро людей, зокрема наш учитель.",
+          "рівень": "B1",
+          "тема": "Склад і частини"
+        },
+        {
+          "word": "incredible",
+          "translate": "неймовірний; дивовижний",
+          "sentence": "The view from the top of the tower was incredible.",
+          "sentence_translate": "Краєвид із вершини вежі був неймовірний.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "liquid",
+          "translate": "рідина",
+          "sentence": "Pour the liquid into a clean bottle.",
+          "sentence_translate": "Перелий рідину в чисту пляшку.",
+          "рівень": "B1",
+          "тема": "Матеріали"
+        },
+        {
+          "word": "loose",
+          "translate": "вільний; незакріплений; розхитаний",
+          "sentence": "One of the screws in the chair is loose.",
+          "sentence_translate": "Один із гвинтів у стільці розхитався.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "made of/from/out of",
+          "translate": "зроблений із; виготовлений з",
+          "sentence": "This table is made of wood.",
+          "sentence_translate": "Цей стіл зроблений із деревини.",
+          "рівень": "B1",
+          "тема": "Матеріали"
+        },
+        {
+          "word": "magnificent",
+          "translate": "розкішний; величний; чудовий",
+          "sentence": "The palace has a magnificent view of the river.",
+          "sentence_translate": "Із палацу відкривається чудовий краєвид на річку.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "main",
+          "translate": "головний; основний",
+          "sentence": "The main entrance is opposite the bus stop.",
+          "sentence_translate": "Головний вхід розташований навпроти автобусної зупинки.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "marvellous",
+          "translate": "чудовий; дивовижний",
+          "sentence": "We had a marvellous time exploring the coast.",
+          "sentence_translate": "Ми чудово провели час, досліджуючи узбережжя.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "material",
+          "translate": "матеріал; тканина",
+          "sentence": "This material is light but very strong.",
+          "sentence_translate": "Цей матеріал легкий, але дуже міцний.",
+          "рівень": "B1",
+          "тема": "Матеріали"
+        },
+        {
+          "word": "medium",
+          "translate": "середній (розмір, ступінь або рівень)",
+          "sentence": "I would like a medium coffee, please.",
+          "sentence_translate": "Я хотів би каву середнього розміру, будь ласка.",
+          "рівень": "B1",
+          "тема": "Розміри"
+        },
+        {
+          "word": "modern",
+          "translate": "сучасний",
+          "sentence": "The museum combines modern design with traditional materials.",
+          "sentence_translate": "Музей поєднує сучасний дизайн із традиційними матеріалами.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "narrow",
+          "translate": "вузький",
+          "sentence": "The road became narrow as we approached the village.",
+          "sentence_translate": "Дорога стала вузькою, коли ми наблизилися до села.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "nasty",
+          "translate": "огидний; неприємний; злий",
+          "sentence": "There was a nasty smell coming from the fridge.",
+          "sentence_translate": "Із холодильника йшов неприємний запах.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "navy blue",
+          "translate": "темно-синій",
+          "sentence": "He wore a navy blue suit to the interview.",
+          "sentence_translate": "Він одягнув темно-синій костюм на співбесіду.",
+          "рівень": "B1",
+          "тема": "Кольори"
+        },
+        {
+          "word": "necessary",
+          "translate": "необхідний; потрібний",
+          "sentence": "It is necessary to book in advance during the summer.",
+          "sentence_translate": "Улітку необхідно бронювати заздалегідь.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "normal",
+          "translate": "нормальний; звичайний",
+          "sentence": "It is normal to feel nervous before an exam.",
+          "sentence_translate": "Хвилюватися перед іспитом — нормально.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "old-fashioned",
+          "translate": "старомодний; застарілий",
+          "sentence": "The hotel has old-fashioned furniture but modern bathrooms.",
+          "sentence_translate": "У готелі старомодні меблі, але сучасні ванні кімнати.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "orange",
+          "translate": "помаранчевий; помаранчевий колір",
+          "sentence": "The sky turned orange as the sun went down.",
+          "sentence_translate": "Небо стало помаранчевим, коли сонце сідало.",
+          "рівень": "B1",
+          "тема": "Кольори"
+        },
+        {
+          "word": "ordinary",
+          "translate": "звичайний; пересічний",
+          "sentence": "It began as an ordinary day at work.",
+          "sentence_translate": "Це почалося як звичайний робочий день.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "original",
+          "translate": "первісний; оригінальний; справжній",
+          "sentence": "Our original plan was to stay for only two nights.",
+          "sentence_translate": "Наш початковий план передбачав перебування лише на дві ночі.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "particular",
+          "translate": "певний; конкретний; особливий",
+          "sentence": "Is there a particular course you are interested in?",
+          "sentence_translate": "Тебе цікавить якийсь конкретний курс?",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "peaceful",
+          "translate": "мирний; спокійний; тихий",
+          "sentence": "The village was peaceful after the tourists had left.",
+          "sentence_translate": "Після від’їзду туристів у селі стало тихо й спокійно.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "perfect",
+          "translate": "ідеальний; досконалий; бездоганний",
+          "sentence": "The weather was perfect for a walk along the coast.",
+          "sentence_translate": "Погода була ідеальною для прогулянки вздовж узбережжя.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "pleasant",
+          "translate": "приємний",
+          "sentence": "We had a pleasant walk along the river.",
+          "sentence_translate": "Ми приємно прогулялися вздовж річки.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "poor quality",
+          "translate": "низька якість",
+          "sentence": "The poor quality of the recording made it hard to understand.",
+          "sentence_translate": "Через погану якість запису його було важко зрозуміти.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "principal",
+          "translate": "головний; основний",
+          "sentence": "The principal reason for the delay was the weather.",
+          "sentence_translate": "Головною причиною затримки була погода.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "private",
+          "translate": "приватний; особистий; окремий",
+          "sentence": "Our hotel room had a private balcony.",
+          "sentence_translate": "У нашому готельному номері був окремий балкон.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "proper",
+          "translate": "належний; правильний; справжній",
+          "sentence": "You need proper equipment for climbing in the mountains.",
+          "sentence_translate": "Для сходження в гори потрібне належне спорядження.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "pure",
+          "translate": "чистий; без домішок; справжній",
+          "sentence": "This scarf is made of pure silk.",
+          "sentence_translate": "Цей шарф зроблений із чистого шовку.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "quality",
+          "translate": "якість",
+          "sentence": "The quality of the food was excellent.",
+          "sentence_translate": "Якість їжі була відмінною.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "rare",
+          "translate": "рідкісний; недосмажений (про м’ясо)",
+          "sentence": "We saw a rare bird during our walk in the forest.",
+          "sentence_translate": "Під час прогулянки в лісі ми побачили рідкісного птаха.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "real",
+          "translate": "справжній; реальний",
+          "sentence": "The film is based on a real event.",
+          "sentence_translate": "Фільм заснований на справжній події.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "rough",
+          "translate": "грубий; шорсткий; нерівний; бурхливий",
+          "sentence": "The sea was too rough for the ferry to leave.",
+          "sentence_translate": "Море було надто бурхливим, щоб пором міг вирушити.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "rubber",
+          "translate": "гума",
+          "sentence": "The handle is covered with rubber to make it easier to hold.",
+          "sentence_translate": "Ручка вкрита гумою, щоб її було легше тримати.",
+          "рівень": "B1",
+          "тема": "Матеріали"
+        },
+        {
+          "word": "satisfactory",
+          "translate": "задовільний; прийнятний",
+          "sentence": "The repairs were completed to a satisfactory standard.",
+          "sentence_translate": "Ремонт виконали на задовільному рівні.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "section",
+          "translate": "розділ; секція; частина",
+          "sentence": "You can find the information in the final section of the guide.",
+          "sentence_translate": "Інформацію можна знайти в останньому розділі путівника.",
+          "рівень": "B1",
+          "тема": "Склад і частини"
+        },
+        {
+          "word": "separate",
+          "translate": "окремий; роздільний",
+          "sentence": "We booked separate rooms at the guest-house.",
+          "sentence_translate": "Ми забронювали окремі кімнати в гостьовому будинку.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "serious",
+          "translate": "серйозний; важкий",
+          "sentence": "The mechanic found a serious problem with the brakes.",
+          "sentence_translate": "Механік виявив серйозну несправність гальм.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "sharp",
+          "translate": "гострий; різкий",
+          "sentence": "Be careful because this knife is very sharp.",
+          "sentence_translate": "Будь обережний, бо цей ніж дуже гострий.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "shiny",
+          "translate": "блискучий; сяючий",
+          "sentence": "The new car had shiny silver wheels.",
+          "sentence_translate": "У нової машини були блискучі сріблясті колеса.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "silence",
+          "translate": "тиша; мовчання",
+          "sentence": "There was a moment of silence before she answered.",
+          "sentence_translate": "Перед тим як вона відповіла, на мить запанувала тиша.",
+          "рівень": "B1",
+          "тема": "Звуки"
+        },
+        {
+          "word": "silent",
+          "translate": "тихий; безмовний; мовчазний",
+          "sentence": "Everyone remained silent while the music played.",
+          "sentence_translate": "Усі мовчали, поки грала музика.",
+          "рівень": "B1",
+          "тема": "Звуки"
+        },
+        {
+          "word": "similar",
+          "translate": "схожий; подібний",
+          "sentence": "Your idea is similar to the one we discussed yesterday.",
+          "sentence_translate": "Твоя ідея схожа на ту, яку ми обговорювали вчора.",
+          "рівень": "B1",
+          "тема": "Порівняння"
+        },
+        {
+          "word": "simple",
+          "translate": "простий; нескладний",
+          "sentence": "The website provides simple instructions for beginners.",
+          "sentence_translate": "Сайт надає прості інструкції для початківців.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "smooth",
+          "translate": "гладкий; рівний; плавний",
+          "sentence": "The surface of the table felt smooth.",
+          "sentence_translate": "Поверхня столу була гладкою на дотик.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "so-so",
+          "translate": "так собі; посередній",
+          "sentence": "The food was so-so, but the service was excellent.",
+          "sentence_translate": "Їжа була так собі, але обслуговування було відмінним.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "sort",
+          "translate": "вид; різновид; тип",
+          "sentence": "What sort of accommodation would you prefer?",
+          "sentence_translate": "Якому типу житла ти віддав би перевагу?",
+          "рівень": "B1",
+          "тема": "Види й категорії"
+        },
+        {
+          "word": "spectacular",
+          "translate": "видовищний; вражаючий",
+          "sentence": "The view from the mountain was spectacular.",
+          "sentence_translate": "Краєвид із гори був вражаючим.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "sticky",
+          "translate": "липкий; клейкий",
+          "sentence": "My hands were sticky after eating the mango.",
+          "sentence_translate": "Після того як я з’їв манго, руки були липкими.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "still",
+          "translate": "нерухомий; нерухомо",
+          "sentence": "Please keep still while I take the photograph.",
+          "sentence_translate": "Будь ласка, не рухайся, поки я фотографую.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "suitable",
+          "translate": "придатний; підхожий; відповідний",
+          "sentence": "These boots are suitable for walking in the mountains.",
+          "sentence_translate": "Ці черевики підходять для ходьби в горах.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "surprising",
+          "translate": "дивовижний; несподіваний",
+          "sentence": "The survey produced some surprising results.",
+          "sentence_translate": "Опитування дало деякі несподівані результати.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "terrific",
+          "translate": "чудовий; приголомшливий",
+          "sentence": "The band gave a terrific performance at the festival.",
+          "sentence_translate": "Гурт чудово виступив на фестивалі.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "thick",
+          "translate": "товстий; густий; щільний",
+          "sentence": "Thick fog made it difficult to see the road.",
+          "sentence_translate": "Через густий туман було важко бачити дорогу.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "tiny",
+          "translate": "крихітний; дуже маленький",
+          "sentence": "The guest-house had a tiny garden behind it.",
+          "sentence_translate": "За гостьовим будинком був крихітний сад.",
+          "рівень": "B1",
+          "тема": "Розміри"
+        },
+        {
+          "word": "typical",
+          "translate": "типовий; характерний",
+          "sentence": "This dish is typical of the region.",
+          "sentence_translate": "Ця страва характерна для цього регіону.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "unbelievable",
+          "translate": "неймовірний; неправдоподібний",
+          "sentence": "The view from the top of the mountain was unbelievable.",
+          "sentence_translate": "Краєвид із вершини гори був неймовірний.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "unimportant",
+          "translate": "неважливий; незначний",
+          "sentence": "The detail seemed unimportant at the time.",
+          "sentence_translate": "Тоді ця подробиця здавалася неважливою.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "uninteresting",
+          "translate": "нецікавий",
+          "sentence": "The lecture was uninteresting, despite the useful topic.",
+          "sentence_translate": "Лекція була нецікавою попри корисну тему.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "unnecessary",
+          "translate": "непотрібний; зайвий",
+          "sentence": "Printing every email creates unnecessary waste.",
+          "sentence_translate": "Друкування кожного електронного листа створює зайві відходи.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "unpleasant",
+          "translate": "неприємний",
+          "sentence": "There was an unpleasant smell in the corridor.",
+          "sentence_translate": "У коридорі був неприємний запах.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "useful",
+          "translate": "корисний",
+          "sentence": "The guidebook contains useful information about local transport.",
+          "sentence_translate": "Путівник містить корисну інформацію про місцевий транспорт.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "usual",
+          "translate": "звичайний; звичний",
+          "sentence": "We met at our usual café after work.",
+          "sentence_translate": "Ми зустрілися в нашому звичному кафе після роботи.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "valuable",
+          "translate": "цінний; коштовний; корисний",
+          "sentence": "The course gave me valuable experience.",
+          "sentence_translate": "Курс дав мені цінний досвід.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "variety",
+          "translate": "різноманітність; різновид",
+          "sentence": "The market offers a wide variety of fresh vegetables.",
+          "sentence_translate": "Ринок пропонує велике різноманіття свіжих овочів.",
+          "рівень": "B1",
+          "тема": "Види й категорії"
+        },
+        {
+          "word": "various",
+          "translate": "різні; різноманітні",
+          "sentence": "We discussed various ways to solve the problem.",
+          "sentence_translate": "Ми обговорили різні способи розв’язання проблеми.",
+          "рівень": "B1",
+          "тема": "Види й категорії"
+        },
+        {
+          "word": "well made / well-made",
+          "translate": "добре зроблений; якісно виготовлений",
+          "sentence": "These boots are well made and should last for years.",
+          "sentence_translate": "Ці черевики якісно виготовлені й мають прослужити багато років.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "wide",
+          "translate": "широкий",
+          "sentence": "The road is wide enough for two cars to pass.",
+          "sentence_translate": "Дорога достатньо широка, щоб дві машини могли розминутися.",
+          "рівень": "B1",
+          "тема": "Розміри"
+        },
+        {
+          "word": "wooden",
+          "translate": "дерев’яний",
+          "sentence": "We crossed a wooden bridge over the stream.",
+          "sentence_translate": "Ми перейшли дерев’яним мостом через струмок.",
+          "рівень": "B1",
+          "тема": "Матеріали"
+        },
+        {
+          "word": "out of date",
+          "translate": "застарілий; прострочений",
+          "sentence": "The information in this guidebook is out of date.",
+          "sentence_translate": "Інформація в цьому путівнику застаріла.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "spare",
+          "translate": "запасний; вільний; приділяти; позичати",
+          "sentence": "Do you have a spare pen I could borrow?",
+          "sentence_translate": "У тебе є запасна ручка, яку я міг би позичити?",
+          "рівень": "B1",
+          "тема": "Кількість і лічба"
+        },
+        {
+          "word": "sudden",
+          "translate": "раптовий; несподіваний",
+          "sentence": "A sudden change in the weather surprised us.",
+          "sentence_translate": "Раптова зміна погоди нас здивувала.",
+          "рівень": "B1",
+          "тема": "Події"
+        },
+        {
+          "word": "unexpected",
+          "translate": "несподіваний; неочікуваний",
+          "sentence": "We had an unexpected visitor just before dinner.",
+          "sentence_translate": "Перед самою вечерею до нас прийшов несподіваний гість.",
+          "рівень": "B1",
+          "тема": "Події"
+        }
+      ]
+    }
+  ]
+}

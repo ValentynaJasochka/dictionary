@@ -9,7 +9,9 @@
     "Пригоди",
     "Свята",
     "Змагання",
-    "Основні дієслова"
+    "Основні дієслова",
+    "Спілкування",
+    "Події"
   ],
   "folders": [
     {
@@ -353,14 +355,6 @@
           "translate": "приєднуватися; вступати (до клубу)",
           "sentence": "I want to join the school chess club.",
           "sentence_translate": "Я хочу вступити до шкільного шахового гуртка.",
-          "рівень": "A2",
-          "тема": "Дозвілля"
-        },
-        {
-          "word": "magazine",
-          "translate": "журнал",
-          "sentence": "This magazine has interesting stories about animals.",
-          "sentence_translate": "У цьому журналі є цікаві розповіді про тварин.",
           "рівень": "A2",
           "тема": "Дозвілля"
         },
@@ -712,6 +706,30 @@
           "sentence_translate": "Судді обрали переможця фотоконкурсу.",
           "рівень": "B1",
           "тема": "Змагання"
+        },
+        {
+          "word": "joke",
+          "translate": "жарт; жартувати",
+          "sentence": "He told a joke to make the nervous students laugh.",
+          "sentence_translate": "Він розповів жарт, щоб розсмішити схвильованих учнів.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "event",
+          "translate": "подія; захід; змагання",
+          "sentence": "The festival is the biggest event of the year in our town.",
+          "sentence_translate": "Фестиваль — найбільша подія року в нашому місті.",
+          "рівень": "B1",
+          "тема": "Події"
+        },
+        {
+          "word": "occasion",
+          "translate": "нагода; випадок; особлива подія",
+          "sentence": "We bought a cake for the special occasion.",
+          "sentence_translate": "Ми купили торт до цієї особливої події.",
+          "рівень": "B1",
+          "тема": "Події"
         }
       ]
     }

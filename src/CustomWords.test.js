@@ -17,6 +17,7 @@ const fillRequired = (word = 'new expression', translation = 'новий вис�
 
 test('opens a blank card, rejects empty/whitespace values and cancels without losing progress', async () => {
   render(<App />);
+  fireEvent.change(screen.getByLabelText('Тема', { selector: 'select' }), { target: { value: 'Їжа' } });
   fireEvent.click(screen.getByRole('button', { name: 'Наступна картка' }));
   const form = openEditor();
   expect(screen.getByRole('textbox', { name: 'Слово' })).toHaveFocus();
@@ -34,7 +35,7 @@ test('opens a blank card, rejects empty/whitespace values and cancels without lo
 
 test('saves minimum fields in the selected topic/level, opens the new card and restores after remount', () => {
   const { unmount } = render(<App />);
-  fireEvent.change(screen.getByLabelText('Тема', { selector: 'select' }), { target: { value: 'Їжа та напої' } });
+  fireEvent.change(screen.getByLabelText('Тема', { selector: 'select' }), { target: { value: 'Їжа' } });
   fireEvent.change(screen.getByLabelText('Рівень', { selector: 'select' }), { target: { value: 'B1' } });
   const before = Number(screen.getByRole('progressbar', { name: 'Позиція в наборі' }).getAttribute('aria-valuemax'));
   openEditor();
@@ -45,7 +46,7 @@ test('saves minimum fields in the selected topic/level, opens the new card and r
   expect(screen.getByRole('status')).toHaveTextContent('Слово додано');
   expect(screen.getByRole('progressbar', { name: 'Позиція в наборі' })).toHaveAttribute('aria-valuenow', String(before + 1));
   const saved = JSON.parse(localStorage.getItem(CUSTOM_WORDS_KEY));
-  expect(saved[wordGroupKey('en', 'Їжа та напої', 'B1')][0]).toMatchObject({
+  expect(saved[wordGroupKey('en', 'Їжа', 'B1')][0]).toMatchObject({
     word: 'homemade granola', translate: 'домашня гранола', sentence: '', sentence_translate: '',
   });
   fireEvent.click(screen.getByRole('button', { name: 'Flip flashcard' }));
@@ -54,7 +55,7 @@ test('saves minimum fields in the selected topic/level, opens the new card and r
   expect(screen.queryByText('homemade granola')).toBeNull();
   unmount();
   render(<App />);
-  fireEvent.change(screen.getByLabelText('Тема', { selector: 'select' }), { target: { value: 'Їжа та напої' } });
+  fireEvent.change(screen.getByLabelText('Тема', { selector: 'select' }), { target: { value: 'Їжа' } });
   fireEvent.change(screen.getByLabelText('Рівень', { selector: 'select' }), { target: { value: 'B1' } });
   expect(screen.getByRole('progressbar', { name: 'Позиція в наборі' })).toHaveAttribute('aria-valuemax', String(before + 1));
   const level = within(screen.getByLabelText('Levels and folders')).getByRole('button', { name: 'B1', exact: true });
@@ -77,11 +78,9 @@ test('saves optional examples and keeps an unsaved draft when browser storage fa
   expect(screen.getByText('Приклад із новим висловом.')).toBeTruthy();
 });
 
-test('ignores malformed saved data and does not offer vocabulary editing in quiz mode', () => {
+test('ignores malformed saved data', () => {
   localStorage.setItem(CUSTOM_WORDS_KEY, '{broken');
   render(<App />);
   expect(screen.getByRole('button', { name: 'Додати слово' })).toBeTruthy();
-  fireEvent.click(screen.getByLabelText('Ще'));
-  fireEvent.click(screen.getByRole('button', { name: 'Quiz for interview' }));
-  expect(screen.queryByRole('button', { name: 'Додати слово' })).toBeNull();
+
 });

@@ -1,1 +1,0 @@
-export {DictionaryPl} from './DictionaryPl'

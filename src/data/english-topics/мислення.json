@@ -1,0 +1,1091 @@
+{
+  "name": "Мислення",
+  "sourceTopics": [
+    "Думки та ідеї",
+    "Пам’ять",
+    "Увага",
+    "Вибір",
+    "Дії та рішення",
+    "Планування",
+    "Цілі та плани",
+    "Досягнення",
+    "Можливості",
+    "Імовірність",
+    "Удача",
+    "Причини й наслідки",
+    "Проблеми",
+    "Основні дієслова",
+    "Порівняння",
+    "Опис і оцінка",
+    "Оцінка і значення",
+    "Сприйняття",
+    "Спілкування",
+    "Події",
+    "Порядок і послідовність"
+  ],
+  "folders": [
+    {
+      "name": "A1",
+      "words": [
+        {
+          "word": "idea",
+          "translate": "ідея; думка",
+          "sentence": "I have an idea for a new game.",
+          "sentence_translate": "У мене є ідея для нової гри.",
+          "рівень": "A1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "what is the matter?",
+          "translate": "що сталося?; у чому проблема?",
+          "sentence": "What is the matter with your bike?",
+          "sentence_translate": "Що сталося з твоїм велосипедом?",
+          "рівень": "A1",
+          "тема": "Проблеми"
+        },
+        {
+          "word": "think",
+          "translate": "думати; вважати",
+          "sentence": "I think this game is fun.",
+          "sentence_translate": "Я думаю, що ця гра весела.",
+          "рівень": "A1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "choose",
+          "translate": "вибирати; обирати",
+          "sentence": "Please choose a book to read.",
+          "sentence_translate": "Будь ласка, вибери книжку для читання.",
+          "рівень": "A1",
+          "тема": "Основні дієслова"
+        }
+      ]
+    },
+    {
+      "name": "A2",
+      "words": [
+        {
+          "word": "believe",
+          "translate": "вірити; вважати",
+          "sentence": "I believe your story.",
+          "sentence_translate": "Я вірю твоїй історії.",
+          "рівень": "A2",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "decide",
+          "translate": "вирішувати; ухвалювати рішення",
+          "sentence": "We need to decide which film to watch.",
+          "sentence_translate": "Нам потрібно вирішити, який фільм подивитися.",
+          "рівень": "A2",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "forget",
+          "translate": "забувати",
+          "sentence": "Do not forget your umbrella.",
+          "sentence_translate": "Не забудь парасольку.",
+          "рівень": "A2",
+          "тема": "Пам’ять"
+        },
+        {
+          "word": "guess",
+          "translate": "здогадка; вгадувати; здогадуватися",
+          "sentence": "Can you guess what is in this box?",
+          "sentence_translate": "Можеш вгадати, що в цій коробці?",
+          "рівень": "A2",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "instead",
+          "translate": "натомість; замість цього",
+          "sentence": "We did not go out, so we played a board game instead.",
+          "sentence_translate": "Ми не пішли надвір, а натомість пограли в настільну гру.",
+          "рівень": "A2",
+          "тема": "Вибір"
+        },
+        {
+          "word": "lucky",
+          "translate": "щасливий; везучий",
+          "sentence": "You are lucky to live near the sea.",
+          "sentence_translate": "Тобі пощастило жити біля моря.",
+          "рівень": "A2",
+          "тема": "Удача"
+        },
+        {
+          "word": "perhaps",
+          "translate": "можливо; мабуть",
+          "sentence": "Perhaps we can visit the museum tomorrow.",
+          "sentence_translate": "Можливо, завтра ми зможемо відвідати музей.",
+          "рівень": "A2",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "problem",
+          "translate": "проблема; задача",
+          "sentence": "Can you help me solve this problem?",
+          "sentence_translate": "Можеш допомогти мені розв’язати цю проблему?",
+          "рівень": "A2",
+          "тема": "Проблеми"
+        },
+        {
+          "word": "remember",
+          "translate": "пам’ятати; згадувати",
+          "sentence": "I remember my first day at school.",
+          "sentence_translate": "Я пам’ятаю свій перший день у школі.",
+          "рівень": "A2",
+          "тема": "Пам’ять"
+        },
+        {
+          "word": "sure",
+          "translate": "упевнений; певний",
+          "sentence": "Are you sure this is the right bus?",
+          "sentence_translate": "Ти впевнений, що це потрібний автобус?",
+          "рівень": "A2",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "make sure",
+          "translate": "переконатися; упевнитися",
+          "sentence": "Make sure you have your ticket before you leave.",
+          "sentence_translate": "Переконайся, що маєш квиток, перш ніж вийти.",
+          "рівень": "A2",
+          "тема": "Основні дієслова"
+        }
+      ]
+    },
+    {
+      "name": "B1",
+      "words": [
+        {
+          "word": "achieve",
+          "translate": "досягати; здобувати",
+          "sentence": "You can achieve your goals if you practise regularly.",
+          "sentence_translate": "Ти можеш досягти своїх цілей, якщо регулярно тренуватимешся.",
+          "рівень": "B1",
+          "тема": "Досягнення"
+        },
+        {
+          "word": "achievement",
+          "translate": "досягнення; здобуток",
+          "sentence": "Winning the competition was a great achievement.",
+          "sentence_translate": "Перемога в конкурсі була великим досягненням.",
+          "рівень": "B1",
+          "тема": "Досягнення"
+        },
+        {
+          "word": "action",
+          "translate": "дія; вчинок; заходи",
+          "sentence": "We need to take action to protect the forest.",
+          "sentence_translate": "Нам потрібно вжити заходів, щоб захистити ліс.",
+          "рівень": "B1",
+          "тема": "Дії та рішення"
+        },
+        {
+          "word": "in advance",
+          "translate": "заздалегідь; наперед",
+          "sentence": "We booked our tickets in advance.",
+          "sentence_translate": "Ми забронювали квитки заздалегідь.",
+          "рівень": "B1",
+          "тема": "Планування"
+        },
+        {
+          "word": "affect",
+          "translate": "впливати на",
+          "sentence": "The weather can affect our travel plans.",
+          "sentence_translate": "Погода може вплинути на наші плани подорожі.",
+          "рівень": "B1",
+          "тема": "Причини й наслідки"
+        },
+        {
+          "word": "aim",
+          "translate": "мета; намір; прагнути; цілитися",
+          "sentence": "My main aim is to improve my speaking skills.",
+          "sentence_translate": "Моя головна мета — покращити навички усного мовлення.",
+          "рівень": "B1",
+          "тема": "Цілі та плани"
+        },
+        {
+          "word": "ambition",
+          "translate": "амбіція; прагнення; заповітна мета",
+          "sentence": "Her ambition is to become a doctor.",
+          "sentence_translate": "Її заповітна мета — стати лікаркою.",
+          "рівень": "B1",
+          "тема": "Цілі та плани"
+        },
+        {
+          "word": "appointment",
+          "translate": "запис на прийом; призначена зустріч",
+          "sentence": "I have an appointment with the dentist at three.",
+          "sentence_translate": "Я записаний до стоматолога на третю годину.",
+          "рівень": "B1",
+          "тема": "Планування"
+        },
+        {
+          "word": "approve",
+          "translate": "схвалювати; затверджувати",
+          "sentence": "My parents approve of my plan to study abroad.",
+          "sentence_translate": "Мої батьки схвалюють мій план навчатися за кордоном.",
+          "рівень": "B1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "arrange",
+          "translate": "організовувати; домовлятися; розставляти",
+          "sentence": "We arranged to meet outside the theatre.",
+          "sentence_translate": "Ми домовилися зустрітися біля театру.",
+          "рівень": "B1",
+          "тема": "Планування"
+        },
+        {
+          "word": "arrangement",
+          "translate": "домовленість; організація; розташування",
+          "sentence": "We need to make travel arrangements for next week.",
+          "sentence_translate": "Нам потрібно організувати поїздку на наступний тиждень.",
+          "рівень": "B1",
+          "тема": "Планування"
+        },
+        {
+          "word": "attempt",
+          "translate": "намагатися; робити спробу",
+          "sentence": "He attempted to repair the old radio himself.",
+          "sentence_translate": "Він спробував самостійно відремонтувати старе радіо.",
+          "рівень": "B1",
+          "тема": "Досягнення"
+        },
+        {
+          "word": "base on",
+          "translate": "ґрунтувати на; базувати на",
+          "sentence": "The writer decided to base the story on her own experience.",
+          "sentence_translate": "Письменниця вирішила побудувати історію на власному досвіді.",
+          "рівень": "B1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "because of",
+          "translate": "через; завдяки; унаслідок",
+          "sentence": "The match was cancelled because of heavy rain.",
+          "sentence_translate": "Матч скасували через сильний дощ.",
+          "рівень": "B1",
+          "тема": "Причини й наслідки"
+        },
+        {
+          "word": "make a booking",
+          "translate": "робити бронювання; бронювати",
+          "sentence": "We need to make a booking at the restaurant.",
+          "sentence_translate": "Нам потрібно зробити бронювання в ресторані.",
+          "рівень": "B1",
+          "тема": "Планування"
+        },
+        {
+          "word": "cancel",
+          "translate": "скасовувати",
+          "sentence": "They had to cancel the concert because of the storm.",
+          "sentence_translate": "Їм довелося скасувати концерт через бурю.",
+          "рівень": "B1",
+          "тема": "Планування"
+        },
+        {
+          "word": "certain",
+          "translate": "упевнений; певний; деякий",
+          "sentence": "Are you certain that this is the right address?",
+          "sentence_translate": "Ти впевнений, що це правильна адреса?",
+          "рівень": "B1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "challenge",
+          "translate": "виклик; складне завдання; кидати виклик",
+          "sentence": "Learning to live abroad was a big challenge for me.",
+          "sentence_translate": "Навчитися жити за кордоном було для мене великим викликом.",
+          "рівень": "B1",
+          "тема": "Досягнення"
+        },
+        {
+          "word": "chance",
+          "translate": "шанс; нагода; імовірність",
+          "sentence": "This course gives you a chance to meet new people.",
+          "sentence_translate": "Цей курс дає тобі нагоду познайомитися з новими людьми.",
+          "рівень": "B1",
+          "тема": "Можливості"
+        },
+        {
+          "word": "choice",
+          "translate": "вибір; можливість вибирати",
+          "sentence": "The restaurant offers a wide choice of vegetarian meals.",
+          "sentence_translate": "Ресторан пропонує широкий вибір вегетаріанських страв.",
+          "рівень": "B1",
+          "тема": "Вибір"
+        },
+        {
+          "word": "conclusion",
+          "translate": "висновок; завершення",
+          "sentence": "We came to the conclusion that we needed more time.",
+          "sentence_translate": "Ми дійшли висновку, що нам потрібно більше часу.",
+          "рівень": "B1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "confirm",
+          "translate": "підтверджувати",
+          "sentence": "Please confirm your booking by email.",
+          "sentence_translate": "Будь ласка, підтвердь бронювання електронною поштою.",
+          "рівень": "B1",
+          "тема": "Планування"
+        },
+        {
+          "word": "consider",
+          "translate": "розглядати; обмірковувати; вважати",
+          "sentence": "We are considering moving to a smaller town.",
+          "sentence_translate": "Ми обмірковуємо переїзд до меншого міста.",
+          "рівень": "B1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "damage",
+          "translate": "шкода; пошкодження; пошкоджувати",
+          "sentence": "The storm caused serious damage to the roof.",
+          "sentence_translate": "Буря завдала даху серйозних пошкоджень.",
+          "рівень": "B1",
+          "тема": "Проблеми"
+        },
+        {
+          "word": "decision",
+          "translate": "рішення",
+          "sentence": "Moving abroad was a difficult decision for the family.",
+          "sentence_translate": "Переїзд за кордон був складним рішенням для родини.",
+          "рівень": "B1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "depend (on/upon)",
+          "translate": "залежати від; покладатися на",
+          "sentence": "Our plans depend on the weather.",
+          "sentence_translate": "Наші плани залежать від погоди.",
+          "рівень": "B1",
+          "тема": "Причини й наслідки"
+        },
+        {
+          "word": "difficulty",
+          "translate": "труднощі; складність",
+          "sentence": "She had difficulty understanding the announcement.",
+          "sentence_translate": "Їй було важко зрозуміти оголошення.",
+          "рівень": "B1",
+          "тема": "Проблеми"
+        },
+        {
+          "word": "doubt",
+          "translate": "сумнів; сумніватися",
+          "sentence": "I doubt that we will arrive before six.",
+          "sentence_translate": "Я сумніваюся, що ми прибудемо до шостої.",
+          "рівень": "B1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "due to",
+          "translate": "через; унаслідок",
+          "sentence": "The match was cancelled due to heavy rain.",
+          "sentence_translate": "Матч скасували через сильний дощ.",
+          "рівень": "B1",
+          "тема": "Причини й наслідки"
+        },
+        {
+          "word": "effect",
+          "translate": "вплив; ефект; наслідок",
+          "sentence": "The new timetable had a positive effect on attendance.",
+          "sentence_translate": "Новий розклад позитивно вплинув на відвідуваність.",
+          "рівень": "B1",
+          "тема": "Причини й наслідки"
+        },
+        {
+          "word": "effort",
+          "translate": "зусилля; старання",
+          "sentence": "Learning a language takes time and effort.",
+          "sentence_translate": "Вивчення мови потребує часу й зусиль.",
+          "рівень": "B1",
+          "тема": "Досягнення"
+        },
+        {
+          "word": "expect",
+          "translate": "очікувати; сподіватися",
+          "sentence": "We expect the parcel to arrive tomorrow.",
+          "sentence_translate": "Ми очікуємо, що посилка прибуде завтра.",
+          "рівень": "B1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "fail",
+          "translate": "зазнавати невдачі; не складати іспит; не вдаватися",
+          "sentence": "He failed his first driving test but passed the second one.",
+          "sentence_translate": "Він не склав перший іспит із водіння, але склав другий.",
+          "рівень": "B1",
+          "тема": "Досягнення"
+        },
+        {
+          "word": "fault",
+          "translate": "провина; несправність; недолік",
+          "sentence": "The delay was not the driver’s fault.",
+          "sentence_translate": "Водій не був винен у затримці.",
+          "рівень": "B1",
+          "тема": "Проблеми"
+        },
+        {
+          "word": "focus (sth) on/upon sth/sb",
+          "translate": "зосереджувати щось на комусь або чомусь; зосереджуватися",
+          "sentence": "Try to focus on one task at a time.",
+          "sentence_translate": "Намагайся зосереджуватися на одному завданні за раз.",
+          "рівень": "B1",
+          "тема": "Увага"
+        },
+        {
+          "word": "fortunately",
+          "translate": "на щастя",
+          "sentence": "Fortunately, we found a hotel with a room available.",
+          "sentence_translate": "На щастя, ми знайшли готель із вільним номером.",
+          "рівень": "B1",
+          "тема": "Удача"
+        },
+        {
+          "word": "gain",
+          "translate": "здобувати; отримувати; набирати",
+          "sentence": "You will gain useful experience during the course.",
+          "sentence_translate": "Під час курсу ти здобудеш корисний досвід.",
+          "рівень": "B1",
+          "тема": "Досягнення"
+        },
+        {
+          "word": "give up",
+          "translate": "припиняти; відмовлятися від; здаватися",
+          "sentence": "Do not give up just because the task is difficult.",
+          "sentence_translate": "Не здавайся лише через те, що завдання складне.",
+          "рівень": "B1",
+          "тема": "Досягнення"
+        },
+        {
+          "word": "go for",
+          "translate": "вибирати; зупиняти вибір на",
+          "sentence": "I think I will go for the vegetable soup.",
+          "sentence_translate": "Думаю, я виберу овочевий суп.",
+          "рівень": "B1",
+          "тема": "Вибір"
+        },
+        {
+          "word": "hopefully",
+          "translate": "сподіваюся; будемо сподіватися; з надією",
+          "sentence": "Hopefully, the weather will improve before our trip.",
+          "sentence_translate": "Сподіваюся, погода покращиться до нашої поїздки.",
+          "рівень": "B1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "imagine",
+          "translate": "уявляти",
+          "sentence": "Imagine living in a house beside the sea.",
+          "sentence_translate": "Уяви, що живеш у будинку біля моря.",
+          "рівень": "B1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "impossible",
+          "translate": "неможливий",
+          "sentence": "It is impossible to finish this project in one hour.",
+          "sentence_translate": "Неможливо завершити цей проєкт за одну годину.",
+          "рівень": "B1",
+          "тема": "Можливості"
+        },
+        {
+          "word": "improvement",
+          "translate": "покращення; удосконалення",
+          "sentence": "There has been a clear improvement in his writing.",
+          "sentence_translate": "У його письмі помітне явне покращення.",
+          "рівень": "B1",
+          "тема": "Досягнення"
+        },
+        {
+          "word": "influence",
+          "translate": "вплив; впливати",
+          "sentence": "His teacher had a strong influence on his career choice.",
+          "sentence_translate": "Його вчитель значно вплинув на його вибір професії.",
+          "рівень": "B1",
+          "тема": "Причини й наслідки"
+        },
+        {
+          "word": "instead of",
+          "translate": "замість (когось або чогось)",
+          "sentence": "We walked instead of waiting for the bus.",
+          "sentence_translate": "Ми пішли пішки замість того, щоб чекати на автобус.",
+          "рівень": "B1",
+          "тема": "Вибір"
+        },
+        {
+          "word": "intend",
+          "translate": "мати намір; планувати",
+          "sentence": "I intend to apply for the job next week.",
+          "sentence_translate": "Я маю намір подати заявку на цю роботу наступного тижня.",
+          "рівень": "B1",
+          "тема": "Цілі та плани"
+        },
+        {
+          "word": "keep on",
+          "translate": "продовжувати; не припиняти",
+          "sentence": "He kept on trying until he solved the problem.",
+          "sentence_translate": "Він продовжував намагатися, доки не розв’язав проблему.",
+          "рівень": "B1",
+          "тема": "Досягнення"
+        },
+        {
+          "word": "likely",
+          "translate": "імовірний; такий, що, ймовірно, станеться",
+          "sentence": "The train is likely to be crowded this evening.",
+          "sentence_translate": "Сьогодні ввечері поїзд, імовірно, буде переповнений.",
+          "рівень": "B1",
+          "тема": "Імовірність"
+        },
+        {
+          "word": "list",
+          "translate": "список; перелік",
+          "sentence": "I made a list of everything we needed for the trip.",
+          "sentence_translate": "Я склав список усього, що нам було потрібно для поїздки.",
+          "рівень": "B1",
+          "тема": "Планування"
+        },
+        {
+          "word": "luck",
+          "translate": "удача; везіння",
+          "sentence": "Good luck with your interview tomorrow!",
+          "sentence_translate": "Удачі на завтрашній співбесіді!",
+          "рівень": "B1",
+          "тема": "Удача"
+        },
+        {
+          "word": "luckily",
+          "translate": "на щастя",
+          "sentence": "Luckily, someone found my bag and handed it in.",
+          "sentence_translate": "На щастя, хтось знайшов мою сумку й здав її працівникам.",
+          "рівень": "B1",
+          "тема": "Удача"
+        },
+        {
+          "word": "maybe",
+          "translate": "можливо; мабуть",
+          "sentence": "Maybe we should book our tickets today.",
+          "sentence_translate": "Можливо, нам слід забронювати квитки сьогодні.",
+          "рівень": "B1",
+          "тема": "Імовірність"
+        },
+        {
+          "word": "memory",
+          "translate": "пам’ять; спогад",
+          "sentence": "I have a clear memory of my first day at school.",
+          "sentence_translate": "Я чітко пам’ятаю свій перший день у школі.",
+          "рівень": "B1",
+          "тема": "Пам’ять"
+        },
+        {
+          "word": "opinion",
+          "translate": "думка; погляд; оцінка",
+          "sentence": "In my opinion, the course was worth the money.",
+          "sentence_translate": "На мою думку, курс був вартий витрачених грошей.",
+          "рівень": "B1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "opportunity",
+          "translate": "можливість; нагода",
+          "sentence": "The trip gave us an opportunity to practise our English.",
+          "sentence_translate": "Поїздка дала нам нагоду попрактикувати англійську.",
+          "рівень": "B1",
+          "тема": "Можливості"
+        },
+        {
+          "word": "option",
+          "translate": "варіант; вибір; можливість",
+          "sentence": "Travelling by train is the cheapest option.",
+          "sentence_translate": "Подорож поїздом — найдешевший варіант.",
+          "рівень": "B1",
+          "тема": "Вибір"
+        },
+        {
+          "word": "organise",
+          "translate": "організовувати; упорядковувати",
+          "sentence": "We organised a meeting to discuss the project.",
+          "sentence_translate": "Ми організували зустріч, щоб обговорити проєкт.",
+          "рівень": "B1",
+          "тема": "Планування"
+        },
+        {
+          "word": "pass",
+          "translate": "пропуск; успішне складання; проходити; передавати; складати іспит",
+          "sentence": "She passed her driving test on her first attempt.",
+          "sentence_translate": "Вона склала іспит із водіння з першої спроби.",
+          "рівень": "B1",
+          "тема": "Досягнення"
+        },
+        {
+          "word": "personally",
+          "translate": "особисто; на мою думку",
+          "sentence": "Personally, I prefer travelling by train.",
+          "sentence_translate": "Особисто я віддаю перевагу подорожам поїздом.",
+          "рівень": "B1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "plan",
+          "translate": "план; задум; планувати",
+          "sentence": "We plan to visit the museum tomorrow morning.",
+          "sentence_translate": "Ми плануємо відвідати музей завтра вранці.",
+          "рівень": "B1",
+          "тема": "Планування"
+        },
+        {
+          "word": "possibility",
+          "translate": "можливість; імовірність",
+          "sentence": "There is a possibility that the flight will be delayed.",
+          "sentence_translate": "Є ймовірність, що рейс затримають.",
+          "рівень": "B1",
+          "тема": "Імовірність"
+        },
+        {
+          "word": "possible",
+          "translate": "можливий",
+          "sentence": "Is it possible to change the date of our booking?",
+          "sentence_translate": "Чи можливо змінити дату нашого бронювання?",
+          "рівень": "B1",
+          "тема": "Можливості"
+        },
+        {
+          "word": "postpone",
+          "translate": "відкладати; переносити",
+          "sentence": "We had to postpone the trip because of the storm.",
+          "sentence_translate": "Нам довелося перенести поїздку через бурю.",
+          "рівень": "B1",
+          "тема": "Планування"
+        },
+        {
+          "word": "predict",
+          "translate": "передбачати; прогнозувати",
+          "sentence": "It is difficult to predict the weather in the mountains.",
+          "sentence_translate": "У горах важко передбачити погоду.",
+          "рівень": "B1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "preparation",
+          "translate": "підготовка; приготування",
+          "sentence": "Careful preparation helped us complete the project on time.",
+          "sentence_translate": "Ретельна підготовка допомогла нам завершити проєкт вчасно.",
+          "рівень": "B1",
+          "тема": "Планування"
+        },
+        {
+          "word": "probably",
+          "translate": "імовірно; мабуть",
+          "sentence": "We will probably arrive before six.",
+          "sentence_translate": "Ми, мабуть, прибудемо до шостої.",
+          "рівень": "B1",
+          "тема": "Імовірність"
+        },
+        {
+          "word": "progress",
+          "translate": "прогрес; поступ; успіхи",
+          "sentence": "You have made good progress since the course began.",
+          "sentence_translate": "Ти досягнув значного прогресу від початку курсу.",
+          "рівень": "B1",
+          "тема": "Досягнення"
+        },
+        {
+          "word": "purpose",
+          "translate": "мета; призначення; намір",
+          "sentence": "The purpose of the meeting is to discuss our travel plans.",
+          "sentence_translate": "Мета зустрічі — обговорити наші плани подорожі.",
+          "рівень": "B1",
+          "тема": "Цілі та плани"
+        },
+        {
+          "word": "put off",
+          "translate": "відкладати; відбивати бажання",
+          "sentence": "We had to put off the trip until next month.",
+          "sentence_translate": "Нам довелося відкласти поїздку до наступного місяця.",
+          "рівень": "B1",
+          "тема": "Планування"
+        },
+        {
+          "word": "realise",
+          "translate": "усвідомлювати; розуміти",
+          "sentence": "I realised that I had left my passport at home.",
+          "sentence_translate": "Я зрозумів, що залишив паспорт удома.",
+          "рівень": "B1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "reality",
+          "translate": "реальність; дійсність",
+          "sentence": "The job sounded easy, but the reality was different.",
+          "sentence_translate": "Робота здавалася легкою, але реальність була іншою.",
+          "рівень": "B1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "reason",
+          "translate": "причина; підстава",
+          "sentence": "What was the reason for the delay?",
+          "sentence_translate": "Якою була причина затримки?",
+          "рівень": "B1",
+          "тема": "Причини й наслідки"
+        },
+        {
+          "word": "remind",
+          "translate": "нагадувати",
+          "sentence": "Please remind me to book the tickets tomorrow.",
+          "sentence_translate": "Будь ласка, нагадай мені завтра забронювати квитки.",
+          "рівень": "B1",
+          "тема": "Пам’ять"
+        },
+        {
+          "word": "result",
+          "translate": "результат; наслідок",
+          "sentence": "The results of the exam will be available next week.",
+          "sentence_translate": "Результати іспиту будуть доступні наступного тижня.",
+          "рівень": "B1",
+          "тема": "Досягнення"
+        },
+        {
+          "word": "reward",
+          "translate": "нагорода; винагорода",
+          "sentence": "She received a reward for finding the missing dog.",
+          "sentence_translate": "Вона отримала винагороду за знайденого собаку.",
+          "рівень": "B1",
+          "тема": "Досягнення"
+        },
+        {
+          "word": "exam score",
+          "translate": "бал за іспит; результат іспиту",
+          "sentence": "She achieved the highest exam score in the class.",
+          "sentence_translate": "Вона отримала найвищий бал за іспит у класі.",
+          "рівень": "B1",
+          "тема": "Досягнення"
+        },
+        {
+          "word": "select",
+          "translate": "вибирати; відбирати",
+          "sentence": "Select the date you would like to travel.",
+          "sentence_translate": "Вибери дату, коли хочеш подорожувати.",
+          "рівень": "B1",
+          "тема": "Вибір"
+        },
+        {
+          "word": "solution",
+          "translate": "розв’язання; рішення; розчин",
+          "sentence": "We found a simple solution to the problem.",
+          "sentence_translate": "Ми знайшли просте розв’язання проблеми.",
+          "рівень": "B1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "solve",
+          "translate": "розв’язувати; вирішувати",
+          "sentence": "The students worked together to solve the puzzle.",
+          "sentence_translate": "Учні працювали разом, щоб розв’язати головоломку.",
+          "рівень": "B1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "succeed",
+          "translate": "досягати успіху; вдаватися",
+          "sentence": "She succeeded in finding a job near her home.",
+          "sentence_translate": "Їй вдалося знайти роботу поблизу дому.",
+          "рівень": "B1",
+          "тема": "Досягнення"
+        },
+        {
+          "word": "success",
+          "translate": "успіх",
+          "sentence": "The festival was a great success despite the rain.",
+          "sentence_translate": "Фестиваль мав великий успіх попри дощ.",
+          "рівень": "B1",
+          "тема": "Досягнення"
+        },
+        {
+          "word": "successful",
+          "translate": "успішний",
+          "sentence": "The project was successful because everyone worked together.",
+          "sentence_translate": "Проєкт був успішним, бо всі працювали разом.",
+          "рівень": "B1",
+          "тема": "Досягнення"
+        },
+        {
+          "word": "suppose",
+          "translate": "припускати; вважати",
+          "sentence": "I suppose we should check the timetable again.",
+          "sentence_translate": "Гадаю, нам слід ще раз перевірити розклад.",
+          "рівень": "B1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "thought",
+          "translate": "думка; роздум; намір",
+          "sentence": "Have you given any thought to studying abroad?",
+          "sentence_translate": "Ти замислювався про навчання за кордоном?",
+          "рівень": "B1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "trouble",
+          "translate": "неприємності; клопіт; труднощі",
+          "sentence": "We had trouble finding the entrance in the dark.",
+          "sentence_translate": "Нам було важко знайти вхід у темряві.",
+          "рівень": "B1",
+          "тема": "Проблеми"
+        },
+        {
+          "word": "unable",
+          "translate": "нездатний; неспроможний",
+          "sentence": "I was unable to attend the meeting because I was ill.",
+          "sentence_translate": "Я не зміг бути на зустрічі, бо захворів.",
+          "рівень": "B1",
+          "тема": "Можливості"
+        },
+        {
+          "word": "unlikely",
+          "translate": "малоймовірний; такий, що навряд чи станеться",
+          "sentence": "It is unlikely that the shop will be open this late.",
+          "sentence_translate": "Малоймовірно, що магазин буде відчинений так пізно.",
+          "рівень": "B1",
+          "тема": "Імовірність"
+        },
+        {
+          "word": "unlucky",
+          "translate": "невезучий; нещасливий",
+          "sentence": "We were unlucky with the weather during our holiday.",
+          "sentence_translate": "Нам не пощастило з погодою під час відпустки.",
+          "рівень": "B1",
+          "тема": "Удача"
+        },
+        {
+          "word": "unsure",
+          "translate": "невпевнений",
+          "sentence": "I am unsure which course would suit me best.",
+          "sentence_translate": "Я не впевнений, який курс підійде мені найкраще.",
+          "рівень": "B1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "wonder",
+          "translate": "цікавитися; замислюватися; хотіти знати",
+          "sentence": "I wonder whether the museum is open today.",
+          "sentence_translate": "Цікаво, чи музей сьогодні відчинений.",
+          "рівень": "B1",
+          "тема": "Думки та ідеї"
+        },
+        {
+          "word": "work out",
+          "translate": "тренуватися; розв’язувати; з’ясовувати",
+          "sentence": "We worked out the total cost before booking the trip.",
+          "sentence_translate": "Ми підрахували загальну вартість перед бронюванням поїздки.",
+          "рівень": "B1",
+          "тема": "Основні дієслова"
+        },
+        {
+          "word": "advantage",
+          "translate": "перевага",
+          "sentence": "Living near the station has a clear advantage.",
+          "sentence_translate": "Життя поблизу вокзалу має очевидну перевагу.",
+          "рівень": "B1",
+          "тема": "Порівняння"
+        },
+        {
+          "word": "compare",
+          "translate": "порівнювати",
+          "sentence": "Compare the prices before you book your flight.",
+          "sentence_translate": "Порівняй ціни, перш ніж бронювати авіаквиток.",
+          "рівень": "B1",
+          "тема": "Порівняння"
+        },
+        {
+          "word": "confusing",
+          "translate": "незрозумілий; заплутаний",
+          "sentence": "The map was confusing, so we asked for directions.",
+          "sentence_translate": "Карта була незрозумілою, тому ми запитали дорогу.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "disadvantage",
+          "translate": "недолік; невигідне становище",
+          "sentence": "One disadvantage of living here is the lack of public transport.",
+          "sentence_translate": "Один із недоліків життя тут — відсутність громадського транспорту.",
+          "рівень": "B1",
+          "тема": "Порівняння"
+        },
+        {
+          "word": "matter",
+          "translate": "справа; проблема; мати значення",
+          "sentence": "It does not matter if you make a few mistakes.",
+          "sentence_translate": "Нічого страшного, якщо ти зробиш кілька помилок.",
+          "рівень": "B1",
+          "тема": "Оцінка і значення"
+        },
+        {
+          "word": "obvious",
+          "translate": "очевидний; явний",
+          "sentence": "The reason for the delay was not obvious.",
+          "sentence_translate": "Причина затримки не була очевидною.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "obviously",
+          "translate": "очевидно; явно",
+          "sentence": "She was obviously pleased with the results.",
+          "sentence_translate": "Вона була явно задоволена результатами.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "realistic",
+          "translate": "реалістичний; реальний",
+          "sentence": "We need to set a realistic target for the project.",
+          "sentence_translate": "Нам потрібно поставити реалістичну мету для проєкту.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "reasonable",
+          "translate": "розумний; обґрунтований; помірний",
+          "sentence": "The hotel offers comfortable rooms at reasonable prices.",
+          "sentence_translate": "Готель пропонує зручні номери за помірними цінами.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "seem",
+          "translate": "здаватися",
+          "sentence": "The instructions seem complicated at first.",
+          "sentence_translate": "Спочатку інструкції здаються складними.",
+          "рівень": "B1",
+          "тема": "Сприйняття"
+        },
+        {
+          "word": "sense",
+          "translate": "сенс; зміст",
+          "sentence": "This explanation makes more sense to me now.",
+          "sentence_translate": "Тепер це пояснення для мене зрозуміліше.",
+          "рівень": "B1",
+          "тема": "Сприйняття"
+        },
+        {
+          "word": "advice",
+          "translate": "порада; поради",
+          "sentence": "My teacher gave me useful advice about the exam.",
+          "sentence_translate": "Учитель дав мені корисні поради щодо іспиту.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "advise",
+          "translate": "радити; рекомендувати",
+          "sentence": "The doctor advised me to get more rest.",
+          "sentence_translate": "Лікар порадив мені більше відпочивати.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "convince",
+          "translate": "переконувати",
+          "sentence": "I tried to convince him to join our team.",
+          "sentence_translate": "Я намагався переконати його приєднатися до нашої команди.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "issue",
+          "translate": "питання; проблема; випуск видання",
+          "sentence": "We discussed the issue at our weekly meeting.",
+          "sentence_translate": "Ми обговорили це питання на нашій щотижневій зустрічі.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "persuade",
+          "translate": "переконувати; умовляти",
+          "sentence": "She persuaded me to apply for the course.",
+          "sentence_translate": "Вона переконала мене подати заявку на курс.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "main point",
+          "translate": "головна думка; основна теза",
+          "sentence": "Could you explain your main point again?",
+          "sentence_translate": "Можеш ще раз пояснити свою головну думку?",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "recommend",
+          "translate": "рекомендувати; радити",
+          "sentence": "Can you recommend a quiet restaurant near the station?",
+          "sentence_translate": "Можеш порекомендувати тихий ресторан біля вокзалу?",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "suggest",
+          "translate": "пропонувати; радити; наводити на думку",
+          "sentence": "I suggest booking the tickets today.",
+          "sentence_translate": "Я пропоную забронювати квитки сьогодні.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "suggestion",
+          "translate": "пропозиція; порада",
+          "sentence": "Thank you for your suggestion about the timetable.",
+          "sentence_translate": "Дякую за твою пропозицію щодо розкладу.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "by accident",
+          "translate": "випадково; ненавмисно",
+          "sentence": "I broke the glass by accident.",
+          "sentence_translate": "Я випадково розбив склянку.",
+          "рівень": "B1",
+          "тема": "Події"
+        },
+        {
+          "word": "by mistake",
+          "translate": "помилково; через помилку",
+          "sentence": "I took your bag by mistake.",
+          "sentence_translate": "Я помилково взяв твою сумку.",
+          "рівень": "B1",
+          "тема": "Події"
+        },
+        {
+          "word": "situation",
+          "translate": "ситуація; становище",
+          "sentence": "The manager handled the difficult situation calmly.",
+          "sentence_translate": "Керівник спокійно впорався зі складною ситуацією.",
+          "рівень": "B1",
+          "тема": "Події"
+        },
+        {
+          "word": "stage",
+          "translate": "етап; стадія",
+          "sentence": "At this stage of the project, we need more information.",
+          "sentence_translate": "На цьому етапі проєкту нам потрібна додаткова інформація.",
+          "рівень": "B1",
+          "тема": "Порядок і послідовність"
+        },
+        {
+          "word": "step",
+          "translate": "крок; етап (у процесі)",
+          "sentence": "Learning the basics is the first step towards improvement.",
+          "sentence_translate": "Вивчення основ — перший крок до покращення.",
+          "рівень": "B1",
+          "тема": "Порядок і послідовність"
+        }
+      ]
+    }
+  ]
+}

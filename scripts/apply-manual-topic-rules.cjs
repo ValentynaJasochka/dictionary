@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const { rules, curateEntry, isManagedEntry } = require('./manual-topic-rules.cjs');
-const customVocabulary = require('./custom-vocabulary.json');
+const customVocabulary = [...require('./custom-vocabulary.json'), require('./grammar-lessons.cjs')];
 const topicGroups = require('./english-topic-groups.json');
 const output = path.resolve(__dirname, '../src/data/english-topics');
 const filenameFor = name => `${name.toLocaleLowerCase('uk').replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '')}.json`;

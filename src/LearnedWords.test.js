@@ -13,6 +13,7 @@ const filter = name => fireEvent.click(screen.getByRole('button', { name, exact:
 
 test('marks in place, groups learned words, preserves totals and restores status after remount', () => {
   const { unmount } = render(<App />);
+  fireEvent.change(screen.getByLabelText('Тема', { selector: 'select' }), { target: { value: 'Їжа' } });
   const total = position().getAttribute('aria-valuemax');
   const firstWord = card().textContent;
   mark();
@@ -31,6 +32,7 @@ test('marks in place, groups learned words, preserves totals and restores status
   expect(card().textContent).not.toBe(firstWord);
   unmount();
   render(<App />);
+  fireEvent.change(screen.getByLabelText('Тема', { selector: 'select' }), { target: { value: 'Їжа' } });
   expect(screen.getByRole('button', { name: 'Повернути до вивчення' })).toBeTruthy();
   expect(position()).toHaveAttribute('aria-valuemax', total);
   filter('Вивчені');
@@ -43,16 +45,14 @@ test('marks in place, groups learned words, preserves totals and restores status
   expect(screen.getByRole('button', { name: 'Позначити як вивчене' })).toBeTruthy();
 });
 
-test('keeps progress separate for languages, topics and levels and resets the filter on group changes', () => {
+test('keeps progress separate for topics and levels and resets the filter on group changes', () => {
   render(<App />);
-  fireEvent.change(screen.getByLabelText('Тема', { selector: 'select' }), { target: { value: 'Їжа та напої' } });
+  fireEvent.change(screen.getByLabelText('Тема', { selector: 'select' }), { target: { value: 'Їжа' } });
   mark(); filter('Вивчені');
   fireEvent.change(screen.getByLabelText('Рівень', { selector: 'select' }), { target: { value: 'B1' } });
   expect(screen.getByRole('button', { name: 'Усі слова' })).toHaveAttribute('aria-pressed', 'true');
   expect(screen.getByRole('progressbar', { name: 'Прогрес вивчення' })).toHaveAttribute('value', '0');
   fireEvent.change(screen.getByLabelText('Тема', { selector: 'select' }), { target: { value: 'Тварини' } });
-  expect(screen.getByRole('progressbar', { name: 'Прогрес вивчення' })).toHaveAttribute('value', '0');
-  fireEvent.click(screen.getByRole('button', { name: 'Polish', exact: true }));
   expect(screen.getByRole('progressbar', { name: 'Прогрес вивчення' })).toHaveAttribute('value', '0');
 });
 
@@ -77,11 +77,10 @@ test('finishes the learning group without removing words and offers review', () 
   const { DictionaryPage } = require('./pages/DictionaryPage');
   const { useLearnedWords } = require('./hooks/useLearnedWords');
   const words = [{ word: 'one', translate: 'один' }, { word: 'two', translate: 'два' }];
-  const data = [{ language: 'en', topics: [{ name: 'Numbers', folders: [{ name: 'A1', words }] }] }];
+  const topics = [{ name: 'Числа', folders: [{ name: 'A1', words }] }];
   const Fixture = () => {
     const progress = useLearnedWords();
-    return <DictionaryPage languages={[]} activeLanguage="en" wordsData={data} activeWords={words}
-      setActiveWords={() => {}} mode="dictionary" quizData={[]}
+    return <DictionaryPage topics={topics} activeWords={words} setActiveWords={() => {}}
       isWordLearned={progress.isWordLearned} onSetWordLearned={progress.setWordLearned} />;
   };
   render(<Fixture />);
@@ -91,7 +90,7 @@ test('finishes the learning group without removing words and offers review', () 
   expect(within(card()).getByText('one')).toBeTruthy();
   expect(position()).toHaveAttribute('aria-valuenow', '1');
   mark();
-  expect(screen.getByRole('heading', { name: 'Усі слова цієї групи вивчено!' }).parentElement).toHaveFocus();
+  expect(screen.getByRole('region', { name: 'Результати вивчення слів' })).toHaveFocus();
   fireEvent.click(screen.getByRole('button', { name: 'Повторити вивчені' }));
   expect(position()).toHaveAttribute('aria-valuemax', '2');
   filter('Усі слова');
@@ -116,10 +115,3 @@ test('uses stable meaning-aware identities rather than array indexes or example 
   expect(learnedWordKey(group, word)).not.toBe(learnedWordKey(wordGroupKey('en', 'Numbers', 'B1'), word));
 });
 
-test('does not add vocabulary grouping controls to interview questions', () => {
-  render(<App />);
-  fireEvent.click(screen.getByLabelText('Ще'));
-  fireEvent.click(screen.getByRole('button', { name: 'Quiz for interview' }));
-  expect(screen.queryByRole('group', { name: 'Групи слів' })).toBeNull();
-  expect(screen.queryByRole('button', { name: 'Позначити як вивчене' })).toBeNull();
-});

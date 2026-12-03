@@ -1,60 +1,361 @@
 [
   {
-    "topic": "Закон та суспільство",
+    "topic": "Суспільство",
     "words": [
-      { "word": "court", "translate": "суд; будівля суду", "sentence": "The court is next to the town hall.", "sentence_translate": "Суд розташований поруч із ратушею.", "рівень": "A2", "тема": "Закон і порядок" },
-      { "word": "judge", "translate": "суддя", "sentence": "The judge listens to both people.", "sentence_translate": "Суддя вислуховує обох людей.", "рівень": "A2", "тема": "Закон і порядок" },
-      { "word": "lawyer", "translate": "адвокат; юрист; юристка", "sentence": "We need a lawyer to help us.", "sentence_translate": "Нам потрібен адвокат, щоб допомогти нам.", "рівень": "A2", "тема": "Закон і порядок" },
-      { "word": "citizen", "translate": "громадянин; громадянка", "sentence": "She is a citizen of Poland.", "sentence_translate": "Вона громадянка Польщі.", "рівень": "A2", "тема": "Суспільство" },
-      { "word": "voter", "translate": "виборець; виборчиня", "sentence": "Each voter can choose one person.", "sentence_translate": "Кожен виборець може обрати одну людину.", "рівень": "A2", "тема": "Суспільство" },
-      { "word": "mayor", "translate": "мер; міський голова", "sentence": "The mayor works at the town hall.", "sentence_translate": "Мер працює в ратуші.", "рівень": "A2", "тема": "Суспільство" },
-      { "word": "council", "translate": "рада; місцева рада", "sentence": "The council looks after our local parks.", "sentence_translate": "Місцева рада дбає про наші парки.", "рівень": "A2", "тема": "Суспільство" },
-      { "word": "minister", "translate": "міністр; міністерка", "sentence": "The minister visited our school today.", "sentence_translate": "Міністр сьогодні відвідав нашу школу.", "рівень": "A2", "тема": "Суспільство" },
-      { "word": "parliament", "translate": "парламент", "sentence": "Parliament makes laws for the country.", "sentence_translate": "Парламент ухвалює закони для країни.", "рівень": "A2", "тема": "Суспільство" },
-      { "word": "political party", "translate": "політична партія", "sentence": "My uncle belongs to a political party.", "sentence_translate": "Мій дядько належить до політичної партії.", "рівень": "A2", "тема": "Суспільство" },
-      { "word": "community", "translate": "громада; спільнота", "sentence": "People in our community help each other.", "sentence_translate": "Люди в нашій громаді допомагають одне одному.", "рівень": "A2", "тема": "Суспільство" },
-      { "word": "public service", "translate": "громадська послуга; державна послуга", "sentence": "The town provides a free public service for older people.", "sentence_translate": "Місто надає безкоштовну громадську послугу літнім людям.", "рівень": "A2", "тема": "Суспільство" },
-      { "word": "legal", "translate": "законний; правовий", "sentence": "Is it legal to park here?", "sentence_translate": "Чи законно тут паркуватися?", "рівень": "A2", "тема": "Закон і порядок" },
-      { "word": "illegal", "translate": "незаконний", "sentence": "It is illegal to steal a bike.", "sentence_translate": "Красти велосипед незаконно.", "рівень": "A2", "тема": "Закон і порядок" },
-      { "word": "election day", "translate": "день виборів", "sentence": "Many people vote on election day.", "sentence_translate": "Багато людей голосують у день виборів.", "рівень": "A2", "тема": "Суспільство" },
-      { "word": "public meeting", "translate": "громадські збори; відкрита зустріч", "sentence": "There is a public meeting at the library tonight.", "sentence_translate": "Сьогодні ввечері в бібліотеці відбудуться громадські збори.", "рівень": "A2", "тема": "Суспільство" },
-      { "word": "local government", "translate": "місцева влада; місцеве самоврядування", "sentence": "The local government wants to open a new park.", "sentence_translate": "Місцева влада хоче відкрити новий парк.", "рівень": "A2", "тема": "Суспільство" },
-      { "word": "human rights", "translate": "права людини", "sentence": "We learn about human rights at school.", "sentence_translate": "У школі ми вивчаємо права людини.", "рівень": "A2", "тема": "Суспільство" },
-      { "word": "equality", "translate": "рівність; рівноправність", "sentence": "Equality means that everyone has the same rights.", "sentence_translate": "Рівність означає, що всі мають однакові права.", "рівень": "A2", "тема": "Справедливість" },
-      { "word": "justice", "translate": "справедливість; правосуддя", "sentence": "People want justice for their families.", "sentence_translate": "Люди хочуть справедливості для своїх родин.", "рівень": "A2", "тема": "Справедливість" }
+      {
+        "word": "court",
+        "translate": "суд; будівля суду",
+        "sentence": "The court is next to the town hall.",
+        "sentence_translate": "Суд розташований поруч із ратушею.",
+        "рівень": "A2",
+        "тема": "Закон і порядок"
+      },
+      {
+        "word": "judge",
+        "translate": "суддя",
+        "sentence": "The judge listens to both people.",
+        "sentence_translate": "Суддя вислуховує обох людей.",
+        "рівень": "A2",
+        "тема": "Закон і порядок"
+      },
+      {
+        "word": "lawyer",
+        "translate": "адвокат; юрист; юристка",
+        "sentence": "We need a lawyer to help us.",
+        "sentence_translate": "Нам потрібен адвокат, щоб допомогти нам.",
+        "рівень": "A2",
+        "тема": "Закон і порядок"
+      },
+      {
+        "word": "citizen",
+        "translate": "громадянин; громадянка",
+        "sentence": "She is a citizen of Poland.",
+        "sentence_translate": "Вона громадянка Польщі.",
+        "рівень": "A2",
+        "тема": "Суспільство"
+      },
+      {
+        "word": "voter",
+        "translate": "виборець; виборчиня",
+        "sentence": "Each voter can choose one person.",
+        "sentence_translate": "Кожен виборець може обрати одну людину.",
+        "рівень": "A2",
+        "тема": "Суспільство"
+      },
+      {
+        "word": "mayor",
+        "translate": "мер; міський голова",
+        "sentence": "The mayor works at the town hall.",
+        "sentence_translate": "Мер працює в ратуші.",
+        "рівень": "A2",
+        "тема": "Суспільство"
+      },
+      {
+        "word": "council",
+        "translate": "рада; місцева рада",
+        "sentence": "The council looks after our local parks.",
+        "sentence_translate": "Місцева рада дбає про наші парки.",
+        "рівень": "A2",
+        "тема": "Суспільство"
+      },
+      {
+        "word": "minister",
+        "translate": "міністр; міністерка",
+        "sentence": "The minister visited our school today.",
+        "sentence_translate": "Міністр сьогодні відвідав нашу школу.",
+        "рівень": "A2",
+        "тема": "Суспільство"
+      },
+      {
+        "word": "parliament",
+        "translate": "парламент",
+        "sentence": "Parliament makes laws for the country.",
+        "sentence_translate": "Парламент ухвалює закони для країни.",
+        "рівень": "A2",
+        "тема": "Суспільство"
+      },
+      {
+        "word": "political party",
+        "translate": "політична партія",
+        "sentence": "My uncle belongs to a political party.",
+        "sentence_translate": "Мій дядько належить до політичної партії.",
+        "рівень": "A2",
+        "тема": "Суспільство"
+      },
+      {
+        "word": "community",
+        "translate": "громада; спільнота",
+        "sentence": "People in our community help each other.",
+        "sentence_translate": "Люди в нашій громаді допомагають одне одному.",
+        "рівень": "A2",
+        "тема": "Суспільство"
+      },
+      {
+        "word": "public service",
+        "translate": "громадська послуга; державна послуга",
+        "sentence": "The town provides a free public service for older people.",
+        "sentence_translate": "Місто надає безкоштовну громадську послугу літнім людям.",
+        "рівень": "A2",
+        "тема": "Суспільство"
+      },
+      {
+        "word": "legal",
+        "translate": "законний; правовий",
+        "sentence": "Is it legal to park here?",
+        "sentence_translate": "Чи законно тут паркуватися?",
+        "рівень": "A2",
+        "тема": "Закон і порядок"
+      },
+      {
+        "word": "illegal",
+        "translate": "незаконний",
+        "sentence": "It is illegal to steal a bike.",
+        "sentence_translate": "Красти велосипед незаконно.",
+        "рівень": "A2",
+        "тема": "Закон і порядок"
+      },
+      {
+        "word": "election day",
+        "translate": "день виборів",
+        "sentence": "Many people vote on election day.",
+        "sentence_translate": "Багато людей голосують у день виборів.",
+        "рівень": "A2",
+        "тема": "Суспільство"
+      },
+      {
+        "word": "public meeting",
+        "translate": "громадські збори; відкрита зустріч",
+        "sentence": "There is a public meeting at the library tonight.",
+        "sentence_translate": "Сьогодні ввечері в бібліотеці відбудуться громадські збори.",
+        "рівень": "A2",
+        "тема": "Суспільство"
+      },
+      {
+        "word": "local government",
+        "translate": "місцева влада; місцеве самоврядування",
+        "sentence": "The local government wants to open a new park.",
+        "sentence_translate": "Місцева влада хоче відкрити новий парк.",
+        "рівень": "A2",
+        "тема": "Суспільство"
+      },
+      {
+        "word": "human rights",
+        "translate": "права людини",
+        "sentence": "We learn about human rights at school.",
+        "sentence_translate": "У школі ми вивчаємо права людини.",
+        "рівень": "A2",
+        "тема": "Суспільство"
+      },
+      {
+        "word": "equality",
+        "translate": "рівність; рівноправність",
+        "sentence": "Equality means that everyone has the same rights.",
+        "sentence_translate": "Рівність означає, що всі мають однакові права.",
+        "рівень": "A2",
+        "тема": "Справедливість"
+      },
+      {
+        "word": "justice",
+        "translate": "справедливість; правосуддя",
+        "sentence": "People want justice for their families.",
+        "sentence_translate": "Люди хочуть справедливості для своїх родин.",
+        "рівень": "A2",
+        "тема": "Справедливість"
+      }
     ]
   },
   {
-    "topic": "Сім’я та стосунки",
+    "topic": "Стосунки",
     "words": [
-      { "word": "older", "translate": "старший; старша (за віком)", "sentence": "My older brother is sixteen.", "sentence_translate": "Моєму старшому братові шістнадцять років.", "рівень": "A2", "тема": "Сім’я" },
-      { "word": "younger", "translate": "молодший; молодша (за віком)", "sentence": "My younger sister is two years younger than me.", "sentence_translate": "Моя молодша сестра на два роки молодша за мене.", "рівень": "A2", "тема": "Сім’я" },
-      { "word": "oldest", "translate": "найстарший; найстарша (за віком)", "sentence": "He is the oldest child in our family.", "sentence_translate": "Він найстарша дитина в нашій сім’ї.", "рівень": "A2", "тема": "Сім’я" },
-      { "word": "youngest", "translate": "наймолодший; наймолодша (за віком)", "sentence": "Our youngest cousin is three years old.", "sentence_translate": "Нашому наймолодшому двоюрідному братові три роки.", "рівень": "A2", "тема": "Сім’я" },
-      { "word": "same age", "translate": "одного віку; ровесники", "sentence": "My cousin and I are the same age.", "sentence_translate": "Ми з двоюрідним братом одного віку.", "рівень": "A2", "тема": "Сім’я" }
+      {
+        "word": "older",
+        "translate": "старший; старша (за віком)",
+        "sentence": "My older brother is sixteen.",
+        "sentence_translate": "Моєму старшому братові шістнадцять років.",
+        "рівень": "A2",
+        "тема": "Сім’я"
+      },
+      {
+        "word": "younger",
+        "translate": "молодший; молодша (за віком)",
+        "sentence": "My younger sister is two years younger than me.",
+        "sentence_translate": "Моя молодша сестра на два роки молодша за мене.",
+        "рівень": "A2",
+        "тема": "Сім’я"
+      },
+      {
+        "word": "oldest",
+        "translate": "найстарший; найстарша (за віком)",
+        "sentence": "He is the oldest child in our family.",
+        "sentence_translate": "Він найстарша дитина в нашій сім’ї.",
+        "рівень": "A2",
+        "тема": "Сім’я"
+      },
+      {
+        "word": "youngest",
+        "translate": "наймолодший; наймолодша (за віком)",
+        "sentence": "Our youngest cousin is three years old.",
+        "sentence_translate": "Нашому наймолодшому двоюрідному братові три роки.",
+        "рівень": "A2",
+        "тема": "Сім’я"
+      },
+      {
+        "word": "same age",
+        "translate": "одного віку; ровесники",
+        "sentence": "My cousin and I are the same age.",
+        "sentence_translate": "Ми з двоюрідним братом одного віку.",
+        "рівень": "A2",
+        "тема": "Сім’я"
+      }
     ]
   },
   {
-    "topic": "Рослини та екологія",
+    "topic": "Природа",
     "words": [
-      { "word": "daisy", "translate": "стокротка; маргаритка", "sentence": "There is a white daisy in the grass.", "sentence_translate": "У траві росте біла стокротка.", "рівень": "A1", "тема": "Природа" },
-      { "word": "tulip", "translate": "тюльпан", "sentence": "This tulip is red.", "sentence_translate": "Цей тюльпан червоний.", "рівень": "A1", "тема": "Природа" },
-      { "word": "sunflower", "translate": "соняшник", "sentence": "The sunflower is tall and yellow.", "sentence_translate": "Соняшник високий і жовтий.", "рівень": "A1", "тема": "Природа" },
-      { "word": "lily", "translate": "лілія", "sentence": "My mum has a white lily in a pot.", "sentence_translate": "У моєї мами є біла лілія в горщику.", "рівень": "A1", "тема": "Природа" },
-      { "word": "cactus", "translate": "кактус", "sentence": "There is a small cactus on my desk.", "sentence_translate": "На моєму столі стоїть маленький кактус.", "рівень": "A1", "тема": "Природа" },
-      { "word": "palm tree", "translate": "пальма", "sentence": "We sit under a palm tree on the beach.", "sentence_translate": "Ми сидимо під пальмою на пляжі.", "рівень": "A1", "тема": "Природа" },
-      { "word": "oak", "translate": "дуб", "sentence": "An old oak grows near our house.", "sentence_translate": "Біля нашого будинку росте старий дуб.", "рівень": "A2", "тема": "Природа" },
-      { "word": "pine", "translate": "сосна", "sentence": "The pine stays green in winter.", "sentence_translate": "Сосна залишається зеленою взимку.", "рівень": "A2", "тема": "Природа" },
-      { "word": "birch", "translate": "береза", "sentence": "The birch has a white trunk.", "sentence_translate": "У берези білий стовбур.", "рівень": "A2", "тема": "Природа" },
-      { "word": "maple", "translate": "клен", "sentence": "The maple leaves turn red in autumn.", "sentence_translate": "Листя клена червоніє восени.", "рівень": "A2", "тема": "Природа" },
-      { "word": "bamboo", "translate": "бамбук", "sentence": "We saw tall bamboo in the garden.", "sentence_translate": "Ми побачили високий бамбук у саду.", "рівень": "A2", "тема": "Природа" },
-      { "word": "mint", "translate": "м’ята", "sentence": "We grow mint in a pot by the window.", "sentence_translate": "Ми вирощуємо м’яту в горщику біля вікна.", "рівень": "A2", "тема": "Природа" },
-      { "word": "fern", "translate": "папороть", "sentence": "A large fern grew in the shade beneath the trees.", "sentence_translate": "Велика папороть росла в тіні під деревами.", "рівень": "B1", "тема": "Природа" },
-      { "word": "moss", "translate": "мох", "sentence": "Soft moss covered the stones beside the stream.", "sentence_translate": "М’який мох вкривав каміння біля струмка.", "рівень": "B1", "тема": "Природа" },
-      { "word": "willow", "translate": "верба", "sentence": "The branches of the willow hung over the river.", "sentence_translate": "Гілки верби звисали над річкою.", "рівень": "B1", "тема": "Природа" },
-      { "word": "lavender", "translate": "лаванда", "sentence": "We planted lavender because its flowers attract bees.", "sentence_translate": "Ми посадили лаванду, бо її квіти приваблюють бджіл.", "рівень": "B1", "тема": "Природа" },
-      { "word": "orchid", "translate": "орхідея", "sentence": "The orchid on the windowsill has finally started to flower.", "sentence_translate": "Орхідея на підвіконні нарешті почала цвісти.", "рівень": "B1", "тема": "Природа" },
-      { "word": "rosemary", "translate": "розмарин", "sentence": "Rosemary grows well in a sunny part of the garden.", "sentence_translate": "Розмарин добре росте на сонячній ділянці саду.", "рівень": "B1", "тема": "Природа" }
+      {
+        "word": "daisy",
+        "translate": "стокротка; маргаритка",
+        "sentence": "There is a white daisy in the grass.",
+        "sentence_translate": "У траві росте біла стокротка.",
+        "рівень": "A1",
+        "тема": "Природа"
+      },
+      {
+        "word": "tulip",
+        "translate": "тюльпан",
+        "sentence": "This tulip is red.",
+        "sentence_translate": "Цей тюльпан червоний.",
+        "рівень": "A1",
+        "тема": "Природа"
+      },
+      {
+        "word": "sunflower",
+        "translate": "соняшник",
+        "sentence": "The sunflower is tall and yellow.",
+        "sentence_translate": "Соняшник високий і жовтий.",
+        "рівень": "A1",
+        "тема": "Природа"
+      },
+      {
+        "word": "lily",
+        "translate": "лілія",
+        "sentence": "My mum has a white lily in a pot.",
+        "sentence_translate": "У моєї мами є біла лілія в горщику.",
+        "рівень": "A1",
+        "тема": "Природа"
+      },
+      {
+        "word": "cactus",
+        "translate": "кактус",
+        "sentence": "There is a small cactus on my desk.",
+        "sentence_translate": "На моєму столі стоїть маленький кактус.",
+        "рівень": "A1",
+        "тема": "Природа"
+      },
+      {
+        "word": "palm tree",
+        "translate": "пальма",
+        "sentence": "We sit under a palm tree on the beach.",
+        "sentence_translate": "Ми сидимо під пальмою на пляжі.",
+        "рівень": "A1",
+        "тема": "Природа"
+      },
+      {
+        "word": "oak",
+        "translate": "дуб",
+        "sentence": "An old oak grows near our house.",
+        "sentence_translate": "Біля нашого будинку росте старий дуб.",
+        "рівень": "A2",
+        "тема": "Природа"
+      },
+      {
+        "word": "pine",
+        "translate": "сосна",
+        "sentence": "The pine stays green in winter.",
+        "sentence_translate": "Сосна залишається зеленою взимку.",
+        "рівень": "A2",
+        "тема": "Природа"
+      },
+      {
+        "word": "birch",
+        "translate": "береза",
+        "sentence": "The birch has a white trunk.",
+        "sentence_translate": "У берези білий стовбур.",
+        "рівень": "A2",
+        "тема": "Природа"
+      },
+      {
+        "word": "maple",
+        "translate": "клен",
+        "sentence": "The maple leaves turn red in autumn.",
+        "sentence_translate": "Листя клена червоніє восени.",
+        "рівень": "A2",
+        "тема": "Природа"
+      },
+      {
+        "word": "bamboo",
+        "translate": "бамбук",
+        "sentence": "We saw tall bamboo in the garden.",
+        "sentence_translate": "Ми побачили високий бамбук у саду.",
+        "рівень": "A2",
+        "тема": "Природа"
+      },
+      {
+        "word": "mint",
+        "translate": "м’ята",
+        "sentence": "We grow mint in a pot by the window.",
+        "sentence_translate": "Ми вирощуємо м’яту в горщику біля вікна.",
+        "рівень": "A2",
+        "тема": "Природа"
+      },
+      {
+        "word": "fern",
+        "translate": "папороть",
+        "sentence": "A large fern grew in the shade beneath the trees.",
+        "sentence_translate": "Велика папороть росла в тіні під деревами.",
+        "рівень": "B1",
+        "тема": "Природа"
+      },
+      {
+        "word": "moss",
+        "translate": "мох",
+        "sentence": "Soft moss covered the stones beside the stream.",
+        "sentence_translate": "М’який мох вкривав каміння біля струмка.",
+        "рівень": "B1",
+        "тема": "Природа"
+      },
+      {
+        "word": "willow",
+        "translate": "верба",
+        "sentence": "The branches of the willow hung over the river.",
+        "sentence_translate": "Гілки верби звисали над річкою.",
+        "рівень": "B1",
+        "тема": "Природа"
+      },
+      {
+        "word": "lavender",
+        "translate": "лаванда",
+        "sentence": "We planted lavender because its flowers attract bees.",
+        "sentence_translate": "Ми посадили лаванду, бо її квіти приваблюють бджіл.",
+        "рівень": "B1",
+        "тема": "Природа"
+      },
+      {
+        "word": "orchid",
+        "translate": "орхідея",
+        "sentence": "The orchid on the windowsill has finally started to flower.",
+        "sentence_translate": "Орхідея на підвіконні нарешті почала цвісти.",
+        "рівень": "B1",
+        "тема": "Природа"
+      },
+      {
+        "word": "rosemary",
+        "translate": "розмарин",
+        "sentence": "Rosemary grows well in a sunny part of the garden.",
+        "sentence_translate": "Розмарин добре росте на сонячній ділянці саду.",
+        "рівень": "B1",
+        "тема": "Природа"
+      }
     ]
   }
 ]

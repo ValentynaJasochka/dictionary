@@ -91,10 +91,63 @@
     "Транспорт і пересування",
     "Робота",
     "Професії",
-    "Керування"
+    "Керування",
+    "Їжа та напої",
+    "Приготування їжі",
+    "Посуд і ємності",
+    "Харчування",
+    "Віра і традиції",
+    "Історія",
+    "Казки та історія",
+    "Культура",
+    "Кіно",
+    "Література та кіно",
+    "Література",
+    "Малювання",
+    "Мистецтво",
+    "Музика",
+    "Творчість",
+    "Театр і кіно",
+    "Фантастика",
+    "Фотографія",
+    "Навчання",
+    "Знання",
+    "Здібності",
+    "Перевірка",
+    "Опис і оцінка",
+    "Оцінка і значення",
+    "Порівняння",
+    "Кольори",
+    "Візерунки",
+    "Матеріали",
+    "Розміри",
+    "Форми",
+    "Форми та лінії",
+    "Склад і частини",
+    "Частини й ціле",
+    "Види й категорії",
+    "Зручність",
+    "Звуки",
+    "Сприйняття",
+    "Спілкування",
+    "Мова і спілкування",
+    "Звертання",
+    "Інформація",
+    "Засоби масової інформації",
+    "Реклама",
+    "Час",
+    "Час і простір",
+    "Події",
+    "Порядок і послідовність",
+    "Кількість і лічба",
+    "Відстань і вимірювання",
+    "Прийменники та розташування",
+    "Граматика",
+    "Запитання",
+    "Належність"
   ],
   "topics": {
-    "Місто та місцевість": {
+    "Місто": {
       "A1": [
         "street",
         "building",
@@ -130,7 +183,7 @@
         "neighbourhood"
       ]
     },
-    "Географія та ландшафти": {
+    "Географія": {
       "A1": [
         "island",
         "mountain",
@@ -254,7 +307,6 @@
         "tourist",
         "tourist information centre",
         "unpack",
-        "visit",
         "abroad"
       ]
     },
@@ -304,7 +356,6 @@
         "go out",
         "invitation",
         "join",
-        "magazine",
         "puzzle",
         "snowball",
         "snowman",
@@ -344,7 +395,7 @@
         "wedding"
       ]
     },
-    "Фінанси та валюти": {
+    "Економіка": {
       "A1": [],
       "A2": [
         "money",
@@ -384,10 +435,13 @@
         "sum",
         "tax",
         "transfer",
-        "wage(s)"
+        "wage(s)",
+        "advert",
+        "advertise",
+        "logo"
       ]
     },
-    "Шопінг": {
+    "Покупки": {
       "A1": [
         "bookshop",
         "shop",
@@ -446,7 +500,7 @@
         "value"
       ]
     },
-    "Дім і побут": {
+    "Дім": {
       "A1": [
         "apartment",
         "armchair",
@@ -524,7 +578,6 @@
         "curtain",
         "desk",
         "dirt",
-        "dirty",
         "dishwasher",
         "drawer",
         "dust",
@@ -569,7 +622,6 @@
         "toilet",
         "trash can",
         "tube",
-        "untidy",
         "vase",
         "wallet",
         "wardrobe",
@@ -577,7 +629,7 @@
         "ground floor"
       ]
     },
-    "Розпорядок дня та рутина": {
+    "Щоденні справи": {
       "A1": [
         "bath",
         "clean",
@@ -613,7 +665,7 @@
         "washing-up"
       ]
     },
-    "Людина та зовнішність": {
+    "Людина": {
       "A1": [
         "arm",
         "baby",
@@ -711,14 +763,12 @@
         "throat",
         "thumb",
         "tongue",
-        "ugly",
         "visitor",
         "well-dressed",
-        "young",
         "youth"
       ]
     },
-    "Одяг та аксесуари": {
+    "Одяг": {
       "A1": [
         "bag",
         "baseball cap",
@@ -792,7 +842,7 @@
         "wear out"
       ]
     },
-    "Здоров’я та догляд за собою": {
+    "Здоров’я": {
       "A1": [
         "cold",
         "cough",
@@ -881,7 +931,7 @@
         "warm"
       ]
     },
-    "Дії та рух": {
+    "Дії": {
       "A1": [
         "be",
         "can",
@@ -914,7 +964,9 @@
         "take",
         "wait",
         "hide",
-        "fall"
+        "fall",
+        "quickly",
+        "slowly"
       ],
       "A2": [
         "begin",
@@ -962,7 +1014,7 @@
         "float"
       ]
     },
-    "Рослини та екологія": {
+    "Природа": {
       "A1": [
         "flower",
         "tree",
@@ -1016,7 +1068,7 @@
         "rosemary"
       ]
     },
-    "Закон та суспільство": {
+    "Суспільство": {
       "A1": [
         "dangerous",
         "helmet",
@@ -1096,7 +1148,7 @@
         "written"
       ]
     },
-    "Сім’я та стосунки": {
+    "Стосунки": {
       "A1": [
         "brother",
         "cousin",
@@ -1190,7 +1242,7 @@
         "volunteer"
       ]
     },
-    "Погода та клімат": {
+    "Погода": {
       "A1": [
         "cloud",
         "cloudy",
@@ -1236,7 +1288,7 @@
         "thunderstorm"
       ]
     },
-    "Мислення та планування": {
+    "Мислення": {
       "A1": [
         "idea",
         "what is the matter?",
@@ -1347,7 +1399,7 @@
         "wonder"
       ]
     },
-    "Наука й технології": {
+    "Технології": {
       "A1": [
         "camera",
         "clock",
@@ -1463,7 +1515,7 @@
         "webcam"
       ]
     },
-    "Спорт і змагання": {
+    "Спорт": {
       "A1": [
         "badminton",
         "ball",
@@ -1576,7 +1628,7 @@
         "tennis court"
       ]
     },
-    "Емоції та особистість": {
+    "Особистість": {
       "A1": [
         "angry",
         "enjoy",
@@ -1798,7 +1850,7 @@
         "species"
       ]
     },
-    "Транспорт і пересування": {
+    "Транспорт": {
       "A1": [
         "bike",
         "boat",
@@ -1899,7 +1951,7 @@
         "to park"
       ]
     },
-    "Робота та професії": {
+    "Робота": {
       "A1": [
         "farmer",
         "work"
@@ -1908,7 +1960,6 @@
         "actor",
         "artist",
         "astronaut",
-        "business",
         "businessman/woman",
         "designer",
         "engineer",
@@ -1948,15 +1999,11 @@
         "chemist",
         "cleaner",
         "colleague",
-        "company",
         "conference",
-        "contract",
         "control",
         "CV (Curriculum Vitae)",
         "dancer",
         "deal with (sth/sb)",
-        "demand",
-        "department",
         "detective",
         "director",
         "disc jockey (DJ)",
@@ -1970,13 +2017,11 @@
         "expert",
         "explorer",
         "film maker",
-        "firm",
         "full-time",
         "guard",
         "hairdresser",
         "headteacher",
         "housewife",
-        "industry",
         "instructor",
         "interview",
         "interviewer",
@@ -1992,7 +2037,6 @@
         "nurse",
         "occupation",
         "officer",
-        "on business",
         "operator",
         "out of work",
         "painter",
@@ -2005,13 +2049,10 @@
         "position",
         "postman",
         "presenter",
-        "produce",
-        "production",
         "profession",
         "professional",
         "professor",
         "programmer",
-        "promote",
         "publisher",
         "qualification",
         "receptionist",
@@ -2023,16 +2064,13 @@
         "scientist",
         "secretary",
         "security guard",
-        "set up",
         "shop assistant",
         "singer",
         "soldier",
         "staff",
         "strike",
-        "supply",
         "teacher",
         "tour guide",
-        "trade",
         "trainer",
         "training",
         "travel agent",
@@ -2044,8 +2082,1216 @@
         "worker",
         "working",
         "writer",
-        "run a business",
         "field of work"
+      ]
+    },
+    "Їжа": {
+      "A1": [
+        "apple",
+        "banana",
+        "bean",
+        "bread",
+        "breakfast",
+        "burger",
+        "cake",
+        "candy",
+        "carrot",
+        "chips",
+        "chocolate",
+        "coconut",
+        "dinner",
+        "drink",
+        "eat",
+        "egg",
+        "food",
+        "fries",
+        "fruit",
+        "grape",
+        "ice cream",
+        "juice",
+        "kiwi",
+        "lemon",
+        "lemonade",
+        "lime",
+        "lunch",
+        "mango",
+        "meat",
+        "meatballs",
+        "milk",
+        "onion",
+        "orange",
+        "pea",
+        "pear",
+        "pie",
+        "pineapple",
+        "potato",
+        "rice",
+        "sausage",
+        "sweet(s)",
+        "tomato",
+        "water",
+        "watermelon",
+        "bottle",
+        "bowl",
+        "cheese",
+        "coffee",
+        "cook",
+        "cup",
+        "glass",
+        "milkshake",
+        "noodles",
+        "pancake",
+        "pasta",
+        "plate",
+        "salad",
+        "sandwich",
+        "sauce",
+        "soup",
+        "sweet",
+        "tea",
+        "vegetable"
+      ],
+      "A2": [
+        "biscuit",
+        "butter",
+        "cereal",
+        "chopsticks",
+        "cookie",
+        "delicious",
+        "flour",
+        "fork",
+        "honey",
+        "jam",
+        "knife",
+        "meal",
+        "mix",
+        "olives",
+        "pepper",
+        "pizza",
+        "restaurant",
+        "salt",
+        "snack",
+        "spoon",
+        "strawberry",
+        "sugar",
+        "taste",
+        "yoghurt"
+      ],
+      "B1": [
+        "bake",
+        "bar",
+        "barbecue",
+        "beef",
+        "bitter",
+        "boil",
+        "boiled",
+        "broccoli",
+        "cabbage",
+        "cafeteria",
+        "café/cafe",
+        "can",
+        "canteen",
+        "chicken",
+        "chilli",
+        "cod",
+        "cola",
+        "cookery",
+        "cooking",
+        "corn",
+        "cream",
+        "cucumber",
+        "curry",
+        "cut up",
+        "dessert",
+        "diet",
+        "dish",
+        "fast food",
+        "flavour",
+        "fresh",
+        "fried",
+        "frozen",
+        "fry",
+        "frying pan",
+        "garlic",
+        "grill",
+        "grilled",
+        "gum",
+        "herb",
+        "hot",
+        "ingredient",
+        "jar",
+        "jug",
+        "lamb",
+        "lettuce",
+        "main course",
+        "melon",
+        "menu",
+        "mineral water",
+        "mug",
+        "mushroom",
+        "oil",
+        "omelette",
+        "pan",
+        "peach",
+        "peanut",
+        "peel",
+        "pot",
+        "pour",
+        "raw",
+        "recipe",
+        "refreshments",
+        "roast",
+        "roll",
+        "salmon",
+        "saucepan",
+        "saucer",
+        "slice",
+        "sour",
+        "sparkling",
+        "spice",
+        "spicy",
+        "spinach",
+        "steak",
+        "stir",
+        "supper",
+        "takeaway",
+        "tasty",
+        "tin",
+        "toast",
+        "tuna",
+        "turkey",
+        "vanilla",
+        "vegetarian"
+      ]
+    },
+    "Культура": {
+      "A1": [
+        "draw",
+        "drawing",
+        "guitar",
+        "line",
+        "monster",
+        "music",
+        "paint",
+        "painting",
+        "piano",
+        "picture",
+        "sing",
+        "song",
+        "band",
+        "dance",
+        "movie",
+        "pop star",
+        "film star"
+      ],
+      "A2": [
+        "act",
+        "art",
+        "cartoon",
+        "concert",
+        "crown",
+        "design",
+        "drum",
+        "glue",
+        "instrument",
+        "invent",
+        "king",
+        "pop music",
+        "pyramid",
+        "queen",
+        "rock music",
+        "scissors",
+        "singer",
+        "stage",
+        "theatre",
+        "tune",
+        "violin"
+      ],
+      "B1": [
+        "album",
+        "ancient",
+        "architecture",
+        "audience",
+        "ballet",
+        "battle",
+        "bestseller",
+        "biography",
+        "bomb",
+        "brush",
+        "chapter",
+        "character",
+        "cinema",
+        "classical",
+        "comedy",
+        "comic",
+        "contents",
+        "costume",
+        "create",
+        "cultural",
+        "culture",
+        "custom",
+        "decorate",
+        "display",
+        "documentary",
+        "drama",
+        "ending",
+        "episode",
+        "exhibition",
+        "fiction",
+        "film",
+        "flute",
+        "folk",
+        "gallery",
+        "guitarist",
+        "gun",
+        "hero",
+        "heroine",
+        "hip hop",
+        "historic",
+        "historical",
+        "history",
+        "horror",
+        "imagination",
+        "inspire",
+        "jazz",
+        "knit",
+        "literature",
+        "live",
+        "magic",
+        "monument",
+        "movie theater",
+        "museum",
+        "musical",
+        "novel",
+        "opera",
+        "orchestra",
+        "palace",
+        "perform",
+        "performance",
+        "photo",
+        "photograph",
+        "photography",
+        "play",
+        "plot",
+        "poem",
+        "poetry",
+        "pop",
+        "pottery",
+        "pray",
+        "prayer",
+        "prince",
+        "princess",
+        "rap",
+        "reader",
+        "religion",
+        "role",
+        "ruin",
+        "scene",
+        "science fiction",
+        "sculpture",
+        "selfie",
+        "series",
+        "sew",
+        "shoot",
+        "singing",
+        "soap opera",
+        "soul",
+        "soundtrack",
+        "statue",
+        "story",
+        "studio",
+        "style",
+        "superhero",
+        "thriller",
+        "traditional",
+        "trumpet"
+      ]
+    },
+    "Освіта": {
+      "A1": [
+        "alphabet",
+        "answer",
+        "ask",
+        "board",
+        "book",
+        "class",
+        "classmate",
+        "classroom",
+        "complete",
+        "correct",
+        "crayon",
+        "cross",
+        "desk",
+        "English",
+        "eraser",
+        "example",
+        "learn",
+        "lesson",
+        "letter",
+        "page",
+        "paper",
+        "pen",
+        "pencil",
+        "poster",
+        "question",
+        "read",
+        "ruler",
+        "school",
+        "sentence",
+        "spell",
+        "teacher",
+        "tick",
+        "understand",
+        "word",
+        "write",
+        "break",
+        "e-book",
+        "homework",
+        "library",
+        "mistake",
+        "practice",
+        "practise",
+        "teach"
+      ],
+      "A2": [
+        "college",
+        "dictionary",
+        "find out",
+        "geography",
+        "history",
+        "improve",
+        "language",
+        "maths",
+        "project",
+        "quiz",
+        "student",
+        "study",
+        "subject",
+        "university",
+        "information"
+      ],
+      "B1": [
+        "diploma",
+        "ability",
+        "able",
+        "absent",
+        "advanced",
+        "arithmetic",
+        "attend",
+        "attention",
+        "basic",
+        "beginner",
+        "blackboard",
+        "bold",
+        "calculator",
+        "candidate",
+        "certificate",
+        "composition",
+        "concentrate",
+        "correction",
+        "course",
+        "cross out",
+        "curriculum",
+        "degree",
+        "develop",
+        "development",
+        "diagram",
+        "economics",
+        "education",
+        "elementary",
+        "essay",
+        "examination/exam",
+        "examiner",
+        "exchange",
+        "experienced",
+        "familiar (with)",
+        "foreign",
+        "gift",
+        "grade",
+        "graduate",
+        "graduation",
+        "hand in",
+        "handwriting",
+        "in ink",
+        "in pencil",
+        "intermediate",
+        "knowledge",
+        "lecture",
+        "level",
+        "look up",
+        "mark",
+        "meaning",
+        "method",
+        "notebook",
+        "pencil case",
+        "primary school",
+        "pronounce",
+        "pronunciation",
+        "pupil",
+        "qualified",
+        "reading",
+        "revise",
+        "revision",
+        "schoolchild",
+        "secondary",
+        "session",
+        "sign up",
+        "skill",
+        "spelling",
+        "studies",
+        "talent",
+        "teaching",
+        "technique",
+        "term",
+        "test",
+        "textbook",
+        "topic",
+        "train",
+        "translate",
+        "translation",
+        "underline",
+        "unit",
+        "unknown",
+        "vocabulary",
+        "write down",
+        "writing",
+        "comma",
+        "consonant",
+        "full stop",
+        "grammar",
+        "paragraph",
+        "phrase",
+        "tense",
+        "vowel",
+        "capital letter"
+      ]
+    },
+    "Властивості": {
+      "A1": [
+        "beautiful",
+        "big",
+        "black",
+        "blue",
+        "brown",
+        "closed",
+        "colour",
+        "cool",
+        "fantastic",
+        "good",
+        "grey",
+        "great",
+        "green",
+        "long",
+        "new",
+        "nice",
+        "old",
+        "part",
+        "pink",
+        "purple",
+        "red",
+        "right",
+        "short",
+        "small",
+        "white",
+        "yellow",
+        "bad",
+        "best",
+        "better",
+        "boring",
+        "brilliant",
+        "circle",
+        "difference",
+        "different",
+        "difficult",
+        "easy",
+        "exciting",
+        "huge",
+        "little",
+        "loud",
+        "noise",
+        "pretty",
+        "quick",
+        "quiet",
+        "round",
+        "shape",
+        "slow",
+        "square",
+        "terrible",
+        "thin",
+        "wet",
+        "worse",
+        "worst",
+        "kind of"
+      ],
+      "A2": [
+        "amazing",
+        "broken",
+        "dark",
+        "deep",
+        "empty",
+        "enormous",
+        "excellent",
+        "glass",
+        "gold",
+        "hard",
+        "heavy",
+        "high",
+        "horrible",
+        "important",
+        "interesting",
+        "large",
+        "light",
+        "lovely",
+        "low",
+        "metal",
+        "missing",
+        "noisy",
+        "plastic",
+        "same",
+        "silver",
+        "soft",
+        "sound",
+        "special",
+        "strange",
+        "unusual",
+        "wonderful",
+        "wood"
+      ],
+      "B1": [
+        "acceptable",
+        "accurate",
+        "alike",
+        "atmosphere",
+        "awesome",
+        "awful",
+        "beauty",
+        "blank",
+        "brand new",
+        "bright",
+        "broad",
+        "cardboard",
+        "charming",
+        "clear",
+        "colourful",
+        "complicated",
+        "condition",
+        "consist",
+        "contain",
+        "convenient",
+        "cute",
+        "damaged",
+        "disgusting",
+        "dull",
+        "enjoyable",
+        "essential",
+        "exact",
+        "extraordinary",
+        "flat",
+        "general",
+        "giant",
+        "golden",
+        "gorgeous",
+        "hidden",
+        "importance",
+        "include",
+        "including",
+        "incredible",
+        "liquid",
+        "loose",
+        "made of/from/out of",
+        "magnificent",
+        "main",
+        "marvellous",
+        "material",
+        "medium",
+        "modern",
+        "narrow",
+        "nasty",
+        "navy blue",
+        "necessary",
+        "normal",
+        "old-fashioned",
+        "orange",
+        "ordinary",
+        "original",
+        "particular",
+        "peaceful",
+        "perfect",
+        "pleasant",
+        "poor quality",
+        "principal",
+        "private",
+        "proper",
+        "pure",
+        "quality",
+        "rare",
+        "real",
+        "rough",
+        "rubber",
+        "satisfactory",
+        "section",
+        "separate",
+        "serious",
+        "sharp",
+        "shiny",
+        "silence",
+        "silent",
+        "similar",
+        "simple",
+        "smooth",
+        "so-so",
+        "sort",
+        "spectacular",
+        "sticky",
+        "still",
+        "suitable",
+        "surprising",
+        "terrific",
+        "thick",
+        "tiny",
+        "typical",
+        "unbelievable",
+        "unimportant",
+        "uninteresting",
+        "unnecessary",
+        "unpleasant",
+        "useful",
+        "usual",
+        "valuable",
+        "variety",
+        "various",
+        "well made / well-made",
+        "wide",
+        "wooden"
+      ]
+    },
+    "Спілкування": {
+      "A1": [
+        "bye",
+        "don’t worry",
+        "goodbye",
+        "hello",
+        "hi",
+        "hooray",
+        "let’s",
+        "me too",
+        "Miss",
+        "Mr",
+        "Mrs",
+        "oh dear",
+        "oh",
+        "OK",
+        "pardon",
+        "please",
+        "right",
+        "say",
+        "see you",
+        "so",
+        "sorry",
+        "talk",
+        "tell",
+        "thank you",
+        "thanks",
+        "well",
+        "well done",
+        "would like",
+        "wow",
+        "yes",
+        "all right",
+        "call",
+        "come on",
+        "excuse me",
+        "wave a hand"
+      ],
+      "A2": [
+        "actually",
+        "agree",
+        "chat",
+        "conversation",
+        "dear",
+        "go away",
+        "if you want",
+        "do you mind",
+        "no problem",
+        "of course",
+        "speak",
+        "thank",
+        "whisper",
+        "you’re welcome"
+      ],
+      "B1": [
+        "according to",
+        "anyway",
+        "apologise",
+        "apology",
+        "certainly (not)",
+        "cheers",
+        "communicate",
+        "communication",
+        "complain",
+        "complaint",
+        "congratulations",
+        "contact",
+        "definitely",
+        "disagree",
+        "discuss",
+        "discussion",
+        "excuse",
+        "face to face",
+        "good afternoon",
+        "good evening",
+        "good morning",
+        "good night",
+        "greet",
+        "greeting",
+        "hang up",
+        "hey",
+        "honestly",
+        "in fact",
+        "indeed",
+        "insist",
+        "interrupt",
+        "Madam",
+        "mention",
+        "Ms",
+        "pass on",
+        "possibly",
+        "put through",
+        "regarding",
+        "regards",
+        "reply",
+        "request",
+        "to ring",
+        "ring back",
+        "ring up",
+        "sincerely",
+        "sir",
+        "unfortunately",
+        "welcome",
+        "yeah",
+        "you know"
+      ]
+    },
+    "Медіа": {
+      "A1": [],
+      "A2": [
+        "news",
+        "newspaper",
+        "programme"
+      ],
+      "B1": [
+        "article",
+        "blog",
+        "blogger",
+        "talk show",
+        "comment",
+        "headline",
+        "podcast",
+        "publish",
+        "review",
+        "social media",
+        "title",
+        "up to date",
+        "video clip"
+      ]
+    },
+    "Час": {
+      "A1": [
+        "afternoon",
+        "again",
+        "day",
+        "the end",
+        "evening",
+        "morning",
+        "night",
+        "now",
+        "today",
+        "year",
+        "after",
+        "always",
+        "before",
+        "Friday",
+        "how often",
+        "last",
+        "Monday",
+        "never",
+        "often",
+        "o’clock",
+        "Saturday",
+        "sometimes",
+        "Sunday",
+        "Tuesday",
+        "then",
+        "Thursday",
+        "Wednesday",
+        "week",
+        "weekend",
+        "when",
+        "yesterday"
+      ],
+      "A2": [
+        "a.m.",
+        "ago",
+        "already",
+        "April",
+        "at the moment",
+        "August",
+        "calendar",
+        "century",
+        "date",
+        "December",
+        "during",
+        "early",
+        "ever",
+        "February",
+        "future",
+        "hour",
+        "how long",
+        "in a minute",
+        "January",
+        "July",
+        "June",
+        "just",
+        "late",
+        "later",
+        "March",
+        "May",
+        "midday",
+        "midnight",
+        "minute",
+        "month",
+        "next",
+        "November",
+        "October",
+        "once",
+        "p.m.",
+        "September",
+        "soon",
+        "spend time",
+        "still",
+        "suddenly",
+        "take time",
+        "time",
+        "tomorrow",
+        "tonight",
+        "twice",
+        "until",
+        "usually",
+        "yet"
+      ],
+      "B1": [
+        "afterwards",
+        "ages",
+        "annual",
+        "anymore",
+        "at first",
+        "at last",
+        "at once",
+        "at present",
+        "at the same time",
+        "be over",
+        "beginning",
+        "daily",
+        "finally",
+        "following",
+        "forever",
+        "fortnight",
+        "frequent",
+        "frequently",
+        "generally",
+        "immediately",
+        "in the end",
+        "in time",
+        "interval",
+        "lately",
+        "latest",
+        "meanwhile",
+        "moment",
+        "monthly",
+        "normally",
+        "nowadays",
+        "occasionally",
+        "on time",
+        "period",
+        "previous",
+        "previously",
+        "rarely",
+        "recent",
+        "recently",
+        "regular",
+        "regularly",
+        "season",
+        "a second",
+        "shortly",
+        "typically",
+        "urgent",
+        "urgently",
+        "weekday",
+        "weekly",
+        "a while",
+        "within"
+      ]
+    },
+    "Числа": {
+      "A1": [
+        "every",
+        "a lot",
+        "a lot of",
+        "count",
+        "double",
+        "how many",
+        "many",
+        "number",
+        "one",
+        "some",
+        "all",
+        "another",
+        "both",
+        "first",
+        "how much",
+        "hundred",
+        "more",
+        "most",
+        "only",
+        "pair",
+        "second",
+        "third"
+      ],
+      "A2": [
+        "a few",
+        "a little",
+        "bit",
+        "each",
+        "enough",
+        "half",
+        "kilometre",
+        "million",
+        "much",
+        "piece",
+        "quarter",
+        "several",
+        "thousand",
+        "zero"
+      ],
+      "B1": [
+        "almost",
+        "altogether",
+        "amount",
+        "approximately",
+        "at least",
+        "average",
+        "bunch",
+        "centimetre",
+        "couple",
+        "decrease",
+        "depth",
+        "distance",
+        "divide",
+        "dozen",
+        "extra",
+        "few",
+        "figure",
+        "gram",
+        "height",
+        "in half",
+        "in two",
+        "inch",
+        "increase",
+        "kilogram",
+        "lack",
+        "length",
+        "less",
+        "limited",
+        "litre",
+        "little",
+        "maximum",
+        "measure",
+        "metre",
+        "mile",
+        "millimetre",
+        "minimum",
+        "minus",
+        "multiply",
+        "nearly",
+        "per",
+        "percent",
+        "pile",
+        "plenty",
+        "plus",
+        "quantity",
+        "subtract",
+        "total",
+        "up to",
+        "weigh",
+        "weight",
+        "whole",
+        "yard"
+      ]
+    },
+    "Орієнтування": {
+      "A1": [
+        "at",
+        "behind",
+        "between",
+        "from",
+        "here",
+        "in front of",
+        "in",
+        "next to",
+        "on",
+        "there",
+        "to",
+        "under",
+        "above",
+        "along",
+        "around",
+        "below",
+        "bottom",
+        "centre",
+        "down",
+        "inside",
+        "into",
+        "near",
+        "off",
+        "opposite",
+        "out",
+        "out of",
+        "outside",
+        "place",
+        "top",
+        "up"
+      ],
+      "A2": [
+        "across",
+        "anywhere",
+        "away",
+        "everywhere",
+        "far",
+        "front",
+        "left",
+        "middle",
+        "nowhere",
+        "over",
+        "past",
+        "right",
+        "somewhere",
+        "straight on",
+        "through"
+      ],
+      "B1": [
+        "against",
+        "ahead",
+        "among",
+        "apart",
+        "back",
+        "beneath",
+        "beside",
+        "beyond",
+        "close",
+        "edge",
+        "furthest",
+        "gap",
+        "indoor",
+        "indoors",
+        "locate",
+        "location",
+        "nearby",
+        "onto",
+        "outdoors",
+        "row",
+        "side",
+        "site",
+        "situated",
+        "space",
+        "spot",
+        "straight",
+        "towards",
+        "underneath",
+        "upper",
+        "via"
+      ]
+    },
+    "Граматика": {
+      "A1": [
+        "a / an: перша згадка",
+        "the: уже відомий предмет",
+        "I / he / they: хто виконує дію",
+        "me / him / them: на кого спрямована дія",
+        "my / your / their: чий предмет",
+        "mine / yours: замість «мій предмет»",
+        "this / that / these / those: цей чи той",
+        "who / what: про людину чи річ",
+        "where / how / why: місце, спосіб і причина",
+        "which / whose: вибір і належність",
+        "how old: як запитати про вік",
+        "no / not: де ставити заперечення",
+        "any / nothing: без подвійного заперечення",
+        "someone / everything: не називаємо конкретно",
+        "and / or / but: додати, вибрати, протиставити",
+        "because: пояснюємо причину",
+        "be: am / is / are",
+        "do / does: питання в Present Simple",
+        "could: уміння, можливість, прохання",
+        "must: обов’язок; must not: заборона",
+        "have to: необхідність",
+        "shall we: пропозиція спільної дії",
+        "would like: ввічливе бажання",
+        "of: належність або частина цілого",
+        "about: про що говоримо",
+        "for / by: призначення і спосіб",
+        "than: порівнюємо два предмети",
+        "also / too: додавання або надмірність",
+        "very / really: підсилюємо ознаку",
+        "Прислівник: як виконується дія",
+        "good / well: ознака чи спосіб дії"
+      ],
+      "A2": [
+        "Без артикля: загальне значення",
+        "anyone / no one: хтось чи ніхто",
+        "other / else: інший або ще хтось",
+        "if: реальна умова",
+        "while / whilst: дві одночасні дії",
+        "so: причина і наслідок",
+        "may / might: можливість",
+        "should: порада",
+        "will: рішення, обіцянка, передбачення",
+        "with / without: з або без",
+        "since: від якого моменту",
+        "as ... as: однакова ознака",
+        "quite / rather / fairly: ступінь ознаки",
+        "such: підсилюємо іменникову групу"
+      ],
+      "B1": [
+        "myself / ourselves: дія на себе",
+        "one / ones: не повторюємо іменник",
+        "who / which / that: додаємо опис",
+        "whatever / whenever / wherever: байдуже який",
+        "although / even though: попри те що",
+        "despite / in spite of: попри",
+        "however: контраст між реченнями",
+        "therefore: робимо висновок",
+        "otherwise: інакше",
+        "unless: якщо не",
+        "as long as: за умови що",
+        "in case: про всяк випадок",
+        "in order to: мета дії",
+        "whether: чи; чи ... чи",
+        "in addition / besides / as well as: додаємо думку",
+        "except / apart from: виняток",
+        "either / neither / none: вибір і відсутність",
+        "ought to: варто зробити",
+        "have / has + третя форма: Present Perfect",
+        "used to: колишня звичка",
+        "upon: після прибуття або настання події",
+        "as: у ролі когось",
+        "extremely / incredibly: дуже сильна ознака",
+        "completely / fully: повністю",
+        "partly / slightly: частково чи трохи",
+        "hardly: майже не",
+        "especially / mainly: виділяємо головне",
+        "exactly: точність",
+        "somehow / specially: спосіб або мета",
+        "even / at all: підсилюємо несподіваність або заперечення"
       ]
     }
   },
@@ -2067,8 +3313,8 @@
         "Свята"
       ],
       "topicNames": [
-        "Місто та місцевість",
-        "Географія та ландшафти",
+        "Місто",
+        "Географія",
         "Подорожі",
         "Дозвілля"
       ],
@@ -2083,9 +3329,14 @@
         }
       },
       "relocations": {
-        "Спорт і змагання": {
+        "Спорт": {
           "A2": [
             "sledge"
+          ]
+        },
+        "Медіа": {
+          "A2": [
+            "magazine"
           ]
         }
       }
@@ -2100,8 +3351,8 @@
         "Доступність"
       ],
       "topicNames": [
-        "Фінанси та валюти",
-        "Шопінг"
+        "Економіка",
+        "Покупки"
       ],
       "relocations": {
         "Подорожі": {
@@ -2116,30 +3367,30 @@
             "service"
           ]
         },
-        "Спорт і змагання": {
+        "Спорт": {
           "B1": [
             "facilities",
             "membership"
           ]
         },
-        "Здоров’я та догляд за собою": {
+        "Здоров’я": {
           "B1": [
             "disabled",
             "wheelchair"
           ]
         },
-        "Місто та місцевість": {
+        "Місто": {
           "B1": [
             "access",
             "waiting room"
           ]
         },
-        "Транспорт і пересування": {
+        "Транспорт": {
           "B1": [
             "fare"
           ]
         },
-        "Їжа та напої": {
+        "Їжа": {
           "B1": [
             "serve",
             "self-service"
@@ -2163,8 +3414,8 @@
         "Предмети"
       ],
       "topicNames": [
-        "Дім і побут",
-        "Розпорядок дня та рутина"
+        "Дім",
+        "Щоденні справи"
       ],
       "aliases": {
         "stair(s)": "stairs",
@@ -2189,7 +3440,7 @@
         "Особисті дані"
       ],
       "topicNames": [
-        "Людина та зовнішність"
+        "Людина"
       ],
       "aliases": {
         "child": "child/ children",
@@ -2205,17 +3456,17 @@
             "queue"
           ]
         },
-        "Робота та професії": {
+        "Робота": {
           "B1": [
             "retirement"
           ]
         },
-        "Дім і побут": {
+        "Дім": {
           "B1": [
             "roommate"
           ]
         },
-        "Здоров’я та догляд за собою": {
+        "Здоров’я": {
           "B1": [
             "sex"
           ]
@@ -2227,7 +3478,7 @@
         "Одяг та аксесуари"
       ],
       "topicNames": [
-        "Одяг та аксесуари"
+        "Одяг"
       ],
       "aliases": {
         "pajamas": "pyjamas / pajamas",
@@ -2251,7 +3502,7 @@
         "Температура та відчуття"
       ],
       "topicNames": [
-        "Здоров’я та догляд за собою"
+        "Здоров’я"
       ],
       "aliases": {
         "stomach ache": "stomach-ache",
@@ -2266,10 +3517,10 @@
         "Спосіб дії"
       ],
       "topicNames": [
-        "Дії та рух"
+        "Дії"
       ],
       "relocations": {
-        "Їжа та напої": {
+        "Їжа": {
           "A1": [
             "add"
           ],
@@ -2283,7 +3534,7 @@
             "take away"
           ]
         },
-        "Дім і побут": {
+        "Дім": {
           "A1": [
             "close",
             "live",
@@ -2302,7 +3553,7 @@
             "wrap (up)"
           ]
         },
-        "Навчання та знання": {
+        "Освіта": {
           "A1": [
             "know"
           ],
@@ -2318,7 +3569,7 @@
             "return"
           ]
         },
-        "Розпорядок дня та рутина": {
+        "Щоденні справи": {
           "A1": [
             "pick up"
           ],
@@ -2332,7 +3583,7 @@
             "pick"
           ]
         },
-        "Спорт і змагання": {
+        "Спорт": {
           "A1": [
             "run",
             "throw",
@@ -2340,7 +3591,7 @@
             "hop"
           ]
         },
-        "Місто та місцевість": {
+        "Місто": {
           "A1": [
             "build"
           ],
@@ -2352,7 +3603,7 @@
             "turn into"
           ]
         },
-        "Одяг та аксесуари": {
+        "Одяг": {
           "A1": [
             "change"
           ],
@@ -2382,33 +3633,21 @@
             "sink"
           ]
         },
-        "Транспорт і пересування": {
+        "Транспорт": {
           "A1": [
             "fix"
           ],
           "A2": [
-            "repair"
+            "repair",
+            "fast"
           ]
         },
-        "Сім’я та стосунки": {
+        "Стосунки": {
           "A1": [
             "help"
           ]
         },
-        "Час, кількість і простір": {
-          "A1": [
-            "quickly",
-            "slowly"
-          ],
-          "A2": [
-            "fast"
-          ],
-          "B1": [
-            "backwards",
-            "forward(s)"
-          ]
-        },
-        "Здоров’я та догляд за собою": {
+        "Здоров’я": {
           "A2": [
             "fall over"
           ],
@@ -2416,61 +3655,58 @@
             "slip"
           ]
         },
-        "Спілкування та інформація": {
+        "Спілкування": {
           "B1": [
             "accept",
             "refuse",
-            "shake"
+            "shake hands"
           ]
         },
-        "Мистецтво та культура": {
+        "Культура": {
           "B1": [
             "by hand",
             "fold",
             "stick"
           ]
         },
-        "Шопінг": {
+        "Покупки": {
           "B1": [
             "collect"
           ]
         },
-        "Наука й технології": {
+        "Технології": {
           "B1": [
             "press",
             "save a file"
           ]
         },
-        "Робота та професії": {
+        "Робота": {
           "B1": [
             "quit",
             "trend"
           ]
         },
-        "Фінанси та валюти": {
+        "Економіка": {
           "B1": [
             "rise"
           ]
         },
-        "Опис, властивості та оцінка": {
-          "B1": [
-            "somehow",
-            "specially"
-          ]
+        "Властивості": {
+          "B1": []
         },
-        "Погода та клімат": {
+        "Погода": {
           "A1": []
         },
-        "Географія та ландшафти": {
+        "Географія": {
           "A2": [],
           "B1": []
         },
-        "Рослини та екологія": {
+        "Природа": {
           "B1": [
             "reduce"
           ]
         },
-        "Мислення та планування": {
+        "Мислення": {
           "A1": [
             "choose"
           ],
@@ -2480,16 +3716,29 @@
           "B1": [
             "work out"
           ]
+        },
+        "Орієнтування": {
+          "B1": [
+            "backwards",
+            "forwards"
+          ]
         }
       },
       "aliases": {
-        "save": "save a file"
+        "save": "save a file",
+        "shake": "shake hands",
+        "forward(s)": "forwards"
       },
       "edits": {
         "save a file": {
           "translate": "зберігати файл",
           "sentence": "Remember to save your file before closing the program.",
           "sentence_translate": "Не забудь зберегти файл перед закриттям програми."
+        },
+        "shake hands": {
+          "translate": "потискати руки; вітатися за руку",
+          "sentence": "We shake hands when we meet.",
+          "sentence_translate": "Ми потискаємо руки під час зустрічі."
         }
       }
     },
@@ -2500,10 +3749,10 @@
         "Сільське господарство"
       ],
       "topicNames": [
-        "Рослини та екологія"
+        "Природа"
       ],
       "relocations": {
-        "Географія та ландшафти": {
+        "Географія": {
           "A1": [
             "beach",
             "sand",
@@ -2539,32 +3788,32 @@
             "underwater"
           ]
         },
-        "Дім і побут": {
+        "Дім": {
           "A1": [
             "garden"
           ]
         },
-        "Транспорт і пересування": {
+        "Транспорт": {
           "A1": [
             "tractor"
           ]
         },
-        "Розпорядок дня та рутина": {
+        "Щоденні справи": {
           "A1": [
             "water"
           ]
         },
-        "Їжа та напої": {
+        "Їжа": {
           "B1": [
             "crop"
           ]
         },
-        "Робота та професії": {
+        "Робота": {
           "B1": [
             "farming"
           ]
         },
-        "Місто та місцевість": {
+        "Місто": {
           "A1": [
             "park"
           ]
@@ -2574,7 +3823,7 @@
             "shell"
           ]
         },
-        "Погода та клімат": {
+        "Погода": {
           "A1": [
             "sun",
             "sky",
@@ -2627,10 +3876,10 @@
         "Документи"
       ],
       "topicNames": [
-        "Закон та суспільство"
+        "Суспільство"
       ],
       "relocations": {
-        "Транспорт і пересування": {
+        "Транспорт": {
           "B1": [
             "accident",
             "seat belt",
@@ -2646,7 +3895,7 @@
             "attack"
           ]
         },
-        "Рослини та екологія": {
+        "Природа": {
           "A2": [
             "burn",
             "fire"
@@ -2673,23 +3922,23 @@
             "warn"
           ]
         },
-        "Здоров’я та догляд за собою": {
+        "Здоров’я": {
           "B1": [
             "emergency",
             "prevent"
           ]
         },
-        "Дім і побут": {
+        "Дім": {
           "B1": [
             "lock"
           ]
         },
-        "Одяг та аксесуари": {
+        "Одяг": {
           "B1": [
             "protect"
           ]
         },
-        "Погода та клімат": {
+        "Погода": {
           "B1": [
             "weather warning"
           ]
@@ -2736,7 +3985,7 @@
         "Спільні дії"
       ],
       "topicNames": [
-        "Сім’я та стосунки"
+        "Стосунки"
       ]
     },
     {
@@ -2747,7 +3996,7 @@
         "Температура"
       ],
       "topicNames": [
-        "Погода та клімат"
+        "Погода"
       ],
       "aliases": {
         "hot": "hot weather",
@@ -2805,7 +4054,7 @@
         "Проблеми"
       ],
       "topicNames": [
-        "Мислення та планування"
+        "Мислення"
       ],
       "aliases": {
         "advance": "in advance",
@@ -2845,10 +4094,10 @@
         "Енергія"
       ],
       "topicNames": [
-        "Наука й технології"
+        "Технології"
       ],
       "relocations": {
-        "Дії та рух": {
+        "Дії": {
           "A2": [
             "turn off",
             "turn on"
@@ -2859,7 +4108,7 @@
             "dial up"
           ]
         },
-        "Здоров’я та догляд за собою": {
+        "Здоров’я": {
           "B1": [
             "hairdryer"
           ]
@@ -2901,7 +4150,7 @@
         "Змагання"
       ],
       "topicNames": [
-        "Спорт і змагання"
+        "Спорт"
       ],
       "relocations": {
         "Дозвілля": {
@@ -2959,7 +4208,7 @@
         "Спосіб життя"
       ],
       "topicNames": [
-        "Емоції та особистість"
+        "Особистість"
       ],
       "aliases": {
         "hurt": "hurt someone's feelings",
@@ -2999,7 +4248,7 @@
       "sourceTopics": [],
       "topicNames": [],
       "relocations": {
-        "Місто та місцевість": {
+        "Місто": {
           "A1": [
             "bus station",
             "bus stop"
@@ -3024,7 +4273,7 @@
         "Транспорт і пересування"
       ],
       "topicNames": [
-        "Транспорт і пересування"
+        "Транспорт"
       ],
       "edits": {
         "drive": {
@@ -3042,7 +4291,7 @@
         "Керування"
       ],
       "topicNames": [
-        "Робота та професії"
+        "Робота"
       ],
       "aliases": {
         "Dr / doctor": "doctor / Dr",
@@ -3050,6 +4299,901 @@
         "full time": "full-time",
         "part time": "part-time",
         "firefighter": "fire fighter"
+      },
+      "relocations": {
+        "Економіка": {
+          "A2": [
+            "business"
+          ],
+          "B1": [
+            "company",
+            "contract",
+            "demand",
+            "department",
+            "firm",
+            "industry",
+            "on business",
+            "produce",
+            "production",
+            "promote",
+            "supply",
+            "trade",
+            "run a business",
+            "set up"
+          ]
+        }
+      }
+    },
+    {
+      "sourceTopics": [
+        "Їжа та напої",
+        "Приготування їжі",
+        "Посуд і ємності",
+        "Харчування"
+      ],
+      "topicNames": [
+        "Їжа"
+      ],
+      "aliases": {
+        "French fries": "fries",
+        "olive": "olives",
+        "yog(h)urt": "yoghurt"
+      }
+    },
+    {
+      "sourceTopics": [
+        "Віра і традиції",
+        "Історія",
+        "Казки та історія",
+        "Культура",
+        "Кіно",
+        "Література та кіно",
+        "Література",
+        "Малювання",
+        "Мистецтво",
+        "Музика",
+        "Творчість",
+        "Театр і кіно",
+        "Фантастика",
+        "Фотографія"
+      ],
+      "topicNames": [
+        "Культура"
+      ],
+      "aliases": {
+        "movie star": "film star"
+      },
+      "relocations": {
+        "Технології": {
+          "A1": [
+            "alien"
+          ]
+        },
+        "Суспільство": {
+          "B1": [
+            "war"
+          ]
+        }
+      }
+    },
+    {
+      "sourceTopics": [
+        "Навчання",
+        "Знання",
+        "Здібності",
+        "Перевірка"
+      ],
+      "topicNames": [
+        "Освіта"
+      ],
+      "aliases": {
+        "maths / mathematics": "maths",
+        "exams": "examination/exam",
+        "rubber": "eraser",
+        "capital": "capital letter"
+      },
+      "edits": {
+        "capital letter": {
+          "translate": "велика літера"
+        }
+      },
+      "relocations": {
+        "Технології": {
+          "B1": [
+            "biology",
+            "chemistry",
+            "physics",
+            "engineering",
+            "recording"
+          ]
+        },
+        "Особистість": {
+          "B1": [
+            "intelligent",
+            "talented"
+          ]
+        },
+        "Спілкування": {
+          "A2": []
+        },
+        "Дії": {
+          "B1": [
+            "handle",
+            "manage"
+          ]
+        }
+      }
+    },
+    {
+      "sourceTopics": [
+        "Опис і оцінка",
+        "Оцінка і значення",
+        "Порівняння",
+        "Кольори",
+        "Візерунки",
+        "Матеріали",
+        "Розміри",
+        "Форми",
+        "Форми та лінії",
+        "Склад і частини",
+        "Частини й ціле",
+        "Види й категорії",
+        "Зручність",
+        "Звуки",
+        "Сприйняття"
+      ],
+      "topicNames": [
+        "Властивості"
+      ],
+      "aliases": {
+        "gray": "grey",
+        "well-known": "famous",
+        "as": "as … as",
+        "dead": "dead battery",
+        "rich": "rich in",
+        "poor": "poor quality",
+        "suit": "to suit"
+      },
+      "edits": {
+        "grey": {
+          "translate": "сірий (grey / gray)"
+        },
+        "glass": {
+          "translate": "скло; скляний"
+        },
+        "orange": {
+          "translate": "помаранчевий; помаранчевий колір"
+        },
+        "flat": {
+          "translate": "плаский; рівний"
+        },
+        "light": {
+          "translate": "легкий (за вагою)"
+        },
+        "square": {
+          "translate": "квадрат; квадратний"
+        },
+        "rubber": {
+          "translate": "гума"
+        },
+        "still": {
+          "translate": "нерухомий; нерухомо"
+        },
+        "dead battery": {
+          "translate": "розряджена батарея"
+        },
+        "rich in": {
+          "translate": "багатий на",
+          "sentence": "The region is rich in natural resources.",
+          "sentence_translate": "Регіон багатий на природні ресурси."
+        },
+        "poor quality": {
+          "translate": "низька якість"
+        },
+        "to suit": {
+          "translate": "підходити; пасувати"
+        },
+        "background": {
+          "translate": "тло; фон"
+        },
+        "sight": {
+          "translate": "видовище; вид"
+        },
+        "sense": {
+          "translate": "сенс; зміст"
+        },
+        "notice": {
+          "translate": "помічати; зауважувати"
+        },
+        "free": {
+          "translate": "безкоштовний; безкоштовно"
+        },
+        "well": {
+          "translate": "добре"
+        },
+        "round": {
+          "translate": "круглий"
+        },
+        "further": {
+          "translate": "додатковий; подальший"
+        }
+      },
+      "relocations": {
+        "Дім": {
+          "A1": [
+            "dirty"
+          ],
+          "A2": [
+            "untidy"
+          ],
+          "B1": [
+            "comfort",
+            "comfortable",
+            "cosy",
+            "uncomfortable"
+          ]
+        },
+        "Особистість": {
+          "A1": [
+            "funny",
+            "scary",
+            "silly"
+          ],
+          "A2": [
+            "frightening"
+          ],
+          "B1": [
+            "disappointing",
+            "hopeless",
+            "lively",
+            "negative",
+            "positive",
+            "reliable",
+            "shocking",
+            "stressful",
+            "stupid",
+            "amusing"
+          ]
+        },
+        "Людина": {
+          "A1": [
+            "ugly",
+            "young",
+            "strong",
+            "tall"
+          ]
+        },
+        "Суспільство": {
+          "A1": [
+            "famous"
+          ],
+          "A2": [
+            "popular"
+          ]
+        },
+        "Освіта": {
+          "A1": [
+            "wrong"
+          ],
+          "B1": [
+            "bell",
+            "incorrect",
+            "neat",
+            "challenging",
+            "individual",
+            "brief",
+            "false",
+            "true",
+            "further"
+          ]
+        },
+        "Дії": {
+          "A2": [
+            "hear",
+            "smell",
+            "whistle"
+          ],
+          "B1": [
+            "glance",
+            "notice",
+            "recognise",
+            "scream",
+            "to suit"
+          ]
+        },
+        "Щоденні справи": {
+          "A2": [
+            "ready"
+          ]
+        },
+        "Одяг": {
+          "A2": [
+            "spot",
+            "spotted",
+            "stripe",
+            "striped",
+            "wool"
+          ],
+          "B1": [
+            "cotton",
+            "leather",
+            "pattern",
+            "plain",
+            "silk",
+            "size",
+            "tight",
+            "match colours"
+          ]
+        },
+        "Мислення": {
+          "B1": [
+            "advantage",
+            "compare",
+            "confusing",
+            "disadvantage",
+            "matter",
+            "obvious",
+            "obviously",
+            "realistic",
+            "reasonable",
+            "seem",
+            "sense"
+          ]
+        },
+        "Природа": {
+          "B1": [
+            "alive"
+          ]
+        },
+        "Культура": {
+          "B1": [
+            "background"
+          ]
+        },
+        "Спілкування": {
+          "B1": []
+        },
+        "Подорожі": {
+          "B1": [
+            "crowded",
+            "prepared",
+            "sight",
+            "tiring",
+            "unforgettable"
+          ]
+        },
+        "Технології": {
+          "B1": [
+            "dead battery",
+            "efficient",
+            "powerful",
+            "volume"
+          ]
+        },
+        "Покупки": {
+          "B1": [
+            "free",
+            "worth",
+            "attractive"
+          ]
+        },
+        "Географія": {
+          "B1": [
+            "rich in"
+          ]
+        },
+        "Їжа": {
+          "B1": [
+            "powder"
+          ]
+        },
+        "Числа": {
+          "B1": [
+            "equal",
+            "least"
+          ]
+        }
+      }
+    },
+    {
+      "sourceTopics": [
+        "Спілкування",
+        "Мова і спілкування",
+        "Звертання",
+        "Інформація",
+        "Засоби масової інформації",
+        "Реклама"
+      ],
+      "topicNames": [
+        "Спілкування",
+        "Медіа",
+        "Економіка"
+      ],
+      "aliases": {
+        "ad": "advert",
+        "advertisement": "advert",
+        "all right/alright": "all right",
+        "OK / O.K. / okay": "OK",
+        "oh dear!": "oh dear",
+        "well done!": "well done",
+        "cheers!": "cheers",
+        "congratulations!": "congratulations",
+        "face-to-face": "face to face",
+        "inquiry": "enquiry",
+        "chat show": "talk show",
+        "television (TV)": "television / TV",
+        "text message": "text",
+        "ring": "to ring",
+        "table": "data table",
+        "present": "present a project",
+        "slide": "presentation slide",
+        "lie": "tell a lie",
+        "point": "main point",
+        "mind": "do you mind",
+        "shake": "shake hands"
+      },
+      "edits": {
+        "advert": {
+          "translate": "рекламне оголошення; реклама (advert / ad / advertisement)"
+        },
+        "comment": {
+          "translate": "коментар; зауваження; коментувати"
+        },
+        "talk show": {
+          "translate": "ток-шоу (talk show / chat show)"
+        },
+        "to ring": {
+          "translate": "телефонувати; дзвонити"
+        },
+        "data table": {
+          "translate": "таблиця даних"
+        },
+        "present a project": {
+          "translate": "представляти проєкт; презентувати проєкт"
+        },
+        "presentation slide": {
+          "translate": "слайд презентації"
+        },
+        "tell a lie": {
+          "translate": "брехати; казати неправду",
+          "sentence": "He admitted that he had told a lie.",
+          "sentence_translate": "Він зізнався, що збрехав."
+        },
+        "main point": {
+          "translate": "головна думка; основна теза"
+        },
+        "do you mind": {
+          "translate": "ви не заперечуєте; ти не проти"
+        },
+        "shake hands": {
+          "translate": "потискати руки; вітатися за руку",
+          "sentence": "We shake hands when we meet.",
+          "sentence_translate": "Ми потискаємо руки під час зустрічі."
+        },
+        "letter": {
+          "translate": "лист"
+        },
+        "note": {
+          "translate": "нотатка; записка; зазначати"
+        },
+        "speaker": {
+          "translate": "доповідач; мовець"
+        },
+        "label": {
+          "translate": "етикетка; ярлик"
+        }
+      },
+      "relocations": {
+        "Культура": {
+          "A1": [
+            "clap"
+          ]
+        },
+        "Дії": {
+          "A1": [
+            "listen",
+            "show",
+            "shout"
+          ]
+        },
+        "Стосунки": {
+          "A1": [
+            "invite"
+          ],
+          "A2": [
+            "meet",
+            "secret",
+            "visit"
+          ],
+          "B1": [
+            "argue",
+            "argument",
+            "blame",
+            "bother",
+            "call in",
+            "disturb",
+            "introduce",
+            "promise"
+          ]
+        },
+        "Освіта": {
+          "A1": [
+            "mean"
+          ],
+          "A2": [
+            "explain",
+            "repeat"
+          ],
+          "B1": [
+            "accent",
+            "aloud",
+            "clearly",
+            "describe",
+            "description",
+            "detail",
+            "explanation",
+            "fact",
+            "instance",
+            "instructions",
+            "introduction",
+            "note",
+            "noticeboard",
+            "present a project",
+            "presentation",
+            "questionnaire",
+            "report",
+            "presentation slide",
+            "speaker",
+            "speech",
+            "data table",
+            "tip"
+          ]
+        },
+        "Технології": {
+          "A1": [
+            "message",
+            "send",
+            "text"
+          ],
+          "B1": [
+            "data"
+          ]
+        },
+        "Місто": {
+          "A2": [
+            "envelope",
+            "letter",
+            "post",
+            "stamp"
+          ],
+          "B1": [
+            "mail",
+            "parcel"
+          ]
+        },
+        "Робота": {
+          "A2": [
+            "meeting"
+          ]
+        },
+        "Подорожі": {
+          "A2": [
+            "postcard"
+          ],
+          "B1": [
+            "announce",
+            "announcement",
+            "enquire",
+            "enquiry"
+          ]
+        },
+        "Особистість": {
+          "B1": [
+            "admit",
+            "tell a lie",
+            "truth"
+          ]
+        },
+        "Мислення": {
+          "B1": [
+            "advice",
+            "advise",
+            "convince",
+            "issue",
+            "persuade",
+            "main point",
+            "recommend",
+            "suggest",
+            "suggestion"
+          ]
+        },
+        "Суспільство": {
+          "B1": [
+            "identify",
+            "inform"
+          ]
+        },
+        "Дозвілля": {
+          "B1": [
+            "joke"
+          ]
+        },
+        "Одяг": {
+          "B1": [
+            "label"
+          ]
+        },
+        "Людина": {
+          "B1": [
+            "voice"
+          ]
+        }
+      }
+    },
+    {
+      "sourceTopics": [
+        "Час",
+        "Час і простір",
+        "Події",
+        "Порядок і послідовність",
+        "Кількість і лічба",
+        "Відстань і вимірювання",
+        "Прийменники та розташування"
+      ],
+      "topicNames": [
+        "Час",
+        "Числа",
+        "Орієнтування"
+      ],
+      "aliases": {
+        "lots": "a lot",
+        "lots of": "a lot of",
+        "lots / a lot": "a lot",
+        "centre/center": "centre",
+        "left-hand": "left",
+        "right-hand": "right",
+        "gram(me)": "gram",
+        "kilogramme": "kilogram",
+        "forward(s)": "forwards",
+        "toward(s)": "towards",
+        "among (amongst)": "among",
+        "noon": "midday",
+        "till": "until",
+        "round": "around",
+        "end": "the end",
+        "take": "take time",
+        "spend": "spend time",
+        "turn": "your turn",
+        "while": "a while"
+      },
+      "edits": {
+        "a lot": {
+          "translate": "багато (a lot / lots)"
+        },
+        "a lot of": {
+          "translate": "багато (a lot of / lots of)"
+        },
+        "centre": {
+          "translate": "центр (centre / center)"
+        },
+        "right": {
+          "translate": "правий; праворуч; правий бік"
+        },
+        "left": {
+          "translate": "лівий; ліворуч; лівий бік"
+        },
+        "gram": {
+          "translate": "грам (gram / gramme)"
+        },
+        "kilogram": {
+          "translate": "кілограм (kilogram / kilogramme)"
+        },
+        "midday": {
+          "translate": "полудень (midday / noon)"
+        },
+        "until": {
+          "translate": "до; доки; поки (until / till)"
+        },
+        "the end": {
+          "translate": "кінець"
+        },
+        "take time": {
+          "translate": "займати час; потребувати часу"
+        },
+        "spend time": {
+          "translate": "проводити час; витрачати час"
+        },
+        "your turn": {
+          "translate": "твоя черга; ваша черга"
+        },
+        "back": {
+          "translate": "назад; у зворотному напрямку"
+        },
+        "close": {
+          "translate": "близько; близький (про відстань)"
+        },
+        "straight": {
+          "translate": "прямо; у прямому напрямку"
+        },
+        "spot": {
+          "translate": "місце; місцина"
+        },
+        "little": {
+          "translate": "мало; небагато (про кількість)"
+        },
+        "past": {
+          "translate": "повз (про напрямок руху)"
+        },
+        "yard": {
+          "translate": "ярд (одиниця довжини)"
+        },
+        "go out": {
+          "translate": "гаснути (про світло)"
+        },
+        "go off": {
+          "translate": "лунати; спрацьовувати (про будильник)"
+        },
+        "stage": {
+          "translate": "етап; стадія"
+        },
+        "step": {
+          "translate": "крок; етап (у процесі)"
+        },
+        "for": {
+          "translate": "для; за; протягом; на"
+        },
+        "about": {
+          "translate": "про; приблизно"
+        },
+        "since": {
+          "translate": "з; відтоді як; оскільки"
+        },
+        "at": {
+          "translate": "у; в; біля; о (залежно від контексту)"
+        },
+        "on": {
+          "translate": "на; у; в; увімкнений"
+        },
+        "under": {
+          "translate": "під; менше ніж"
+        },
+        "further": {
+          "translate": "додатковий; подальший"
+        },
+        "a while": {
+          "translate": "деякий час; певний проміжок часу"
+        }
+      },
+      "relocations": {
+        "Місто": {
+          "A2": [
+            "corner",
+            "entrance",
+            "exit"
+          ],
+          "B1": [
+            "central",
+            "local",
+            "zone"
+          ]
+        },
+        "Властивості": {
+          "A2": [
+            "full"
+          ],
+          "B1": [
+            "out of date",
+            "spare",
+            "sudden",
+            "unexpected"
+          ]
+        },
+        "Дії": {
+          "A2": [
+            "happen"
+          ],
+          "B1": [
+            "end up",
+            "run out",
+            "show up",
+            "take place",
+            "turn up"
+          ]
+        },
+        "Подорожі": {
+          "A2": [
+            "timetable"
+          ],
+          "B1": [
+            "due",
+            "lost",
+            "overnight"
+          ]
+        },
+        "Дім": {
+          "B1": [
+            "alarm clock"
+          ]
+        },
+        "Мислення": {
+          "B1": [
+            "by accident",
+            "by mistake",
+            "situation",
+            "stage",
+            "step"
+          ]
+        },
+        "Природа": {
+          "B1": [
+            "destroy"
+          ]
+        },
+        "Дозвілля": {
+          "B1": [
+            "event",
+            "occasion"
+          ]
+        },
+        "Робота": {
+          "B1": [
+            "former",
+            "permanent",
+            "temporary"
+          ]
+        },
+        "Щоденні справи": {
+          "B1": [
+            "go off",
+            "lunchtime"
+          ]
+        },
+        "Технології": {
+          "B1": [
+            "go out",
+            "speed"
+          ]
+        },
+        "Освіта": {
+          "B1": [
+            "in order"
+          ]
+        },
+        "Покупки": {
+          "B1": [
+            "opening hours"
+          ]
+        },
+        "Географія": {
+          "B1": [
+            "surround"
+          ]
+        },
+        "Спілкування": {
+          "B1": [
+            "your turn"
+          ]
+        }
+      }
+    },
+    {
+      "sourceTopics": [
+        "Граматика",
+        "Запитання",
+        "Належність"
+      ],
+      "topicNames": [
+        "Граматика"
+      ],
+      "relocations": {
+        "Суспільство": {
+          "B1": [
+            "belong",
+            "own",
+            "owner",
+            "property"
+          ]
+        }
       }
     }
   ],
@@ -3062,7 +5206,7 @@
         "court",
         "tennis court"
       ],
-      "topic": "Спорт і змагання",
+      "topic": "Спорт",
       "entry": {
         "word": "tennis court",
         "translate": "тенісний корт"
@@ -3099,7 +5243,7 @@
         "field",
         "field of work"
       ],
-      "topic": "Робота та професії",
+      "topic": "Робота",
       "entry": {
         "word": "field of work",
         "translate": "сфера діяльності; професійна галузь"
@@ -3113,7 +5257,7 @@
         "star",
         "film star"
       ],
-      "topic": "Мистецтво та культура",
+      "topic": "Культура",
       "entry": {
         "word": "film star",
         "translate": "кінозірка"
@@ -3149,7 +5293,7 @@
         "A1",
         "Pre A1"
       ],
-      "topic": "Спілкування та інформація",
+      "topic": "Спілкування",
       "entry": {
         "word": "wave a hand",
         "translate": "махати рукою",
@@ -3180,7 +5324,7 @@
       "levels": [
         "A2"
       ],
-      "topic": "Наука й технології",
+      "topic": "Технології",
       "entry": {}
     },
     {
@@ -3242,7 +5386,7 @@
         "run",
         "run a business"
       ],
-      "topic": "Робота та професії",
+      "topic": "Економіка",
       "entry": {
         "word": "run a business",
         "translate": "керувати бізнесом; вести справу"
@@ -3256,7 +5400,7 @@
         "match",
         "match colours"
       ],
-      "topic": "Опис, властивості та оцінка",
+      "topic": "Одяг",
       "entry": {
         "word": "match colours",
         "translate": "поєднувати кольори; пасувати за кольором"
@@ -3298,7 +5442,7 @@
         "A1",
         "Pre A1"
       ],
-      "topic": "Опис, властивості та оцінка",
+      "topic": "Властивості",
       "entry": {
         "word": "kind of",
         "translate": "вид; різновид; тип"
@@ -3329,7 +5473,7 @@
         "A1",
         "Pre A1"
       ],
-      "topic": "Місто та місцевість",
+      "topic": "Місто",
       "entry": {}
     },
     {
@@ -3358,7 +5502,7 @@
       "levels": [
         "B1"
       ],
-      "topic": "Місто та місцевість",
+      "topic": "Місто",
       "entry": {}
     },
     {
@@ -3386,11 +5530,59 @@
       "levels": [
         "B1"
       ],
-      "topic": "Транспорт і пересування",
+      "topic": "Транспорт",
       "entry": {
         "word": "to park",
         "translate": "паркувати; паркуватися"
       }
+    },
+    {
+      "sourceTopics": [
+        "Час"
+      ],
+      "words": [
+        "second",
+        "a second"
+      ],
+      "levels": [
+        "B1"
+      ],
+      "topic": "Час",
+      "entry": {
+        "word": "a second",
+        "translate": "секунда (одиниця часу)"
+      }
+    },
+    {
+      "sourceTopics": [
+        "Граматика"
+      ],
+      "words": [
+        "every"
+      ],
+      "levels": [
+        "A1",
+        "Pre A1"
+      ],
+      "topic": "Числа"
+    },
+    {
+      "sourceTopics": [
+        "Граматика"
+      ],
+      "words": [
+        "at",
+        "from",
+        "into",
+        "on",
+        "out of",
+        "to",
+        "under"
+      ],
+      "levels": [
+        "B1"
+      ],
+      "topic": null
     }
   ]
 }

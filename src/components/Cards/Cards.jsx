@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef, useMemo } from 'react';
 import { ArrowLeft, ArrowRight, RotateCw, Check, Undo2 } from 'lucide-react';
+import { GrammarCard, CategorySelect } from './GrammarCard';
 import { LearningOverview, LearningGroups, LearningSummary, LearningAction, LearningEmpty, LearningMessage } from './Learning.styled';
 import {
   CardWrapper, Card, CardInner, CardFront, CardBack, NavButtons, Button,
@@ -17,16 +18,21 @@ export const Cards = ({ words, mode, topicName, folderName, focusWordId, groupKe
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [filter, setFilter] = useState('all');
+  const [grammarCategory, setGrammarCategory] = useState('all');
   const [message, setMessage] = useState('');
   const [storageError, setStorageError] = useState('');
   const cardRef = useRef(null);
   const emptyRef = useRef(null);
   const isQuiz = mode === 'quiz';
+  const isGrammar = !isQuiz && words.some(word => word.kind === 'grammar');
+  const categories = useMemo(() => [...new Set(words.map(word => word.grammar?.category).filter(Boolean))], [words]);
+  const categoryWords = useMemo(() => !isGrammar || grammarCategory === 'all' ? words :
+    words.filter(word => word.grammar?.category === grammarCategory), [words, isGrammar, grammarCategory]);
   const canTrack = !isQuiz && typeof onSetWordLearned === 'function';
-  const learned = useMemo(() => canTrack ? words.filter(word => isWordLearned(groupKey, word)) : [],
-    [words, groupKey, isWordLearned, canTrack]);
-  const visibleWords = useMemo(() => !canTrack || filter === 'all' ? words : filter === 'learned' ? learned :
-    words.filter(word => !isWordLearned(groupKey, word)), [words, filter, learned, canTrack, groupKey, isWordLearned]);
+  const learned = useMemo(() => canTrack ? categoryWords.filter(word => isWordLearned(groupKey, word)) : [],
+    [categoryWords, groupKey, isWordLearned, canTrack]);
+  const visibleWords = useMemo(() => !canTrack || filter === 'all' ? categoryWords : filter === 'learned' ? learned :
+    categoryWords.filter(word => !isWordLearned(groupKey, word)), [categoryWords, filter, learned, canTrack, groupKey, isWordLearned]);
   const currentIndex = Math.max(0, Math.min(index, visibleWords.length - 1));
   const current = visibleWords[currentIndex] || {};
   const currentLearned = canTrack && isWordLearned(groupKey, current);
@@ -34,6 +40,7 @@ export const Cards = ({ words, mode, topicName, folderName, focusWordId, groupKe
     const addedIndex = focusWordId ? words.findIndex(word => word.id === focusWordId) : -1;
     setIndex(addedIndex >= 0 ? addedIndex : 0);
     setFlipped(false);
+    setGrammarCategory('all');
     if (addedIndex >= 0) { setFilter('all'); cardRef.current?.focus(); }
   }, [words, focusWordId]);
   useEffect(() => {
@@ -59,11 +66,20 @@ export const Cards = ({ words, mode, topicName, folderName, focusWordId, groupKe
         event.preventDefault(); navigate(event.key === 'ArrowLeft' ? -1 : 1);
       }
     }}>
+      {isGrammar && <CategorySelect data-learning-controls>
+        Розділ граматики
+        <select value={grammarCategory} onChange={event => {
+          setGrammarCategory(event.target.value); setIndex(0); setFlipped(false); setMessage(''); setStorageError('');
+        }}>
+          <option value="all">Усі розділи</option>
+          {categories.map(category => <option key={category} value={category}>{category}</option>)}
+        </select>
+      </CategorySelect>}
       {canTrack && <LearningOverview data-learning-controls>
-        <LearningGroups role="group" aria-label="Групи слів">
+        <LearningGroups role="group" aria-label={isGrammar ? 'Групи уроків' : 'Групи слів'}>
           {[
-            { value: 'all', label: 'Усі', name: 'Усі слова', count: words.length },
-            { value: 'learning', label: 'Вчу', name: 'Вчу', count: words.length - learned.length },
+            { value: 'all', label: 'Усі', name: isGrammar ? 'Усі уроки' : 'Усі слова', count: categoryWords.length },
+            { value: 'learning', label: 'Вчу', name: 'Вчу', count: categoryWords.length - learned.length },
             { value: 'learned', label: 'Вивчені', name: 'Вивчені', count: learned.length },
           ].map(item => <button key={item.value} type="button" aria-label={item.name}
             aria-pressed={filter === item.value} onClick={() => selectFilter(item.value)}>
@@ -71,15 +87,18 @@ export const Cards = ({ words, mode, topicName, folderName, focusWordId, groupKe
           </button>)}
         </LearningGroups>
         <LearningSummary>
-          <span>Вивчено {learned.length} із {words.length} слів</span>
-          <progress aria-label="Прогрес вивчення" max={words.length} value={learned.length} />
+          <span>Вивчено {learned.length} із {categoryWords.length} {isGrammar ? 'уроків' : 'слів'}</span>
+          <progress aria-label="Прогрес вивчення" max={categoryWords.length} value={learned.length} />
         </LearningSummary>
       </LearningOverview>}
-      {!visibleWords.length ? <LearningEmpty ref={emptyRef} tabIndex={-1}>
-        <h2>{filter === 'learned' ? 'Поки немає вивчених слів' : 'Усі слова цієї групи вивчено!'}</h2>
-        <p>{filter === 'learned' ? 'Позначайте знайомі слова на картках — вони з’являться тут.' : 'Слова залишаються в цій темі та рівні. Їх можна повторити у вкладці «Вивчені».'}</p>
+      {!visibleWords.length ? <LearningEmpty ref={emptyRef} tabIndex={-1} role="region"
+        aria-label={isGrammar ? 'Результати вивчення уроків' : 'Результати вивчення слів'}>
+        <h2>{isGrammar ? (filter === 'learned' ? 'Поки немає вивчених уроків' : 'Усі уроки цього розділу вивчено!') :
+          (filter === 'learned' ? 'Поки немає вивчених слів' : 'Усі слова цієї групи вивчено!')}</h2>
+        <p>{isGrammar ? 'Позначайте опрацьовані уроки як вивчені. Вони залишаються доступними для повторення.' :
+          (filter === 'learned' ? 'Позначайте знайомі слова на картках — вони з’являться тут.' : 'Слова залишаються в цій темі та рівні. Їх можна повторити у вкладці «Вивчені».')}</p>
         <button type="button" onClick={() => selectFilter(filter === 'learned' ? 'all' : 'learned')}>
-          {filter === 'learned' ? 'Переглянути всі слова' : 'Повторити вивчені'}
+          {filter === 'learned' ? (isGrammar ? 'Переглянути всі уроки' : 'Переглянути всі слова') : 'Повторити вивчені'}
         </button>
       </LearningEmpty> : <>
       <ProgressHeader>
@@ -89,7 +108,8 @@ export const Cards = ({ words, mode, topicName, folderName, focusWordId, groupKe
       <ProgressTrack role="progressbar" aria-label="Позиція в наборі" aria-valuemin={0} aria-valuemax={visibleWords.length} aria-valuenow={currentIndex + 1}>
         <span style={{ width: `${((currentIndex + 1) / visibleWords.length) * 100}%` }} />
       </ProgressTrack>
-      <Card ref={cardRef} type="button" onClick={() => setFlipped(value => !value)}
+      {current.kind === 'grammar' ? <GrammarCard entry={current} lessonRef={cardRef}
+        key={`${filter}-${grammarCategory}-${current.id}`} /> : <Card ref={cardRef} type="button" onClick={() => setFlipped(value => !value)}
         aria-label="Flip flashcard" aria-pressed={flipped}
         onKeyDown={event => {
           if (event.key === 'Enter' || event.key === ' ') {
@@ -116,7 +136,7 @@ export const Cards = ({ words, mode, topicName, folderName, focusWordId, groupKe
             <CardHint><RotateCw size={14} />Натисніть, щоб повернути картку</CardHint>
           </CardBack>
         </CardInner>
-      </Card>
+      </Card>}
       {canTrack && <LearningAction>
         <span>{currentLearned ? <><Check size={16} aria-hidden="true" />Вивчено</> : 'Ще вчу'}</span>
         <button type="button" aria-pressed={currentLearned}
@@ -141,7 +161,7 @@ export const Cards = ({ words, mode, topicName, folderName, focusWordId, groupKe
         <Counter>{currentIndex + 1} із {visibleWords.length}</Counter>
         <Button type="button" onClick={() => navigate(1)} disabled={currentIndex === visibleWords.length - 1} aria-label="Наступна картка"><ArrowRight size={20} /></Button>
       </NavButtons>
-      <CardHint as="p" $outside>Натисніть на картку або пробіл, щоб перевернути</CardHint>
+      {!isGrammar && <CardHint as="p" $outside>Натисніть на картку або пробіл, щоб перевернути</CardHint>}
       </>}
       {message && <LearningMessage role="status">{message}</LearningMessage>}
       {storageError && <LearningMessage role="alert">{storageError}</LearningMessage>}

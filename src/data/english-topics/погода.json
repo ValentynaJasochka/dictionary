@@ -1,0 +1,404 @@
+{
+  "name": "Погода",
+  "sourceTopics": [
+    "Погода",
+    "Пори року",
+    "Природні явища",
+    "Температура",
+    "Природа",
+    "Безпека"
+  ],
+  "folders": [
+    {
+      "name": "A1",
+      "words": [
+        {
+          "word": "cloud",
+          "translate": "хмара",
+          "sentence": "There is a white cloud in the sky.",
+          "sentence_translate": "На небі є біла хмара.",
+          "рівень": "A1",
+          "тема": "Погода"
+        },
+        {
+          "word": "cloudy",
+          "translate": "хмарний; похмурий",
+          "sentence": "It is cloudy today.",
+          "sentence_translate": "Сьогодні хмарно.",
+          "рівень": "A1",
+          "тема": "Погода"
+        },
+        {
+          "word": "hot weather",
+          "translate": "спекотна погода; спека",
+          "sentence": "We drink more water in hot weather.",
+          "sentence_translate": "У спеку ми п’ємо більше води.",
+          "рівень": "A1",
+          "тема": "Температура"
+        },
+        {
+          "word": "rain",
+          "translate": "дощ; іти (про дощ)",
+          "sentence": "It often rains in autumn.",
+          "sentence_translate": "Восени часто йде дощ.",
+          "рівень": "A1",
+          "тема": "Погода"
+        },
+        {
+          "word": "rainbow",
+          "translate": "веселка",
+          "sentence": "There is a rainbow in the sky.",
+          "sentence_translate": "На небі є веселка.",
+          "рівень": "A1",
+          "тема": "Погода"
+        },
+        {
+          "word": "snow",
+          "translate": "сніг; іти (про сніг)",
+          "sentence": "It often snows here in winter.",
+          "sentence_translate": "Узимку тут часто йде сніг.",
+          "рівень": "A1",
+          "тема": "Погода"
+        },
+        {
+          "word": "sunny",
+          "translate": "сонячний",
+          "sentence": "It is sunny today.",
+          "sentence_translate": "Сьогодні сонячно.",
+          "рівень": "A1",
+          "тема": "Погода"
+        },
+        {
+          "word": "weather",
+          "translate": "погода",
+          "sentence": "What is the weather like today?",
+          "sentence_translate": "Яка сьогодні погода?",
+          "рівень": "A1",
+          "тема": "Погода"
+        },
+        {
+          "word": "wind",
+          "translate": "вітер",
+          "sentence": "The wind is strong today.",
+          "sentence_translate": "Сьогодні сильний вітер.",
+          "рівень": "A1",
+          "тема": "Погода"
+        },
+        {
+          "word": "windy",
+          "translate": "вітряний",
+          "sentence": "It is windy outside.",
+          "sentence_translate": "Надворі вітряно.",
+          "рівень": "A1",
+          "тема": "Погода"
+        },
+        {
+          "word": "sun",
+          "translate": "сонце",
+          "sentence": "The sun is shining.",
+          "sentence_translate": "Сонце світить.",
+          "рівень": "A1",
+          "тема": "Природа"
+        },
+        {
+          "word": "ice",
+          "translate": "лід",
+          "sentence": "There is ice on the lake.",
+          "sentence_translate": "На озері є лід.",
+          "рівень": "A1",
+          "тема": "Природа"
+        },
+        {
+          "word": "sky",
+          "translate": "небо",
+          "sentence": "There are no clouds in the sky.",
+          "sentence_translate": "На небі немає хмар.",
+          "рівень": "A1",
+          "тема": "Природа"
+        }
+      ]
+    },
+    {
+      "name": "A2",
+      "words": [
+        {
+          "word": "autumn",
+          "translate": "осінь",
+          "sentence": "The leaves turn yellow in autumn.",
+          "sentence_translate": "Восени листя жовтіє.",
+          "рівень": "A2",
+          "тема": "Пори року"
+        },
+        {
+          "word": "fog",
+          "translate": "туман",
+          "sentence": "There is thick fog over the lake.",
+          "sentence_translate": "Над озером густий туман.",
+          "рівень": "A2",
+          "тема": "Погода"
+        },
+        {
+          "word": "foggy",
+          "translate": "туманний",
+          "sentence": "It was foggy when we left home.",
+          "sentence_translate": "Коли ми вийшли з дому, було туманно.",
+          "рівень": "A2",
+          "тема": "Погода"
+        },
+        {
+          "word": "spring",
+          "translate": "весна",
+          "sentence": "Flowers begin to grow in spring.",
+          "sentence_translate": "Навесні починають рости квіти.",
+          "рівень": "A2",
+          "тема": "Пори року"
+        },
+        {
+          "word": "storm",
+          "translate": "буря; гроза; шторм",
+          "sentence": "We stayed inside during the storm.",
+          "sentence_translate": "Під час грози ми залишалися в приміщенні.",
+          "рівень": "A2",
+          "тема": "Погода"
+        },
+        {
+          "word": "summer",
+          "translate": "літо",
+          "sentence": "We often swim in the lake in summer.",
+          "sentence_translate": "Улітку ми часто плаваємо в озері.",
+          "рівень": "A2",
+          "тема": "Пори року"
+        },
+        {
+          "word": "warm weather",
+          "translate": "тепла погода",
+          "sentence": "We go for walks in warm weather.",
+          "sentence_translate": "У теплу погоду ми ходимо на прогулянки.",
+          "рівень": "A2",
+          "тема": "Температура"
+        },
+        {
+          "word": "winter",
+          "translate": "зима",
+          "sentence": "We go skiing in winter.",
+          "sentence_translate": "Узимку ми катаємося на лижах.",
+          "рівень": "A2",
+          "тема": "Пори року"
+        }
+      ]
+    },
+    {
+      "name": "B1",
+      "words": [
+        {
+          "word": "blow",
+          "translate": "дути; дмухати; здувати",
+          "sentence": "The strong wind blew my hat off.",
+          "sentence_translate": "Сильний вітер здув мій капелюх.",
+          "рівень": "B1",
+          "тема": "Погода"
+        },
+        {
+          "word": "breeze",
+          "translate": "легкий вітер; бриз",
+          "sentence": "A cool breeze came through the open window.",
+          "sentence_translate": "Крізь відчинене вікно повівав прохолодний вітерець.",
+          "рівень": "B1",
+          "тема": "Погода"
+        },
+        {
+          "word": "climate",
+          "translate": "клімат",
+          "sentence": "The island has a warm climate throughout the year.",
+          "sentence_translate": "На острові теплий клімат протягом усього року.",
+          "рівень": "B1",
+          "тема": "Погода"
+        },
+        {
+          "word": "cool weather",
+          "translate": "прохолодна погода",
+          "sentence": "We wear jackets in cool weather.",
+          "sentence_translate": "У прохолодну погоду ми носимо куртки.",
+          "рівень": "B1",
+          "тема": "Температура"
+        },
+        {
+          "word": "temperature drop",
+          "translate": "зниження температури; похолодання",
+          "sentence": "There was a temperature drop last night.",
+          "sentence_translate": "Минулої ночі температура знизилася.",
+          "рівень": "B1",
+          "тема": "Погода"
+        },
+        {
+          "word": "flood",
+          "translate": "повінь; затоплення; затоплювати",
+          "sentence": "Heavy rain caused a flood in the village.",
+          "sentence_translate": "Сильний дощ спричинив повінь у селі.",
+          "рівень": "B1",
+          "тема": "Природні явища"
+        },
+        {
+          "word": "weather forecast",
+          "translate": "прогноз погоди",
+          "sentence": "The weather forecast says it will rain tomorrow.",
+          "sentence_translate": "Прогноз погоди обіцяє дощ на завтра.",
+          "рівень": "B1",
+          "тема": "Погода"
+        },
+        {
+          "word": "freeze",
+          "translate": "замерзати; заморожувати",
+          "sentence": "Water begins to freeze at zero degrees Celsius.",
+          "sentence_translate": "Вода починає замерзати за нуля градусів Цельсія.",
+          "рівень": "B1",
+          "тема": "Температура"
+        },
+        {
+          "word": "freezing",
+          "translate": "дуже холодний; морозний",
+          "sentence": "It was freezing outside, so we stayed indoors.",
+          "sentence_translate": "Надворі було дуже холодно, тому ми залишилися в приміщенні.",
+          "рівень": "B1",
+          "тема": "Температура"
+        },
+        {
+          "word": "gale",
+          "translate": "дуже сильний вітер; штормовий вітер",
+          "sentence": "The gale damaged several trees near the coast.",
+          "sentence_translate": "Штормовий вітер пошкодив кілька дерев біля узбережжя.",
+          "рівень": "B1",
+          "тема": "Погода"
+        },
+        {
+          "word": "heat",
+          "translate": "тепло; спека; жар",
+          "sentence": "We stayed indoors to avoid the afternoon heat.",
+          "sentence_translate": "Ми залишилися в приміщенні, щоб уникнути післяобідньої спеки.",
+          "рівень": "B1",
+          "тема": "Температура"
+        },
+        {
+          "word": "humid",
+          "translate": "вологий; вогкий (про повітря)",
+          "sentence": "The weather was hot and humid after the storm.",
+          "sentence_translate": "Після грози погода була спекотною й вологою.",
+          "рівень": "B1",
+          "тема": "Погода"
+        },
+        {
+          "word": "icy",
+          "translate": "крижаний; вкритий льодом; дуже холодний",
+          "sentence": "Drive carefully because the roads are icy.",
+          "sentence_translate": "Їдь обережно, бо дороги вкриті льодом.",
+          "рівень": "B1",
+          "тема": "Погода"
+        },
+        {
+          "word": "lightning",
+          "translate": "блискавка",
+          "sentence": "A flash of lightning lit up the dark sky.",
+          "sentence_translate": "Спалах блискавки освітив темне небо.",
+          "рівень": "B1",
+          "тема": "Погода"
+        },
+        {
+          "word": "mild",
+          "translate": "м’який; помірний; несильний",
+          "sentence": "The island has mild winters and warm summers.",
+          "sentence_translate": "На острові м’які зими й тепле літо.",
+          "рівень": "B1",
+          "тема": "Погода"
+        },
+        {
+          "word": "snowfall",
+          "translate": "снігопад; кількість снігу, що випав",
+          "sentence": "Heavy snowfall caused delays on the roads.",
+          "sentence_translate": "Сильний снігопад спричинив затримки на дорогах.",
+          "рівень": "B1",
+          "тема": "Погода"
+        },
+        {
+          "word": "sunshine",
+          "translate": "сонячне світло; сонячна погода",
+          "sentence": "We enjoyed a few hours of sunshine after the rain.",
+          "sentence_translate": "Після дощу ми насолодилися кількома годинами сонячної погоди.",
+          "рівень": "B1",
+          "тема": "Погода"
+        },
+        {
+          "word": "air temperature",
+          "translate": "температура повітря",
+          "sentence": "The air temperature dropped below zero.",
+          "sentence_translate": "Температура повітря опустилася нижче нуля.",
+          "рівень": "B1",
+          "тема": "Температура"
+        },
+        {
+          "word": "thunder",
+          "translate": "грім",
+          "sentence": "We heard thunder just before the rain started.",
+          "sentence_translate": "Ми почули грім перед самим початком дощу.",
+          "рівень": "B1",
+          "тема": "Погода"
+        },
+        {
+          "word": "thunderstorm",
+          "translate": "гроза",
+          "sentence": "The thunderstorm caused a short power cut.",
+          "sentence_translate": "Гроза спричинила коротке відключення електрики.",
+          "рівень": "B1",
+          "тема": "Погода"
+        },
+        {
+          "word": "weather warning",
+          "translate": "попередження про небезпечну погоду",
+          "sentence": "We heard a weather warning before leaving home.",
+          "sentence_translate": "Ми почули попередження про небезпечну погоду перед виходом із дому.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "shade",
+          "translate": "тінь; затінок; відтінок",
+          "sentence": "We sat in the shade of a large tree.",
+          "sentence_translate": "Ми сіли в затінку великого дерева.",
+          "рівень": "B1",
+          "тема": "Природа"
+        },
+        {
+          "word": "shadow",
+          "translate": "тінь від предмета або людини",
+          "sentence": "The building cast a long shadow across the road.",
+          "sentence_translate": "Будівля відкидала довгу тінь через дорогу.",
+          "рівень": "B1",
+          "тема": "Природа"
+        },
+        {
+          "word": "shine",
+          "translate": "сяяти; світити; блищати",
+          "sentence": "The sun was shining when we reached the coast.",
+          "sentence_translate": "Коли ми дісталися узбережжя, світило сонце.",
+          "рівень": "B1",
+          "тема": "Природа"
+        },
+        {
+          "word": "sunrise",
+          "translate": "схід сонця; світанок",
+          "sentence": "We got up early to watch the sunrise over the sea.",
+          "sentence_translate": "Ми встали рано, щоб подивитися на схід сонця над морем.",
+          "рівень": "B1",
+          "тема": "Природа"
+        },
+        {
+          "word": "sunset",
+          "translate": "захід сонця",
+          "sentence": "The view from the hill was beautiful at sunset.",
+          "sentence_translate": "Краєвид із пагорба був гарним на заході сонця.",
+          "рівень": "B1",
+          "тема": "Природа"
+        }
+      ]
+    }
+  ]
+}

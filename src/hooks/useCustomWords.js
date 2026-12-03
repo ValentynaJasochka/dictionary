@@ -1,19 +1,31 @@
 import { useState } from 'react';
+import { canonicalGroupKey, canonicalTopicName } from '../data/topicNames';
 
 export const CUSTOM_WORDS_KEY = 'dictionary.custom-words.v1';
-export const wordGroupKey = (language, topic, folder) => JSON.stringify([language, topic, folder]);
+export const wordGroupKey = (language, topic, folder) => JSON.stringify([language, canonicalTopicName(topic), folder]);
 
 const readWords = () => {
   try {
     const stored = JSON.parse(localStorage.getItem(CUSTOM_WORDS_KEY) || '{}');
     if (!stored || typeof stored !== 'object' || Array.isArray(stored)) return {};
-    return Object.fromEntries(Object.entries(stored).filter(([, entries]) =>
+    const valid = Object.entries(stored).filter(([, entries]) =>
       Array.isArray(entries) && entries.every(entry => entry &&
         typeof entry.id === 'string' && typeof entry.word === 'string' && entry.word.trim() &&
         typeof entry.translate === 'string' && entry.translate.trim() &&
         (!entry.sentence || typeof entry.sentence === 'string') &&
         (!entry.sentence_translate || typeof entry.sentence_translate === 'string'))
-    ));
+    );
+    const result = {};
+    for (const [key, entries] of valid) {
+      const currentKey = canonicalGroupKey(key);
+      const existing = result[currentKey] || [];
+      const ids = new Set(existing.map(entry => entry.id));
+      result[currentKey] = [...existing, ...entries.filter(entry => {
+        if (ids.has(entry.id)) return false;
+        ids.add(entry.id); return true;
+      })];
+    }
+    return result;
   } catch { return {}; }
 };
 

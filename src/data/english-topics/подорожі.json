@@ -5,7 +5,11 @@
     "Рух і дії",
     "Пригоди",
     "Дозвілля",
+    "Спілкування",
+    "Час",
     "Відпочинок",
+    "Опис і оцінка",
+    "Сприйняття",
     "Основні дієслова",
     "Люди",
     "Послуги та можливості",
@@ -14,7 +18,8 @@
     "Закон і порядок",
     "Правила",
     "Документи",
-    "Транспорт і пересування"
+    "Транспорт і пересування",
+    "Прийменники та розташування"
   ],
   "folders": [
     {
@@ -184,6 +189,22 @@
           "sentence_translate": "Ми мусимо поквапитися, інакше пропустимо автобус.",
           "рівень": "A2",
           "тема": "Рух і дії"
+        },
+        {
+          "word": "postcard",
+          "translate": "поштова листівка",
+          "sentence": "We sent a postcard to Grandma from our holiday.",
+          "sentence_translate": "Ми надіслали бабусі листівку з відпочинку.",
+          "рівень": "A2",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "timetable",
+          "translate": "розклад",
+          "sentence": "Check the timetable before you go to the station.",
+          "sentence_translate": "Перевір розклад, перш ніж іти на вокзал.",
+          "рівень": "A2",
+          "тема": "Час"
         }
       ]
     },
@@ -647,20 +668,52 @@
           "тема": "Відпочинок і подорожі"
         },
         {
-          "word": "visit",
-          "translate": "візит; відвідування; відвідувати",
-          "sentence": "We visited the museum on our last day in the city.",
-          "sentence_translate": "Ми відвідали музей в останній день перебування в місті.",
-          "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
-        },
-        {
           "word": "abroad",
           "translate": "за кордоном; за кордон",
           "sentence": "My sister hopes to study abroad next year.",
           "sentence_translate": "Моя сестра сподівається навчатися за кордоном наступного року.",
           "рівень": "B1",
           "тема": "Відпочинок і подорожі"
+        },
+        {
+          "word": "crowded",
+          "translate": "переповнений; людний",
+          "sentence": "The train was crowded during the evening rush hour.",
+          "sentence_translate": "Під час вечірньої години пік поїзд був переповнений.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "prepared",
+          "translate": "підготовлений; готовий",
+          "sentence": "Make sure you are prepared for changes in the weather.",
+          "sentence_translate": "Переконайся, що ти готовий до змін погоди.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "sight",
+          "translate": "видовище; вид",
+          "sentence": "The mountains were a beautiful sight in the morning light.",
+          "sentence_translate": "Гори були прекрасним видовищем у ранковому світлі.",
+          "рівень": "B1",
+          "тема": "Сприйняття"
+        },
+        {
+          "word": "tiring",
+          "translate": "виснажливий; стомливий",
+          "sentence": "The journey was tiring, but the view made it worthwhile.",
+          "sentence_translate": "Поїздка була виснажливою, але краєвид був того вартий.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "unforgettable",
+          "translate": "незабутній",
+          "sentence": "Our journey through the mountains was unforgettable.",
+          "sentence_translate": "Наша подорож горами була незабутньою.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
         },
         {
           "word": "approach",
@@ -901,6 +954,62 @@
           "sentence_translate": "Наш рейс затримали через густий туман.",
           "рівень": "B1",
           "тема": "Транспорт і пересування"
+        },
+        {
+          "word": "announce",
+          "translate": "оголошувати; повідомляти",
+          "sentence": "They will announce the winner after lunch.",
+          "sentence_translate": "Переможця оголосять після обіду.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "announcement",
+          "translate": "оголошення; повідомлення",
+          "sentence": "We heard an announcement about a delayed train.",
+          "sentence_translate": "Ми почули оголошення про затримку поїзда.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "enquire",
+          "translate": "запитувати; довідуватися",
+          "sentence": "I called the hotel to enquire about available rooms.",
+          "sentence_translate": "Я зателефонував до готелю, щоб довідатися про вільні номери.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "enquiry",
+          "translate": "запит; звернення; розпитування",
+          "sentence": "Please send your enquiry by email.",
+          "sentence_translate": "Будь ласка, надішли свій запит електронною поштою.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "due",
+          "translate": "очікуваний; належний; запланований",
+          "sentence": "The train is due to arrive at half past five.",
+          "sentence_translate": "Очікується, що поїзд прибуде о пів на шосту.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "lost",
+          "translate": "загублений; заблукалий; втрачений",
+          "sentence": "We got lost while exploring the old town.",
+          "sentence_translate": "Ми заблукали, оглядаючи старе місто.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "overnight",
+          "translate": "на ніч; за ніч; нічний",
+          "sentence": "We stayed overnight in a small village.",
+          "sentence_translate": "Ми залишилися на ніч у маленькому селі.",
+          "рівень": "B1",
+          "тема": "Час"
         }
       ]
     }

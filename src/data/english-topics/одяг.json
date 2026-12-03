@@ -1,0 +1,703 @@
+{
+  "name": "Одяг",
+  "sourceTopics": [
+    "Одяг та аксесуари",
+    "Основні дієслова",
+    "Візерунки",
+    "Матеріали",
+    "Безпека",
+    "Опис і оцінка",
+    "Розміри",
+    "Порівняння",
+    "Інформація"
+  ],
+  "folders": [
+    {
+      "name": "A1",
+      "words": [
+        {
+          "word": "bag",
+          "translate": "сумка",
+          "sentence": "My bag is blue.",
+          "sentence_translate": "Моя сумка синя.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "baseball cap",
+          "translate": "бейсболка",
+          "sentence": "He is wearing a baseball cap.",
+          "sentence_translate": "На ньому бейсболка.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "boots",
+          "translate": "чоботи",
+          "sentence": "I wear boots in winter.",
+          "sentence_translate": "Я ношу чоботи взимку.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "clothes",
+          "translate": "одяг",
+          "sentence": "My clothes are in the cupboard.",
+          "sentence_translate": "Мій одяг у шафі.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "dress",
+          "translate": "сукня",
+          "sentence": "She is wearing a green dress.",
+          "sentence_translate": "На ній зелена сукня.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "glasses",
+          "translate": "окуляри",
+          "sentence": "My dad wears glasses.",
+          "sentence_translate": "Мій тато носить окуляри.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "handbag",
+          "translate": "дамська сумочка",
+          "sentence": "Her keys are in her handbag.",
+          "sentence_translate": "Її ключі в її сумочці.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "hat",
+          "translate": "капелюх; головний убір",
+          "sentence": "Wear a hat in the sun.",
+          "sentence_translate": "Носи капелюх на сонці.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "jacket",
+          "translate": "куртка; піджак",
+          "sentence": "Put on your jacket.",
+          "sentence_translate": "Одягни куртку.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "jeans",
+          "translate": "джинси",
+          "sentence": "My jeans are blue.",
+          "sentence_translate": "Мої джинси сині.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "shirt",
+          "translate": "сорочка",
+          "sentence": "My dad is wearing a white shirt.",
+          "sentence_translate": "На моєму татові біла сорочка.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "shoe",
+          "translate": "туфля; черевик",
+          "sentence": "There is a stone in my shoe.",
+          "sentence_translate": "У моєму черевику камінець.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "shorts",
+          "translate": "шорти",
+          "sentence": "I wear shorts in summer.",
+          "sentence_translate": "Я ношу шорти влітку.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "skirt",
+          "translate": "спідниця",
+          "sentence": "She is wearing a blue skirt.",
+          "sentence_translate": "На ній синя спідниця.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "sock",
+          "translate": "шкарпетка",
+          "sentence": "One sock is under the chair.",
+          "sentence_translate": "Одна шкарпетка під стільцем.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "T-shirt",
+          "translate": "футболка",
+          "sentence": "My T-shirt is yellow.",
+          "sentence_translate": "Моя футболка жовта.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "trousers",
+          "translate": "штани",
+          "sentence": "My trousers are black.",
+          "sentence_translate": "Мої штани чорні.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "wear",
+          "translate": "носити (одяг, аксесуари)",
+          "sentence": "I wear a hat in summer.",
+          "sentence_translate": "Я ношу капелюх улітку.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "coat",
+          "translate": "пальто",
+          "sentence": "Put on your coat before you go out.",
+          "sentence_translate": "Одягни пальто перед тим, як вийти надвір.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "put on",
+          "translate": "одягати; взувати",
+          "sentence": "Put on your coat before you go outside.",
+          "sentence_translate": "Одягни пальто перед тим, як вийти надвір.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "scarf",
+          "translate": "шарф",
+          "sentence": "I wear a warm scarf in winter.",
+          "sentence_translate": "Я ношу теплий шарф узимку.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "sweater",
+          "translate": "светр",
+          "sentence": "I wear a warm sweater in winter.",
+          "sentence_translate": "Я ношу теплий светр узимку.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "swimsuit",
+          "translate": "купальник; купальний костюм",
+          "sentence": "My swimsuit is blue.",
+          "sentence_translate": "Мій купальник синій.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "take off",
+          "translate": "знімати (одяг або взуття)",
+          "sentence": "Please take off your shoes.",
+          "sentence_translate": "Будь ласка, зніми взуття.",
+          "рівень": "A1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "change",
+          "translate": "змінювати; міняти; перевдягатися",
+          "sentence": "I change my clothes after school.",
+          "sentence_translate": "Я перевдягаюся після школи.",
+          "рівень": "A1",
+          "тема": "Основні дієслова"
+        }
+      ]
+    },
+    {
+      "name": "A2",
+      "words": [
+        {
+          "word": "backpack",
+          "translate": "рюкзак",
+          "sentence": "I carry my books in a backpack.",
+          "sentence_translate": "Я ношу книжки в рюкзаку.",
+          "рівень": "A2",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "belt",
+          "translate": "ремінь; пояс",
+          "sentence": "He wears a brown belt with his jeans.",
+          "sentence_translate": "Він носить коричневий ремінь із джинсами.",
+          "рівень": "A2",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "bracelet",
+          "translate": "браслет",
+          "sentence": "She is wearing a silver bracelet.",
+          "sentence_translate": "На ній срібний браслет.",
+          "рівень": "A2",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "glove",
+          "translate": "рукавичка",
+          "sentence": "I lost one glove on the way home.",
+          "sentence_translate": "Я загубив одну рукавичку дорогою додому.",
+          "рівень": "A2",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "necklace",
+          "translate": "намисто; кольє; прикраса на шию",
+          "sentence": "She is wearing a necklace with a small blue stone.",
+          "sentence_translate": "На ній прикраса на шию з маленьким синім камінцем.",
+          "рівень": "A2",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "pyjamas / pajamas",
+          "translate": "піжама (британське pyjamas; американське pajamas)",
+          "sentence": "I put on my pajamas before bed.",
+          "sentence_translate": "Я одягаю піжаму перед сном.",
+          "рівень": "A2",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "pocket",
+          "translate": "кишеня",
+          "sentence": "I keep my keys in my pocket.",
+          "sentence_translate": "Я тримаю ключі в кишені.",
+          "рівень": "A2",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "ring",
+          "translate": "каблучка; кільце",
+          "sentence": "She wears a silver ring on her finger.",
+          "sentence_translate": "Вона носить срібну каблучку на пальці.",
+          "рівень": "A2",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "sunglasses",
+          "translate": "сонцезахисні окуляри",
+          "sentence": "I wear sunglasses when it is sunny.",
+          "sentence_translate": "Я ношу сонцезахисні окуляри, коли сонячно.",
+          "рівень": "A2",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "trainers",
+          "translate": "кросівки (британська назва)",
+          "sentence": "I wear trainers when I play basketball.",
+          "sentence_translate": "Я взуваю кросівки, коли граю в баскетбол.",
+          "рівень": "A2",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "umbrella",
+          "translate": "парасолька",
+          "sentence": "Take your umbrella because it might rain.",
+          "sentence_translate": "Візьми парасольку, бо може піти дощ.",
+          "рівень": "A2",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "uniform",
+          "translate": "форма; формений одяг",
+          "sentence": "We wear a uniform at our school.",
+          "sentence_translate": "У нашій школі ми носимо форму.",
+          "рівень": "A2",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "spot",
+          "translate": "пляма; цятка",
+          "sentence": "There is a red spot on my shirt.",
+          "sentence_translate": "На моїй сорочці є червона пляма.",
+          "рівень": "A2",
+          "тема": "Візерунки"
+        },
+        {
+          "word": "spotted",
+          "translate": "плямистий; у цятку",
+          "sentence": "She is wearing a spotted dress.",
+          "sentence_translate": "На ній сукня в цятку.",
+          "рівень": "A2",
+          "тема": "Візерунки"
+        },
+        {
+          "word": "stripe",
+          "translate": "смуга",
+          "sentence": "There is a white stripe on my blue shirt.",
+          "sentence_translate": "На моїй синій сорочці є біла смуга.",
+          "рівень": "A2",
+          "тема": "Візерунки"
+        },
+        {
+          "word": "striped",
+          "translate": "смугастий; у смужку",
+          "sentence": "He is wearing a striped T-shirt.",
+          "sentence_translate": "На ньому смугаста футболка.",
+          "рівень": "A2",
+          "тема": "Візерунки"
+        },
+        {
+          "word": "wool",
+          "translate": "вовна; шерсть",
+          "sentence": "This warm sweater is made of wool.",
+          "sentence_translate": "Цей теплий светр зроблений із вовни.",
+          "рівень": "A2",
+          "тема": "Матеріали"
+        }
+      ]
+    },
+    {
+      "name": "B1",
+      "words": [
+        {
+          "word": "bathing suit",
+          "translate": "купальник; купальний костюм",
+          "sentence": "Remember to pack your bathing suit for the holiday.",
+          "sentence_translate": "Не забудь покласти купальник у валізу на відпочинок.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "blouse",
+          "translate": "блузка",
+          "sentence": "She bought a silk blouse for the wedding.",
+          "sentence_translate": "Вона купила шовкову блузку на весілля.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "cap",
+          "translate": "кепка; кашкет; кришечка",
+          "sentence": "He wore a cap to protect his head from the sun.",
+          "sentence_translate": "Він носив кепку, щоб захистити голову від сонця.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "casual",
+          "translate": "повсякденний; неофіційний; невимушений",
+          "sentence": "You can wear casual clothes to the meeting.",
+          "sentence_translate": "На зустріч можна одягнути повсякденний одяг.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "clothing",
+          "translate": "одяг (збірне поняття)",
+          "sentence": "The charity collects clothing for families in need.",
+          "sentence_translate": "Благодійна організація збирає одяг для нужденних родин.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "dressed",
+          "translate": "одягнений",
+          "sentence": "He was dressed in a dark suit for the interview.",
+          "sentence_translate": "Він був одягнений у темний костюм для співбесіди.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "earring",
+          "translate": "сережка",
+          "sentence": "She lost an earring at the party.",
+          "sentence_translate": "Вона загубила сережку на вечірці.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "fashion",
+          "translate": "мода",
+          "sentence": "She is interested in fashion and clothes design.",
+          "sentence_translate": "Вона цікавиться модою й дизайном одягу.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "fashionable",
+          "translate": "модний",
+          "sentence": "This style of jacket is fashionable at the moment.",
+          "sentence_translate": "Цей фасон куртки зараз у моді.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "fit",
+          "translate": "у добрій фізичній формі; підходити за розміром; вміщуватися",
+          "sentence": "These shoes fit well and are comfortable to walk in.",
+          "sentence_translate": "Це взуття добре підходить за розміром, і в ньому зручно ходити.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "go (with/together)",
+          "translate": "пасувати; поєднуватися",
+          "sentence": "This scarf goes well with your coat.",
+          "sentence_translate": "Цей шарф добре пасує до твого пальта.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "handkerchief",
+          "translate": "носова хустинка",
+          "sentence": "He took a clean handkerchief from his pocket.",
+          "sentence_translate": "Він дістав із кишені чисту носову хустинку.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "heel",
+          "translate": "підбор; каблук (частина взуття)",
+          "sentence": "One heel of her shoe broke during the walk.",
+          "sentence_translate": "Під час прогулянки в неї зламався підбор на одному черевику.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "hoodie",
+          "translate": "худі; толстовка з капюшоном",
+          "sentence": "He put on a warm hoodie before going outside.",
+          "sentence_translate": "Він одягнув тепле худі перед виходом надвір.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "jewellery",
+          "translate": "ювелірні вироби; прикраси (британське написання)",
+          "sentence": "She keeps her jewellery in a small wooden box.",
+          "sentence_translate": "Вона зберігає прикраси в маленькій дерев’яній скриньці.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "jumper",
+          "translate": "светр; джемпер (британська назва)",
+          "sentence": "Take a warm jumper because it gets cold in the evening.",
+          "sentence_translate": "Візьми теплий светр, бо ввечері стає холодно.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "pants",
+          "translate": "штани (американська назва)",
+          "sentence": "He wore black pants and a white shirt.",
+          "sentence_translate": "На ньому були чорні штани й біла сорочка.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "pullover",
+          "translate": "пуловер; светр",
+          "sentence": "He wore a woollen pullover on the cold evening.",
+          "sentence_translate": "Того холодного вечора на ньому був вовняний светр.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "raincoat",
+          "translate": "дощовик; непромокальний плащ",
+          "sentence": "Take a raincoat in case the weather changes.",
+          "sentence_translate": "Візьми дощовик на випадок зміни погоди.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "sandal",
+          "translate": "сандаля; босоніжка",
+          "sentence": "I packed a pair of sandals for the beach.",
+          "sentence_translate": "Я поклав у валізу пару сандалій для пляжу.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "sleeve",
+          "translate": "рукав",
+          "sentence": "One sleeve of my jacket is wet.",
+          "sentence_translate": "Один рукав моєї куртки мокрий.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "sleeveless",
+          "translate": "без рукавів",
+          "sentence": "She wore a sleeveless dress in the hot weather.",
+          "sentence_translate": "У спеку вона одягнула сукню без рукавів.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "sweatshirt",
+          "translate": "світшот; толстовка",
+          "sentence": "He wore a sweatshirt with the team’s logo.",
+          "sentence_translate": "Він одягнув світшот із логотипом команди.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "swimming costume",
+          "translate": "купальник (британська назва)",
+          "sentence": "I packed my swimming costume for the weekend trip.",
+          "sentence_translate": "Я поклав купальник у валізу для поїздки на вихідні.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "tie",
+          "translate": "краватка; нічия; зав’язувати",
+          "sentence": "He wore a dark suit and a red tie.",
+          "sentence_translate": "На ньому були темний костюм і червона краватка.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "tights",
+          "translate": "колготки",
+          "sentence": "She wore warm tights under her skirt.",
+          "sentence_translate": "Вона одягнула теплі колготки під спідницю.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "tracksuit",
+          "translate": "спортивний костюм",
+          "sentence": "He wore a tracksuit to the training session.",
+          "sentence_translate": "Він одягнув спортивний костюм на тренування.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "underpants",
+          "translate": "труси (переважно чоловічі)",
+          "sentence": "He packed clean underpants for the trip.",
+          "sentence_translate": "Він поклав чисті труси у валізу для поїздки.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "underwear",
+          "translate": "нижня білизна",
+          "sentence": "I packed socks, underwear and a warm jumper.",
+          "sentence_translate": "Я поклав у валізу шкарпетки, нижню білизну й теплий светр.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "wear out",
+          "translate": "зношувати; зношуватися; виснажувати",
+          "sentence": "These old shoes are starting to wear out.",
+          "sentence_translate": "Це старе взуття починає зношуватися.",
+          "рівень": "B1",
+          "тема": "Одяг та аксесуари"
+        },
+        {
+          "word": "mend",
+          "translate": "лагодити; ремонтувати; зашивати",
+          "sentence": "Can you mend the hole in my jacket?",
+          "sentence_translate": "Можеш зашити дірку в моїй куртці?",
+          "рівень": "B1",
+          "тема": "Основні дієслова"
+        },
+        {
+          "word": "remove",
+          "translate": "видаляти; прибирати; знімати",
+          "sentence": "Please remove your shoes before entering the room.",
+          "sentence_translate": "Будь ласка, зніми взуття перед входом до кімнати.",
+          "рівень": "B1",
+          "тема": "Основні дієслова"
+        },
+        {
+          "word": "protect",
+          "translate": "захищати; оберігати",
+          "sentence": "These clothes protect you from wind and rain.",
+          "sentence_translate": "Цей одяг захищає тебе від вітру й дощу.",
+          "рівень": "B1",
+          "тема": "Безпека"
+        },
+        {
+          "word": "cotton",
+          "translate": "бавовна",
+          "sentence": "This shirt is made of soft cotton.",
+          "sentence_translate": "Ця сорочка зроблена з м’якої бавовни.",
+          "рівень": "B1",
+          "тема": "Матеріали"
+        },
+        {
+          "word": "leather",
+          "translate": "шкіра (матеріал)",
+          "sentence": "He bought a leather belt to match his shoes.",
+          "sentence_translate": "Він купив шкіряний ремінь під колір взуття.",
+          "рівень": "B1",
+          "тема": "Матеріали"
+        },
+        {
+          "word": "pattern",
+          "translate": "візерунок; схема; закономірність",
+          "sentence": "The curtains have a simple pattern of blue stripes.",
+          "sentence_translate": "На шторах простий візерунок із синіх смуг.",
+          "рівень": "B1",
+          "тема": "Візерунки"
+        },
+        {
+          "word": "plain",
+          "translate": "простий; однотонний; без прикрас; очевидний",
+          "sentence": "He wore a plain white shirt to the interview.",
+          "sentence_translate": "Він одягнув просту білу сорочку на співбесіду.",
+          "рівень": "B1",
+          "тема": "Опис і оцінка"
+        },
+        {
+          "word": "silk",
+          "translate": "шовк; шовковий",
+          "sentence": "The scarf is made of pure silk.",
+          "sentence_translate": "Шарф зроблений із чистого шовку.",
+          "рівень": "B1",
+          "тема": "Матеріали"
+        },
+        {
+          "word": "size",
+          "translate": "розмір; величина",
+          "sentence": "Do you have these shoes in a larger size?",
+          "sentence_translate": "У вас є це взуття більшого розміру?",
+          "рівень": "B1",
+          "тема": "Розміри"
+        },
+        {
+          "word": "tight",
+          "translate": "тісний; тугий; щільний",
+          "sentence": "These shoes are too tight for a long walk.",
+          "sentence_translate": "Це взуття надто тісне для довгої прогулянки.",
+          "рівень": "B1",
+          "тема": "Розміри"
+        },
+        {
+          "word": "match colours",
+          "translate": "поєднувати кольори; пасувати за кольором",
+          "sentence": "Your scarf matches the colour of your coat.",
+          "sentence_translate": "Твій шарф пасує до кольору пальта.",
+          "рівень": "B1",
+          "тема": "Порівняння"
+        },
+        {
+          "word": "label",
+          "translate": "етикетка; ярлик",
+          "sentence": "Read the label before washing the jacket.",
+          "sentence_translate": "Прочитай етикетку, перш ніж прати куртку.",
+          "рівень": "B1",
+          "тема": "Інформація"
+        }
+      ]
+    }
+  ]
+}

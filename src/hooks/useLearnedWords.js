@@ -1,11 +1,12 @@
 import { useCallback, useState } from 'react';
+import { canonicalGroupKey } from '../data/topicNames';
 
 export const LEARNED_WORDS_KEY = 'dictionary.learned-words.v1';
 
 // Source entries have no IDs. Use their meaning, not their position in an array;
 // examples may change without resetting progress. Custom words already have IDs.
 export const learnedWordKey = (groupKey, entry) => JSON.stringify([
-  groupKey,
+  canonicalGroupKey(groupKey),
   entry.id || [entry.word, entry.translate, entry.partOfSpeech || ''].map(value =>
     String(value || '').normalize('NFC').trim()),
 ]);
@@ -14,7 +15,17 @@ const readProgress = () => {
   try {
     const stored = JSON.parse(localStorage.getItem(LEARNED_WORDS_KEY) || '{}');
     if (!stored || typeof stored !== 'object' || Array.isArray(stored)) return {};
-    return Object.fromEntries(Object.entries(stored).filter(([, value]) => value === true));
+    const result = {};
+    for (const [key, value] of Object.entries(stored)) {
+      if (value !== true) continue;
+      try {
+        const identity = JSON.parse(key);
+        if (Array.isArray(identity) && identity.length === 2 && typeof identity[0] === 'string') {
+          result[JSON.stringify([canonicalGroupKey(identity[0]), identity[1]])] = true;
+        } else result[key] = true;
+      } catch { result[key] = true; }
+    }
+    return result;
   } catch { return {}; }
 };
 

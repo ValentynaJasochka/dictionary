@@ -1,0 +1,642 @@
+{
+  "name": "Орієнтування",
+  "sourceTopics": [
+    "Час і простір",
+    "Прийменники та розташування",
+    "Відстань і вимірювання",
+    "Рух і дії"
+  ],
+  "folders": [
+    {
+      "name": "A1",
+      "words": [
+        {
+          "word": "at",
+          "translate": "у; в; біля; о (залежно від контексту)",
+          "sentence": "I am at school.",
+          "sentence_translate": "Я в школі.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "behind",
+          "translate": "за; позаду",
+          "sentence": "The dog is behind the door.",
+          "sentence_translate": "Собака за дверима.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "between",
+          "translate": "між",
+          "sentence": "The ball is between the chairs.",
+          "sentence_translate": "М’яч між стільцями.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "from",
+          "translate": "з; із; від",
+          "sentence": "I am from Ukraine.",
+          "sentence_translate": "Я з України.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "here",
+          "translate": "тут; сюди",
+          "sentence": "My bag is here.",
+          "sentence_translate": "Моя сумка тут.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "in front of",
+          "translate": "перед; попереду",
+          "sentence": "The car is in front of the house.",
+          "sentence_translate": "Машина перед будинком.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "in",
+          "translate": "у; в",
+          "sentence": "The toys are in the box.",
+          "sentence_translate": "Іграшки в коробці.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "next to",
+          "translate": "поруч із; біля",
+          "sentence": "The cat is next to the chair.",
+          "sentence_translate": "Кіт поруч зі стільцем.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "on",
+          "translate": "на; у; в; увімкнений",
+          "sentence": "The book is on the table.",
+          "sentence_translate": "Книжка на столі.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "there",
+          "translate": "там; туди",
+          "sentence": "Your bag is over there.",
+          "sentence_translate": "Твоя сумка он там.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "to",
+          "translate": "до; у; в; прийменник напрямку або адресата",
+          "sentence": "We walk to school together.",
+          "sentence_translate": "Ми ходимо до школи пішки разом.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "under",
+          "translate": "під; менше ніж",
+          "sentence": "The cat is under the table.",
+          "sentence_translate": "Кіт під столом.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "above",
+          "translate": "над; вище",
+          "sentence": "The picture is above the sofa.",
+          "sentence_translate": "Картина над диваном.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "along",
+          "translate": "уздовж; по",
+          "sentence": "We walk along the river.",
+          "sentence_translate": "Ми йдемо вздовж річки.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "around",
+          "translate": "навколо; довкола",
+          "sentence": "We sit around the table.",
+          "sentence_translate": "Ми сидимо навколо столу.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "below",
+          "translate": "під; нижче",
+          "sentence": "The shelf is below the window.",
+          "sentence_translate": "Полиця нижче вікна.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "bottom",
+          "translate": "низ; нижня частина; нижній",
+          "sentence": "My shoes are at the bottom of the cupboard.",
+          "sentence_translate": "Моє взуття внизу шафи.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "centre",
+          "translate": "центр (centre / center)",
+          "sentence": "There is a fountain in the centre of the park.",
+          "sentence_translate": "У центрі парку є фонтан.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "down",
+          "translate": "вниз; униз по",
+          "sentence": "We walk down the stairs.",
+          "sentence_translate": "Ми спускаємося сходами.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "inside",
+          "translate": "усередині; усередину; внутрішня частина",
+          "sentence": "The cat is inside the box.",
+          "sentence_translate": "Кіт усередині коробки.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "into",
+          "translate": "у; в; усередину (рух)",
+          "sentence": "The dog runs into the house.",
+          "sentence_translate": "Собака забігає в будинок.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "near",
+          "translate": "біля; поблизу; близько",
+          "sentence": "Our school is near the park.",
+          "sentence_translate": "Наша школа біля парку.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "off",
+          "translate": "з; із; геть; у вимкненому стані",
+          "sentence": "The cat jumps off the chair.",
+          "sentence_translate": "Кіт зістрибує зі стільця.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "opposite",
+          "translate": "навпроти",
+          "sentence": "The library is opposite the school.",
+          "sentence_translate": "Бібліотека навпроти школи.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "out",
+          "translate": "назовні; надворі; геть",
+          "sentence": "Let’s go out and play.",
+          "sentence_translate": "Давай вийдемо надвір і пограємося.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "out of",
+          "translate": "з; із; зсередини",
+          "sentence": "The rabbit jumps out of the box.",
+          "sentence_translate": "Кролик вистрибує з коробки.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "outside",
+          "translate": "надворі; зовні; за межами; зовнішня сторона",
+          "sentence": "The children are playing outside.",
+          "sentence_translate": "Діти граються надворі.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "place",
+          "translate": "місце",
+          "sentence": "This is a good place for a picnic.",
+          "sentence_translate": "Це гарне місце для пікніка.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "top",
+          "translate": "верх; верхівка; верхній",
+          "sentence": "The cat is at the top of the tree.",
+          "sentence_translate": "Кіт на верхівці дерева.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "up",
+          "translate": "угору; вгору по",
+          "sentence": "The cat climbs up the tree.",
+          "sentence_translate": "Кіт лізе вгору по дереву.",
+          "рівень": "A1",
+          "тема": "Прийменники та розташування"
+        }
+      ]
+    },
+    {
+      "name": "A2",
+      "words": [
+        {
+          "word": "across",
+          "translate": "через; на інший бік; упоперек",
+          "sentence": "We walk across the bridge.",
+          "sentence_translate": "Ми переходимо через міст.",
+          "рівень": "A2",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "anywhere",
+          "translate": "десь; кудись; будь-де; будь-куди",
+          "sentence": "You can sit anywhere in this room.",
+          "sentence_translate": "Ти можеш сісти будь-де в цій кімнаті.",
+          "рівень": "A2",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "away",
+          "translate": "геть; далеко; на відстані",
+          "sentence": "Our school is two kilometres away.",
+          "sentence_translate": "Наша школа за два кілометри звідси.",
+          "рівень": "A2",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "everywhere",
+          "translate": "усюди; скрізь",
+          "sentence": "There are flowers everywhere in the garden.",
+          "sentence_translate": "У саду скрізь квіти.",
+          "рівень": "A2",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "far",
+          "translate": "далекий; далеко",
+          "sentence": "Our hotel is not far from the beach.",
+          "sentence_translate": "Наш готель недалеко від пляжу.",
+          "рівень": "A2",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "front",
+          "translate": "передня частина; передній",
+          "sentence": "There is a small garden at the front of the house.",
+          "sentence_translate": "Перед будинком є маленький сад.",
+          "рівень": "A2",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "left",
+          "translate": "лівий; ліворуч; лівий бік",
+          "sentence": "The shop is on the left side of the road.",
+          "sentence_translate": "Магазин із лівого боку дороги.",
+          "рівень": "A2",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "middle",
+          "translate": "середина; середній",
+          "sentence": "There is a fountain in the middle of the square.",
+          "sentence_translate": "Посеред площі є фонтан.",
+          "рівень": "A2",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "nowhere",
+          "translate": "ніде; нікуди",
+          "sentence": "There is nowhere to sit on this bus.",
+          "sentence_translate": "У цьому автобусі ніде сісти.",
+          "рівень": "A2",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "over",
+          "translate": "над; через; понад; нагорі",
+          "sentence": "The plane flew over the mountains.",
+          "sentence_translate": "Літак пролетів над горами.",
+          "рівень": "A2",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "past",
+          "translate": "повз (про напрямок руху)",
+          "sentence": "We walked past the library.",
+          "sentence_translate": "Ми пройшли повз бібліотеку.",
+          "рівень": "A2",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "right",
+          "translate": "правий; праворуч; правий бік",
+          "sentence": "The museum is on your right.",
+          "sentence_translate": "Музей праворуч від тебе.",
+          "рівень": "A2",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "somewhere",
+          "translate": "десь; кудись",
+          "sentence": "Let’s go somewhere quiet for a picnic.",
+          "sentence_translate": "Давай підемо на пікнік у якесь тихе місце.",
+          "рівень": "A2",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "straight on",
+          "translate": "прямо; просто вперед",
+          "sentence": "Go straight on until you reach the bridge.",
+          "sentence_translate": "Іди прямо, доки не дійдеш до мосту.",
+          "рівень": "A2",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "through",
+          "translate": "через; крізь",
+          "sentence": "We walked through the forest to the lake.",
+          "sentence_translate": "Ми йшли через ліс до озера.",
+          "рівень": "A2",
+          "тема": "Прийменники та розташування"
+        }
+      ]
+    },
+    {
+      "name": "B1",
+      "words": [
+        {
+          "word": "against",
+          "translate": "проти; до; об",
+          "sentence": "He leaned his bicycle against the wall.",
+          "sentence_translate": "Він притулив велосипед до стіни.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "ahead",
+          "translate": "попереду; уперед; заздалегідь",
+          "sentence": "There is a petrol station just ahead.",
+          "sentence_translate": "Трохи попереду є автозаправна станція.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "among",
+          "translate": "серед; поміж",
+          "sentence": "She found her keys among the papers on her desk.",
+          "sentence_translate": "Вона знайшла ключі серед паперів на своєму столі.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "apart",
+          "translate": "окремо; на відстані; нарізно",
+          "sentence": "The two villages are ten kilometres apart.",
+          "sentence_translate": "Ці два села розташовані за десять кілометрів одне від одного.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "back",
+          "translate": "назад; у зворотному напрямку",
+          "sentence": "Please put the books back on the shelf.",
+          "sentence_translate": "Будь ласка, поклади книжки назад на полицю.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "beneath",
+          "translate": "під; нижче",
+          "sentence": "The dog was sleeping beneath the table.",
+          "sentence_translate": "Собака спав під столом.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "beside",
+          "translate": "біля; поруч із",
+          "sentence": "She sat beside me on the train.",
+          "sentence_translate": "Вона сіла поруч зі мною в поїзді.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "beyond",
+          "translate": "за; далі за; поза межами",
+          "sentence": "There is a small village beyond the hills.",
+          "sentence_translate": "За пагорбами є маленьке село.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "close",
+          "translate": "близько; близький (про відстань)",
+          "sentence": "The hotel is close to the railway station.",
+          "sentence_translate": "Готель розташований близько до залізничного вокзалу.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "edge",
+          "translate": "край; межа",
+          "sentence": "Do not stand too close to the edge of the cliff.",
+          "sentence_translate": "Не стій надто близько до краю урвища.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "furthest",
+          "translate": "найдальший; найбільш віддалений",
+          "sentence": "We chose the seat furthest from the door.",
+          "sentence_translate": "Ми вибрали місце, найбільш віддалене від дверей.",
+          "рівень": "B1",
+          "тема": "Відстань і вимірювання"
+        },
+        {
+          "word": "gap",
+          "translate": "проміжок; щілина; прогалина",
+          "sentence": "There is a small gap between the door and the floor.",
+          "sentence_translate": "Між дверима й підлогою є невелика щілина.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "indoor",
+          "translate": "критий; кімнатний; призначений для приміщення",
+          "sentence": "The hotel has an indoor swimming pool.",
+          "sentence_translate": "У готелі є критий басейн.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "indoors",
+          "translate": "у приміщенні; усередині",
+          "sentence": "We stayed indoors because of the heavy rain.",
+          "sentence_translate": "Ми залишилися в приміщенні через сильний дощ.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "locate",
+          "translate": "знаходити; визначати місцезнаходження; розташовувати",
+          "sentence": "The hotel is located near the railway station.",
+          "sentence_translate": "Готель розташований біля залізничного вокзалу.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "location",
+          "translate": "місцезнаходження; розташування; місце",
+          "sentence": "The flat is in a convenient location near the university.",
+          "sentence_translate": "Квартира має зручне розташування поблизу університету.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "nearby",
+          "translate": "поблизу; сусідній; розташований неподалік",
+          "sentence": "We had dinner at a nearby restaurant.",
+          "sentence_translate": "Ми повечеряли в ресторані неподалік.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "onto",
+          "translate": "на (рух на поверхню)",
+          "sentence": "The cat jumped onto the table.",
+          "sentence_translate": "Кіт стрибнув на стіл.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "outdoors",
+          "translate": "надворі; на свіжому повітрі",
+          "sentence": "We spent most of the weekend outdoors.",
+          "sentence_translate": "Ми провели більшу частину вихідних на свіжому повітрі.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "row",
+          "translate": "ряд; шеренга",
+          "sentence": "We sat in the front row during the performance.",
+          "sentence_translate": "Під час вистави ми сиділи в першому ряду.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "side",
+          "translate": "бік; сторона",
+          "sentence": "The entrance is on the other side of the building.",
+          "sentence_translate": "Вхід розташований з іншого боку будівлі.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "site",
+          "translate": "місце; ділянка; сайт",
+          "sentence": "The museum stands on the site of an old factory.",
+          "sentence_translate": "Музей стоїть на місці старої фабрики.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "situated",
+          "translate": "розташований",
+          "sentence": "The hotel is situated near the harbour.",
+          "sentence_translate": "Готель розташований біля гавані.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "space",
+          "translate": "простір; місце; космос",
+          "sentence": "There is enough space for another desk in the room.",
+          "sentence_translate": "У кімнаті достатньо місця для ще одного письмового столу.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "spot",
+          "translate": "місце; місцина",
+          "sentence": "We found a quiet spot beside the lake for our picnic.",
+          "sentence_translate": "Ми знайшли тихе місце біля озера для пікніка.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "straight",
+          "translate": "прямо; у прямому напрямку",
+          "sentence": "Go straight ahead until you reach the traffic lights.",
+          "sentence_translate": "Іди прямо, доки не дійдеш до світлофора.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "towards",
+          "translate": "до; у напрямку; щодо",
+          "sentence": "We walked towards the harbour after lunch.",
+          "sentence_translate": "Після обіду ми пішли в напрямку гавані.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "underneath",
+          "translate": "під; унизу під чимось",
+          "sentence": "The keys were underneath a pile of papers.",
+          "sentence_translate": "Ключі були під стосом паперів.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "upper",
+          "translate": "верхній; вищий",
+          "sentence": "The bedrooms are on the upper floor.",
+          "sentence_translate": "Спальні розташовані на верхньому поверсі.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "via",
+          "translate": "через; за допомогою; шляхом",
+          "sentence": "We travelled to the island via the capital.",
+          "sentence_translate": "Ми дісталися острова через столицю.",
+          "рівень": "B1",
+          "тема": "Прийменники та розташування"
+        },
+        {
+          "word": "backwards",
+          "translate": "назад; задом наперед; у зворотному напрямку",
+          "sentence": "He took a step backwards to let us pass.",
+          "sentence_translate": "Він зробив крок назад, щоб дати нам пройти.",
+          "рівень": "B1",
+          "тема": "Рух і дії"
+        },
+        {
+          "word": "forwards",
+          "translate": "уперед; далі",
+          "sentence": "Please move forwards so others can get on the bus.",
+          "sentence_translate": "Будь ласка, пройди вперед, щоб інші могли зайти в автобус.",
+          "рівень": "B1",
+          "тема": "Рух і дії"
+        }
+      ]
+    }
+  ]
+}

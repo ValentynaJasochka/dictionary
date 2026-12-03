@@ -1,0 +1,852 @@
+{
+  "name": "Спілкування",
+  "sourceTopics": [
+    "Спілкування",
+    "Мова і спілкування",
+    "Звертання",
+    "Основні дієслова",
+    "Рух і дії",
+    "Порядок і послідовність"
+  ],
+  "folders": [
+    {
+      "name": "A1",
+      "words": [
+        {
+          "word": "bye",
+          "translate": "бувай; до побачення",
+          "sentence": "Bye! See you tomorrow!",
+          "sentence_translate": "Бувай! До завтра!",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "don’t worry",
+          "translate": "не хвилюйся; не хвилюйтеся",
+          "sentence": "Don’t worry, I can help you.",
+          "sentence_translate": "Не хвилюйся, я можу тобі допомогти.",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "goodbye",
+          "translate": "до побачення",
+          "sentence": "Goodbye! See you on Monday!",
+          "sentence_translate": "До побачення! До понеділка!",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "hello",
+          "translate": "привіт; добрий день",
+          "sentence": "Hello! What is your name?",
+          "sentence_translate": "Привіт! Як тебе звати?",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "hi",
+          "translate": "привіт",
+          "sentence": "Hi! How are you?",
+          "sentence_translate": "Привіт! Як справи?",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "hooray",
+          "translate": "ура",
+          "sentence": "Hooray! We can play outside!",
+          "sentence_translate": "Ура! Ми можемо гратися надворі!",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "let’s",
+          "translate": "давай; давайте (пропозиція спільної дії)",
+          "sentence": "Let’s play a game.",
+          "sentence_translate": "Давай пограємо в гру.",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "me too",
+          "translate": "я теж; мені теж",
+          "sentence": "You like cats? Me too!",
+          "sentence_translate": "Тобі подобаються коти? Мені теж!",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "Miss",
+          "translate": "міс (звертання до дівчини або незаміжньої жінки)",
+          "sentence": "Miss Green is our teacher.",
+          "sentence_translate": "Міс Ґрін — наша вчителька.",
+          "рівень": "A1",
+          "тема": "Звертання"
+        },
+        {
+          "word": "Mr",
+          "translate": "пан; містер (звертання до чоловіка)",
+          "sentence": "Mr Brown is my teacher.",
+          "sentence_translate": "Містер Браун — мій учитель.",
+          "рівень": "A1",
+          "тема": "Звертання"
+        },
+        {
+          "word": "Mrs",
+          "translate": "пані; місіс (звертання до заміжньої жінки)",
+          "sentence": "Mrs White lives next to us.",
+          "sentence_translate": "Місіс Вайт живе поруч із нами.",
+          "рівень": "A1",
+          "тема": "Звертання"
+        },
+        {
+          "word": "oh dear",
+          "translate": "ой лишень; о ні",
+          "sentence": "Oh dear! My ice cream is on the floor!",
+          "sentence_translate": "Ой лишень! Моє морозиво на підлозі!",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "oh",
+          "translate": "о; ой",
+          "sentence": "Oh, I can see you now!",
+          "sentence_translate": "О, тепер я тебе бачу!",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "OK",
+          "translate": "добре; гаразд; нормальний",
+          "sentence": "OK, let’s go to the park.",
+          "sentence_translate": "Гаразд, ходімо до парку.",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "pardon",
+          "translate": "перепрошую; що ви сказали",
+          "sentence": "Pardon? Can you say that again?",
+          "sentence_translate": "Перепрошую? Можеш повторити?",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "please",
+          "translate": "будь ласка",
+          "sentence": "Can I have some water, please?",
+          "sentence_translate": "Можна мені води, будь ласка?",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "right",
+          "translate": "гаразд; отже",
+          "sentence": "Right, let’s start the lesson.",
+          "sentence_translate": "Гаразд, почнімо урок.",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "say",
+          "translate": "казати; говорити",
+          "sentence": "Please say your name.",
+          "sentence_translate": "Будь ласка, назви своє ім’я.",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "see you",
+          "translate": "до зустрічі; побачимося",
+          "sentence": "See you tomorrow!",
+          "sentence_translate": "До зустрічі завтра!",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "so",
+          "translate": "отже; тож",
+          "sentence": "So, what shall we do now?",
+          "sentence_translate": "Отже, що ми зараз робитимемо?",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "sorry",
+          "translate": "вибач; перепрошую; засмучений",
+          "sentence": "Sorry, I cannot find your pencil.",
+          "sentence_translate": "Вибач, я не можу знайти твій олівець.",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "talk",
+          "translate": "розмовляти",
+          "sentence": "I talk to my friend every day.",
+          "sentence_translate": "Я розмовляю зі своїм другом щодня.",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "tell",
+          "translate": "казати; розповідати",
+          "sentence": "Please tell me a story.",
+          "sentence_translate": "Будь ласка, розкажи мені історію.",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "thank you",
+          "translate": "дякую",
+          "sentence": "Thank you for your help.",
+          "sentence_translate": "Дякую за твою допомогу.",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "thanks",
+          "translate": "дякую; спасибі",
+          "sentence": "Thanks for the lovely present!",
+          "sentence_translate": "Дякую за чудовий подарунок!",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "well",
+          "translate": "ну; що ж (вступне слово)",
+          "sentence": "Well, let’s go home now.",
+          "sentence_translate": "Що ж, ходімо тепер додому.",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "well done",
+          "translate": "молодець; молодці; чудово зроблено",
+          "sentence": "Well done! Your answer is correct.",
+          "sentence_translate": "Молодець! Твоя відповідь правильна.",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "would like",
+          "translate": "хотів би; хотіла б; хотіли б",
+          "sentence": "I would like an apple, please.",
+          "sentence_translate": "Я хотів би яблуко, будь ласка.",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "wow",
+          "translate": "ого; оце так",
+          "sentence": "Wow! That is a big elephant!",
+          "sentence_translate": "Ого! Який великий слон!",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "yes",
+          "translate": "так",
+          "sentence": "Yes, I can swim.",
+          "sentence_translate": "Так, я вмію плавати.",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "all right",
+          "translate": "гаразд; у порядку; добре",
+          "sentence": "Are you all right?",
+          "sentence_translate": "Ти в порядку?",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "call",
+          "translate": "телефонувати; кликати; називати",
+          "sentence": "Please call me after school.",
+          "sentence_translate": "Будь ласка, зателефонуй мені після школи.",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "come on",
+          "translate": "нумо; давай; поквапся",
+          "sentence": "Come on! We are late for school!",
+          "sentence_translate": "Поквапся! Ми запізнюємося до школи!",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "excuse me",
+          "translate": "перепрошую; вибачте",
+          "sentence": "Excuse me, where is the library?",
+          "sentence_translate": "Перепрошую, де бібліотека?",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "wave a hand",
+          "translate": "махати рукою",
+          "sentence": "We wave a hand to say hello.",
+          "sentence_translate": "Ми махаємо рукою, щоб привітатися.",
+          "рівень": "A1",
+          "тема": "Спілкування"
+        }
+      ]
+    },
+    {
+      "name": "A2",
+      "words": [
+        {
+          "word": "actually",
+          "translate": "насправді; власне",
+          "sentence": "I thought the bag was black, but it is actually blue.",
+          "sentence_translate": "Я думав, що сумка чорна, але насправді вона синя.",
+          "рівень": "A2",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "agree",
+          "translate": "погоджуватися",
+          "sentence": "I agree with your idea.",
+          "sentence_translate": "Я погоджуюся з твоєю ідеєю.",
+          "рівень": "A2",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "chat",
+          "translate": "розмовляти; балакати; спілкуватися в чаті",
+          "sentence": "I chat with my friends after school.",
+          "sentence_translate": "Я розмовляю з друзями після школи.",
+          "рівень": "A2",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "conversation",
+          "translate": "розмова; бесіда",
+          "sentence": "I had a long conversation with my friend.",
+          "sentence_translate": "Я довго розмовляв зі своїм другом.",
+          "рівень": "A2",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "dear",
+          "translate": "дорогий; любий (у звертанні)",
+          "sentence": "Dear Anna, thank you for your letter.",
+          "sentence_translate": "Дорога Анно, дякую за твого листа.",
+          "рівень": "A2",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "go away",
+          "translate": "іди геть; ідіть геть",
+          "sentence": "Go away! I need to finish my homework.",
+          "sentence_translate": "Іди геть! Мені потрібно закінчити домашнє завдання.",
+          "рівень": "A2",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "if you want",
+          "translate": "якщо хочеш; якщо хочете",
+          "sentence": "You can sit next to me if you want.",
+          "sentence_translate": "Можеш сісти поруч зі мною, якщо хочеш.",
+          "рівень": "A2",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "do you mind",
+          "translate": "ви не заперечуєте; ти не проти",
+          "sentence": "Do you mind if I sit here?",
+          "sentence_translate": "Ти не проти, якщо я сяду тут?",
+          "рівень": "A2",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "no problem",
+          "translate": "без проблем; немає проблем",
+          "sentence": "No problem, I can help you carry that bag.",
+          "sentence_translate": "Без проблем, я можу допомогти тобі нести ту сумку.",
+          "рівень": "A2",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "of course",
+          "translate": "звичайно; авжеж",
+          "sentence": "Of course you can borrow my book.",
+          "sentence_translate": "Звичайно, ти можеш позичити мою книжку.",
+          "рівень": "A2",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "speak",
+          "translate": "говорити; розмовляти",
+          "sentence": "Can you speak English?",
+          "sentence_translate": "Ти вмієш розмовляти англійською?",
+          "рівень": "A2",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "thank",
+          "translate": "дякувати",
+          "sentence": "I want to thank you for your help.",
+          "sentence_translate": "Я хочу подякувати тобі за допомогу.",
+          "рівень": "A2",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "whisper",
+          "translate": "шепотіти",
+          "sentence": "Please whisper because the baby is asleep.",
+          "sentence_translate": "Будь ласка, говори пошепки, бо немовля спить.",
+          "рівень": "A2",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "you’re welcome",
+          "translate": "будь ласка; нема за що (відповідь на подяку)",
+          "sentence": "You’re welcome! I am happy to help.",
+          "sentence_translate": "Нема за що! Я радий допомогти.",
+          "рівень": "A2",
+          "тема": "Спілкування"
+        }
+      ]
+    },
+    {
+      "name": "B1",
+      "words": [
+        {
+          "word": "according to",
+          "translate": "згідно з; за словами",
+          "sentence": "According to the timetable, the train leaves at six.",
+          "sentence_translate": "Згідно з розкладом, поїзд вирушає о шостій.",
+          "рівень": "B1",
+          "тема": "Мова і спілкування"
+        },
+        {
+          "word": "anyway",
+          "translate": "у будь-якому разі; усе одно; утім",
+          "sentence": "It was raining, but we went for a walk anyway.",
+          "sentence_translate": "Ішов дощ, але ми все одно пішли на прогулянку.",
+          "рівень": "B1",
+          "тема": "Мова і спілкування"
+        },
+        {
+          "word": "apologise",
+          "translate": "вибачатися; перепрошувати",
+          "sentence": "I want to apologise for being late.",
+          "sentence_translate": "Я хочу вибачитися за запізнення.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "apology",
+          "translate": "вибачення",
+          "sentence": "She sent a written apology for her mistake.",
+          "sentence_translate": "Вона надіслала письмове вибачення за свою помилку.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "certainly (not)",
+          "translate": "звичайно; безумовно; звичайно ні (із запереченням)",
+          "sentence": "I will certainly call you when I arrive.",
+          "sentence_translate": "Я неодмінно зателефоную тобі, коли приїду.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "cheers",
+          "translate": "будьмо; дякую; бувай (неформально)",
+          "sentence": "Cheers! Thanks for helping me carry these boxes.",
+          "sentence_translate": "Дякую! Спасибі, що допоміг мені перенести ці коробки.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "communicate",
+          "translate": "спілкуватися; передавати інформацію",
+          "sentence": "We communicate by email when we cannot meet.",
+          "sentence_translate": "Ми спілкуємося електронною поштою, коли не можемо зустрітися.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "communication",
+          "translate": "спілкування; комунікація; зв’язок",
+          "sentence": "Good communication helps a team work effectively.",
+          "sentence_translate": "Гарне спілкування допомагає команді працювати ефективно.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "complain",
+          "translate": "скаржитися; нарікати",
+          "sentence": "We complained to the manager about the noise.",
+          "sentence_translate": "Ми поскаржилися керівникові на шум.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "complaint",
+          "translate": "скарга; нарікання",
+          "sentence": "The hotel received a complaint about the cold water.",
+          "sentence_translate": "Готель отримав скаргу на холодну воду.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "congratulations",
+          "translate": "вітаю; вітання",
+          "sentence": "Congratulations! You passed your driving test!",
+          "sentence_translate": "Вітаю! Ти склав іспит із водіння!",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "contact",
+          "translate": "контакт; зв’язок; зв’язуватися",
+          "sentence": "Please contact the office if you need more information.",
+          "sentence_translate": "Будь ласка, зв’яжися з офісом, якщо потрібна додаткова інформація.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "definitely",
+          "translate": "безумовно; точно; неодмінно",
+          "sentence": "I will definitely come to your concert.",
+          "sentence_translate": "Я неодмінно прийду на твій концерт.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "disagree",
+          "translate": "не погоджуватися; мати іншу думку",
+          "sentence": "I disagree with your opinion, but I understand your reasons.",
+          "sentence_translate": "Я не погоджуюся з твоєю думкою, але розумію твої причини.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "discuss",
+          "translate": "обговорювати",
+          "sentence": "We will discuss the travel arrangements at tomorrow’s meeting.",
+          "sentence_translate": "Ми обговоримо організацію поїздки на завтрашній зустрічі.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "discussion",
+          "translate": "обговорення; дискусія",
+          "sentence": "We had a useful discussion about the project.",
+          "sentence_translate": "Ми плідно обговорили проєкт.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "excuse",
+          "translate": "виправдання; вибачати; звільняти від обов’язку",
+          "sentence": "He made an excuse for arriving late.",
+          "sentence_translate": "Він вигадав виправдання своєму запізненню.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "face to face",
+          "translate": "віч-на-віч; особисто",
+          "sentence": "I would prefer to discuss the problem face to face.",
+          "sentence_translate": "Я волів би обговорити проблему особисто.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "good afternoon",
+          "translate": "добрий день (привітання після полудня)",
+          "sentence": "Good afternoon! I have an appointment with the manager.",
+          "sentence_translate": "Добрий день! У мене призначена зустріч із керівником.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "good evening",
+          "translate": "добрий вечір",
+          "sentence": "Good evening! Have you booked a table?",
+          "sentence_translate": "Добрий вечір! Ви забронювали столик?",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "good morning",
+          "translate": "доброго ранку; добрий ранок",
+          "sentence": "Good morning! I hope you enjoyed your stay.",
+          "sentence_translate": "Доброго ранку! Сподіваюся, вам сподобалося перебування в нас.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "good night",
+          "translate": "на добраніч; добраніч",
+          "sentence": "Good night! See you at breakfast tomorrow.",
+          "sentence_translate": "На добраніч! Побачимося завтра за сніданком.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "greet",
+          "translate": "вітати; зустрічати",
+          "sentence": "Our host came to the door to greet us.",
+          "sentence_translate": "Господар вийшов до дверей, щоб привітати нас.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "greeting",
+          "translate": "привітання",
+          "sentence": "She sent a friendly greeting to everyone in the group.",
+          "sentence_translate": "Вона надіслала дружнє привітання всім у групі.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "hang up",
+          "translate": "класти слухавку; завершувати телефонну розмову",
+          "sentence": "Do not hang up until I have written down your number.",
+          "sentence_translate": "Не клади слухавку, доки я не запишу твій номер.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "hey",
+          "translate": "гей; привіт; послухай",
+          "sentence": "Hey, you have left your bag on the bus!",
+          "sentence_translate": "Гей, ти залишив сумку в автобусі!",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "honestly",
+          "translate": "чесно; щиро; правду кажучи",
+          "sentence": "I honestly did not know that the meeting had changed.",
+          "sentence_translate": "Я справді не знав, що зустріч перенесли.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "in fact",
+          "translate": "насправді; власне; фактично",
+          "sentence": "The room looked small, but in fact it was quite spacious.",
+          "sentence_translate": "Кімната здавалася маленькою, але насправді була досить просторою.",
+          "рівень": "B1",
+          "тема": "Мова і спілкування"
+        },
+        {
+          "word": "indeed",
+          "translate": "справді; дійсно; авжеж",
+          "sentence": "Thank you very much indeed for your help.",
+          "sentence_translate": "Щиро дякую тобі за допомогу.",
+          "рівень": "B1",
+          "тема": "Мова і спілкування"
+        },
+        {
+          "word": "insist",
+          "translate": "наполягати",
+          "sentence": "She insisted on paying for the meal.",
+          "sentence_translate": "Вона наполягла на тому, щоб оплатити їжу.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "interrupt",
+          "translate": "переривати; перебивати",
+          "sentence": "Please do not interrupt while someone else is speaking.",
+          "sentence_translate": "Будь ласка, не перебивай, поки говорить хтось інший.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "Madam",
+          "translate": "пані (ввічливе звертання)",
+          "sentence": "Dear Madam, I am writing about your advertisement.",
+          "sentence_translate": "Шановна пані, я пишу щодо Вашого оголошення.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "mention",
+          "translate": "згадувати; зазначати",
+          "sentence": "She mentioned that the meeting had been cancelled.",
+          "sentence_translate": "Вона згадала, що зустріч скасували.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "Ms",
+          "translate": "пані; міз (звертання без зазначення сімейного стану)",
+          "sentence": "Ms Taylor is our new department manager.",
+          "sentence_translate": "Пані Тейлор — наша нова керівниця відділу.",
+          "рівень": "B1",
+          "тема": "Звертання"
+        },
+        {
+          "word": "pass on",
+          "translate": "передавати далі; повідомляти",
+          "sentence": "Please pass on my message to the manager.",
+          "sentence_translate": "Будь ласка, передай моє повідомлення керівникові.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "possibly",
+          "translate": "можливо; імовірно",
+          "sentence": "Could you possibly help me carry this suitcase?",
+          "sentence_translate": "Чи не міг би ти допомогти мені понести цю валізу?",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "put through",
+          "translate": "з’єднувати телефоном",
+          "sentence": "Could you put me through to the manager, please?",
+          "sentence_translate": "Можете з’єднати мене з керівником, будь ласка?",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "regarding",
+          "translate": "щодо; стосовно",
+          "sentence": "I am writing regarding your advertisement for an assistant.",
+          "sentence_translate": "Я пишу щодо вашого оголошення про вакансію помічника.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "regards",
+          "translate": "вітання; найкращі побажання",
+          "sentence": "Please give my regards to your family.",
+          "sentence_translate": "Будь ласка, передай мої вітання своїй родині.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "reply",
+          "translate": "відповідь; відповідати",
+          "sentence": "I am still waiting for a reply to my email.",
+          "sentence_translate": "Я досі чекаю на відповідь на свого електронного листа.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "request",
+          "translate": "запит; прохання; просити; запитувати",
+          "sentence": "We requested a quiet room away from the road.",
+          "sentence_translate": "Ми попросили тихий номер подалі від дороги.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "to ring",
+          "translate": "телефонувати; дзвонити",
+          "sentence": "The phone rang while I was preparing dinner.",
+          "sentence_translate": "Телефон задзвонив, коли я готував вечерю.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "ring back",
+          "translate": "передзвонювати",
+          "sentence": "I will ring you back after the meeting.",
+          "sentence_translate": "Я передзвоню тобі після зустрічі.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "ring up",
+          "translate": "телефонувати",
+          "sentence": "She rang up the hotel to confirm the booking.",
+          "sentence_translate": "Вона зателефонувала до готелю, щоб підтвердити бронювання.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "sincerely",
+          "translate": "щиро; з повагою (у листах)",
+          "sentence": "I sincerely hope you enjoy the course.",
+          "sentence_translate": "Я щиро сподіваюся, що курс тобі сподобається.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "sir",
+          "translate": "сер; пане (ввічливе звертання)",
+          "sentence": "Excuse me, sir, you have left your ticket behind.",
+          "sentence_translate": "Перепрошую, пане, ви залишили квиток.",
+          "рівень": "B1",
+          "тема": "Звертання"
+        },
+        {
+          "word": "unfortunately",
+          "translate": "на жаль",
+          "sentence": "Unfortunately, all the tickets had been sold.",
+          "sentence_translate": "На жаль, усі квитки вже продали.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "welcome",
+          "translate": "привітання; прийом; вітати",
+          "sentence": "The guide welcomed us and explained the plan for the day.",
+          "sentence_translate": "Екскурсовод привітав нас і пояснив план на день.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "yeah",
+          "translate": "так; ага (розмовне)",
+          "sentence": "Yeah, I would be happy to help with the project.",
+          "sentence_translate": "Так, я залюбки допоможу з проєктом.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "you know",
+          "translate": "знаєш; знаєте; розумієш (розмовний зворот)",
+          "sentence": "It was, you know, quite difficult at first.",
+          "sentence_translate": "Спочатку це було, знаєш, доволі складно.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "accept",
+          "translate": "приймати; погоджуватися",
+          "sentence": "He was pleased to accept the invitation.",
+          "sentence_translate": "Він із задоволенням прийняв запрошення.",
+          "рівень": "B1",
+          "тема": "Основні дієслова"
+        },
+        {
+          "word": "refuse",
+          "translate": "відмовлятися; відхиляти",
+          "sentence": "He refused to pay for the damaged goods.",
+          "sentence_translate": "Він відмовився платити за пошкоджені товари.",
+          "рівень": "B1",
+          "тема": "Основні дієслова"
+        },
+        {
+          "word": "shake hands",
+          "translate": "потискати руки; вітатися за руку",
+          "sentence": "We shake hands when we meet.",
+          "sentence_translate": "Ми потискаємо руки під час зустрічі.",
+          "рівень": "B1",
+          "тема": "Рух і дії"
+        },
+        {
+          "word": "your turn",
+          "translate": "твоя черга; ваша черга",
+          "sentence": "It is your turn to answer the next question.",
+          "sentence_translate": "Твоя черга відповідати на наступне запитання.",
+          "рівень": "B1",
+          "тема": "Порядок і послідовність"
+        }
+      ]
+    }
+  ]
+}

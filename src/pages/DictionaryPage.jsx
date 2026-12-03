@@ -3,6 +3,7 @@ import { Plus } from 'lucide-react';
 import { WordEditor } from '../components/Cards/WordEditor';
 import { ActionButton, GroupToolbar } from '../components/Cards/WordEditor.styled';
 import { wordGroupKey } from '../hooks/useCustomWords';
+import { topicDescription } from '../data/topicNames';
 import { Header } from "../components/Header/Header";
 import { Sidebar } from "../components/Sidebar/Sidebar";
 import { Cards } from "../components/Cards/Cards";
@@ -19,16 +20,9 @@ import {
 const EMPTY_WORDS = [];
 
 export const DictionaryPage = ({
-  languages,
-  activeLanguage,
-  setActiveLanguage,
-  wordsData,
+  topics,
   activeWords,
   setActiveWords,
-  addLanguage,
-  mode,
-  setMode,
-  quizData,
   customWords = {},
   onAddWord,
   isWordLearned,
@@ -38,24 +32,17 @@ export const DictionaryPage = ({
   const [focusWordId, setFocusWordId] = useState(null);
   const [notice, setNotice] = useState('');
   const addButtonRef = useRef(null);
-  const languageData = wordsData.find(
-    item => item.language === activeLanguage
-  );
-
-  const topics =
-    mode === "quiz"
-      ? quizData[0]?.topics || []
-      : languageData?.topics || [];
 
   const selectedTopic = topics.find(topic =>
-    topic.folders.some(folder => (folder.words || folder.questions) === activeWords)
+    topic.folders.some(folder => folder.words === activeWords)
   ) || topics[0];
   const selectedFolder = selectedTopic?.folders.find(folder =>
-    (folder.words || folder.questions) === activeWords
+    folder.words === activeWords
   ) || selectedTopic?.folders[0];
-  const baseWords = selectedFolder?.words || selectedFolder?.questions || EMPTY_WORDS;
-  const groupKey = wordGroupKey(activeLanguage, selectedTopic?.name, selectedFolder?.name);
-  const addedWords = mode === 'dictionary' ? customWords[groupKey] || EMPTY_WORDS : EMPTY_WORDS;
+  const baseWords = selectedFolder?.words || EMPTY_WORDS;
+  const isGrammar = baseWords.some(entry => entry.kind === 'grammar');
+  const groupKey = wordGroupKey('en', selectedTopic?.name, selectedFolder?.name);
+  const addedWords = customWords[groupKey] || EMPTY_WORDS;
   const displayedWords = useMemo(() => addedWords.length ? [...baseWords, ...addedWords] : baseWords, [baseWords, addedWords]);
   const resetEditor = () => { setIsAdding(false); setFocusWordId(null); setNotice(''); };
   const handleSelectWords = words => { resetEditor(); setActiveWords(words); };
@@ -63,25 +50,12 @@ export const DictionaryPage = ({
     setIsAdding(false);
     requestAnimationFrame(() => addButtonRef.current?.focus());
   };
-  const getFolderCount = (topic, folder) => (folder.words || folder.questions || []).length +
-    (mode === 'dictionary' ? (customWords[wordGroupKey(activeLanguage, topic.name, folder.name)] || []).length : 0);
-
-  const handleModeSwitch = (newMode) => {
-    resetEditor();
-    setMode(newMode);
-    setActiveWords([]);
-  };
+  const getFolderCount = (topic, folder) => folder.words.length +
+    (customWords[wordGroupKey('en', topic.name, folder.name)] || EMPTY_WORDS).length;
 
   return (
     <PageWrapper>
-      <Header
-        languages={languages}
-        activeLanguage={activeLanguage}
-        onSelect={(id) => { handleModeSwitch("dictionary"); setActiveLanguage(id); }}
-        addLanguage={addLanguage}
-        mode={mode}
-        onQuizSelect={() => handleModeSwitch("quiz")}
-      />
+      <Header />
 
       <Container>
         <Layout>
@@ -96,15 +70,16 @@ export const DictionaryPage = ({
 
             <ContentArea>
               <PageHeading>
-                <h1>{mode === 'quiz' ? 'Підготовка до співбесіди' : 'Навчальні картки'}</h1>
+                <h1>{isGrammar ? 'Граматика у фразах' : 'Навчальні картки'}</h1>
+                <p>{topicDescription(selectedTopic?.name)}</p>
               </PageHeading>
-              {mode === 'dictionary' && selectedFolder && !isAdding && <GroupToolbar>
+              {selectedFolder && !isAdding && <GroupToolbar>
                 <span>{notice ? <span role="status">{notice}</span> : `${selectedTopic.name} · ${selectedFolder.name}`}</span>
-                <ActionButton type="button" ref={addButtonRef} onClick={() => { setNotice(''); setIsAdding(true); }}>
+                {!isGrammar && <ActionButton type="button" ref={addButtonRef} onClick={() => { setNotice(''); setIsAdding(true); }}>
                   <Plus size={16} aria-hidden="true" />Додати слово
-                </ActionButton>
+                </ActionButton>}
               </GroupToolbar>}
-              {isAdding && mode === 'dictionary' && <WordEditor
+              {isAdding && <WordEditor
                 key={groupKey} topicName={selectedTopic.name} folderName={selectedFolder.name}
                 onCancel={cancelAdding} onSave={fields => {
                   const id = onAddWord(groupKey, fields);
@@ -115,13 +90,13 @@ export const DictionaryPage = ({
               />}
               {displayedWords.length > 0 && (
                 <div hidden={isAdding}>
-                  <Cards key={`${mode}:${groupKey}`} words={displayedWords} mode={mode}
+                  <Cards key={groupKey} words={displayedWords}
                     topicName={selectedTopic?.name} folderName={selectedFolder?.name}
                     focusWordId={focusWordId} groupKey={groupKey}
                     isWordLearned={isWordLearned} onSetWordLearned={onSetWordLearned} />
                 </div>
               )}
-              {!isAdding && !displayedWords.length && <EmptyState>У цій мові ще немає слів. Оберіть іншу мову або набір.</EmptyState>}
+              {!isAdding && !displayedWords.length && <EmptyState>У цій групі ще немає слів.</EmptyState>}
             </ContentArea>
           </MainContent>
         </Layout>

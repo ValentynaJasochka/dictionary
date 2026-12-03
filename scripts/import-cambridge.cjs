@@ -9,7 +9,7 @@ const names = ['перші_400_слів', 'слова_401–700', 'слова_10
 const levels = ['A1', 'A2', 'B1'];
 const topicGroups = require('./english-topic-groups.json');
 const { rules: manualRules, curateEntry, deduplicateRelocatedWords } = require('./manual-topic-rules.cjs');
-const customVocabulary = require('./custom-vocabulary.json');
+const customVocabulary = [...require('./custom-vocabulary.json'), require('./grammar-lessons.cjs')];
 const topicMapping = new Map();
 for (const [group, topics] of Object.entries(topicGroups)) {
   for (const topic of topics) {

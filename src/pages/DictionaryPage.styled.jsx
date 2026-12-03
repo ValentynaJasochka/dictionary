@@ -26,7 +26,7 @@ export const PageHeading = styled.div`
   max-width: 660px;
   margin: 0 auto ${t.space.xxl};
   h1 { margin: 0 0 ${t.space.sm}; font-size: clamp(26px, 3vw, 32px); font-weight: 600; letter-spacing: -1px; }
-  p { color: ${t.color.muted}; margin: 0; font-size: 14px; }
+  p { color: ${t.color.muted}; margin: 0; font-size: 14px; line-height: 1.65; }
   @media (max-width: 767px) {
     margin-bottom: ${t.space.lg};
     h1 { font-size: 24px; margin: 0; letter-spacing: -0.6px; }

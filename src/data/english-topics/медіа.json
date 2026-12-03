@@ -1,0 +1,157 @@
+{
+  "name": "Медіа",
+  "sourceTopics": [
+    "Засоби масової інформації",
+    "Спілкування",
+    "Дозвілля",
+    "Інформація"
+  ],
+  "folders": [
+    {
+      "name": "A2",
+      "words": [
+        {
+          "word": "news",
+          "translate": "новини; звістка",
+          "sentence": "I have some good news for you.",
+          "sentence_translate": "У мене для тебе гарні новини.",
+          "рівень": "A2",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "newspaper",
+          "translate": "газета",
+          "sentence": "My grandfather reads the newspaper every morning.",
+          "sentence_translate": "Мій дідусь читає газету щоранку.",
+          "рівень": "A2",
+          "тема": "Засоби масової інформації"
+        },
+        {
+          "word": "programme",
+          "translate": "програма; передача",
+          "sentence": "We watched a programme about wild animals.",
+          "sentence_translate": "Ми дивилися передачу про диких тварин.",
+          "рівень": "A2",
+          "тема": "Засоби масової інформації"
+        },
+        {
+          "word": "magazine",
+          "translate": "журнал",
+          "sentence": "This magazine has interesting stories about animals.",
+          "sentence_translate": "У цьому журналі є цікаві розповіді про тварин.",
+          "рівень": "A2",
+          "тема": "Дозвілля"
+        }
+      ]
+    },
+    {
+      "name": "B1",
+      "words": [
+        {
+          "word": "article",
+          "translate": "стаття",
+          "sentence": "I read an interesting article about climate change.",
+          "sentence_translate": "Я прочитав цікаву статтю про зміну клімату.",
+          "рівень": "B1",
+          "тема": "Засоби масової інформації"
+        },
+        {
+          "word": "blog",
+          "translate": "блог",
+          "sentence": "I read a travel blog before planning my trip.",
+          "sentence_translate": "Я прочитав туристичний блог перед плануванням поїздки.",
+          "рівень": "B1",
+          "тема": "Засоби масової інформації"
+        },
+        {
+          "word": "blogger",
+          "translate": "блогер; блогерка",
+          "sentence": "The blogger shares advice about learning languages.",
+          "sentence_translate": "Блогер ділиться порадами щодо вивчення мов.",
+          "рівень": "B1",
+          "тема": "Засоби масової інформації"
+        },
+        {
+          "word": "talk show",
+          "translate": "ток-шоу (talk show / chat show)",
+          "sentence": "The actor talked about his new film on a chat show.",
+          "sentence_translate": "Актор розповів про свій новий фільм на ток-шоу.",
+          "рівень": "B1",
+          "тема": "Засоби масової інформації"
+        },
+        {
+          "word": "comment",
+          "translate": "коментар; зауваження; коментувати",
+          "sentence": "She left a helpful comment below the article.",
+          "sentence_translate": "Вона залишила корисний коментар під статтею.",
+          "рівень": "B1",
+          "тема": "Спілкування"
+        },
+        {
+          "word": "headline",
+          "translate": "заголовок; головна новина",
+          "sentence": "The newspaper headline caught my attention.",
+          "sentence_translate": "Газетний заголовок привернув мою увагу.",
+          "рівень": "B1",
+          "тема": "Засоби масової інформації"
+        },
+        {
+          "word": "podcast",
+          "translate": "подкаст",
+          "sentence": "I listen to an English podcast on my way to work.",
+          "sentence_translate": "Дорогою на роботу я слухаю подкаст англійською.",
+          "рівень": "B1",
+          "тема": "Засоби масової інформації"
+        },
+        {
+          "word": "publish",
+          "translate": "публікувати; видавати",
+          "sentence": "The newspaper will publish the results tomorrow.",
+          "sentence_translate": "Газета опублікує результати завтра.",
+          "рівень": "B1",
+          "тема": "Засоби масової інформації"
+        },
+        {
+          "word": "review",
+          "translate": "відгук; рецензія; огляд",
+          "sentence": "I read a positive review of the restaurant before booking.",
+          "sentence_translate": "Перед бронюванням я прочитав позитивний відгук про ресторан.",
+          "рівень": "B1",
+          "тема": "Інформація"
+        },
+        {
+          "word": "social media",
+          "translate": "соціальні мережі",
+          "sentence": "The company uses social media to advertise its products.",
+          "sentence_translate": "Компанія використовує соціальні мережі для реклами своєї продукції.",
+          "рівень": "B1",
+          "тема": "Засоби масової інформації"
+        },
+        {
+          "word": "title",
+          "translate": "назва; заголовок; титул",
+          "sentence": "The title of the article caught my attention.",
+          "sentence_translate": "Заголовок статті привернув мою увагу.",
+          "рівень": "B1",
+          "тема": "Інформація"
+        },
+        {
+          "word": "up to date",
+          "translate": "актуальний; сучасний; оновлений",
+          "sentence": "Make sure your contact details are up to date.",
+          "sentence_translate": "Переконайся, що твої контактні дані актуальні.",
+          "рівень": "B1",
+          "тема": "Інформація"
+        },
+        {
+          "word": "video clip",
+          "translate": "відеокліп; короткий відеофрагмент",
+          "sentence": "The teacher showed us a video clip about wildlife.",
+          "sentence_translate": "Учитель показав нам короткий відеофрагмент про дику природу.",
+          "рівень": "B1",
+          "тема": "Засоби масової інформації"
+        }
+      ]
+    }
+  ]
+}

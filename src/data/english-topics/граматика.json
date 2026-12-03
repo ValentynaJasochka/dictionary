@@ -10,492 +10,1013 @@
       "name": "A1",
       "words": [
         {
-          "word": "a",
-          "translate": "неозначений артикль (один, якийсь)",
-          "sentence": "I have a dog.",
-          "sentence_translate": "У мене є собака.",
+          "id": "grammar:a-an",
+          "kind": "grammar",
+          "word": "a / an: перша згадка",
+          "translate": "a / an: перша згадка",
+          "sentence": "I bought an old bike yesterday.",
+          "sentence_translate": "Учора я купив старий велосипед.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Артиклі",
+            "title": "a / an: перша згадка",
+            "covers": [
+              "a",
+              "an",
+              "a/an"
+            ],
+            "rule": "Перед одним злічуваним предметом, який ще не визначено, ставимо a або an. Вибір залежить від наступного звука, а не літери: a university, але an hour.",
+            "pattern": "a / an + прикметник (за потреби) + іменник в однині",
+            "phrase": "an old bike",
+            "source": "https://dictionary.cambridge.org/grammar/british-grammar/articles",
+            "exercise": {
+              "prompt": "She is ___ engineer. Називаємо професію вперше.",
+              "options": [
+                "a",
+                "an",
+                "the"
+              ],
+              "answer": "an",
+              "explanation": "Професію називаємо з a/an. Engineer починається з голосного звука, тому an."
+            }
+          }
         },
         {
-          "word": "an",
-          "translate": "неозначений артикль перед голосним звуком",
-          "sentence": "I eat an apple every day.",
-          "sentence_translate": "Я їм яблуко щодня.",
+          "id": "grammar:the",
+          "kind": "grammar",
+          "word": "the: уже відомий предмет",
+          "translate": "the: уже відомий предмет",
+          "sentence": "I bought a bike. The bike is blue.",
+          "sentence_translate": "Я купив велосипед. Цей велосипед синій.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Артиклі",
+            "title": "the: уже відомий предмет",
+            "covers": [
+              "the"
+            ],
+            "rule": "Вживаємо the, коли співрозмовник розуміє, про який саме предмет ідеться: його вже згадали або він визначений ситуацією.",
+            "pattern": "the + конкретний іменник",
+            "phrase": "the bike near the door",
+            "source": "https://dictionary.cambridge.org/grammar/british-grammar/articles",
+            "exercise": {
+              "prompt": "I saw a dog. ___ dog followed me.",
+              "options": [
+                "A",
+                "An",
+                "The"
+              ],
+              "answer": "The",
+              "explanation": "Собаку вже згадали, тому вдруге використовуємо the."
+            }
+          }
         },
         {
-          "word": "and",
-          "translate": "і; та",
-          "sentence": "I like apples and bananas.",
-          "sentence_translate": "Я люблю яблука та банани.",
+          "id": "grammar:subjects",
+          "kind": "grammar",
+          "word": "I / he / they: хто виконує дію",
+          "translate": "I / he / they: хто виконує дію",
+          "sentence": "Anna is a doctor. She works here.",
+          "sentence_translate": "Анна — лікарка. Вона працює тут.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Займенники",
+            "title": "I / he / they: хто виконує дію",
+            "covers": [
+              "I",
+              "you",
+              "he",
+              "she",
+              "it",
+              "we",
+              "they"
+            ],
+            "rule": "Особовий займенник-підмет стоїть перед дієсловом і називає виконавця дії. I завжди пишемо з великої літери.",
+            "pattern": "I / you / he / she / it / we / they + дієслово",
+            "phrase": "she works here",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns",
+            "exercise": {
+              "prompt": "Tom is my brother. ___ lives in Kyiv.",
+              "options": [
+                "Him",
+                "He",
+                "His"
+              ],
+              "answer": "He",
+              "explanation": "Перед lives потрібен підмет he, а не додаток him чи присвійне his."
+            }
+          }
         },
         {
-          "word": "but",
-          "translate": "але",
-          "sentence": "I like apples, but I do not like bananas.",
-          "sentence_translate": "Я люблю яблука, але не люблю банани.",
+          "id": "grammar:objects",
+          "kind": "grammar",
+          "word": "me / him / them: на кого спрямована дія",
+          "translate": "me / him / them: на кого спрямована дія",
+          "sentence": "Can you help me with this bag?",
+          "sentence_translate": "Можеш допомогти мені з цією сумкою?",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Займенники",
+            "title": "me / him / them: на кого спрямована дія",
+            "covers": [
+              "me",
+              "him",
+              "her",
+              "us",
+              "them"
+            ],
+            "rule": "Після дієслова або прийменника вживаємо об’єктні форми: me, you, him, her, it, us, them.",
+            "pattern": "дієслово / прийменник + me / him / her / us / them",
+            "phrase": "help me",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns",
+            "exercise": {
+              "prompt": "Please give the keys to ___. Йдеться про нього.",
+              "options": [
+                "he",
+                "him",
+                "his"
+              ],
+              "answer": "him",
+              "explanation": "Після to потрібна об’єктна форма him."
+            }
+          }
         },
         {
-          "word": "he",
-          "translate": "він",
-          "sentence": "He is my brother.",
-          "sentence_translate": "Він мій брат.",
+          "id": "grammar:possessive-determiners",
+          "kind": "grammar",
+          "word": "my / your / their: чий предмет",
+          "translate": "my / your / their: чий предмет",
+          "sentence": "Their new house is near the station.",
+          "sentence_translate": "Їхній новий будинок біля станції.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Займенники",
+            "title": "my / your / their: чий предмет",
+            "covers": [
+              "my",
+              "your",
+              "his",
+              "its",
+              "our",
+              "their"
+            ],
+            "rule": "My, your, his, her, its, our, their ставимо перед іменником. Вони показують належність; додатковий артикль не потрібен.",
+            "pattern": "my / your / his / her / its / our / their + іменник",
+            "phrase": "their new house",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns",
+            "exercise": {
+              "prompt": "This is ___ book. Це моя книжка.",
+              "options": [
+                "mine",
+                "my",
+                "me"
+              ],
+              "answer": "my",
+              "explanation": "Перед book потрібен присвійний визначник my. Mine вживається без наступного іменника."
+            }
+          }
         },
         {
-          "word": "her",
-          "translate": "її; їй",
-          "sentence": "I give her a book.",
-          "sentence_translate": "Я даю їй книжку.",
+          "id": "grammar:possessive-pronouns",
+          "kind": "grammar",
+          "word": "mine / yours: замість «мій предмет»",
+          "translate": "mine / yours: замість «мій предмет»",
+          "sentence": "Your bag is black. Mine is green.",
+          "sentence_translate": "Твоя сумка чорна. Моя — зелена.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Займенники",
+            "title": "mine / yours: замість «мій предмет»",
+            "covers": [
+              "mine",
+              "yours",
+              "hers",
+              "ours",
+              "theirs"
+            ],
+            "rule": "Mine, yours, his, hers, ours, theirs замінюють присвійний визначник разом з іменником. Після них іменник не повторюємо.",
+            "pattern": "This / That + is + mine / yours / his / hers",
+            "phrase": "this bag is mine",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns",
+            "exercise": {
+              "prompt": "This pen belongs to Anna. It is ___.",
+              "options": [
+                "her",
+                "hers",
+                "she"
+              ],
+              "answer": "hers",
+              "explanation": "Hers означає her pen і не потребує іменника після себе."
+            }
+          }
         },
         {
-          "word": "hers",
-          "translate": "її (той, що належить їй)",
-          "sentence": "This red bike is hers.",
-          "sentence_translate": "Цей червоний велосипед — її.",
+          "id": "grammar:demonstratives",
+          "kind": "grammar",
+          "word": "this / that / these / those: цей чи той",
+          "translate": "this / that / these / those: цей чи той",
+          "sentence": "These shoes are new, but those shoes are old.",
+          "sentence_translate": "Ці туфлі нові, а ті — старі.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Займенники",
+            "title": "this / that / these / those: цей чи той",
+            "covers": [
+              "this",
+              "that",
+              "these",
+              "those"
+            ],
+            "rule": "This і these вказують на близьке; that і those — на віддалене. This/that — однина, these/those — множина.",
+            "pattern": "this / that + однина; these / those + множина",
+            "phrase": "these shoes",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns",
+            "exercise": {
+              "prompt": "___ books here are mine.",
+              "options": [
+                "This",
+                "These",
+                "That"
+              ],
+              "answer": "These",
+              "explanation": "Books — множина, а here вказує на близькість: these."
+            }
+          }
         },
         {
-          "word": "him",
-          "translate": "його; йому",
-          "sentence": "I play football with him.",
-          "sentence_translate": "Я граю з ним у футбол.",
+          "id": "grammar:question-person-thing",
+          "kind": "grammar",
+          "word": "who / what: про людину чи річ",
+          "translate": "who / what: про людину чи річ",
+          "sentence": "What is your name, and who is your teacher?",
+          "sentence_translate": "Як тебе звати і хто твій учитель?",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Побудова речень",
+            "title": "who / what: про людину чи річ",
+            "covers": [
+              "who",
+              "what"
+            ],
+            "rule": "Who запитує про людину, what — про річ, дію чи інформацію. З be ставимо питальне слово перед be.",
+            "pattern": "Who / What + am / is / are + ... ?",
+            "phrase": "what is your name?",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "___ is your English teacher? — Anna.",
+              "options": [
+                "What",
+                "Who",
+                "Where"
+              ],
+              "answer": "Who",
+              "explanation": "Відповідь Anna називає людину, тому who."
+            }
+          }
         },
         {
-          "word": "his",
-          "translate": "його (належність)",
-          "sentence": "His dog is very small.",
-          "sentence_translate": "Його собака дуже маленький.",
+          "id": "grammar:question-place-way-reason",
+          "kind": "grammar",
+          "word": "where / how / why: місце, спосіб і причина",
+          "translate": "where / how / why: місце, спосіб і причина",
+          "sentence": "How do you travel to work?",
+          "sentence_translate": "Як ти добираєшся на роботу?",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Побудова речень",
+            "title": "where / how / why: місце, спосіб і причина",
+            "covers": [
+              "where",
+              "how",
+              "why"
+            ],
+            "rule": "Where запитує де/куди, how — як, why — чому. У питанні з основним дієсловом зазвичай потрібне do/does.",
+            "pattern": "Where / How / Why + do / does + підмет + дієслово?",
+            "phrase": "how do you travel?",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "___ do you live? — In Lviv.",
+              "options": [
+                "Where",
+                "Why",
+                "How"
+              ],
+              "answer": "Where",
+              "explanation": "In Lviv — місце, отже запитуємо where."
+            }
+          }
         },
         {
-          "word": "how",
-          "translate": "як",
-          "sentence": "How do you spell your name?",
-          "sentence_translate": "Як пишеться твоє ім’я?",
+          "id": "grammar:which-whose",
+          "kind": "grammar",
+          "word": "which / whose: вибір і належність",
+          "translate": "which / whose: вибір і належність",
+          "sentence": "Whose coat is this?",
+          "sentence_translate": "Чия це куртка?",
           "рівень": "A1",
-          "тема": "Запитання"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Побудова речень",
+            "title": "which / whose: вибір і належність",
+            "covers": [
+              "which",
+              "whose"
+            ],
+            "rule": "Which просить вибрати з відомих варіантів. Whose запитує про власника предмета.",
+            "pattern": "Which / Whose + іменник + ... ?",
+            "phrase": "whose coat is this?",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "___ bag is this? — It is mine.",
+              "options": [
+                "Which",
+                "Whose",
+                "Where"
+              ],
+              "answer": "Whose",
+              "explanation": "It is mine відповідає на питання про належність: whose."
+            }
+          }
         },
         {
-          "word": "how old",
-          "translate": "скільки років",
-          "sentence": "How old is your sister?",
-          "sentence_translate": "Скільки років твоїй сестрі?",
+          "id": "grammar:how-old",
+          "kind": "grammar",
+          "word": "how old: як запитати про вік",
+          "translate": "how old: як запитати про вік",
+          "sentence": "How old are you? I am twenty.",
+          "sentence_translate": "Скільки тобі років? Мені двадцять.",
           "рівень": "A1",
-          "тема": "Запитання"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Побудова речень",
+            "title": "how old: як запитати про вік",
+            "covers": [
+              "how old"
+            ],
+            "rule": "Про вік запитуємо how old із дієсловом be. У відповіді теж використовуємо be, а не have.",
+            "pattern": "How old + am / is / are + людина?",
+            "phrase": "how old are you?",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "How old ___ your sister?",
+              "options": [
+                "is",
+                "has",
+                "does"
+              ],
+              "answer": "is",
+              "explanation": "Для віку в англійській використовуємо be: How old is ...?"
+            }
+          }
         },
         {
-          "word": "I",
-          "translate": "я",
-          "sentence": "I like apples.",
-          "sentence_translate": "Я люблю яблука.",
+          "id": "grammar:no-not",
+          "kind": "grammar",
+          "word": "no / not: де ставити заперечення",
+          "translate": "no / not: де ставити заперечення",
+          "sentence": "There is no milk, and I am not hungry.",
+          "sentence_translate": "Молока немає, і я не голодний.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Побудова речень",
+            "title": "no / not: де ставити заперечення",
+            "covers": [
+              "no",
+              "not"
+            ],
+            "rule": "No може стояти перед іменником і означати «жодного». Not заперечує дієслово be, модальне або допоміжне дієслово.",
+            "pattern": "no + іменник; be / do / modal + not",
+            "phrase": "there is no milk",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "I am ___ tired.",
+              "options": [
+                "no",
+                "not",
+                "none"
+              ],
+              "answer": "not",
+              "explanation": "Після am заперечення утворюємо за допомогою not."
+            }
+          }
         },
         {
-          "word": "it",
-          "translate": "воно; він; вона (про предмет або тварину)",
-          "sentence": "It is a red ball.",
-          "sentence_translate": "Це червоний м’яч.",
+          "id": "grammar:any-nothing",
+          "kind": "grammar",
+          "word": "any / nothing: без подвійного заперечення",
+          "translate": "any / nothing: без подвійного заперечення",
+          "sentence": "I have nothing to add to your answer.",
+          "sentence_translate": "Мені нічого додати до твоєї відповіді.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Займенники",
+            "title": "any / nothing: без подвійного заперечення",
+            "covers": [
+              "any",
+              "nothing"
+            ],
+            "rule": "У заперечному реченні any ставимо після not. Nothing уже має заперечне значення, тому з ним не додаємо ще одне not.",
+            "pattern": "not ... any + іменник; nothing + стверджувальне дієслово",
+            "phrase": "I have nothing to add",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns",
+            "exercise": {
+              "prompt": "I do not have ___ questions.",
+              "options": [
+                "no",
+                "any",
+                "nothing"
+              ],
+              "answer": "any",
+              "explanation": "Not уже заперечує речення. Правильно not ... any questions."
+            }
+          }
         },
         {
-          "word": "its",
-          "translate": "його; її (належність предмету або тварині)",
-          "sentence": "The cat is washing its face.",
-          "sentence_translate": "Кіт умиває свою мордочку.",
+          "id": "grammar:indefinite-some-every",
+          "kind": "grammar",
+          "word": "someone / everything: не називаємо конкретно",
+          "translate": "someone / everything: не називаємо конкретно",
+          "sentence": "Everyone is ready, but someone has a question.",
+          "sentence_translate": "Усі готові, але в когось є запитання.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Займенники",
+            "title": "someone / everything: не називаємо конкретно",
+            "covers": [
+              "someone",
+              "somebody",
+              "something",
+              "everything",
+              "everyone",
+              "everybody"
+            ],
+            "rule": "Someone/somebody означає когось, something — щось. Everyone/everybody та everything охоплюють усіх або все. Після них дієслово має форму однини.",
+            "pattern": "someone / everyone / something / everything + is / has / дієслово з -s",
+            "phrase": "everyone is ready",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns",
+            "exercise": {
+              "prompt": "Everyone ___ here.",
+              "options": [
+                "are",
+                "is",
+                "be"
+              ],
+              "answer": "is",
+              "explanation": "Everyone граматично має однину, хоча означає всіх людей."
+            }
+          }
         },
         {
-          "word": "me",
-          "translate": "мене; мені; мною",
-          "sentence": "Please help me with this box.",
-          "sentence_translate": "Будь ласка, допоможи мені з цією коробкою.",
+          "id": "grammar:and-or-but",
+          "kind": "grammar",
+          "word": "and / or / but: додати, вибрати, протиставити",
+          "translate": "and / or / but: додати, вибрати, протиставити",
+          "sentence": "The room is small but comfortable.",
+          "sentence_translate": "Кімната маленька, але зручна.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Сполучники",
+            "title": "and / or / but: додати, вибрати, протиставити",
+            "covers": [
+              "and",
+              "or",
+              "but"
+            ],
+            "rule": "And додає інформацію, or пропонує вибір, but показує контраст між частинами висловлювання.",
+            "pattern": "частина + and / or / but + частина",
+            "phrase": "small but comfortable",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "Would you like tea ___ coffee? Обери один напій.",
+              "options": [
+                "and",
+                "or",
+                "because"
+              ],
+              "answer": "or",
+              "explanation": "Для вибору між варіантами використовуємо or."
+            }
+          }
         },
         {
-          "word": "mine",
-          "translate": "мій; моя; моє; мої (той, що належить мені)",
-          "sentence": "This blue bag is mine.",
-          "sentence_translate": "Ця синя сумка — моя.",
+          "id": "grammar:because",
+          "kind": "grammar",
+          "word": "because: пояснюємо причину",
+          "translate": "because: пояснюємо причину",
+          "sentence": "We stayed home because it was raining.",
+          "sentence_translate": "Ми залишилися вдома, тому що йшов дощ.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Сполучники",
+            "title": "because: пояснюємо причину",
+            "covers": [
+              "because"
+            ],
+            "rule": "Після because ставимо підмет і дієслово, щоб пояснити причину. Перед самим іменником потрібне because of, а не because.",
+            "pattern": "результат + because + підмет + дієслово",
+            "phrase": "because it was raining",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "I went to bed ___ I was tired.",
+              "options": [
+                "because",
+                "because of",
+                "but"
+              ],
+              "answer": "because",
+              "explanation": "I was tired — ціле речення з підметом і дієсловом, тому because."
+            }
+          }
         },
         {
-          "word": "my",
-          "translate": "мій; моя; моє; мої",
-          "sentence": "My favourite colour is green.",
-          "sentence_translate": "Мій улюблений колір — зелений.",
+          "id": "grammar:be",
+          "kind": "grammar",
+          "word": "be: am / is / are",
+          "translate": "be: am / is / are",
+          "sentence": "They are at home today.",
+          "sentence_translate": "Сьогодні вони вдома.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Дієслова",
+            "title": "be: am / is / are",
+            "covers": [
+              "be"
+            ],
+            "rule": "Be пов’язує підмет зі станом, місцем або характеристикою. У теперішньому часі: I am; he/she/it is; you/we/they are.",
+            "pattern": "підмет + am / is / are + стан / місце / характеристика",
+            "phrase": "they are at home",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/modal-verbs",
+            "exercise": {
+              "prompt": "My brother ___ a teacher.",
+              "options": [
+                "am",
+                "is",
+                "are"
+              ],
+              "answer": "is",
+              "explanation": "My brother — однина, тому is."
+            }
+          }
         },
         {
-          "word": "no",
-          "translate": "ні; жоден; ніякий",
-          "sentence": "No, I do not want any juice.",
-          "sentence_translate": "Ні, я не хочу соку.",
+          "id": "grammar:do-questions",
+          "kind": "grammar",
+          "word": "do / does: питання в Present Simple",
+          "translate": "do / does: питання в Present Simple",
+          "sentence": "Does she work here?",
+          "sentence_translate": "Вона працює тут?",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Дієслова",
+            "title": "do / does: питання в Present Simple",
+            "covers": [
+              "do"
+            ],
+            "rule": "У питанні з основним дієсловом ставимо do або does перед підметом. Після does основне дієслово не має закінчення -s.",
+            "pattern": "Do / Does + підмет + початкова форма дієслова?",
+            "phrase": "does she work here?",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/modal-verbs",
+            "exercise": {
+              "prompt": "Does he ___ English?",
+              "options": [
+                "speaks",
+                "speak",
+                "speaking"
+              ],
+              "answer": "speak",
+              "explanation": "Закінчення третьої особи вже виражене у does; основне дієслово — speak."
+            }
+          }
         },
         {
-          "word": "not",
-          "translate": "не",
-          "sentence": "I am not tired.",
-          "sentence_translate": "Я не втомлений.",
+          "id": "grammar:could-past",
+          "kind": "grammar",
+          "word": "could: уміння, можливість, прохання",
+          "translate": "could: уміння, можливість, прохання",
+          "sentence": "I could swim when I was six. Could you help me now?",
+          "sentence_translate": "Я вмів плавати, коли мені було шість. Не могли б ви зараз мені допомогти?",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Дієслова",
+            "title": "could: уміння, можливість, прохання",
+            "covers": [
+              "could"
+            ],
+            "rule": "Could описує вміння в минулому: I could swim. We could go пропонує можливий варіант, а Could you help? — ввічливе прохання. У всіх цих випадках після could ставимо дієслово без to.",
+            "pattern": "could + дієслово без to; Could you + дієслово ... ?",
+            "phrase": "could swim / could you help?",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/modal-verbs",
+            "exercise": {
+              "prompt": "She could ___ when she was five.",
+              "options": [
+                "read",
+                "to read",
+                "reads"
+              ],
+              "answer": "read",
+              "explanation": "Після could потрібна початкова форма без to."
+            }
+          }
         },
         {
-          "word": "of",
-          "translate": "з; від; прийменник належності або частини цілого",
-          "sentence": "I would like a glass of water.",
-          "sentence_translate": "Я хотів би склянку води.",
+          "id": "grammar:must",
+          "kind": "grammar",
+          "word": "must: обов’язок; must not: заборона",
+          "translate": "must: обов’язок; must not: заборона",
+          "sentence": "You must wear a helmet here.",
+          "sentence_translate": "Тут потрібно носити шолом.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Дієслова",
+            "title": "must: обов’язок; must not: заборона",
+            "covers": [
+              "must"
+            ],
+            "rule": "Must виражає сильний обов’язок. Must not означає заборону, а не відсутність потреби. Після must не ставимо to.",
+            "pattern": "must / must not + дієслово без to",
+            "phrase": "must wear a helmet",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/modal-verbs",
+            "exercise": {
+              "prompt": "You ___ touch this wire. It is dangerous.",
+              "options": [
+                "must not",
+                "do not have to",
+                "must to"
+              ],
+              "answer": "must not",
+              "explanation": "Небезпечної дії робити не можна: must not."
+            }
+          }
         },
         {
-          "word": "or",
-          "translate": "або; чи",
-          "sentence": "Would you like milk or juice?",
-          "sentence_translate": "Ти хочеш молока чи соку?",
+          "id": "grammar:have-to",
+          "kind": "grammar",
+          "word": "have to: необхідність",
+          "translate": "have to: необхідність",
+          "sentence": "She has to leave at six.",
+          "sentence_translate": "Їй потрібно піти о шостій.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Дієслова",
+            "title": "have to: необхідність",
+            "covers": [
+              "have (got) to",
+              "have got to",
+              "have to"
+            ],
+            "rule": "Have to / have got to виражає необхідність. У третій особі використовуємо has to. Do not have to означає, що обов’язку немає.",
+            "pattern": "have / has to + дієслово; do not have to + дієслово",
+            "phrase": "has to leave",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/modal-verbs",
+            "exercise": {
+              "prompt": "He ___ to work on Saturday.",
+              "options": [
+                "have",
+                "has",
+                "must"
+              ],
+              "answer": "has",
+              "explanation": "З he вживаємо has to. Після must слово to не потрібне."
+            }
+          }
         },
         {
-          "word": "our",
-          "translate": "наш; наша; наше; наші",
-          "sentence": "Our garden is small.",
-          "sentence_translate": "Наш сад маленький.",
+          "id": "grammar:shall",
+          "kind": "grammar",
+          "word": "shall we: пропозиція спільної дії",
+          "translate": "shall we: пропозиція спільної дії",
+          "sentence": "Shall we go for a walk?",
+          "sentence_translate": "Може, підемо прогулятися?",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Дієслова",
+            "title": "shall we: пропозиція спільної дії",
+            "covers": [
+              "shall"
+            ],
+            "rule": "Shall we ... ? пропонує щось зробити разом. Shall I ... ? пропонує власну допомогу.",
+            "pattern": "Shall + I / we + дієслово без to?",
+            "phrase": "shall we go?",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/modal-verbs",
+            "exercise": {
+              "prompt": "___ we start now? Може, почнемо?",
+              "options": [
+                "Shall",
+                "Do to",
+                "Have"
+              ],
+              "answer": "Shall",
+              "explanation": "Для спільної пропозиції використовуємо Shall we ...?"
+            }
+          }
         },
         {
-          "word": "ours",
-          "translate": "наш; наша; наше; наші (той, що належить нам)",
-          "sentence": "This house is ours.",
-          "sentence_translate": "Цей будинок — наш.",
+          "id": "grammar:would-like",
+          "kind": "grammar",
+          "word": "would like: ввічливе бажання",
+          "translate": "would like: ввічливе бажання",
+          "sentence": "I would like to join your class.",
+          "sentence_translate": "Я хотів би приєднатися до вашого заняття.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Дієслова",
+            "title": "would like: ввічливе бажання",
+            "covers": [
+              "would"
+            ],
+            "rule": "Would like — ввічливіше за want. Перед дією після would like ставимо to. У запитанні можна запропонувати щось іншій людині.",
+            "pattern": "would like + іменник; would like to + дієслово",
+            "phrase": "would like to join",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/modal-verbs",
+            "exercise": {
+              "prompt": "I would like ___ a table.",
+              "options": [
+                "book",
+                "to book",
+                "booking"
+              ],
+              "answer": "to book",
+              "explanation": "Після would like перед дією потрібне to."
+            }
+          }
         },
         {
-          "word": "she",
-          "translate": "вона",
-          "sentence": "She is my sister.",
-          "sentence_translate": "Вона моя сестра.",
+          "id": "grammar:of",
+          "kind": "grammar",
+          "word": "of: належність або частина цілого",
+          "translate": "of: належність або частина цілого",
+          "sentence": "The entrance of the school is on the left.",
+          "sentence_translate": "Вхід до школи ліворуч.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Прийменники",
+            "title": "of: належність або частина цілого",
+            "covers": [
+              "of",
+              "of the school"
+            ],
+            "rule": "Of поєднує іменники, коли один називає частину, вміст або зв’язок з іншим. Артикль належить до відповідного іменника, а не до самого of.",
+            "pattern": "іменник + of + іменник / іменникова група",
+            "phrase": "the entrance of the school",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "This is a photo ___ my family.",
+              "options": [
+                "of",
+                "to",
+                "for"
+              ],
+              "answer": "of",
+              "explanation": "A photo of my family — фотографія, на якій моя сім’я."
+            }
+          }
         },
         {
-          "word": "that",
-          "translate": "той; та; те; то",
-          "sentence": "That house has a blue door.",
-          "sentence_translate": "У того будинку сині двері.",
+          "id": "grammar:about",
+          "kind": "grammar",
+          "word": "about: про що говоримо",
+          "translate": "about: про що говоримо",
+          "sentence": "We talked about our plans.",
+          "sentence_translate": "Ми говорили про наші плани.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Прийменники",
+            "title": "about: про що говоримо",
+            "covers": [
+              "about"
+            ],
+            "rule": "About вводить тему розмови, тексту чи думки. Інше поширене значення перед кількістю — «приблизно».",
+            "pattern": "talk / read / think + about + тема",
+            "phrase": "talk about the plan",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "This book is ___ animals.",
+              "options": [
+                "about",
+                "at",
+                "into"
+              ],
+              "answer": "about",
+              "explanation": "Тема книжки вводиться прийменником about."
+            }
+          }
         },
         {
-          "word": "the",
-          "translate": "означений артикль (вказує на відомий або конкретний предмет)",
-          "sentence": "Please close the door.",
-          "sentence_translate": "Будь ласка, зачини двері.",
+          "id": "grammar:for-by",
+          "kind": "grammar",
+          "word": "for / by: призначення і спосіб",
+          "translate": "for / by: призначення і спосіб",
+          "sentence": "This ticket is for you. We will travel by train.",
+          "sentence_translate": "Цей квиток для тебе. Ми поїдемо поїздом.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Прийменники",
+            "title": "for / by: призначення і спосіб",
+            "covers": [
+              "for",
+              "by"
+            ],
+            "rule": "For може показувати, для кого або для чого щось призначене. By часто називає спосіб пересування: by bus, by train, без артикля.",
+            "pattern": "for + адресат; by + вид транспорту",
+            "phrase": "by train",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "We usually travel ___ bus.",
+              "options": [
+                "by",
+                "for",
+                "with"
+              ],
+              "answer": "by",
+              "explanation": "Спосіб пересування називаємо by bus, без артикля."
+            }
+          }
         },
         {
-          "word": "their",
-          "translate": "їхній; їхня; їхнє; їхні",
-          "sentence": "Their dog is very friendly.",
-          "sentence_translate": "Їхній собака дуже дружелюбний.",
+          "id": "grammar:comparative-than",
+          "kind": "grammar",
+          "word": "than: порівнюємо два предмети",
+          "translate": "than: порівнюємо два предмети",
+          "sentence": "Your bag is bigger than mine.",
+          "sentence_translate": "Твоя сумка більша за мою.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Порівняння",
+            "title": "than: порівнюємо два предмети",
+            "covers": [
+              "than"
+            ],
+            "rule": "Після вищого ступеня прикметника використовуємо than. Короткі прикметники часто мають -er, довші — more перед прикметником.",
+            "pattern": "прикметник з -er / more + прикметник + than",
+            "phrase": "bigger than mine",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "This room is larger ___ that one.",
+              "options": [
+                "as",
+                "than",
+                "then"
+              ],
+              "answer": "than",
+              "explanation": "Після вищого ступеня larger потрібне than."
+            }
+          }
         },
         {
-          "word": "theirs",
-          "translate": "їхній; їхня; їхнє; їхні (той, що належить їм)",
-          "sentence": "This garden is theirs.",
-          "sentence_translate": "Цей сад — їхній.",
+          "id": "grammar:also-too",
+          "kind": "grammar",
+          "word": "also / too: додавання або надмірність",
+          "translate": "also / too: додавання або надмірність",
+          "sentence": "I like this bag too, but it is too heavy to carry.",
+          "sentence_translate": "Мені теж подобається ця сумка, але вона надто важка, щоб її нести.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Прислівники",
+            "title": "also / too: додавання або надмірність",
+            "covers": [
+              "also",
+              "too"
+            ],
+            "rule": "Also стоїть перед основним дієсловом, але після be. Too наприкінці речення означає «теж». Перед прикметником too має інше значення — «занадто»: too heavy. Розрізняйте ці значення за позицією.",
+            "pattern": "also + дієслово; речення + too; too + прикметник",
+            "phrase": "I like it too / too heavy",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "She is ___ a teacher.",
+              "options": [
+                "also",
+                "too of",
+                "than"
+              ],
+              "answer": "also",
+              "explanation": "Після be перед характеристикою доречне also."
+            }
+          }
         },
         {
-          "word": "them",
-          "translate": "їх; їм; ними",
-          "sentence": "I play with them after school.",
-          "sentence_translate": "Я граюся з ними після школи.",
+          "id": "grammar:very-really",
+          "kind": "grammar",
+          "word": "very / really: підсилюємо ознаку",
+          "translate": "very / really: підсилюємо ознаку",
+          "sentence": "I really like this place. It is very quiet.",
+          "sentence_translate": "Мені дуже подобається це місце. Тут дуже тихо.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Прислівники",
+            "title": "very / really: підсилюємо ознаку",
+            "covers": [
+              "very",
+              "really"
+            ],
+            "rule": "Very підсилює прикметник або прислівник. Really може підсилювати також дієслово: I really like it. Very безпосередньо перед like не ставимо.",
+            "pattern": "very / really + прикметник; really + дієслово",
+            "phrase": "really like this place",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "I ___ like this book.",
+              "options": [
+                "very",
+                "really",
+                "many"
+              ],
+              "answer": "really",
+              "explanation": "Перед дієсловом like для підсилення використовуємо really."
+            }
+          }
         },
         {
-          "word": "these",
-          "translate": "ці",
-          "sentence": "These apples are sweet.",
-          "sentence_translate": "Ці яблука солодкі.",
+          "id": "grammar:manner-ly",
+          "kind": "grammar",
+          "word": "Прислівник: як виконується дія",
+          "translate": "Прислівник: як виконується дія",
+          "sentence": "Please speak quietly in the library.",
+          "sentence_translate": "Будь ласка, говоріть тихо в бібліотеці.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Прислівники",
+            "title": "Прислівник: як виконується дія",
+            "covers": [
+              "badly",
+              "loudly",
+              "quietly",
+              "easily",
+              "properly",
+              "perfectly"
+            ],
+            "rule": "Щоб описати спосіб дії, часто додаємо -ly до прикметника: quiet → quietly. Прислівник зазвичай стоїть після дієслова або його додатка.",
+            "pattern": "дієслово + додаток (за потреби) + прислівник",
+            "phrase": "speak quietly",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "She closed the door ___. Потрібно «тихо».",
+              "options": [
+                "quiet",
+                "quietly",
+                "quietness"
+              ],
+              "answer": "quietly",
+              "explanation": "Описуємо, як вона зачинила двері, тому потрібен прислівник quietly."
+            }
+          }
         },
         {
-          "word": "they",
-          "translate": "вони",
-          "sentence": "They are playing in the garden.",
-          "sentence_translate": "Вони граються в саду.",
+          "id": "grammar:well",
+          "kind": "grammar",
+          "word": "good / well: ознака чи спосіб дії",
+          "translate": "good / well: ознака чи спосіб дії",
+          "sentence": "She speaks English well.",
+          "sentence_translate": "Вона добре говорить англійською.",
           "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "this",
-          "translate": "цей; ця; це",
-          "sentence": "This is my favourite book.",
-          "sentence_translate": "Це моя улюблена книжка.",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "those",
-          "translate": "ті",
-          "sentence": "Those birds are very small.",
-          "sentence_translate": "Ті птахи дуже маленькі.",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "too",
-          "translate": "теж; також; занадто",
-          "sentence": "I like this game too.",
-          "sentence_translate": "Мені теж подобається ця гра.",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "us",
-          "translate": "нас; нам; нами",
-          "sentence": "Please come with us.",
-          "sentence_translate": "Будь ласка, ходімо з нами.",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "we",
-          "translate": "ми",
-          "sentence": "We are in the same class.",
-          "sentence_translate": "Ми навчаємося в одному класі.",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "what",
-          "translate": "що; який",
-          "sentence": "What is in your bag?",
-          "sentence_translate": "Що у твоїй сумці?",
-          "рівень": "A1",
-          "тема": "Запитання"
-        },
-        {
-          "word": "where",
-          "translate": "де; куди",
-          "sentence": "Where is my pencil?",
-          "sentence_translate": "Де мій олівець?",
-          "рівень": "A1",
-          "тема": "Запитання"
-        },
-        {
-          "word": "which",
-          "translate": "який; котрий",
-          "sentence": "Which book do you want?",
-          "sentence_translate": "Яку книжку ти хочеш?",
-          "рівень": "A1",
-          "тема": "Запитання"
-        },
-        {
-          "word": "who",
-          "translate": "хто",
-          "sentence": "Who is that boy?",
-          "sentence_translate": "Хто той хлопчик?",
-          "рівень": "A1",
-          "тема": "Запитання"
-        },
-        {
-          "word": "whose",
-          "translate": "чий; чия; чиє; чиї",
-          "sentence": "Whose bag is this?",
-          "sentence_translate": "Чия це сумка?",
-          "рівень": "A1",
-          "тема": "Запитання"
-        },
-        {
-          "word": "with",
-          "translate": "з; із; разом із",
-          "sentence": "I play with my brother.",
-          "sentence_translate": "Я граюся зі своїм братом.",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "you",
-          "translate": "ти; ви; тебе; вас; тобі; вам",
-          "sentence": "You are my best friend.",
-          "sentence_translate": "Ти мій найкращий друг.",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "your",
-          "translate": "твій; твоя; твоє; твої; ваш",
-          "sentence": "What is your favourite colour?",
-          "sentence_translate": "Який твій улюблений колір?",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "yours",
-          "translate": "твій; ваш (той, що належить тобі або вам)",
-          "sentence": "This pencil is yours.",
-          "sentence_translate": "Цей олівець — твій.",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "because",
-          "translate": "тому що; бо",
-          "sentence": "I am happy because it is my birthday.",
-          "sentence_translate": "Я щасливий, бо сьогодні мій день народження.",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "by",
-          "translate": "біля; поруч із; на (про спосіб пересування)",
-          "sentence": "We go to school by bus.",
-          "sentence_translate": "Ми їздимо до школи автобусом.",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "could",
-          "translate": "міг; могла; могли (уміння в минулому)",
-          "sentence": "I could swim when I was five.",
-          "sentence_translate": "Я вмів плавати, коли мені було п’ять років.",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "every",
-          "translate": "кожний; кожна; кожне",
-          "sentence": "I read a book every evening.",
-          "sentence_translate": "Я читаю книжку щовечора.",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "everything",
-          "translate": "усе",
-          "sentence": "Everything is ready for the party.",
-          "sentence_translate": "Усе готове до вечірки.",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "have (got) to",
-          "translate": "мусити; бути змушеним; мати обов’язок",
-          "sentence": "I have to do my homework now.",
-          "sentence_translate": "Я мушу зараз зробити домашнє завдання.",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "how",
-          "translate": "як; наскільки",
-          "sentence": "I know how to make a paper boat.",
-          "sentence_translate": "Я знаю, як зробити паперовий човен.",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "must",
-          "translate": "мусити; бути зобов’язаним",
-          "sentence": "You must wear a helmet on your bike.",
-          "sentence_translate": "Ти мусиш носити шолом, коли їздиш на велосипеді.",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "shall",
-          "translate": "допоміжне модальне дієслово для пропозиції або запитання про спільну дію",
-          "sentence": "Shall we go to the park?",
-          "sentence_translate": "Може, підемо до парку?",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "someone",
-          "translate": "хтось",
-          "sentence": "Someone is at the door.",
-          "sentence_translate": "Хтось біля дверей.",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "something",
-          "translate": "щось",
-          "sentence": "There is something in my shoe.",
-          "sentence_translate": "У моєму черевику щось є.",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "where",
-          "translate": "де; куди (у підрядному реченні)",
-          "sentence": "This is where my friend lives.",
-          "sentence_translate": "Ось де живе мій друг.",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "which",
-          "translate": "який; яка; яке; які (відносний займенник)",
-          "sentence": "This is the book which I like best.",
-          "sentence_translate": "Це книжка, яка мені подобається найбільше.",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "who",
-          "translate": "який; яка; які; хто (відносний займенник)",
-          "sentence": "She is the teacher who helps me with English.",
-          "sentence_translate": "Вона та вчителька, яка допомагає мені з англійською.",
-          "рівень": "A1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "why",
-          "translate": "чому",
-          "sentence": "Why are you laughing?",
-          "sentence_translate": "Чому ти смієшся?",
-          "рівень": "A1",
-          "тема": "Запитання"
-        },
-        {
-          "word": "would",
-          "translate": "модальне дієслово для ввічливих пропозицій, прохань або бажань",
-          "sentence": "Would you like some tea?",
-          "sentence_translate": "Хочеш трохи чаю?",
-          "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Прислівники",
+            "title": "good / well: ознака чи спосіб дії",
+            "covers": [
+              "well"
+            ],
+            "rule": "Good зазвичай описує іменник, а well — спосіб дії. Порівняйте a good singer і sings well.",
+            "pattern": "good + іменник; дієслово + well",
+            "phrase": "speaks English well",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "He plays the piano ___.",
+              "options": [
+                "good",
+                "well",
+                "goodly"
+              ],
+              "answer": "well",
+              "explanation": "Описуємо дію plays, тому well."
+            }
+          }
         }
       ]
     },
@@ -503,132 +1024,448 @@
       "name": "A2",
       "words": [
         {
-          "word": "also",
-          "translate": "також; теж",
-          "sentence": "My sister plays tennis, and she also swims.",
-          "sentence_translate": "Моя сестра грає в теніс, а також плаває.",
+          "id": "grammar:zero-article",
+          "kind": "grammar",
+          "word": "Без артикля: загальне значення",
+          "translate": "Без артикля: загальне значення",
+          "sentence": "Music helps me relax after work.",
+          "sentence_translate": "Музика допомагає мені розслабитися після роботи.",
           "рівень": "A2",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Артиклі",
+            "title": "Без артикля: загальне значення",
+            "covers": [],
+            "rule": "Коли говоримо про речі загалом, перед іменниками у множині та незлічуваними іменниками зазвичай не ставимо артикля.",
+            "pattern": "множина / незлічуваний іменник без артикля",
+            "phrase": "music helps me relax",
+            "source": "https://dictionary.cambridge.org/grammar/british-grammar/articles",
+            "exercise": {
+              "prompt": "___ water is essential for life. Йдеться про воду загалом.",
+              "options": [
+                "A",
+                "The",
+                "Без артикля"
+              ],
+              "answer": "Без артикля",
+              "explanation": "Water тут незлічуваний іменник у загальному значенні."
+            }
+          }
         },
         {
-          "word": "anyone",
-          "translate": "хтось; хто-небудь; будь-хто",
+          "id": "grammar:anyone-no-one",
+          "kind": "grammar",
+          "word": "anyone / no one: хтось чи ніхто",
+          "translate": "anyone / no one: хтось чи ніхто",
           "sentence": "Does anyone know the answer?",
           "sentence_translate": "Хтось знає відповідь?",
           "рівень": "A2",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Займенники",
+            "title": "anyone / no one: хтось чи ніхто",
+            "covers": [
+              "anyone",
+              "anybody",
+              "anything",
+              "no-one",
+              "no one",
+              "nobody"
+            ],
+            "rule": "У нейтральних питаннях і запереченнях часто вживаємо anyone/anything. No one/nobody означає «ніхто» і потребує стверджувальної форми дієслова в однині.",
+            "pattern": "Does anyone ... ?; Nobody + is / has / дієслово з -s",
+            "phrase": "does anyone know?",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns",
+            "exercise": {
+              "prompt": "Nobody ___ the answer.",
+              "options": [
+                "know",
+                "knows",
+                "do not know"
+              ],
+              "answer": "knows",
+              "explanation": "Nobody уже заперечує значення і узгоджується з дієсловом в однині."
+            }
+          }
         },
         {
-          "word": "anything",
-          "translate": "щось; що-небудь; будь-що",
-          "sentence": "Do you need anything from the shop?",
-          "sentence_translate": "Тобі щось потрібно з магазину?",
+          "id": "grammar:other-else",
+          "kind": "grammar",
+          "word": "other / else: інший або ще хтось",
+          "translate": "other / else: інший або ще хтось",
+          "sentence": "Would you like something else?",
+          "sentence_translate": "Хочеш ще щось?",
           "рівень": "A2",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Займенники",
+            "title": "other / else: інший або ще хтось",
+            "covers": [
+              "other",
+              "else"
+            ],
+            "rule": "Other ставимо перед іменником. Else — після питального або неозначеного займенника: who else, something else.",
+            "pattern": "other + іменник; what / who / something + else",
+            "phrase": "something else",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns",
+            "exercise": {
+              "prompt": "Who ___ is coming?",
+              "options": [
+                "other",
+                "else",
+                "another"
+              ],
+              "answer": "else",
+              "explanation": "Після who ставимо else: хто ще."
+            }
+          }
         },
         {
-          "word": "could",
-          "translate": "міг би; могла б; можливо (можливість)",
-          "sentence": "We could go to the park after lunch.",
-          "sentence_translate": "Ми могли б піти до парку після обіду.",
+          "id": "grammar:if",
+          "kind": "grammar",
+          "word": "if: реальна умова",
+          "translate": "if: реальна умова",
+          "sentence": "If it rains, we will stay home.",
+          "sentence_translate": "Якщо піде дощ, ми залишимося вдома.",
           "рівень": "A2",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Сполучники",
+            "title": "if: реальна умова",
+            "covers": [
+              "if"
+            ],
+            "rule": "Для можливої майбутньої умови після if зазвичай ставимо Present Simple, а в головній частині — will + дієслово.",
+            "pattern": "If + Present Simple, ... will + дієслово",
+            "phrase": "if it rains",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "If she ___ early, we will start at six.",
+              "options": [
+                "will arrive",
+                "arrives",
+                "arrive"
+              ],
+              "answer": "arrives",
+              "explanation": "У підрядній частині з if для реальної майбутньої умови вживаємо Present Simple."
+            }
+          }
         },
         {
-          "word": "else",
-          "translate": "ще; інший",
-          "sentence": "Would you like anything else?",
-          "sentence_translate": "Ти хочеш ще щось?",
+          "id": "grammar:while",
+          "kind": "grammar",
+          "word": "while / whilst: дві одночасні дії",
+          "translate": "while / whilst: дві одночасні дії",
+          "sentence": "She called while I was cooking.",
+          "sentence_translate": "Вона зателефонувала, поки я готував.",
           "рівень": "A2",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Сполучники",
+            "title": "while / whilst: дві одночасні дії",
+            "covers": [
+              "while",
+              "while, whilst"
+            ],
+            "rule": "While або whilst вводить дію, під час якої відбувається інша. Після нього ставимо підмет і дієслово.",
+            "pattern": "дія + while + підмет + дієслово",
+            "phrase": "while I was cooking",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "I listened to music ___ I cleaned my room.",
+              "options": [
+                "while",
+                "because of",
+                "despite"
+              ],
+              "answer": "while",
+              "explanation": "Потрібен сполучник одночасності перед I cleaned: while."
+            }
+          }
         },
         {
-          "word": "if",
-          "translate": "якщо; чи",
-          "sentence": "We will go to the park if it is sunny.",
-          "sentence_translate": "Ми підемо до парку, якщо буде сонячно.",
+          "id": "grammar:so-result",
+          "kind": "grammar",
+          "word": "so: причина і наслідок",
+          "translate": "so: причина і наслідок",
+          "sentence": "We missed the bus, so we took a taxi.",
+          "sentence_translate": "Ми пропустили автобус, тому взяли таксі.",
           "рівень": "A2",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Сполучники",
+            "title": "so: причина і наслідок",
+            "covers": [
+              "so"
+            ],
+            "rule": "So з’єднує причину з її наслідком. Спочатку називаємо причину, а після so — результат.",
+            "pattern": "причина, so + результат",
+            "phrase": "so we took a taxi",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "The shop was closed, ___ we went home.",
+              "options": [
+                "because",
+                "so",
+                "although"
+              ],
+              "answer": "so",
+              "explanation": "Закритий магазин — причина; повернення додому — наслідок."
+            }
+          }
         },
         {
-          "word": "may",
-          "translate": "може; можливо; можна (дозвіл або ймовірність)",
-          "sentence": "May I open the window?",
-          "sentence_translate": "Можна відчинити вікно?",
+          "id": "grammar:may-might",
+          "kind": "grammar",
+          "word": "may / might: можливість",
+          "translate": "may / might: можливість",
+          "sentence": "It might rain later.",
+          "sentence_translate": "Пізніше може піти дощ.",
           "рівень": "A2",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Дієслова",
+            "title": "may / might: можливість",
+            "covers": [
+              "may",
+              "might"
+            ],
+            "rule": "May і might показують, що подія можлива, але не певна. Після них ставимо початкову форму без to.",
+            "pattern": "may / might + дієслово без to",
+            "phrase": "might rain",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/modal-verbs",
+            "exercise": {
+              "prompt": "She might ___ late.",
+              "options": [
+                "be",
+                "is",
+                "to be"
+              ],
+              "answer": "be",
+              "explanation": "Після might потрібна початкова форма без to: be."
+            }
+          }
         },
         {
-          "word": "might",
-          "translate": "може; міг би (можливість)",
-          "sentence": "It might rain this afternoon.",
-          "sentence_translate": "Сьогодні після полудня може піти дощ.",
+          "id": "grammar:should",
+          "kind": "grammar",
+          "word": "should: порада",
+          "translate": "should: порада",
+          "sentence": "You should get some rest.",
+          "sentence_translate": "Тобі варто відпочити.",
           "рівень": "A2",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Дієслова",
+            "title": "should: порада",
+            "covers": [
+              "should"
+            ],
+            "rule": "Should радить, що варто зробити. Це м’якше за must. Після should використовуємо дієслово без to.",
+            "pattern": "should / should not + дієслово без to",
+            "phrase": "should get some rest",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/modal-verbs",
+            "exercise": {
+              "prompt": "You should ___ more water.",
+              "options": [
+                "drink",
+                "to drink",
+                "drinks"
+              ],
+              "answer": "drink",
+              "explanation": "Should не потребує to або закінчення -s в наступному дієслові."
+            }
+          }
         },
         {
-          "word": "no-one",
-          "translate": "ніхто",
-          "sentence": "No-one was in the classroom when I arrived.",
-          "sentence_translate": "Коли я прийшов, у класі нікого не було.",
+          "id": "grammar:will",
+          "kind": "grammar",
+          "word": "will: рішення, обіцянка, передбачення",
+          "translate": "will: рішення, обіцянка, передбачення",
+          "sentence": "I will help you carry the bags.",
+          "sentence_translate": "Я допоможу тобі нести сумки.",
           "рівень": "A2",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Дієслова",
+            "title": "will: рішення, обіцянка, передбачення",
+            "covers": [
+              "will"
+            ],
+            "rule": "Will використовуємо, зокрема, для обіцянки, рішення в момент мовлення або передбачення. Після will дієслово не змінюється.",
+            "pattern": "will / will not + дієслово без to",
+            "phrase": "I will help you",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/modal-verbs",
+            "exercise": {
+              "prompt": "I promise I will ___ you tomorrow.",
+              "options": [
+                "call",
+                "calls",
+                "to call"
+              ],
+              "answer": "call",
+              "explanation": "Після will потрібна початкова форма call."
+            }
+          }
         },
         {
-          "word": "other",
-          "translate": "інший; інші",
-          "sentence": "Where is my other shoe?",
-          "sentence_translate": "Де мій другий черевик?",
+          "id": "grammar:with-without",
+          "kind": "grammar",
+          "word": "with / without: з або без",
+          "translate": "with / without: з або без",
+          "sentence": "I drink tea without sugar.",
+          "sentence_translate": "Я п’ю чай без цукру.",
           "рівень": "A2",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Прийменники",
+            "title": "with / without: з або без",
+            "covers": [
+              "with",
+              "without"
+            ],
+            "rule": "With додає супровід або наявність чогось, without — його відсутність. Після прийменника використовуємо іменник, займенник або форму -ing.",
+            "pattern": "with / without + іменник / об’єктний займенник / -ing",
+            "phrase": "without sugar",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "She left without ___ goodbye.",
+              "options": [
+                "say",
+                "saying",
+                "said"
+              ],
+              "answer": "saying",
+              "explanation": "Після without перед дією використовуємо форму -ing."
+            }
+          }
         },
         {
-          "word": "should",
-          "translate": "слід; варто; повинен (порада)",
-          "sentence": "You should drink more water in hot weather.",
-          "sentence_translate": "У спеку тобі слід пити більше води.",
+          "id": "grammar:since",
+          "kind": "grammar",
+          "word": "since: від якого моменту",
+          "translate": "since: від якого моменту",
+          "sentence": "I have been here since Monday.",
+          "sentence_translate": "Я тут із понеділка.",
           "рівень": "A2",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Прийменники",
+            "title": "since: від якого моменту",
+            "covers": [
+              "since"
+            ],
+            "rule": "Since вказує початковий момент дії, що триває досі. Для тривалості вживаємо for. Since також може означати «оскільки», коли пояснює причину.",
+            "pattern": "Present Perfect + since + початковий момент",
+            "phrase": "since Monday",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "We have lived here ___ 2020.",
+              "options": [
+                "since",
+                "for",
+                "during"
+              ],
+              "answer": "since",
+              "explanation": "2020 — початковий момент, а не тривалість, тому since."
+            }
+          }
         },
         {
-          "word": "so",
-          "translate": "так; настільки; тому; тож",
-          "sentence": "It was raining, so we stayed inside.",
-          "sentence_translate": "Ішов дощ, тому ми залишилися в приміщенні.",
+          "id": "grammar:as-as",
+          "kind": "grammar",
+          "word": "as ... as: однакова ознака",
+          "translate": "as ... as: однакова ознака",
+          "sentence": "Anna is as tall as her brother.",
+          "sentence_translate": "Анна така сама на зріст, як її брат.",
           "рівень": "A2",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Порівняння",
+            "title": "as ... as: однакова ознака",
+            "covers": [
+              "as … as"
+            ],
+            "rule": "Між двома as ставимо звичайну форму прикметника або прислівника. Для нерівності можна додати not перед першим as.",
+            "pattern": "(not) as + прикметник / прислівник + as",
+            "phrase": "as tall as her brother",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "This test is as ___ as the last one.",
+              "options": [
+                "easy",
+                "easier",
+                "easiest"
+              ],
+              "answer": "easy",
+              "explanation": "У конструкції as ... as потрібна звичайна форма easy."
+            }
+          }
         },
         {
-          "word": "such",
-          "translate": "такий; така; таке; такі",
-          "sentence": "It was such a lovely day that we went to the beach.",
-          "sentence_translate": "День був такий чудовий, що ми пішли на пляж.",
+          "id": "grammar:quite-rather",
+          "kind": "grammar",
+          "word": "quite / rather / fairly: ступінь ознаки",
+          "translate": "quite / rather / fairly: ступінь ознаки",
+          "sentence": "The lesson was quite interesting.",
+          "sentence_translate": "Урок був доволі цікавий.",
           "рівень": "A2",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Прислівники",
+            "title": "quite / rather / fairly: ступінь ознаки",
+            "covers": [
+              "quite",
+              "rather",
+              "fairly",
+              "reasonably"
+            ],
+            "rule": "Ці прислівники ставимо перед прикметником або прислівником для оцінки ступеня: fairly easy, quite interesting. Rather часто підкреслює несподівану або небажану міру.",
+            "pattern": "quite / rather / fairly / reasonably + прикметник",
+            "phrase": "quite interesting",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "The test was ___ easy. Потрібно «доволі».",
+              "options": [
+                "fairly",
+                "many",
+                "much of"
+              ],
+              "answer": "fairly",
+              "explanation": "Fairly перед easy означає помірний ступінь ознаки."
+            }
+          }
         },
         {
-          "word": "while",
-          "translate": "поки; у той час як",
-          "sentence": "I listened to music while I cleaned my room.",
-          "sentence_translate": "Я слухав музику, поки прибирав свою кімнату.",
+          "id": "grammar:such",
+          "kind": "grammar",
+          "word": "such: підсилюємо іменникову групу",
+          "translate": "such: підсилюємо іменникову групу",
+          "sentence": "That is such a good idea!",
+          "sentence_translate": "Це така чудова ідея!",
           "рівень": "A2",
-          "тема": "Граматика"
-        },
-        {
-          "word": "will",
-          "translate": "допоміжне модальне дієслово для майбутнього часу; буду; буде",
-          "sentence": "I will help you with your homework.",
-          "sentence_translate": "Я допоможу тобі з домашнім завданням.",
-          "рівень": "A2",
-          "тема": "Граматика"
-        },
-        {
-          "word": "without",
-          "translate": "без",
-          "sentence": "I cannot read this small text without my glasses.",
-          "sentence_translate": "Я не можу прочитати цей дрібний текст без окулярів.",
-          "рівень": "A2",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Прислівники",
+            "title": "such: підсилюємо іменникову групу",
+            "covers": [
+              "such"
+            ],
+            "rule": "Such стоїть перед іменником або групою прикметник + іменник. Перед злічуваним іменником в однині ставимо a/an після such.",
+            "pattern": "such + a/an + прикметник + іменник",
+            "phrase": "such a good idea",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "It was such ___ interesting lesson.",
+              "options": [
+                "a",
+                "an",
+                "the"
+              ],
+              "answer": "an",
+              "explanation": "Після such перед одниною потрібен a/an; interesting починається з голосного звука."
+            }
+          }
         }
       ]
     },
@@ -636,1076 +1473,959 @@
       "name": "B1",
       "words": [
         {
-          "word": "a/an",
-          "translate": "неозначений артикль (один із; якийсь)",
-          "sentence": "She bought a notebook and an umbrella.",
-          "sentence_translate": "Вона купила зошит і парасольку.",
+          "id": "grammar:reflexives",
+          "kind": "grammar",
+          "word": "myself / ourselves: дія на себе",
+          "translate": "myself / ourselves: дія на себе",
+          "sentence": "She made the cake herself.",
+          "sentence_translate": "Вона сама приготувала торт.",
           "рівень": "B1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Займенники",
+            "title": "myself / ourselves: дія на себе",
+            "covers": [
+              "myself",
+              "yourself",
+              "himself",
+              "herself",
+              "itself",
+              "ourselves",
+              "themselves"
+            ],
+            "rule": "Зворотний займенник показує, що дія спрямована на того самого учасника: I hurt myself. Також ним підкреслюємо самостійність.",
+            "pattern": "підмет + дієслово + myself / yourself / himself / herself / itself / ourselves / themselves",
+            "phrase": "she made it herself",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns",
+            "exercise": {
+              "prompt": "We introduced ___ to the new teacher.",
+              "options": [
+                "us",
+                "ourselves",
+                "themselves"
+              ],
+              "answer": "ourselves",
+              "explanation": "We і додаток означають тих самих людей: ourselves."
+            }
+          }
         },
         {
-          "word": "addition",
-          "translate": "додавання; доповнення",
-          "sentence": "In addition to English, she studies Spanish.",
-          "sentence_translate": "Крім англійської, вона вивчає іспанську.",
+          "id": "grammar:one-substitute",
+          "kind": "grammar",
+          "word": "one / ones: не повторюємо іменник",
+          "translate": "one / ones: не повторюємо іменник",
+          "sentence": "I prefer the blue one to the black one.",
+          "sentence_translate": "Я віддаю перевагу синьому, а не чорному.",
           "рівень": "B1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Займенники",
+            "title": "one / ones: не повторюємо іменник",
+            "covers": [
+              "one (pronoun)"
+            ],
+            "rule": "One замінює вже зрозумілий злічуваний іменник в однині, ones — у множині. Це не числівник «один».",
+            "pattern": "the / a + прикметник + one; прикметник + ones",
+            "phrase": "the blue one",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns",
+            "exercise": {
+              "prompt": "These shoes are old. I need new ___.",
+              "options": [
+                "one",
+                "ones",
+                "it"
+              ],
+              "answer": "ones",
+              "explanation": "Shoes — множина, тому замінюємо іменник формою ones."
+            }
+          }
         },
         {
-          "word": "also",
-          "translate": "також; теж",
-          "sentence": "The course includes grammar and also speaking practice.",
-          "sentence_translate": "Курс включає граматику, а також практику усного мовлення.",
+          "id": "grammar:relative-clauses",
+          "kind": "grammar",
+          "word": "who / which / that: додаємо опис",
+          "translate": "who / which / that: додаємо опис",
+          "sentence": "This is the person who helped me yesterday.",
+          "sentence_translate": "Це людина, яка допомогла мені вчора.",
           "рівень": "B1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Займенники",
+            "title": "who / which / that: додаємо опис",
+            "covers": [],
+            "rule": "В означальному підрядному реченні who описує людей, which — речі. That часто може замінювати їх у реченні, яке визначає, про кого або що йдеться.",
+            "pattern": "людина + who ... ; річ + which / that ...",
+            "phrase": "the person who helped me",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns",
+            "exercise": {
+              "prompt": "The woman ___ lives next door is a doctor.",
+              "options": [
+                "who",
+                "which",
+                "where"
+              ],
+              "answer": "who",
+              "explanation": "Woman — людина, тому потрібне who."
+            }
+          }
         },
         {
-          "word": "although",
-          "translate": "хоча; незважаючи на те що",
-          "sentence": "Although it was raining, we enjoyed our walk.",
-          "sentence_translate": "Хоча йшов дощ, ми отримали задоволення від прогулянки.",
+          "id": "grammar:free-choice",
+          "kind": "grammar",
+          "word": "whatever / whenever / wherever: байдуже який",
+          "translate": "whatever / whenever / wherever: байдуже який",
+          "sentence": "Call me whenever you are ready.",
+          "sentence_translate": "Телефонуй мені, коли будеш готовий.",
           "рівень": "B1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Займенники",
+            "title": "whatever / whenever / wherever: байдуже який",
+            "covers": [
+              "whatever",
+              "whenever",
+              "wherever"
+            ],
+            "rule": "Whatever означає «що завгодно», whenever — «коли завгодно», wherever — «де/куди завгодно». Вибір залежить від того, про що йдеться.",
+            "pattern": "whatever / whenever / wherever + підрядне речення",
+            "phrase": "whenever you are ready",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns",
+            "exercise": {
+              "prompt": "Sit ___ you like. Обери будь-яке місце.",
+              "options": [
+                "whatever",
+                "whenever",
+                "wherever"
+              ],
+              "answer": "wherever",
+              "explanation": "Йдеться про місце, тому wherever."
+            }
+          }
         },
         {
-          "word": "an",
-          "translate": "неозначений артикль перед голосним звуком",
-          "sentence": "She works as an engineer for a local company.",
-          "sentence_translate": "Вона працює інженеркою в місцевій компанії.",
+          "id": "grammar:although",
+          "kind": "grammar",
+          "word": "although / even though: попри те що",
+          "translate": "although / even though: попри те що",
+          "sentence": "Although it was cold, we went for a walk.",
+          "sentence_translate": "Хоча було холодно, ми пішли гуляти.",
           "рівень": "B1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Сполучники",
+            "title": "although / even though: попри те що",
+            "covers": [
+              "although",
+              "though",
+              "even though"
+            ],
+            "rule": "Although, though і even though вводять контраст із підметом і дієсловом. Even though підсилює контраст. У тому самому поєднанні не додаємо but.",
+            "pattern": "Although + підмет + дієслово, головне речення",
+            "phrase": "although it was cold",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "___ she was tired, she finished the work.",
+              "options": [
+                "Despite",
+                "Although",
+                "Because of"
+              ],
+              "answer": "Although",
+              "explanation": "Після пропуску є she was tired, тому потрібен although, а не despite + іменник."
+            }
+          }
         },
         {
-          "word": "and",
-          "translate": "і; та; а",
-          "sentence": "He opened the window and let in some fresh air.",
-          "sentence_translate": "Він відчинив вікно й впустив трохи свіжого повітря.",
+          "id": "grammar:despite",
+          "kind": "grammar",
+          "word": "despite / in spite of: попри",
+          "translate": "despite / in spite of: попри",
+          "sentence": "We enjoyed the trip despite the rain.",
+          "sentence_translate": "Ми насолодилися поїздкою попри дощ.",
           "рівень": "B1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Сполучники",
+            "title": "despite / in spite of: попри",
+            "covers": [
+              "despite",
+              "spite"
+            ],
+            "rule": "Після despite та in spite of ставимо іменник або форму -ing. Не додаємо of після despite; після spite слово of потрібне.",
+            "pattern": "despite + іменник / -ing; in spite of + іменник / -ing",
+            "phrase": "despite the rain",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "We went out ___ the cold weather.",
+              "options": [
+                "despite of",
+                "in spite of",
+                "although"
+              ],
+              "answer": "in spite of",
+              "explanation": "Правильно in spite of + іменник. Despite вживається без of."
+            }
+          }
         },
         {
-          "word": "any",
-          "translate": "будь-який; якийсь; жоден (у запереченнях)",
-          "sentence": "You can choose any book from this shelf.",
-          "sentence_translate": "Ти можеш вибрати будь-яку книжку з цієї полиці.",
+          "id": "grammar:however",
+          "kind": "grammar",
+          "word": "however: контраст між реченнями",
+          "translate": "however: контраст між реченнями",
+          "sentence": "The course was difficult. However, it was useful.",
+          "sentence_translate": "Курс був складний. Однак він був корисний.",
           "рівень": "B1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Сполучники",
+            "title": "however: контраст між реченнями",
+            "covers": [
+              "however"
+            ],
+            "rule": "However означає «однак». Ним зручно починати нове речення після попередньої думки; після however зазвичай ставимо кому.",
+            "pattern": "речення. However, + речення.",
+            "phrase": "however, it was useful",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "The ticket was expensive. ___, I bought it.",
+              "options": [
+                "However",
+                "Because",
+                "Despite"
+              ],
+              "answer": "However",
+              "explanation": "Потрібен зв’язок-контраст між двома окремими реченнями."
+            }
+          }
         },
         {
-          "word": "anybody",
-          "translate": "хтось; будь-хто; ніхто (у запереченнях)",
-          "sentence": "Does anybody know where the meeting is?",
-          "sentence_translate": "Хтось знає, де відбудеться зустріч?",
+          "id": "grammar:therefore",
+          "kind": "grammar",
+          "word": "therefore: робимо висновок",
+          "translate": "therefore: робимо висновок",
+          "sentence": "The road was closed. Therefore, we chose another route.",
+          "sentence_translate": "Дорога була закрита. Тому ми обрали інший маршрут.",
           "рівень": "B1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Сполучники",
+            "title": "therefore: робимо висновок",
+            "covers": [
+              "therefore"
+            ],
+            "rule": "Therefore означає «тому; отже» і вводить логічний результат попередньої думки. Після нього на початку речення ставимо кому.",
+            "pattern": "причина. Therefore, + висновок.",
+            "phrase": "therefore, we left",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "All seats were taken. ___, we had to stand.",
+              "options": [
+                "However",
+                "Therefore",
+                "Although"
+              ],
+              "answer": "Therefore",
+              "explanation": "Те, що довелося стояти, — наслідок відсутності вільних місць."
+            }
+          }
         },
         {
-          "word": "anyone",
-          "translate": "хтось; будь-хто; ніхто (у запереченнях)",
-          "sentence": "Anyone can join the club, even beginners.",
-          "sentence_translate": "Будь-хто може вступити до клубу, навіть початківці.",
+          "id": "grammar:otherwise",
+          "kind": "grammar",
+          "word": "otherwise: інакше",
+          "translate": "otherwise: інакше",
+          "sentence": "Leave now; otherwise, we will be late.",
+          "sentence_translate": "Виходь зараз, інакше ми запізнимося.",
           "рівень": "B1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Сполучники",
+            "title": "otherwise: інакше",
+            "covers": [
+              "otherwise"
+            ],
+            "rule": "Otherwise попереджає про наслідок, якщо попередня умова або порада не буде виконана.",
+            "pattern": "порада / умова; otherwise, + наслідок",
+            "phrase": "otherwise, we will be late",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "Take a map; ___, you may get lost.",
+              "options": [
+                "otherwise",
+                "although",
+                "despite"
+              ],
+              "answer": "otherwise",
+              "explanation": "Без карти можна заблукати: otherwise означає «інакше»."
+            }
+          }
         },
         {
-          "word": "anything",
-          "translate": "щось; будь-що; нічого (у запереченнях)",
-          "sentence": "I did not buy anything at the market.",
-          "sentence_translate": "Я нічого не купив на ринку.",
+          "id": "grammar:unless",
+          "kind": "grammar",
+          "word": "unless: якщо не",
+          "translate": "unless: якщо не",
+          "sentence": "We will go out unless it rains.",
+          "sentence_translate": "Ми підемо гуляти, якщо не піде дощ.",
           "рівень": "B1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Сполучники",
+            "title": "unless: якщо не",
+            "covers": [
+              "unless"
+            ],
+            "rule": "Unless часто має значення if ... not. Після unless для майбутньої реальної умови вживаємо теперішній час, а не will.",
+            "pattern": "головне речення + unless + Present Simple",
+            "phrase": "unless it rains",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "I will call you unless I ___ too busy.",
+              "options": [
+                "will be",
+                "am",
+                "be"
+              ],
+              "answer": "am",
+              "explanation": "Після unless у такій умові потрібен Present Simple: am."
+            }
+          }
         },
         {
-          "word": "apart from",
-          "translate": "крім; окрім; за винятком",
-          "sentence": "Apart from English, she also speaks Italian.",
-          "sentence_translate": "Крім англійської, вона також розмовляє італійською.",
+          "id": "grammar:as-long-as",
+          "kind": "grammar",
+          "word": "as long as: за умови що",
+          "translate": "as long as: за умови що",
+          "sentence": "You can borrow my bike as long as you return it today.",
+          "sentence_translate": "Можеш позичити мій велосипед за умови, що повернеш його сьогодні.",
           "рівень": "B1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Сполучники",
+            "title": "as long as: за умови що",
+            "covers": [
+              "as long as"
+            ],
+            "rule": "As long as може вводити умову: щось дозволено або можливо лише за її виконання.",
+            "pattern": "головне речення + as long as + підмет + дієслово",
+            "phrase": "as long as you return it",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "You can stay here ___ you keep the room clean.",
+              "options": [
+                "as long as",
+                "despite",
+                "therefore"
+              ],
+              "answer": "as long as",
+              "explanation": "Тримати кімнату чистою — умова дозволу залишитися."
+            }
+          }
         },
         {
-          "word": "as",
-          "translate": "як; оскільки; коли; у ролі",
-          "sentence": "She works as a guide at the museum.",
-          "sentence_translate": "Вона працює екскурсоводкою в музеї.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "as long as",
-          "translate": "за умови що; доки; якщо тільки",
-          "sentence": "You can borrow my bike as long as you return it tonight.",
-          "sentence_translate": "Можеш позичити мій велосипед, якщо повернеш його сьогодні ввечері.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "as well (as)",
-          "translate": "також; а також; крім того",
-          "sentence": "She speaks French as well as English.",
-          "sentence_translate": "Вона розмовляє французькою, а також англійською.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "at",
-          "translate": "у; біля; о; на (залежно від контексту)",
-          "sentence": "We agreed to meet at the station at six.",
-          "sentence_translate": "Ми домовилися зустрітися на вокзалі о шостій.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "at all",
-          "translate": "зовсім; узагалі; анітрохи",
-          "sentence": "I did not understand the instructions at all.",
-          "sentence_translate": "Я зовсім не зрозумів інструкцій.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "be",
-          "translate": "бути (також допоміжне дієслово)",
-          "sentence": "I hope to be a doctor in the future.",
-          "sentence_translate": "Я сподіваюся стати лікарем у майбутньому.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "because",
-          "translate": "тому що; бо",
-          "sentence": "We took a taxi because we were running late.",
-          "sentence_translate": "Ми взяли таксі, бо запізнювалися.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "belong",
-          "translate": "належати",
-          "sentence": "Does this notebook belong to you?",
-          "sentence_translate": "Цей зошит належить тобі?",
-          "рівень": "B1",
-          "тема": "Належність"
-        },
-        {
-          "word": "besides",
-          "translate": "крім; окрім",
-          "sentence": "Besides English, he speaks two other languages.",
-          "sentence_translate": "Крім англійської, він розмовляє ще двома мовами.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "but",
-          "translate": "але; крім; окрім",
-          "sentence": "The hotel was small, but the rooms were comfortable.",
-          "sentence_translate": "Готель був маленький, але номери були зручні.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "by",
-          "translate": "біля; до (термін); за допомогою; від (авторство)",
-          "sentence": "Please finish the report by Friday.",
-          "sentence_translate": "Будь ласка, закінчи звіт до п’ятниці.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "could",
-          "translate": "міг; міг би; можна було б",
-          "sentence": "Could you tell me where the station is?",
-          "sentence_translate": "Можеш сказати мені, де вокзал?",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "despite",
-          "translate": "попри; незважаючи на",
-          "sentence": "We enjoyed the trip despite the bad weather.",
-          "sentence_translate": "Ми отримали задоволення від поїздки попри погану погоду.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "do",
-          "translate": "робити; виконувати; допоміжне дієслово",
-          "sentence": "What do you usually do after work?",
-          "sentence_translate": "Що ти зазвичай робиш після роботи?",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "either",
-          "translate": "будь-який із двох; той чи інший; теж (у запереченнях)",
-          "sentence": "Either answer is acceptable in this exercise.",
-          "sentence_translate": "У цій вправі прийнятна будь-яка з двох відповідей.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "else",
-          "translate": "ще; інший",
-          "sentence": "Is there anything else you would like to ask?",
-          "sentence_translate": "Ти хотів би запитати ще щось?",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "even",
-          "translate": "навіть; ще (для підсилення порівняння)",
-          "sentence": "The water was cold even in summer.",
-          "sentence_translate": "Вода була холодною навіть улітку.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "even though",
-          "translate": "хоча; навіть попри те що",
-          "sentence": "We went swimming even though the water was cold.",
-          "sentence_translate": "Ми пішли плавати, хоча вода була холодною.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "everybody",
-          "translate": "усі; кожен",
-          "sentence": "Everybody enjoyed the performance.",
-          "sentence_translate": "Усім сподобалася вистава.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "everyone",
-          "translate": "усі; кожен",
-          "sentence": "Everyone in the group received a certificate.",
-          "sentence_translate": "Кожен у групі отримав сертифікат.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "everything",
-          "translate": "усе",
-          "sentence": "Everything we need is in this bag.",
-          "sentence_translate": "Усе, що нам потрібно, є в цій сумці.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "except",
-          "translate": "крім; за винятком; хіба що",
-          "sentence": "The shop is open every day except Sunday.",
-          "sentence_translate": "Магазин відчинений щодня, крім неділі.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "for",
-          "translate": "для; за; протягом; на",
-          "sentence": "We stayed in the village for three days.",
-          "sentence_translate": "Ми пробули в селі три дні.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "from",
-          "translate": "з; від; із",
-          "sentence": "The train from London arrives at six.",
-          "sentence_translate": "Поїзд із Лондона прибуває о шостій.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "have",
-          "translate": "мати; їсти; переживати; допоміжне дієслово",
-          "sentence": "We have already booked our accommodation.",
-          "sentence_translate": "Ми вже забронювали житло.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "have got to",
-          "translate": "мусити; бути зобов’язаним",
-          "sentence": "I have got to finish this report today.",
-          "sentence_translate": "Я мушу закінчити цей звіт сьогодні.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "have to",
-          "translate": "мусити; бути змушеним",
-          "sentence": "You have to show your ticket before boarding.",
-          "sentence_translate": "Перед посадкою потрібно показати квиток.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "he",
-          "translate": "він",
-          "sentence": "He offered to help us carry our luggage.",
-          "sentence_translate": "Він запропонував допомогти нам нести багаж.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "her",
-          "translate": "її; їй; нею",
-          "sentence": "I sent her the details of the meeting.",
-          "sentence_translate": "Я надіслав їй подробиці зустрічі.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "hers",
-          "translate": "її (той, що належить їй)",
-          "sentence": "My suitcase is black, but hers is blue.",
-          "sentence_translate": "Моя валіза чорна, а її — синя.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "herself",
-          "translate": "себе; собі; сама (про жінку)",
-          "sentence": "She designed the website herself.",
-          "sentence_translate": "Вона сама розробила вебсайт.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "him",
-          "translate": "його; йому; ним",
-          "sentence": "I asked him to explain the instructions again.",
-          "sentence_translate": "Я попросив його пояснити інструкції ще раз.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "himself",
-          "translate": "себе; собі; сам (про чоловіка)",
-          "sentence": "He repaired the bicycle himself.",
-          "sentence_translate": "Він сам полагодив велосипед.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "his",
-          "translate": "його (належність чоловікові)",
-          "sentence": "This coat is his, not mine.",
-          "sentence_translate": "Це його пальто, а не моє.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "how",
-          "translate": "як; наскільки",
-          "sentence": "Can you explain how this machine works?",
-          "sentence_translate": "Можеш пояснити, як працює цей апарат?",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "however",
-          "translate": "однак; проте; як би не",
-          "sentence": "The room was small; however, it was comfortable.",
-          "sentence_translate": "Кімната була маленькою, проте зручною.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "I",
-          "translate": "я",
-          "sentence": "I would like to apply for the course starting in September.",
-          "sentence_translate": "Я хотів би подати заявку на курс, який починається у вересні.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "if",
-          "translate": "якщо; чи",
-          "sentence": "Please let me know if you need any help.",
-          "sentence_translate": "Будь ласка, повідом мені, якщо потрібна допомога.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "in case",
-          "translate": "на випадок; про всяк випадок",
+          "id": "grammar:in-case",
+          "kind": "grammar",
+          "word": "in case: про всяк випадок",
+          "translate": "in case: про всяк випадок",
           "sentence": "Take an umbrella in case it rains.",
           "sentence_translate": "Візьми парасольку на випадок дощу.",
           "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "in order to",
-          "translate": "щоб; для того щоб",
-          "sentence": "She took an evening course in order to improve her English.",
-          "sentence_translate": "Вона записалася на вечірній курс, щоб покращити англійську.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "into",
-          "translate": "у; в; усередину; на (при зміні)",
-          "sentence": "She divided the class into small groups.",
-          "sentence_translate": "Вона розділила клас на невеликі групи.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "it",
-          "translate": "воно; він; вона (про предмет або тварину); це",
-          "sentence": "I bought a new laptop because it was on sale.",
-          "sentence_translate": "Я купив новий ноутбук, бо на нього була знижка.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "its",
-          "translate": "його; її (належність предмету або тварині)",
-          "sentence": "The hotel is famous for its excellent restaurant.",
-          "sentence_translate": "Готель відомий своїм чудовим рестораном.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "itself",
-          "translate": "себе; собі; сам; сама (про предмет або тварину)",
-          "sentence": "The door closed by itself when the wind blew.",
-          "sentence_translate": "Двері зачинилися самі, коли подув вітер.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "may",
-          "translate": "може; можна; можливо",
-          "sentence": "The museum may close early during the winter.",
-          "sentence_translate": "Узимку музей може зачинятися раніше.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "me",
-          "translate": "мене; мені; мною",
-          "sentence": "Could you send me the details of the course?",
-          "sentence_translate": "Можеш надіслати мені подробиці курсу?",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "might",
-          "translate": "може; можливо; міг би",
-          "sentence": "We might visit the gallery if we have time.",
-          "sentence_translate": "Ми, можливо, відвідаємо галерею, якщо матимемо час.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "mine",
-          "translate": "мій; моя; моє; мої (належність мовцеві)",
-          "sentence": "Your suitcase is lighter than mine.",
-          "sentence_translate": "Твоя валіза легша за мою.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "must",
-          "translate": "мусити; бути зобов’язаним; мабуть (висновок)",
-          "sentence": "You must show your ID before entering the examination room.",
-          "sentence_translate": "Перед входом до екзаменаційної аудиторії потрібно показати посвідчення особи.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "my",
-          "translate": "мій; моя; моє; мої",
-          "sentence": "My main goal is to improve my speaking skills.",
-          "sentence_translate": "Моя головна мета — покращити навички усного мовлення.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "myself",
-          "translate": "себе; собі; сам; сама (про мовця)",
-          "sentence": "I repaired the chair myself instead of buying a new one.",
-          "sentence_translate": "Я сам полагодив стілець замість того, щоб купувати новий.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "neither",
-          "translate": "жоден із двох; ні той ні інший; теж не",
-          "sentence": "Neither of the two hotels had a room available.",
-          "sentence_translate": "У жодному з двох готелів не було вільного номера.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "no",
-          "translate": "ні; жоден; ніякий",
-          "sentence": "There were no seats available on the train.",
-          "sentence_translate": "У поїзді не було вільних місць.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "no one",
-          "translate": "ніхто",
-          "sentence": "No one knew why the museum was closed.",
-          "sentence_translate": "Ніхто не знав, чому музей зачинений.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "nobody",
-          "translate": "ніхто",
-          "sentence": "Nobody answered when I called the office.",
-          "sentence_translate": "Ніхто не відповів, коли я зателефонував до офісу.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "none",
-          "translate": "ніхто; жоден; нічого",
-          "sentence": "None of the shops were open when we arrived.",
-          "sentence_translate": "Жоден магазин не був відчинений, коли ми приїхали.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "not",
-          "translate": "не",
-          "sentence": "The tickets are not included in the price.",
-          "sentence_translate": "Квитки не включені у вартість.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "nothing",
-          "translate": "нічого",
-          "sentence": "There was nothing we could do about the delay.",
-          "sentence_translate": "Ми нічого не могли вдіяти із затримкою.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "of",
-          "translate": "з; від; прийменник належності, частини або складу",
-          "sentence": "The roof of the building needs repairing.",
-          "sentence_translate": "Дах будівлі потребує ремонту.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "of the school",
-          "translate": "школи; цієї школи (вираз належності)",
-          "sentence": "The entrance of the school faces the park.",
-          "sentence_translate": "Вхід до школи виходить у бік парку.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "on",
-          "translate": "на; у; в; увімкнений",
-          "sentence": "The museum is closed on Mondays.",
-          "sentence_translate": "У понеділок музей зачинений.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "one",
-          "translate": "один; одна; одне; той (замінник іменника)",
-          "sentence": "I prefer the blue jacket to the black one.",
-          "sentence_translate": "Я віддаю перевагу синій куртці, а не чорній.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "or",
-          "translate": "або; чи; інакше",
-          "sentence": "Would you prefer to travel by train or by bus?",
-          "sentence_translate": "Ти волів би подорожувати поїздом чи автобусом?",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "other",
-          "translate": "інший; інші",
-          "sentence": "Do you have any other questions about the course?",
-          "sentence_translate": "У тебе є ще якісь запитання про курс?",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "otherwise",
-          "translate": "інакше; в іншому разі",
-          "sentence": "We should leave now; otherwise, we will miss the train.",
-          "sentence_translate": "Нам слід вирушати зараз, інакше ми пропустимо поїзд.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "ought",
-          "translate": "слід; варто (з to)",
-          "sentence": "You ought to check the timetable before leaving.",
-          "sentence_translate": "Тобі варто перевірити розклад перед виходом.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "our",
-          "translate": "наш; наша; наше; наші",
-          "sentence": "Our guide recommended a restaurant near the harbour.",
-          "sentence_translate": "Наш екскурсовод порекомендував ресторан біля гавані.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "ours",
-          "translate": "наш; наша; наше; наші (належність нам)",
-          "sentence": "Their room is larger than ours.",
-          "sentence_translate": "Їхня кімната більша за нашу.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "ourselves",
-          "translate": "себе; собі; самі (про нас)",
-          "sentence": "We prepared all the food ourselves.",
-          "sentence_translate": "Ми самі приготували всю їжу.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "out of",
-          "translate": "з; із; поза; без запасу чогось",
-          "sentence": "The shop has run out of fresh bread.",
-          "sentence_translate": "У магазині закінчився свіжий хліб.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "own",
-          "translate": "власний; свій; володіти",
-          "sentence": "She hopes to own a small café one day.",
-          "sentence_translate": "Вона сподівається колись мати власне маленьке кафе.",
-          "рівень": "B1",
-          "тема": "Належність"
-        },
-        {
-          "word": "owner",
-          "translate": "власник; власниця",
-          "sentence": "The owner of the guest-house welcomed us warmly.",
-          "sentence_translate": "Власник гостьового будинку тепло нас привітав.",
-          "рівень": "B1",
-          "тема": "Належність"
-        },
-        {
-          "word": "property",
-          "translate": "власність; майно; нерухомість",
-          "sentence": "Please take care of your personal property during the trip.",
-          "sentence_translate": "Будь ласка, бережи свої особисті речі під час поїздки.",
-          "рівень": "B1",
-          "тема": "Належність"
-        },
-        {
-          "word": "shall",
-          "translate": "допоміжне модальне дієслово для пропозицій або запитань",
-          "sentence": "Shall we meet outside the station at five?",
-          "sentence_translate": "Може, зустрінемося біля вокзалу о п’ятій?",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "she",
-          "translate": "вона",
-          "sentence": "She has already confirmed the booking.",
-          "sentence_translate": "Вона вже підтвердила бронювання.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "should",
-          "translate": "слід; варто; має (очікування)",
-          "sentence": "You should check the opening hours before you visit.",
-          "sentence_translate": "Тобі варто перевірити години роботи перед відвідуванням.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "since",
-          "translate": "з; відтоді як; оскільки",
-          "sentence": "I have lived here since I started university.",
-          "sentence_translate": "Я живу тут відтоді, як почав навчатися в університеті.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "so",
-          "translate": "так; настільки; тому; отже",
-          "sentence": "The train was delayed, so we arrived late.",
-          "sentence_translate": "Поїзд затримали, тому ми запізнилися.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "somebody",
-          "translate": "хтось; хто-небудь",
-          "sentence": "Somebody left a jacket in the classroom.",
-          "sentence_translate": "Хтось залишив куртку в класі.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "someone",
-          "translate": "хтось; хто-небудь",
-          "sentence": "I need someone to help me carry this box.",
-          "sentence_translate": "Мені потрібен хтось, хто допоможе понести цю коробку.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "something",
-          "translate": "щось; дещо",
-          "sentence": "There is something wrong with the printer.",
-          "sentence_translate": "Із принтером щось не так.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "something",
-          "translate": "щось; дещо",
-          "sentence": "Would you like something to drink while you wait?",
-          "sentence_translate": "Хочеш щось випити, поки чекаєш?",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "spite",
-          "translate": "злість; досада; у виразі in spite of — попри",
-          "sentence": "We enjoyed the picnic in spite of the cold weather.",
-          "sentence_translate": "Ми отримали задоволення від пікніка попри холодну погоду.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "such",
-          "translate": "такий; така; таке; такі",
-          "sentence": "We had such a good time that we decided to return.",
-          "sentence_translate": "Ми так добре провели час, що вирішили повернутися.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "that",
-          "translate": "той; та; те; що; який",
-          "sentence": "She explained that the course was already full.",
-          "sentence_translate": "Вона пояснила, що всі місця на курсі вже зайняті.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "the",
-          "translate": "означений артикль для конкретного або відомого предмета",
-          "sentence": "The guide showed us the oldest part of the town.",
-          "sentence_translate": "Екскурсовод показав нам найстарішу частину міста.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "their",
-          "translate": "їхній; їхня; їхнє; їхні",
-          "sentence": "Their flight was delayed because of fog.",
-          "sentence_translate": "Їхній рейс затримали через туман.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "theirs",
-          "translate": "їхній; їхня; їхнє; їхні (належність їм)",
-          "sentence": "Our room is smaller than theirs.",
-          "sentence_translate": "Наша кімната менша за їхню.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "them",
-          "translate": "їх; їм; ними",
-          "sentence": "We sent them the details of the meeting.",
-          "sentence_translate": "Ми надіслали їм подробиці зустрічі.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "themselves",
-          "translate": "себе; собі; самі (про них)",
-          "sentence": "They organised the whole event themselves.",
-          "sentence_translate": "Вони самі організували весь захід.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "therefore",
-          "translate": "тому; отже; через це",
-          "sentence": "The road was closed; therefore, we took a different route.",
-          "sentence_translate": "Дорогу перекрили, тому ми поїхали іншим маршрутом.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "these",
-          "translate": "ці",
-          "sentence": "These instructions are easier to follow than the old ones.",
-          "sentence_translate": "Ці інструкції легше виконувати, ніж старі.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "they",
-          "translate": "вони",
-          "sentence": "They have already completed the application.",
-          "sentence_translate": "Вони вже заповнили заявку.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "this",
-          "translate": "цей; ця; це",
-          "sentence": "This is the first time I have visited the city.",
-          "sentence_translate": "Це перший раз, коли я відвідую це місто.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "those",
-          "translate": "ті",
-          "sentence": "Those seats are reserved for passengers who need assistance.",
-          "sentence_translate": "Ті місця зарезервовані для пасажирів, яким потрібна допомога.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "though",
-          "translate": "хоча; проте; однак",
-          "sentence": "Though the journey was long, the scenery was beautiful.",
-          "sentence_translate": "Хоча дорога була довгою, краєвиди були гарні.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "to",
-          "translate": "до; у; в; прийменник напрямку або адресата",
-          "sentence": "Please send the documents to the main office.",
-          "sentence_translate": "Будь ласка, надішли документи до головного офісу.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "too",
-          "translate": "теж; також; занадто",
-          "sentence": "The suitcase is too heavy to lift alone.",
-          "sentence_translate": "Валіза надто важка, щоб підняти її самому.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "under",
-          "translate": "під; менше ніж; у процесі",
-          "sentence": "Children under twelve must be accompanied by an adult.",
-          "sentence_translate": "Дітей до дванадцяти років має супроводжувати дорослий.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "unless",
-          "translate": "якщо не; хіба що",
-          "sentence": "We will miss the train unless we leave now.",
-          "sentence_translate": "Ми пропустимо поїзд, якщо не вирушимо зараз.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "upon",
-          "translate": "на; після; у відповідь на",
-          "sentence": "The hotel asks guests to pay upon arrival.",
-          "sentence_translate": "Готель просить гостей платити після прибуття.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "us",
-          "translate": "нас; нам; нами",
-          "sentence": "The guide showed us the oldest part of the city.",
-          "sentence_translate": "Екскурсовод показав нам найстарішу частину міста.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "used to",
-          "translate": "раніше регулярно робив; колись мав звичку",
-          "sentence": "I used to live in a village near the coast.",
-          "sentence_translate": "Раніше я жив у селі біля узбережжя.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "we",
-          "translate": "ми",
-          "sentence": "We have already booked our accommodation.",
-          "sentence_translate": "Ми вже забронювали житло.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "what",
-          "translate": "що; який; яка; яке",
-          "sentence": "What information do you need for the booking?",
-          "sentence_translate": "Яка інформація тобі потрібна для бронювання?",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "whatever",
-          "translate": "будь-що; що б не; який би не",
-          "sentence": "You can choose whatever you like from the menu.",
-          "sentence_translate": "Ти можеш вибрати з меню все, що тобі подобається.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "whenever",
-          "translate": "щоразу коли; коли завгодно",
-          "sentence": "Call me whenever you need help.",
-          "sentence_translate": "Телефонуй мені щоразу, коли потрібна допомога.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "where",
-          "translate": "де; куди",
-          "sentence": "Do you know where the meeting will take place?",
-          "sentence_translate": "Ти знаєш, де відбудеться зустріч?",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "wherever",
-          "translate": "де б не; куди б не",
-          "sentence": "Take your passport with you wherever you travel.",
-          "sentence_translate": "Бери паспорт із собою, куди б ти не подорожував.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "whether",
-          "translate": "чи; незалежно від того, чи",
-          "sentence": "I have not decided whether to travel by train or bus.",
-          "sentence_translate": "Я ще не вирішив, чи їхати поїздом, чи автобусом.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "which",
-          "translate": "який; котрий; що",
-          "sentence": "Which course would suit your level best?",
-          "sentence_translate": "Який курс найкраще підійшов би для твого рівня?",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "while, whilst",
-          "translate": "поки; у той час як; хоча",
-          "sentence": "I listened to a podcast while I was cooking.",
-          "sentence_translate": "Я слухав подкаст, поки готував їжу.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "who",
-          "translate": "хто; який; яка; які (про людей)",
-          "sentence": "The person who answered the phone was very helpful.",
-          "sentence_translate": "Людина, яка відповіла на дзвінок, дуже допомогла.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "whose",
-          "translate": "чий; чия; чиє; чиї",
-          "sentence": "Whose suitcase is blocking the door?",
-          "sentence_translate": "Чия валіза загороджує двері?",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "why",
-          "translate": "чому",
-          "sentence": "Could you explain why the price has changed?",
-          "sentence_translate": "Можеш пояснити, чому ціна змінилася?",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "will",
-          "translate": "допоміжне модальне дієслово для майбутнього; волевиявлення",
-          "sentence": "I will send you the details as soon as possible.",
-          "sentence_translate": "Я надішлю тобі подробиці якнайшвидше.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "with",
-          "translate": "з; із; разом із; за допомогою",
-          "sentence": "I discussed the plan with my colleagues.",
-          "sentence_translate": "Я обговорив план із колегами.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "without",
-          "translate": "без; не роблячи чогось",
-          "sentence": "He left without saying goodbye.",
-          "sentence_translate": "Він пішов, не попрощавшись.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "would",
-          "translate": "модальне дієслово для умовної дії, ввічливого прохання або бажання",
-          "sentence": "Would you mind sending me the details by email?",
-          "sentence_translate": "Ти не проти надіслати мені подробиці електронною поштою?",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "you",
-          "translate": "ти; ви; тебе; вас; тобі; вам",
-          "sentence": "You can find more information on our website.",
-          "sentence_translate": "Ти можеш знайти більше інформації на нашому сайті.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "your",
-          "translate": "твій; твоя; твоє; твої; ваш",
-          "sentence": "Please check your details before sending the application.",
-          "sentence_translate": "Будь ласка, перевір свої дані перед надсиланням заявки.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "yours",
-          "translate": "твій; ваш (той, що належить тобі або вам)",
-          "sentence": "My suitcase is smaller than yours.",
-          "sentence_translate": "Моя валіза менша за твою.",
-          "рівень": "B1",
-          "тема": "Граматика"
-        },
-        {
-          "word": "yourself",
-          "translate": "себе; собі; сам; сама (про співрозмовника)",
-          "sentence": "You should give yourself enough time to prepare.",
-          "sentence_translate": "Тобі слід дати собі достатньо часу на підготовку.",
-          "рівень": "B1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Сполучники",
+            "title": "in case: про всяк випадок",
+            "covers": [
+              "in case"
+            ],
+            "rule": "In case пояснює запобіжну дію, яку виконуємо заздалегідь. Це не просто заміна if.",
+            "pattern": "запобіжна дія + in case + підмет + дієслово",
+            "phrase": "in case it rains",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "Save the address ___ your phone stops working.",
+              "options": [
+                "in case",
+                "although",
+                "because of"
+              ],
+              "answer": "in case",
+              "explanation": "Адресу зберігають заздалегідь як запобіжний захід."
+            }
+          }
+        },
+        {
+          "id": "grammar:purpose",
+          "kind": "grammar",
+          "word": "in order to: мета дії",
+          "translate": "in order to: мета дії",
+          "sentence": "I read every day in order to improve my English.",
+          "sentence_translate": "Я читаю щодня, щоб поліпшити свою англійську.",
+          "рівень": "B1",
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Сполучники",
+            "title": "in order to: мета дії",
+            "covers": [
+              "in order to"
+            ],
+            "rule": "In order to означає «щоб» і стоїть перед початковою формою дієслова, називаючи мету дії.",
+            "pattern": "дія + in order to + початкова форма дієслова",
+            "phrase": "in order to learn",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "She left early in order to ___ the train.",
+              "options": [
+                "catch",
+                "catching",
+                "caught"
+              ],
+              "answer": "catch",
+              "explanation": "Після in order to потрібна початкова форма catch."
+            }
+          }
+        },
+        {
+          "id": "grammar:whether",
+          "kind": "grammar",
+          "word": "whether: чи; чи ... чи",
+          "translate": "whether: чи; чи ... чи",
+          "sentence": "I do not know whether she is coming.",
+          "sentence_translate": "Я не знаю, чи вона прийде.",
+          "рівень": "B1",
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Сполучники",
+            "title": "whether: чи; чи ... чи",
+            "covers": [
+              "whether"
+            ],
+            "rule": "Whether вводить непряме питання або вибір між варіантами. У непрямому питанні порядок слів стверджувальний.",
+            "pattern": "I do not know whether + підмет + дієслово",
+            "phrase": "whether she is coming",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "I wonder whether ___ ready.",
+              "options": [
+                "is he",
+                "he is",
+                "does he"
+              ],
+              "answer": "he is",
+              "explanation": "У непрямому питанні підмет стоїть перед дієсловом: he is."
+            }
+          }
+        },
+        {
+          "id": "grammar:addition",
+          "kind": "grammar",
+          "word": "in addition / besides / as well as: додаємо думку",
+          "translate": "in addition / besides / as well as: додаємо думку",
+          "sentence": "In addition to English, she studies French.",
+          "sentence_translate": "Окрім англійської, вона вивчає французьку.",
+          "рівень": "B1",
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Сполучники",
+            "title": "in addition / besides / as well as: додаємо думку",
+            "covers": [
+              "addition",
+              "besides",
+              "as well (as)"
+            ],
+            "rule": "In addition та besides можуть додавати нову думку. Перед іменником використовуємо in addition to або as well as.",
+            "pattern": "In addition, + речення; in addition to / as well as + іменник / -ing",
+            "phrase": "in addition to English",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "He speaks Spanish as well ___ English.",
+              "options": [
+                "to",
+                "as",
+                "of"
+              ],
+              "answer": "as",
+              "explanation": "Стійке поєднання as well as означає «а також»."
+            }
+          }
+        },
+        {
+          "id": "grammar:exceptions",
+          "kind": "grammar",
+          "word": "except / apart from: виняток",
+          "translate": "except / apart from: виняток",
+          "sentence": "Everyone except Tom came to the meeting.",
+          "sentence_translate": "Усі, крім Тома, прийшли на зустріч.",
+          "рівень": "B1",
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Прийменники",
+            "title": "except / apart from: виняток",
+            "covers": [
+              "except",
+              "apart from"
+            ],
+            "rule": "Except виключає когось або щось із групи. Apart from у значенні винятку також означає «крім». Після них можна поставити іменник.",
+            "pattern": "усі / усе + except / apart from + виняток",
+            "phrase": "everyone except Tom",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "The shop is open every day ___ Sunday.",
+              "options": [
+                "except",
+                "because",
+                "although"
+              ],
+              "answer": "except",
+              "explanation": "Sunday — виняток із every day."
+            }
+          }
+        },
+        {
+          "id": "grammar:either-neither",
+          "kind": "grammar",
+          "word": "either / neither / none: вибір і відсутність",
+          "translate": "either / neither / none: вибір і відсутність",
+          "sentence": "Neither of the two keys opens this door.",
+          "sentence_translate": "Жоден із цих двох ключів не відчиняє двері.",
+          "рівень": "B1",
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Займенники",
+            "title": "either / neither / none: вибір і відсутність",
+            "covers": [
+              "either",
+              "neither",
+              "none"
+            ],
+            "rule": "Either — будь-який із двох; neither — жоден із двох; none — жоден із групи. Перед визначеною групою вживаємо of.",
+            "pattern": "either / neither of + два; none of + група",
+            "phrase": "neither of the two",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/personal-pronouns",
+            "exercise": {
+              "prompt": "I tried both keys, but the door stayed locked. ___ of them worked.",
+              "options": [
+                "Either",
+                "Neither",
+                "Every"
+              ],
+              "answer": "Neither",
+              "explanation": "Із двох ключів не підійшов жоден: neither."
+            }
+          }
+        },
+        {
+          "id": "grammar:ought-to",
+          "kind": "grammar",
+          "word": "ought to: варто зробити",
+          "translate": "ought to: варто зробити",
+          "sentence": "You ought to check the address first.",
+          "sentence_translate": "Тобі варто спочатку перевірити адресу.",
+          "рівень": "B1",
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Дієслова",
+            "title": "ought to: варто зробити",
+            "covers": [
+              "ought"
+            ],
+            "rule": "Ought to дає пораду або вказує на бажану правильну дію. На відміну від should, після ought потрібне to.",
+            "pattern": "ought to + початкова форма дієслова",
+            "phrase": "ought to check",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/modal-verbs",
+            "exercise": {
+              "prompt": "We ought ___ leave now.",
+              "options": [
+                "to",
+                "for",
+                "Без слова"
+              ],
+              "answer": "to",
+              "explanation": "Правильна конструкція — ought to + дієслово."
+            }
+          }
+        },
+        {
+          "id": "grammar:present-perfect-have",
+          "kind": "grammar",
+          "word": "have / has + третя форма: Present Perfect",
+          "translate": "have / has + третя форма: Present Perfect",
+          "sentence": "We have already booked the tickets.",
+          "sentence_translate": "Ми вже забронювали квитки.",
+          "рівень": "B1",
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Дієслова",
+            "title": "have / has + третя форма: Present Perfect",
+            "covers": [
+              "have"
+            ],
+            "rule": "Для минулої дії, пов’язаної з теперішнім результатом, використовуємо have/has + третю форму дієслова. Already часто стоїть між ними.",
+            "pattern": "have / has + already + третя форма дієслова",
+            "phrase": "have already booked",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/modal-verbs",
+            "exercise": {
+              "prompt": "She ___ already finished the work.",
+              "options": [
+                "have",
+                "has",
+                "is"
+              ],
+              "answer": "has",
+              "explanation": "З she використовуємо has + finished."
+            }
+          }
+        },
+        {
+          "id": "grammar:used-to",
+          "kind": "grammar",
+          "word": "used to: колишня звичка",
+          "translate": "used to: колишня звичка",
+          "sentence": "I used to live here, but now I live in Lviv.",
+          "sentence_translate": "Раніше я жив тут, але тепер живу у Львові.",
+          "рівень": "B1",
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Дієслова",
+            "title": "used to: колишня звичка",
+            "covers": [
+              "used to"
+            ],
+            "rule": "Used to + дієслово описує стан або звичку в минулому, які тепер змінилися. Не плутайте з be used to — «бути звиклим».",
+            "pattern": "used to + дієслово; did not use to + дієслово",
+            "phrase": "used to live here",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/modal-verbs",
+            "exercise": {
+              "prompt": "I did not ___ to drink coffee.",
+              "options": [
+                "used",
+                "use",
+                "using"
+              ],
+              "answer": "use",
+              "explanation": "Після did not дієслово має початкову форму: use to."
+            }
+          }
+        },
+        {
+          "id": "grammar:upon",
+          "kind": "grammar",
+          "word": "upon: після прибуття або настання події",
+          "translate": "upon: після прибуття або настання події",
+          "sentence": "Please contact reception upon arrival.",
+          "sentence_translate": "Будь ласка, зверніться на рецепцію після прибуття.",
+          "рівень": "B1",
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Прийменники",
+            "title": "upon: після прибуття або настання події",
+            "covers": [
+              "upon"
+            ],
+            "rule": "У формальнішій мові upon + іменник або форма -ing може означати «щойно; після». Частий вираз — upon arrival: після прибуття.",
+            "pattern": "upon + іменник / -ing",
+            "phrase": "upon arrival",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "Please show your ticket upon ___.",
+              "options": [
+                "arrive",
+                "arrival",
+                "arrived"
+              ],
+              "answer": "arrival",
+              "explanation": "Після upon тут потрібен іменник arrival, а не дієслово arrive."
+            }
+          }
+        },
+        {
+          "id": "grammar:as-role",
+          "kind": "grammar",
+          "word": "as: у ролі когось",
+          "translate": "as: у ролі когось",
+          "sentence": "She works as a guide at the museum.",
+          "sentence_translate": "Вона працює гідом у музеї.",
+          "рівень": "B1",
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Прийменники",
+            "title": "as: у ролі когось",
+            "covers": [
+              "as"
+            ],
+            "rule": "As + професія або роль означає, ким людина працює чи в якій ролі діє. Like + іменник порівнює схожість, а не називає реальну роль.",
+            "pattern": "work / act + as + роль",
+            "phrase": "works as a guide",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "He works ___ a teacher. Це його професія.",
+              "options": [
+                "as",
+                "like",
+                "than"
+              ],
+              "answer": "as",
+              "explanation": "Йдеться про справжню професію, тому as."
+            }
+          }
+        },
+        {
+          "id": "grammar:strong-degree",
+          "kind": "grammar",
+          "word": "extremely / incredibly: дуже сильна ознака",
+          "translate": "extremely / incredibly: дуже сильна ознака",
+          "sentence": "Your advice was extremely useful.",
+          "sentence_translate": "Твоя порада була надзвичайно корисна.",
+          "рівень": "B1",
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Прислівники",
+            "title": "extremely / incredibly: дуже сильна ознака",
+            "covers": [
+              "extremely",
+              "incredibly",
+              "terribly"
+            ],
+            "rule": "Extremely, incredibly та terribly можуть сильно підсилювати прикметник або прислівник. Terribly у такому значенні не обов’язково означає «погано».",
+            "pattern": "extremely / incredibly / terribly + прикметник",
+            "phrase": "extremely useful",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "The instructions were ___ clear. Потрібно «неймовірно».",
+              "options": [
+                "incredibly",
+                "incredible",
+                "incredibility"
+              ],
+              "answer": "incredibly",
+              "explanation": "Для підсилення прикметника clear використовуємо прислівник incredibly."
+            }
+          }
+        },
+        {
+          "id": "grammar:complete-degree",
+          "kind": "grammar",
+          "word": "completely / fully: повністю",
+          "translate": "completely / fully: повністю",
+          "sentence": "We are fully prepared for the meeting.",
+          "sentence_translate": "Ми повністю підготувалися до зустрічі.",
+          "рівень": "B1",
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Прислівники",
+            "title": "completely / fully: повністю",
+            "covers": [
+              "absolutely",
+              "completely",
+              "fully",
+              "totally"
+            ],
+            "rule": "Completely, fully та totally підкреслюють повноту дії або стану. Absolutely часто підсилює сильні чи граничні прикметники: absolutely impossible.",
+            "pattern": "completely / fully / totally + стан або дія; absolutely + сильний прикметник",
+            "phrase": "fully prepared",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "The hotel is ___ booked. Вільних номерів немає.",
+              "options": [
+                "fully",
+                "full",
+                "fullness"
+              ],
+              "answer": "fully",
+              "explanation": "Перед booked потрібен прислівник fully: повністю заброньовано."
+            }
+          }
+        },
+        {
+          "id": "grammar:partial-degree",
+          "kind": "grammar",
+          "word": "partly / slightly: частково чи трохи",
+          "translate": "partly / slightly: частково чи трохи",
+          "sentence": "This ticket is slightly cheaper.",
+          "sentence_translate": "Цей квиток трохи дешевший.",
+          "рівень": "B1",
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Прислівники",
+            "title": "partly / slightly: частково чи трохи",
+            "covers": [
+              "partly",
+              "slightly"
+            ],
+            "rule": "Partly означає «частково», а slightly — невеликий ступінь зміни або ознаки. Це не взаємозамінні значення.",
+            "pattern": "partly + стан / дія; slightly + прикметник / вищий ступінь",
+            "phrase": "slightly cheaper",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "The new room is ___ larger. Потрібно «трохи».",
+              "options": [
+                "slightly",
+                "partly",
+                "many"
+              ],
+              "answer": "slightly",
+              "explanation": "Slightly показує невелику різницю в розмірі."
+            }
+          }
+        },
+        {
+          "id": "grammar:hardly",
+          "kind": "grammar",
+          "word": "hardly: майже не",
+          "translate": "hardly: майже не",
+          "sentence": "I could hardly hear the announcement.",
+          "sentence_translate": "Я ледве чув оголошення.",
+          "рівень": "B1",
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Прислівники",
+            "title": "hardly: майже не",
+            "covers": [
+              "hardly"
+            ],
+            "rule": "Hardly має майже заперечне значення «ледве; майже не». Це не прислівник зі значенням «наполегливо»: для цього використовуємо hard.",
+            "pattern": "hardly + дієслово; can / could + hardly + дієслово",
+            "phrase": "could hardly hear",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "I can ___ see the road because of the fog.",
+              "options": [
+                "hardly",
+                "hard",
+                "harder"
+              ],
+              "answer": "hardly",
+              "explanation": "Через туман майже нічого не видно: hardly."
+            }
+          }
+        },
+        {
+          "id": "grammar:focus",
+          "kind": "grammar",
+          "word": "especially / mainly: виділяємо головне",
+          "translate": "especially / mainly: виділяємо головне",
+          "sentence": "This road is dangerous, especially in winter.",
+          "sentence_translate": "Ця дорога небезпечна, особливо взимку.",
+          "рівень": "B1",
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Прислівники",
+            "title": "especially / mainly: виділяємо головне",
+            "covers": [
+              "especially",
+              "particularly",
+              "mainly",
+              "mostly"
+            ],
+            "rule": "Especially та particularly виділяють щось особливе. Mainly і mostly означають «переважно; головним чином».",
+            "pattern": "especially / particularly + виділена частина; mainly / mostly + основна частина",
+            "phrase": "especially in winter",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "I like fruit, ___ apples. Потрібно «особливо».",
+              "options": [
+                "especially",
+                "mostly of",
+                "main"
+              ],
+              "answer": "especially",
+              "explanation": "Apples виділяємо як особливо улюблений приклад."
+            }
+          }
+        },
+        {
+          "id": "grammar:exactly",
+          "kind": "grammar",
+          "word": "exactly: точність",
+          "translate": "exactly: точність",
+          "sentence": "The walk takes exactly ten minutes.",
+          "sentence_translate": "Прогулянка займає рівно десять хвилин.",
+          "рівень": "B1",
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Прислівники",
+            "title": "exactly: точність",
+            "covers": [
+              "exactly"
+            ],
+            "rule": "Exactly підкреслює точну кількість, час або відповідність. Його можна поставити перед числом чи питальним словом.",
+            "pattern": "exactly + число / час; what exactly ... ?",
+            "phrase": "exactly ten minutes",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "There are ___ twenty seats, not nineteen.",
+              "options": [
+                "exactly",
+                "exact",
+                "exactness"
+              ],
+              "answer": "exactly",
+              "explanation": "Перед числом для значення «рівно» використовуємо exactly."
+            }
+          }
+        },
+        {
+          "id": "grammar:somehow-specially",
+          "kind": "grammar",
+          "word": "somehow / specially: спосіб або мета",
+          "translate": "somehow / specially: спосіб або мета",
+          "sentence": "This course was specially designed for beginners.",
+          "sentence_translate": "Цей курс розроблено спеціально для початківців.",
+          "рівень": "B1",
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Прислівники",
+            "title": "somehow / specially: спосіб або мета",
+            "covers": [
+              "somehow",
+              "specially"
+            ],
+            "rule": "Somehow — «якимось чином», коли спосіб не уточнюємо. Specially — «спеціально для певної мети».",
+            "pattern": "Somehow, + речення; specially + дієслово / дієприкметник",
+            "phrase": "specially designed",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "___, we caught the last train. Спосіб не пояснюємо.",
+              "options": [
+                "Somehow",
+                "Specially",
+                "Especially"
+              ],
+              "answer": "Somehow",
+              "explanation": "Йдеться про невідомий або неочікуваний спосіб, а не спеціальну мету."
+            }
+          }
+        },
+        {
+          "id": "grammar:even-at-all",
+          "kind": "grammar",
+          "word": "even / at all: підсилюємо несподіваність або заперечення",
+          "translate": "even / at all: підсилюємо несподіваність або заперечення",
+          "sentence": "I am not tired at all.",
+          "sentence_translate": "Я зовсім не втомився.",
+          "рівень": "B1",
+          "тема": "Граматика",
+          "grammar": {
+            "category": "Прислівники",
+            "title": "even / at all: підсилюємо несподіваність або заперечення",
+            "covers": [
+              "even",
+              "at all"
+            ],
+            "rule": "Even виділяє несподівану або крайню ситуацію. At all підсилює заперечення або питання зі значенням «узагалі».",
+            "pattern": "even + виділена частина; not ... at all",
+            "phrase": "not tired at all",
+            "source": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+            "exercise": {
+              "prompt": "I did not understand it ___. Потрібно «зовсім».",
+              "options": [
+                "at all",
+                "even of",
+                "at every"
+              ],
+              "answer": "at all",
+              "explanation": "At all наприкінці підсилює заперечне речення."
+            }
+          }
         }
       ]
     }

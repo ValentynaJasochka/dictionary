@@ -1,0 +1,1059 @@
+{
+  "name": "Час",
+  "sourceTopics": [
+    "Час",
+    "Події",
+    "Порядок і послідовність",
+    "Кількість і лічба",
+    "Час і простір"
+  ],
+  "folders": [
+    {
+      "name": "A1",
+      "words": [
+        {
+          "word": "afternoon",
+          "translate": "день; час після полудня",
+          "sentence": "We play in the park in the afternoon.",
+          "sentence_translate": "Ми граємося в парку після полудня.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "again",
+          "translate": "знову; ще раз",
+          "sentence": "Please say that again.",
+          "sentence_translate": "Будь ласка, скажи це ще раз.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "day",
+          "translate": "день",
+          "sentence": "Have a nice day!",
+          "sentence_translate": "Гарного дня!",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "the end",
+          "translate": "кінець",
+          "sentence": "There is a picture at the end of the book.",
+          "sentence_translate": "У кінці книжки є малюнок.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "evening",
+          "translate": "вечір",
+          "sentence": "We watch TV in the evening.",
+          "sentence_translate": "Ми дивимося телевізор увечері.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "morning",
+          "translate": "ранок",
+          "sentence": "I brush my teeth in the morning.",
+          "sentence_translate": "Я чищу зуби вранці.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "night",
+          "translate": "ніч",
+          "sentence": "We can see stars at night.",
+          "sentence_translate": "Уночі ми можемо бачити зорі.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "now",
+          "translate": "зараз; тепер",
+          "sentence": "We are at home now.",
+          "sentence_translate": "Зараз ми вдома.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "today",
+          "translate": "сьогодні; сьогоднішній день",
+          "sentence": "Today is my birthday.",
+          "sentence_translate": "Сьогодні мій день народження.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "year",
+          "translate": "рік",
+          "sentence": "There are twelve months in a year.",
+          "sentence_translate": "У році дванадцять місяців.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "after",
+          "translate": "після; за",
+          "sentence": "We play outside after lunch.",
+          "sentence_translate": "Ми граємося надворі після обіду.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "always",
+          "translate": "завжди",
+          "sentence": "I always brush my teeth in the morning.",
+          "sentence_translate": "Я завжди чищу зуби вранці.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "before",
+          "translate": "перед; до",
+          "sentence": "Wash your hands before lunch.",
+          "sentence_translate": "Помий руки перед обідом.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "Friday",
+          "translate": "п’ятниця",
+          "sentence": "We have a music lesson on Friday.",
+          "sentence_translate": "У п’ятницю в нас урок музики.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "how often",
+          "translate": "як часто",
+          "sentence": "How often do you play tennis?",
+          "sentence_translate": "Як часто ти граєш у теніс?",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "last",
+          "translate": "останній; минулий; останнім",
+          "sentence": "I am the last person in the line.",
+          "sentence_translate": "Я останній у черзі.",
+          "рівень": "A1",
+          "тема": "Порядок і послідовність"
+        },
+        {
+          "word": "Monday",
+          "translate": "понеділок",
+          "sentence": "We have English on Monday.",
+          "sentence_translate": "У понеділок у нас англійська.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "never",
+          "translate": "ніколи",
+          "sentence": "I never go to school on Sunday.",
+          "sentence_translate": "Я ніколи не ходжу до школи в неділю.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "often",
+          "translate": "часто",
+          "sentence": "I often play chess with my grandpa.",
+          "sentence_translate": "Я часто граю в шахи зі своїм дідусем.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "o’clock",
+          "translate": "година; рівно (при позначенні часу)",
+          "sentence": "We have dinner at six o’clock.",
+          "sentence_translate": "Ми вечеряємо о шостій годині.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "Saturday",
+          "translate": "субота",
+          "sentence": "We visit our grandparents on Saturday.",
+          "sentence_translate": "У суботу ми відвідуємо дідуся й бабусю.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "sometimes",
+          "translate": "іноді; часом",
+          "sentence": "I sometimes walk to school.",
+          "sentence_translate": "Я іноді ходжу до школи пішки.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "Sunday",
+          "translate": "неділя",
+          "sentence": "We visit Grandma on Sunday.",
+          "sentence_translate": "У неділю ми відвідуємо бабусю.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "Tuesday",
+          "translate": "вівторок",
+          "sentence": "We have art on Tuesday.",
+          "sentence_translate": "У вівторок у нас урок малювання.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "then",
+          "translate": "потім; тоді",
+          "sentence": "We have lunch and then go to the park.",
+          "sentence_translate": "Ми обідаємо, а потім ідемо до парку.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "Thursday",
+          "translate": "четвер",
+          "sentence": "We have music on Thursday.",
+          "sentence_translate": "У четвер у нас урок музики.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "Wednesday",
+          "translate": "середа",
+          "sentence": "We play tennis on Wednesday.",
+          "sentence_translate": "У середу ми граємо в теніс.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "week",
+          "translate": "тиждень",
+          "sentence": "There are seven days in a week.",
+          "sentence_translate": "У тижні сім днів.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "weekend",
+          "translate": "вихідні; кінець тижня",
+          "sentence": "We visit our cousins at the weekend.",
+          "sentence_translate": "На вихідних ми відвідуємо двоюрідних братів і сестер.",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "when",
+          "translate": "коли",
+          "sentence": "When do you get up?",
+          "sentence_translate": "Коли ти встаєш?",
+          "рівень": "A1",
+          "тема": "Час"
+        },
+        {
+          "word": "yesterday",
+          "translate": "учора; учорашній день",
+          "sentence": "I played football yesterday.",
+          "sentence_translate": "Учора я грав у футбол.",
+          "рівень": "A1",
+          "тема": "Час"
+        }
+      ]
+    },
+    {
+      "name": "A2",
+      "words": [
+        {
+          "word": "a.m.",
+          "translate": "до полудня; у першій половині доби",
+          "sentence": "Our train leaves at 8 a.m.",
+          "sentence_translate": "Наш поїзд вирушає о восьмій ранку.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "ago",
+          "translate": "тому (про час у минулому)",
+          "sentence": "We moved here two years ago.",
+          "sentence_translate": "Ми переїхали сюди два роки тому.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "already",
+          "translate": "уже; вже",
+          "sentence": "I have already finished my homework.",
+          "sentence_translate": "Я вже закінчив домашнє завдання.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "April",
+          "translate": "квітень",
+          "sentence": "My birthday is in April.",
+          "sentence_translate": "Мій день народження у квітні.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "at the moment",
+          "translate": "зараз; у цей момент",
+          "sentence": "I am doing my homework at the moment.",
+          "sentence_translate": "Зараз я роблю домашнє завдання.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "August",
+          "translate": "серпень",
+          "sentence": "We usually go on holiday in August.",
+          "sentence_translate": "Ми зазвичай їдемо у відпустку в серпні.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "calendar",
+          "translate": "календар",
+          "sentence": "I wrote the date on the calendar.",
+          "sentence_translate": "Я записав дату в календарі.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "century",
+          "translate": "століття",
+          "sentence": "A century is one hundred years.",
+          "sentence_translate": "Століття — це сто років.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "date",
+          "translate": "дата",
+          "sentence": "What is the date today?",
+          "sentence_translate": "Яка сьогодні дата?",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "December",
+          "translate": "грудень",
+          "sentence": "It often snows here in December.",
+          "sentence_translate": "У грудні тут часто йде сніг.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "during",
+          "translate": "під час; протягом",
+          "sentence": "Please do not talk during the film.",
+          "sentence_translate": "Будь ласка, не розмовляй під час фільму.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "early",
+          "translate": "ранній; рано",
+          "sentence": "We arrived early for the concert.",
+          "sentence_translate": "Ми прийшли на концерт завчасно.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "ever",
+          "translate": "коли-небудь",
+          "sentence": "Have you ever seen a dolphin?",
+          "sentence_translate": "Ти коли-небудь бачив дельфіна?",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "February",
+          "translate": "лютий",
+          "sentence": "My sister was born in February.",
+          "sentence_translate": "Моя сестра народилася в лютому.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "future",
+          "translate": "майбутнє",
+          "sentence": "I want to be an engineer in the future.",
+          "sentence_translate": "У майбутньому я хочу стати інженером.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "hour",
+          "translate": "година",
+          "sentence": "The journey takes about an hour.",
+          "sentence_translate": "Дорога займає приблизно годину.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "how long",
+          "translate": "як довго; скільки часу; якої довжини",
+          "sentence": "How long does it take to get to the airport?",
+          "sentence_translate": "Скільки часу потрібно, щоб дістатися до аеропорту?",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "in a minute",
+          "translate": "за хвилину; незабаром",
+          "sentence": "I will be ready in a minute.",
+          "sentence_translate": "Я буду готовий за хвилину.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "January",
+          "translate": "січень",
+          "sentence": "January is the first month of the year.",
+          "sentence_translate": "Січень — перший місяць року.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "July",
+          "translate": "липень",
+          "sentence": "We usually visit our cousins in July.",
+          "sentence_translate": "Ми зазвичай відвідуємо двоюрідних братів і сестер у липні.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "June",
+          "translate": "червень",
+          "sentence": "The weather is often warm in June.",
+          "sentence_translate": "У червні часто буває тепло.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "just",
+          "translate": "щойно; лише; просто",
+          "sentence": "I have just finished my homework.",
+          "sentence_translate": "Я щойно закінчив домашнє завдання.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "late",
+          "translate": "пізній; пізно; із запізненням",
+          "sentence": "We were late for the concert.",
+          "sentence_translate": "Ми запізнилися на концерт.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "later",
+          "translate": "пізніше; згодом",
+          "sentence": "I will call you later.",
+          "sentence_translate": "Я зателефоную тобі пізніше.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "March",
+          "translate": "березень",
+          "sentence": "Spring begins in March.",
+          "sentence_translate": "Весна починається в березні.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "May",
+          "translate": "травень",
+          "sentence": "Our school concert is in May.",
+          "sentence_translate": "Наш шкільний концерт буде в травні.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "midday",
+          "translate": "полудень (midday / noon)",
+          "sentence": "We usually have lunch at midday.",
+          "sentence_translate": "Ми зазвичай обідаємо опівдні.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "midnight",
+          "translate": "північ (час доби)",
+          "sentence": "The last train leaves at midnight.",
+          "sentence_translate": "Останній поїзд вирушає опівночі.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "minute",
+          "translate": "хвилина",
+          "sentence": "Please wait a minute.",
+          "sentence_translate": "Будь ласка, зачекай хвилину.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "month",
+          "translate": "місяць (календарний)",
+          "sentence": "There are twelve months in a year.",
+          "sentence_translate": "У році дванадцять місяців.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "next",
+          "translate": "наступний; далі",
+          "sentence": "We are going to the zoo next week.",
+          "sentence_translate": "Наступного тижня ми йдемо до зоопарку.",
+          "рівень": "A2",
+          "тема": "Порядок і послідовність"
+        },
+        {
+          "word": "November",
+          "translate": "листопад",
+          "sentence": "The days are short in November.",
+          "sentence_translate": "У листопаді дні короткі.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "October",
+          "translate": "жовтень",
+          "sentence": "The leaves turn orange in October.",
+          "sentence_translate": "У жовтні листя стає помаранчевим.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "once",
+          "translate": "один раз; колись",
+          "sentence": "I visit my cousins once a month.",
+          "sentence_translate": "Я відвідую двоюрідних братів і сестер раз на місяць.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "p.m.",
+          "translate": "після полудня (від 12:00 до опівночі)",
+          "sentence": "The concert starts at 7 p.m.",
+          "sentence_translate": "Концерт починається о сьомій вечора.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "September",
+          "translate": "вересень",
+          "sentence": "Our new school year starts in September.",
+          "sentence_translate": "Наш новий навчальний рік починається у вересні.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "soon",
+          "translate": "незабаром; скоро",
+          "sentence": "The train will arrive soon.",
+          "sentence_translate": "Поїзд незабаром прибуде.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "spend time",
+          "translate": "проводити час; витрачати час",
+          "sentence": "I spend an hour reading every evening.",
+          "sentence_translate": "Я проводжу годину за читанням щовечора.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "still",
+          "translate": "досі; усе ще",
+          "sentence": "My brother is still asleep.",
+          "sentence_translate": "Мій брат усе ще спить.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "suddenly",
+          "translate": "раптом; несподівано",
+          "sentence": "Suddenly, the lights went out.",
+          "sentence_translate": "Раптом згасло світло.",
+          "рівень": "A2",
+          "тема": "Події"
+        },
+        {
+          "word": "take time",
+          "translate": "займати час; потребувати часу",
+          "sentence": "The journey takes twenty minutes.",
+          "sentence_translate": "Дорога займає двадцять хвилин.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "time",
+          "translate": "час; раз",
+          "sentence": "What time does the film start?",
+          "sentence_translate": "О котрій годині починається фільм?",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "tomorrow",
+          "translate": "завтра; завтрашній день",
+          "sentence": "We are going to the museum tomorrow.",
+          "sentence_translate": "Завтра ми йдемо до музею.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "tonight",
+          "translate": "сьогодні ввечері; цієї ночі",
+          "sentence": "We are watching a film tonight.",
+          "sentence_translate": "Сьогодні ввечері ми дивимося фільм.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "twice",
+          "translate": "двічі; два рази",
+          "sentence": "I brush my teeth twice a day.",
+          "sentence_translate": "Я чищу зуби двічі на день.",
+          "рівень": "A2",
+          "тема": "Кількість і лічба"
+        },
+        {
+          "word": "until",
+          "translate": "до; доки; поки (until / till)",
+          "sentence": "The shop is open until six.",
+          "sentence_translate": "Магазин відчинений до шостої.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "usually",
+          "translate": "зазвичай",
+          "sentence": "I usually walk to school with my friends.",
+          "sentence_translate": "Я зазвичай ходжу до школи пішки з друзями.",
+          "рівень": "A2",
+          "тема": "Час"
+        },
+        {
+          "word": "yet",
+          "translate": "ще; уже (у запитаннях і запереченнях)",
+          "sentence": "I have not finished my homework yet.",
+          "sentence_translate": "Я ще не закінчив домашнє завдання.",
+          "рівень": "A2",
+          "тема": "Час"
+        }
+      ]
+    },
+    {
+      "name": "B1",
+      "words": [
+        {
+          "word": "afterwards",
+          "translate": "після цього; потім",
+          "sentence": "We visited the museum and had lunch afterwards.",
+          "sentence_translate": "Ми відвідали музей, а потім пообідали.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "ages",
+          "translate": "дуже довгий час; ціла вічність",
+          "sentence": "It took ages for the bus to arrive.",
+          "sentence_translate": "Автобус довелося чекати цілу вічність.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "annual",
+          "translate": "щорічний; річний",
+          "sentence": "Our town holds an annual music festival.",
+          "sentence_translate": "У нашому місті проводять щорічний музичний фестиваль.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "anymore",
+          "translate": "більше не; уже не (у запереченнях)",
+          "sentence": "I do not live in that village anymore.",
+          "sentence_translate": "Я більше не живу в тому селі.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "at first",
+          "translate": "спочатку; на початку",
+          "sentence": "At first, the course seemed difficult.",
+          "sentence_translate": "Спочатку курс здавався складним.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "at last",
+          "translate": "нарешті",
+          "sentence": "After a long journey, we arrived home at last.",
+          "sentence_translate": "Після довгої дороги ми нарешті прибули додому.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "at once",
+          "translate": "негайно; відразу; одночасно",
+          "sentence": "Please come to the office at once.",
+          "sentence_translate": "Будь ласка, негайно прийди до офісу.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "at present",
+          "translate": "зараз; на цей момент",
+          "sentence": "At present, I am working on a school project.",
+          "sentence_translate": "Зараз я працюю над шкільним проєктом.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "at the same time",
+          "translate": "одночасно; водночас",
+          "sentence": "They both started speaking at the same time.",
+          "sentence_translate": "Вони обоє почали говорити одночасно.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "be over",
+          "translate": "закінчитися; завершитися",
+          "sentence": "The meeting will be over by four.",
+          "sentence_translate": "Зустріч закінчиться до четвертої.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "beginning",
+          "translate": "початок",
+          "sentence": "I missed the beginning of the film.",
+          "sentence_translate": "Я пропустив початок фільму.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "daily",
+          "translate": "щоденний; щодня",
+          "sentence": "The museum is open daily from ten to six.",
+          "sentence_translate": "Музей відчинений щодня з десятої до шостої.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "finally",
+          "translate": "нарешті; зрештою; наостанок",
+          "sentence": "We finally found a hotel with a room available.",
+          "sentence_translate": "Ми нарешті знайшли готель із вільним номером.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "following",
+          "translate": "наступний; такий",
+          "sentence": "Please answer the following questions.",
+          "sentence_translate": "Будь ласка, дай відповіді на такі запитання.",
+          "рівень": "B1",
+          "тема": "Порядок і послідовність"
+        },
+        {
+          "word": "forever",
+          "translate": "назавжди; вічно",
+          "sentence": "I will remember that journey forever.",
+          "sentence_translate": "Я назавжди запам’ятаю ту подорож.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "fortnight",
+          "translate": "два тижні",
+          "sentence": "We spent a fortnight travelling around Scotland.",
+          "sentence_translate": "Ми провели два тижні, подорожуючи Шотландією.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "frequent",
+          "translate": "частий; регулярний",
+          "sentence": "There are frequent buses between the town and the airport.",
+          "sentence_translate": "Між містом і аеропортом часто курсують автобуси.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "frequently",
+          "translate": "часто; регулярно",
+          "sentence": "This website is frequently updated with new information.",
+          "sentence_translate": "Цей сайт часто оновлюють новою інформацією.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "generally",
+          "translate": "зазвичай; загалом; переважно",
+          "sentence": "The trains are generally on time.",
+          "sentence_translate": "Поїзди зазвичай прибувають вчасно.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "immediately",
+          "translate": "негайно; відразу",
+          "sentence": "Please contact the office immediately if you lose your ticket.",
+          "sentence_translate": "Будь ласка, негайно зв’яжися з офісом, якщо загубиш квиток.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "in the end",
+          "translate": "зрештою; урешті-решт",
+          "sentence": "In the end, we decided to travel by train.",
+          "sentence_translate": "Зрештою ми вирішили подорожувати поїздом.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "in time",
+          "translate": "вчасно; завчасно",
+          "sentence": "We arrived in time to catch the last bus.",
+          "sentence_translate": "Ми приїхали вчасно, щоб встигнути на останній автобус.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "interval",
+          "translate": "інтервал; перерва; антракт",
+          "sentence": "We bought a drink during the interval.",
+          "sentence_translate": "Ми купили напій під час антракту.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "lately",
+          "translate": "останнім часом; нещодавно",
+          "sentence": "Have you read any interesting books lately?",
+          "sentence_translate": "Ти читав останнім часом якісь цікаві книжки?",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "latest",
+          "translate": "найновіший; останній за часом",
+          "sentence": "Have you heard the latest news about the project?",
+          "sentence_translate": "Ти чув останні новини про проєкт?",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "meanwhile",
+          "translate": "тим часом",
+          "sentence": "I prepared the salad; meanwhile, my brother cooked the pasta.",
+          "sentence_translate": "Я готував салат, а тим часом мій брат варив макарони.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "moment",
+          "translate": "момент; мить",
+          "sentence": "Please wait a moment while I check your booking.",
+          "sentence_translate": "Будь ласка, зачекай мить, поки я перевірю твоє бронювання.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "monthly",
+          "translate": "щомісячний",
+          "sentence": "The monthly fee includes access to all the facilities.",
+          "sentence_translate": "Щомісячна плата включає доступ до всіх зручностей.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "normally",
+          "translate": "зазвичай; нормально",
+          "sentence": "The journey normally takes about an hour.",
+          "sentence_translate": "Дорога зазвичай займає приблизно годину.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "nowadays",
+          "translate": "нині; у наш час",
+          "sentence": "Nowadays, many people book their holidays online.",
+          "sentence_translate": "Нині багато людей бронюють відпочинок онлайн.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "occasionally",
+          "translate": "іноді; час від часу",
+          "sentence": "I occasionally work from home when the office is busy.",
+          "sentence_translate": "Я іноді працюю з дому, коли в офісі багато людей.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "on time",
+          "translate": "вчасно; за розкладом",
+          "sentence": "The train arrived on time despite the snow.",
+          "sentence_translate": "Поїзд прибув вчасно попри сніг.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "period",
+          "translate": "період; проміжок часу",
+          "sentence": "The course covers an important period in local history.",
+          "sentence_translate": "Курс охоплює важливий період місцевої історії.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "previous",
+          "translate": "попередній; колишній",
+          "sentence": "Do you have any previous experience in this type of work?",
+          "sentence_translate": "У тебе є попередній досвід такої роботи?",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "previously",
+          "translate": "раніше; попередньо",
+          "sentence": "She had previously worked in a bookshop.",
+          "sentence_translate": "Раніше вона працювала в книгарні.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "rarely",
+          "translate": "рідко",
+          "sentence": "She rarely eats out because she enjoys cooking.",
+          "sentence_translate": "Вона рідко їсть поза домом, бо любить готувати.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "recent",
+          "translate": "нещодавній; останній",
+          "sentence": "The museum displays some recent discoveries from the area.",
+          "sentence_translate": "У музеї виставлено деякі нещодавні знахідки з цієї місцевості.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "recently",
+          "translate": "нещодавно; останнім часом",
+          "sentence": "She has recently started a new job at the university.",
+          "sentence_translate": "Вона нещодавно почала працювати на новій посаді в університеті.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "regular",
+          "translate": "регулярний; постійний; звичайний",
+          "sentence": "Regular practice is essential for improving your skills.",
+          "sentence_translate": "Регулярна практика необхідна для покращення навичок.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "regularly",
+          "translate": "регулярно",
+          "sentence": "She regularly visits the library to borrow new books.",
+          "sentence_translate": "Вона регулярно відвідує бібліотеку, щоб брати нові книжки.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "season",
+          "translate": "пора року; сезон",
+          "sentence": "The hotel is less expensive outside the holiday season.",
+          "sentence_translate": "Поза сезоном відпусток проживання в готелі дешевше.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "a second",
+          "translate": "секунда (одиниця часу)",
+          "sentence": "The winner finished just one second ahead of the next runner.",
+          "sentence_translate": "Переможець фінішував лише на одну секунду раніше за наступного бігуна.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "shortly",
+          "translate": "незабаром; скоро",
+          "sentence": "The train will depart shortly from platform three.",
+          "sentence_translate": "Поїзд незабаром вирушить із третьої платформи.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "typically",
+          "translate": "зазвичай; типово",
+          "sentence": "The journey typically takes about an hour.",
+          "sentence_translate": "Дорога зазвичай займає приблизно годину.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "urgent",
+          "translate": "терміновий; невідкладний",
+          "sentence": "Please call me back because the matter is urgent.",
+          "sentence_translate": "Будь ласка, передзвони мені, бо справа термінова.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "urgently",
+          "translate": "терміново; негайно",
+          "sentence": "The charity urgently needs more volunteers.",
+          "sentence_translate": "Благодійній організації терміново потрібні додаткові волонтери.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "weekday",
+          "translate": "будній день",
+          "sentence": "The museum is less crowded on weekdays.",
+          "sentence_translate": "У будні в музеї менше відвідувачів.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "weekly",
+          "translate": "щотижневий; щотижня",
+          "sentence": "The club sends a weekly newsletter to its members.",
+          "sentence_translate": "Клуб надсилає учасникам щотижневий інформаційний бюлетень.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "a while",
+          "translate": "деякий час; певний проміжок часу",
+          "sentence": "We waited for a while before the guide arrived.",
+          "sentence_translate": "Ми деякий час чекали, перш ніж прийшов екскурсовод.",
+          "рівень": "B1",
+          "тема": "Час"
+        },
+        {
+          "word": "within",
+          "translate": "у межах; протягом; не пізніше ніж",
+          "sentence": "You should receive a reply within three days.",
+          "sentence_translate": "Ти маєш отримати відповідь протягом трьох днів.",
+          "рівень": "B1",
+          "тема": "Час і простір"
+        }
+      ]
+    }
+  ]
+}
