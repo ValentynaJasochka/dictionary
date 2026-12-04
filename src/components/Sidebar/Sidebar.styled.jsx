@@ -5,7 +5,7 @@ export const SidebarWrapper = styled.aside`
   flex: 0 0 248px;
   min-width: 0;
   width: 248px;
-  min-height: calc(100dvh - 81px);
+  min-height: calc(100dvh - 61px);
   background: ${t.color.panel};
   border-right: 1px solid ${t.color.border};
   padding: ${t.space.xxl} ${t.space.lg};
@@ -13,7 +13,7 @@ export const SidebarWrapper = styled.aside`
   @media (max-width: 767px) {
     flex-basis: auto; width: 100%; min-height: 0;
     background: ${t.color.background}; border: 0;
-    padding: ${t.space.lg} max(16px, env(safe-area-inset-right)) 0 max(16px, env(safe-area-inset-left));
+    padding: 8px max(16px, env(safe-area-inset-right)) 0 max(16px, env(safe-area-inset-left));
   }
 `;
 export const SidebarMenu = styled.div`

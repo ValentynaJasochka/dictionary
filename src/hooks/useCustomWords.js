@@ -33,7 +33,7 @@ export const useCustomWords = () => {
   const [customWords, setCustomWords] = useState(readWords);
   const addWord = (groupKey, fields) => {
     const word = Object.fromEntries(Object.entries(fields).map(([key, value]) => [key, value.trim()]));
-    if (!word.word || !word.translate) throw new Error('Введіть слово та переклад.');
+    if (!word.word || !word.translate) throw new Error('Enter a word and a translation.');
     const entry = { ...word, id: window.crypto?.randomUUID?.() || `custom-${Date.now()}-${Math.random().toString(36).slice(2)}` };
     const next = { ...customWords, [groupKey]: [...(customWords[groupKey] || []), entry] };
     // Persist before closing the editor so a storage failure cannot look like success.
@@ -41,5 +41,14 @@ export const useCustomWords = () => {
     setCustomWords(next);
     return entry.id;
   };
-  return { customWords, addWord };
+  const removeWord = (groupKey, id) => {
+    const entries = customWords[groupKey] || [];
+    const remaining = entries.filter(entry => entry.id !== id);
+    if (remaining.length === entries.length) return;
+    const next = { ...customWords, [groupKey]: remaining };
+    if (!remaining.length) delete next[groupKey];
+    localStorage.setItem(CUSTOM_WORDS_KEY, JSON.stringify(next));
+    setCustomWords(next);
+  };
+  return { customWords, addWord, removeWord };
 };

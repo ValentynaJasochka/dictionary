@@ -1,5 +1,6 @@
 export const tokens = {
   color: {
+    brand: '#243F36', brandText: '#E9E4CB',
     background: '#F7F6F2', panel: '#FFFEFA', surface: '#FFFFFF',
     text: '#202923', muted: '#65705F', accent: '#38755B',
     accentHover: '#2C604A', active: '#E8EFE7', border: '#E3E5DD',

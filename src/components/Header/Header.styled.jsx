@@ -2,21 +2,22 @@ import styled from 'styled-components';
 import { tokens as t } from '../../designTokens';
 
 export const HeaderWrapper = styled.header`
-  background: ${t.color.panel};
+  background: ${t.color.brand};
+  color: ${t.color.brandText};
   border-bottom: 1px solid ${t.color.border};
 `;
 export const Navigation = styled.nav`
-  min-height: 80px;
+  min-height: 56px;
   max-width: 1600px;
   margin: auto;
-  padding: ${t.space.lg} ${t.space.xxl};
+  padding: ${t.space.sm} ${t.space.xl};
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: ${t.space.xl};
   @media (max-width: 1023px) { gap: ${t.space.md}; padding: ${t.space.lg}; }
   @media (max-width: 767px) {
-    min-height: 64px; gap: ${t.space.sm}; flex-wrap: nowrap;
+    min-height: 56px; gap: ${t.space.sm}; flex-wrap: nowrap;
     padding: max(10px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) 10px max(16px, env(safe-area-inset-left));
   }
 `;
@@ -25,14 +26,16 @@ export const Brand = styled.div`
   gap: ${t.space.md};
   align-items: center;
   margin-right: auto;
-  font-size: 20px;
+  font-size: 24px;
   font-weight: 600;
   letter-spacing: -0.6px;
-  > svg { color: ${t.color.accent}; }
+  > svg { color: ${t.color.brandText}; flex-shrink: 0; }
+  > small { font-size: 12px; font-weight: 400; letter-spacing: 0; margin-left: 4px; color: ${t.color.brandText}; }
   span span { display: block; font-size: 11px; font-weight: 400; letter-spacing: 0; color: ${t.color.muted}; }
   @media (max-width: 767px) {
-    margin-right: 0; flex-shrink: 0;
-    > span { display: none; }
+    margin-right: auto; min-width: 0;
+    > span { display: block; font-size: 22px; letter-spacing: -0.6px; }
+    > small { display: none; }
   }
 `;
 export const Languages = styled.div`

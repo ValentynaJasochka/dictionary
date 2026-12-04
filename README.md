@@ -68,3 +68,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+## Language settings
+
+`src/config/languages.js` defines independent interface (`en`), learning (`en`), and translation (`uk`) languages. Topic display labels are English; canonical topic IDs and browser-storage keys are unchanged. Ukrainian word translations and grammar teaching content remain learning material. There is no locale picker or i18n dependency.

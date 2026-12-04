@@ -1,3 +1,4 @@
+import { topicLabel } from '../../data/topicNames';
 import { useEffect, useState } from "react";
 import { Topic, Folder } from "./Sidebar.styled";
 import { FolderIcon, ListIcon } from "../Icons/Icons";
@@ -10,7 +11,7 @@ export const SidebarItem = ({ topic, selected, selectedFolder, onSelectWords }) 
     <div>
       <Topic onClick={() => setOpen(!open)} aria-expanded={open}>
         <FolderIcon />
-        {topic.name}
+        {topicLabel(topic.name)}
       </Topic>
 
       {open &&

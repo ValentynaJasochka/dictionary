@@ -14,7 +14,7 @@ export const ProgressHeader = styled.div`
 export const Counter = styled.span`font-size: 12px; color: ${t.color.muted}; white-space: nowrap; font-variant-numeric: tabular-nums;`;
 export const ProgressTrack = styled.div`
   width: 100%; height: 4px; border-radius: ${t.radius.pill}; background: ${t.color.border};
-  overflow: hidden; margin-bottom: ${t.space.xxl};
+  overflow: hidden; margin-bottom: ${t.space.md};
   span { display: block; height: 100%; background: ${t.color.accent}; border-radius: inherit; transition: width 180ms ease; }
   @media (prefers-reduced-motion: reduce) { span { transition: none; } }
 `;

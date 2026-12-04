@@ -12,3 +12,41 @@ export const canonicalGroupKey = key => {
     return JSON.stringify([group[0], canonicalTopicName(group[1]), group[2]]);
   } catch { return key; }
 };
+
+// Presentation labels only: persisted topic identifiers stay unchanged.
+const englishTopicNames = {
+  "Географія": "Geography",
+  "Граматика": "Grammar",
+  "Дії": "Actions",
+  "Дім": "Home",
+  "Дозвілля": "Leisure",
+  "Економіка": "Economics",
+  "Здоров’я": "Health",
+  "Їжа": "Food",
+  "Людина": "People",
+  "Місто": "City",
+  "Медіа": "Media",
+  "Мислення": "Thinking",
+  "Культура": "Culture",
+  "Освіта": "Education",
+  "Технології": "Technology",
+  "Одяг": "Clothes",
+  "Властивості": "Properties",
+  "Погода": "Weather",
+  "Подорожі": "Travel",
+  "Робота": "Work",
+  "Спілкування": "Communication",
+  "Щоденні справи": "Daily routines",
+  "Орієнтування": "Directions",
+  "Природа": "Nature",
+  "Стосунки": "Relationships",
+  "Спорт": "Sport",
+  "Тварини": "Animals",
+  "Транспорт": "Transport",
+  "Час": "Time",
+  "Покупки": "Shopping",
+  "Числа": "Numbers",
+  "Суспільство": "Society",
+  "Особистість": "Personality"
+};
+export const topicLabel = name => englishTopicNames[canonicalTopicName(name)] || name;

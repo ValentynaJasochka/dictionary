@@ -1,3 +1,4 @@
+import { languageSettings } from './config/languages';
 import { fireEvent, render, screen, within } from '@testing-library/react';
 import '@testing-library/jest-dom';
 import { App } from './App';
@@ -472,34 +473,34 @@ test('separates travel and leisure and keeps hotel as the only intentional share
 
 test('mobile selects share topic and level selection with the desktop navigation', () => {
   render(<App />);
-  fireEvent.change(screen.getByLabelText('Тема', { selector: 'select' }), { target: { value: 'Їжа' } });
-  fireEvent.change(screen.getByLabelText('Рівень', { selector: 'select' }), { target: { value: 'B1' } });
+  fireEvent.change(screen.getByLabelText('Topic', { selector: 'select' }), { target: { value: 'Їжа' } });
+  fireEvent.change(screen.getByLabelText('Level', { selector: 'select' }), { target: { value: 'B1' } });
   const folder = ENGLISH_TOPICS.find(topic => topic.name === 'Їжа').folders.find(folder => folder.name === 'B1');
   expect(screen.getByText(folder.words[0].word)).toBeTruthy();
   expect(within(screen.getByLabelText('Levels and folders')).getByRole('button', { name: 'B1', exact: true }).getAttribute('aria-pressed')).toBe('true');
-  fireEvent.change(screen.getByLabelText('Тема', { selector: 'select' }), { target: { value: 'Тварини' } });
-  expect(screen.getByLabelText('Рівень', { selector: 'select' }).value).toBe('B1');
-  expect(screen.getByRole('progressbar', { name: 'Позиція в наборі' }).getAttribute('aria-valuenow')).toBe('1');
+  fireEvent.change(screen.getByLabelText('Topic', { selector: 'select' }), { target: { value: 'Тварини' } });
+  expect(screen.getByLabelText('Level', { selector: 'select' }).value).toBe('B1');
+  expect(screen.getByRole('progressbar', { name: 'Position in set' }).getAttribute('aria-valuenow')).toBe('1');
 });
 
-test('shows only Ukrainian-named topics and no language or interview controls', () => {
+test('shows English topic labels and no language or interview controls', () => {
   render(<App />);
   const topics = within(screen.getByLabelText('Topics')).getAllByRole('button');
   expect(topics).toHaveLength(ENGLISH_TOPICS.length);
-  for (const topic of topics) expect(topic.textContent).toMatch(/[А-Яа-яІіЇїЄєҐґ]/);
+  for (const topic of topics) expect(topic.textContent).not.toMatch(/[А-Яа-яІіЇїЄєҐґ]/);
   expect(screen.queryByRole('button', { name: /Polish|Quiz|Додати мову|Ще/ })).toBeNull();
 });
 
 test('cards handle empty and single-item sets and keep long content intact', () => {
   const { rerender } = render(<Cards words={[]} />);
-  expect(screen.queryByRole('progressbar', { name: 'Позиція в наборі' })).toBeNull();
+  expect(screen.queryByRole('progressbar', { name: 'Position in set' })).toBeNull();
   const word = 'a very long expression without a short alternative';
   const translation = 'Довгий переклад '.repeat(20);
   const sentence = 'A long example sentence. '.repeat(30);
   rerender(<Cards words={[{ word, translate: translation, sentence }]} />);
-  expect(screen.getByRole('progressbar', { name: 'Позиція в наборі' }).getAttribute('aria-valuemax')).toBe('1');
-  expect(screen.getByRole('button', { name: 'Попередня картка' }).disabled).toBe(true);
-  expect(screen.getByRole('button', { name: 'Наступна картка' }).disabled).toBe(true);
+  expect(screen.getByRole('progressbar', { name: 'Position in set' }).getAttribute('aria-valuemax')).toBe('1');
+  expect(screen.getByRole('button', { name: 'Previous card' }).disabled).toBe(true);
+  expect(screen.getByRole('button', { name: 'Next card' }).disabled).toBe(true);
   expect(screen.getByText(word)).toBeTruthy();
   const card = screen.getByRole('button', { name: 'Flip flashcard' });
   fireEvent.click(card);
@@ -510,20 +511,20 @@ test('cards handle empty and single-item sets and keep long content intact', () 
 
 test('selects a topic before its level, navigates cards', () => {
   render(<App />);
-  fireEvent.click(within(screen.getByLabelText('Topics')).getByRole('button', { name: 'Їжа', exact: true }));
+  fireEvent.click(within(screen.getByLabelText('Topics')).getByRole('button', { name: 'Food', exact: true }));
   const topic = ENGLISH_TOPICS.find(topic => topic.name === 'Їжа');
   const folder = topic.folders.find(folder => folder.name === 'A1');
   fireEvent.click(within(screen.getByLabelText('Levels and folders')).getByRole('button', { name: 'A1', exact: true }));
   expect(screen.getByText(folder.words[0].word)).toBeTruthy();
-  expect(screen.getByRole('progressbar', { name: 'Позиція в наборі' }).getAttribute('aria-valuenow')).toBe('1');
-  fireEvent.click(screen.getByRole('button', { name: 'Наступна картка' }));
+  expect(screen.getByRole('progressbar', { name: 'Position in set' }).getAttribute('aria-valuenow')).toBe('1');
+  fireEvent.click(screen.getByRole('button', { name: 'Next card' }));
   expect(screen.getByText(folder.words[1].word)).toBeTruthy();
 });
 
 test('shares topic and level selection with desktop and supports keyboard flipping', () => {
   render(<App />);
   const topics = screen.getByLabelText('Topics');
-  fireEvent.click(within(topics).getByRole('button', { name: 'Їжа', exact: true }));
+  fireEvent.click(within(topics).getByRole('button', { name: 'Food', exact: true }));
   const levels = screen.getByLabelText('Levels and folders');
   const lastLevel = within(levels).getAllByRole('button').slice(-1)[0];
   fireEvent.click(lastLevel);
@@ -534,6 +535,14 @@ test('shares topic and level selection with desktop and supports keyboard flippi
   expect(card.getAttribute('aria-pressed')).toBe('true');
   fireEvent.keyDown(card, { key: ' ' });
   expect(card.getAttribute('aria-pressed')).toBe('false');
-  fireEvent.click(within(topics).getByRole('button', { name: 'Граматика', exact: true }));
+  fireEvent.click(within(topics).getByRole('button', { name: 'Grammar', exact: true }));
   expect(within(screen.getByLabelText('Levels and folders')).getByRole('button', { name: lastLevel.getAttribute('aria-label'), exact: true }).getAttribute('aria-pressed')).toBe('true');
+});
+
+test('keeps interface, learning and translation languages independent', () => {
+  expect(languageSettings).toEqual({ interfaceLanguage: 'en', learningLanguage: 'en', translationLanguage: 'uk' });
+  render(<App />);
+  expect(document.documentElement.lang).toBe('en');
+  const select = screen.getByLabelText('Topic', { selector: 'select' });
+  expect(within(select).getByRole('option', { name: 'Food', hidden: true })).toHaveValue('Їжа');
 });

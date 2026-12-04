@@ -1,9 +1,12 @@
+import { languageSettings } from '../config/languages';
 import { useMemo, useRef, useState } from 'react';
-import { Plus } from 'lucide-react';
+
 import { WordEditor } from '../components/Cards/WordEditor';
-import { ActionButton, GroupToolbar } from '../components/Cards/WordEditor.styled';
+import { WordSearch } from '../components/Cards/WordSearch';
+import { createWordSearch } from '../data/wordSearch';
+import { GroupToolbar } from '../components/Cards/WordEditor.styled';
 import { wordGroupKey } from '../hooks/useCustomWords';
-import { topicDescription } from '../data/topicNames';
+
 import { Header } from "../components/Header/Header";
 import { Sidebar } from "../components/Sidebar/Sidebar";
 import { Cards } from "../components/Cards/Cards";
@@ -14,24 +17,43 @@ import {
   MainContent,
   ContentArea,
   PageHeading,
+
   EmptyState
 } from "./DictionaryPage.styled";
 
 const EMPTY_WORDS = [];
+const EMPTY_CUSTOM_WORDS = {};
+const neverHidden = () => false;
 
 export const DictionaryPage = ({
   topics,
   activeWords,
   setActiveWords,
-  customWords = {},
+  customWords = EMPTY_CUSTOM_WORDS,
   onAddWord,
+  isWordHidden = neverHidden,
+  onDeleteWord,
   isWordLearned,
   onSetWordLearned,
 }) => {
   const [isAdding, setIsAdding] = useState(false);
   const [focusWordId, setFocusWordId] = useState(null);
+  const [focusEntry, setFocusEntry] = useState(null);
   const [notice, setNotice] = useState('');
   const addButtonRef = useRef(null);
+  const visibleGroups = useMemo(() => {
+    const groups = new Map();
+    for (const topic of topics) {
+      for (const folder of topic.folders) {
+        const key = wordGroupKey(languageSettings.learningLanguage, topic.name, folder.name);
+        const base = folder.words.filter(entry => !isWordHidden(key, entry));
+        groups.set(key, [...base, ...(customWords[key] || EMPTY_WORDS)]);
+      }
+    }
+    return groups;
+  }, [topics, customWords, isWordHidden]);
+  const search = useMemo(() => createWordSearch(topics, (topic, folder) =>
+    visibleGroups.get(wordGroupKey(languageSettings.learningLanguage, topic.name, folder.name))), [topics, visibleGroups]);
 
   const selectedTopic = topics.find(topic =>
     topic.folders.some(folder => folder.words === activeWords)
@@ -41,21 +63,27 @@ export const DictionaryPage = ({
   ) || selectedTopic?.folders[0];
   const baseWords = selectedFolder?.words || EMPTY_WORDS;
   const isGrammar = baseWords.some(entry => entry.kind === 'grammar');
-  const groupKey = wordGroupKey('en', selectedTopic?.name, selectedFolder?.name);
+  const groupKey = wordGroupKey(languageSettings.learningLanguage, selectedTopic?.name, selectedFolder?.name);
   const addedWords = customWords[groupKey] || EMPTY_WORDS;
-  const displayedWords = useMemo(() => addedWords.length ? [...baseWords, ...addedWords] : baseWords, [baseWords, addedWords]);
-  const resetEditor = () => { setIsAdding(false); setFocusWordId(null); setNotice(''); };
+  const displayedWords = visibleGroups.get(groupKey) || EMPTY_WORDS;
+  const resetEditor = () => { setIsAdding(false); setFocusWordId(null); setFocusEntry(null); setNotice(''); };
   const handleSelectWords = words => { resetEditor(); setActiveWords(words); };
   const cancelAdding = () => {
     setIsAdding(false);
     requestAnimationFrame(() => addButtonRef.current?.focus());
   };
-  const getFolderCount = (topic, folder) => folder.words.length +
-    (customWords[wordGroupKey('en', topic.name, folder.name)] || EMPTY_WORDS).length;
+  const getFolderCount = (topic, folder) =>
+    visibleGroups.get(wordGroupKey(languageSettings.learningLanguage, topic.name, folder.name)).length;
+  const deleteWord = entry => {
+    onDeleteWord(groupKey, entry, addedWords.includes(entry));
+    setFocusWordId(null);
+    setFocusEntry(null);
+    setNotice('Word deleted');
+  };
 
   return (
     <PageWrapper>
-      <Header />
+      <Header addButtonRef={addButtonRef} onAddWord={!isGrammar && selectedFolder ? () => { setNotice(''); setIsAdding(true); } : undefined} />
 
       <Container>
         <Layout>
@@ -69,34 +97,35 @@ export const DictionaryPage = ({
             />
 
             <ContentArea>
-              <PageHeading>
-                <h1>{isGrammar ? 'Граматика у фразах' : 'Навчальні картки'}</h1>
-                <p>{topicDescription(selectedTopic?.name)}</p>
-              </PageHeading>
-              {selectedFolder && !isAdding && <GroupToolbar>
-                <span>{notice ? <span role="status">{notice}</span> : `${selectedTopic.name} · ${selectedFolder.name}`}</span>
-                {!isGrammar && <ActionButton type="button" ref={addButtonRef} onClick={() => { setNotice(''); setIsAdding(true); }}>
-                  <Plus size={16} aria-hidden="true" />Додати слово
-                </ActionButton>}
-              </GroupToolbar>}
+              {isGrammar && <PageHeading><h1>Grammar in phrases</h1></PageHeading>}
+<div hidden={isAdding}>
+                <WordSearch search={search} onSelect={({ folder, entry }) => {
+                  handleSelectWords(folder.words);
+                  setFocusEntry({ entry });
+                }} />
+              </div>
+              {notice && !isAdding && <GroupToolbar><span role="status">{notice}</span></GroupToolbar>}
               {isAdding && <WordEditor
                 key={groupKey} topicName={selectedTopic.name} folderName={selectedFolder.name}
+                findDuplicates={word => search(word, { exact: true })}
                 onCancel={cancelAdding} onSave={fields => {
                   const id = onAddWord(groupKey, fields);
+                  setFocusEntry(null);
                   setFocusWordId(id);
                   setIsAdding(false);
-                  setNotice('Слово додано до цієї групи');
+                  setNotice('Word added to this group');
                 }}
               />}
               {displayedWords.length > 0 && (
                 <div hidden={isAdding}>
                   <Cards key={groupKey} words={displayedWords}
                     topicName={selectedTopic?.name} folderName={selectedFolder?.name}
-                    focusWordId={focusWordId} groupKey={groupKey}
-                    isWordLearned={isWordLearned} onSetWordLearned={onSetWordLearned} />
+                    focusWordId={focusWordId} focusEntry={focusEntry} groupKey={groupKey}
+                    isWordLearned={isWordLearned} onSetWordLearned={onSetWordLearned}
+                    onDeleteWord={onDeleteWord && deleteWord} />
                 </div>
               )}
-              {!isAdding && !displayedWords.length && <EmptyState>У цій групі ще немає слів.</EmptyState>}
+              {!isAdding && !displayedWords.length && <EmptyState>No words in this group yet.</EmptyState>}
             </ContentArea>
           </MainContent>
         </Layout>

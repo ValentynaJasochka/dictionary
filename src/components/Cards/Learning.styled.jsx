@@ -2,7 +2,7 @@ import styled from 'styled-components';
 import { tokens as t } from '../../designTokens';
 
 export const LearningOverview = styled.div`
-  width: 100%; margin-bottom: 20px; min-width: 0;
+  width: 100%; margin-bottom: 8px; min-width: 0;
 `;
 export const LearningGroups = styled.div`
   display: flex; flex-wrap: nowrap; gap: 4px; padding: 4px;
@@ -30,15 +30,35 @@ export const LearningSummary = styled.div`
   }
 `;
 export const LearningAction = styled.div`
-  display: flex; align-items: center; justify-content: space-between;
-  flex-wrap: wrap; gap: 8px 12px; width: 100%; margin-top: 16px;
-  > span { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: ${t.color.accent}; }
+  display: grid; grid-template-columns: minmax(72px, 1fr) minmax(0, 2fr);
+  align-items: stretch; gap: 8px 12px; width: 100%; margin-top: 16px;
+  > span {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    min-height: 44px; padding: 10px 12px; border-radius: ${t.radius.sm};
+    background: ${t.color.panel}; border: 1px solid ${t.color.border};
+    font-size: 13px; font-weight: 500; color: ${t.color.muted};
+    > svg { flex-shrink: 0; }
+  }
+  > div { display: flex; align-items: stretch; gap: 8px; min-width: 0; }
+  > div > button[aria-pressed] { flex: 1; min-width: 0; line-height: 1.4; }
+  > div > button > svg { flex-shrink: 0; }
+  > div:only-child { grid-column: 1 / -1; justify-content: flex-end; }
+  @media (max-width: 380px) {
+    gap: 8px; grid-template-columns: minmax(68px, 0.8fr) minmax(0, 2fr);
+    > span { padding-inline: 8px; }
+    > div > button[aria-pressed] { padding-inline: 8px; gap: 6px; }
+  }
   button {
     display: inline-flex; align-items: center; justify-content: center; gap: 8px;
     min-height: 44px; padding: 10px 14px; border: 1px solid ${t.color.accent};
     border-radius: ${t.radius.sm}; font-size: 13px; font-weight: 500;
     color: ${t.color.accent}; background: ${t.color.active}; cursor: pointer;
     &:hover { background: ${t.color.accent}; color: #fff; }
+    &[aria-expanded] {
+      flex: 0 0 44px; padding: 0; border-color: ${t.color.border}; color: #a52c32;
+      background: ${t.color.surface};
+      &:hover, &[aria-expanded='true'] { background: #fdf0f0; border-color: #a52c32; }
+    }
   }
 `;
 export const LearningEmpty = styled.div`
