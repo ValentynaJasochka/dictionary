@@ -22,7 +22,8 @@
           "sentence": "We buy books at the bookshop.",
           "sentence_translate": "Ми купуємо книжки в книгарні.",
           "рівень": "A1",
-          "тема": "Магазини"
+          "тема": "Магазини",
+          "id": "builtin:3855cb42338fb19fc85462fb9032fe6b"
         },
         {
           "word": "shop",
@@ -30,7 +31,8 @@
           "sentence": "We buy bread at this shop.",
           "sentence_translate": "Ми купуємо хліб у цьому магазині.",
           "рівень": "A1",
-          "тема": "Магазини"
+          "тема": "Магазини",
+          "id": "builtin:5c48dd23744b9633a9eb3ce249b3c94f"
         },
         {
           "word": "store",
@@ -38,7 +40,8 @@
           "sentence": "We buy milk at the store.",
           "sentence_translate": "Ми купуємо молоко в магазині.",
           "рівень": "A1",
-          "тема": "Магазини"
+          "тема": "Магазини",
+          "id": "builtin:cb2aa0e546245ae63d4622286a988e3b"
         },
         {
           "word": "buy",
@@ -46,7 +49,8 @@
           "sentence": "I want to buy a new book.",
           "sentence_translate": "Я хочу купити нову книжку.",
           "рівень": "A1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:b574834fbfa39a7c5fdff8d726e4bf50"
         },
         {
           "word": "go shopping",
@@ -54,7 +58,8 @@
           "sentence": "We go shopping on Saturdays.",
           "sentence_translate": "Ми ходимо за покупками щосуботи.",
           "рівень": "A1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:bccc0c532254d2c7f9be31d01da4dcc4"
         },
         {
           "word": "market",
@@ -62,7 +67,8 @@
           "sentence": "We buy fresh fruit at the market.",
           "sentence_translate": "Ми купуємо свіжі фрукти на ринку.",
           "рівень": "A1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:ffce47cdfecb93a869faef61d0d9a93d"
         },
         {
           "word": "shopping centre",
@@ -70,7 +76,8 @@
           "sentence": "There is a new shopping centre in our town.",
           "sentence_translate": "У нашому місті є новий торговельний центр.",
           "рівень": "A1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:c5f2361aa57af7cb8e4f2babc6d829a4"
         },
         {
           "word": "shopping",
@@ -78,7 +85,8 @@
           "sentence": "I do the shopping with my mum.",
           "sentence_translate": "Я роблю покупки разом із мамою.",
           "рівень": "A1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:3e8bd650430f2cd6e68a9c09ac564806"
         },
         {
           "word": "supermarket",
@@ -86,7 +94,8 @@
           "sentence": "We buy food at the supermarket.",
           "sentence_translate": "Ми купуємо їжу в супермаркеті.",
           "рівень": "A1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:133cf574891cf17b7c3a2a8b0de0d709"
         }
       ]
     },
@@ -99,7 +108,8 @@
           "sentence": "This book is cheap, but it is very good.",
           "sentence_translate": "Ця книжка недорога, але дуже хороша.",
           "рівень": "A2",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:f8bbb7d52db7798056ffbc7555c80869"
         },
         {
           "word": "expensive",
@@ -107,7 +117,8 @@
           "sentence": "This watch is too expensive for me.",
           "sentence_translate": "Цей годинник для мене занадто дорогий.",
           "рівень": "A2",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:8ea56995ebd7bfa632fb679e91e84aca"
         },
         {
           "word": "sell",
@@ -115,7 +126,8 @@
           "sentence": "They sell fresh fruit at the market.",
           "sentence_translate": "На ринку вони продають свіжі фрукти.",
           "рівень": "A2",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:fe1d8f7af2e511f97cadf0c9d93954bf"
         }
       ]
     },
@@ -128,7 +140,8 @@
           "sentence": "I cannot afford to buy a new laptop yet.",
           "sentence_translate": "Я ще не можу дозволити собі купити новий ноутбук.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:859fb8770554dbe34969483dbe994ee8"
         },
         {
           "word": "bargain",
@@ -136,7 +149,8 @@
           "sentence": "This jacket was a real bargain in the sale.",
           "sentence_translate": "Ця куртка була справді вигідною покупкою на розпродажі.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:941f2ee71e06cb3b993e08b66f1a6156"
         },
         {
           "word": "bill",
@@ -144,7 +158,8 @@
           "sentence": "Could we have the bill, please?",
           "sentence_translate": "Можна нам рахунок, будь ласка?",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:c1014f343190b45a8bf09355fc5b3026"
         },
         {
           "word": "bookstore",
@@ -152,7 +167,8 @@
           "sentence": "We found a useful travel guide in the bookstore.",
           "sentence_translate": "Ми знайшли корисний путівник у книгарні.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:c6fb1b225763222029820c4992b1190a"
         },
         {
           "word": "buyer",
@@ -160,7 +176,8 @@
           "sentence": "The buyer asked several questions about the car.",
           "sentence_translate": "Покупець поставив кілька запитань про автомобіль.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:28da425e052d8757beac734a3cc7cbc7"
         },
         {
           "word": "change",
@@ -168,7 +185,8 @@
           "sentence": "The shop assistant gave me the wrong change.",
           "sentence_translate": "Продавець дав мені неправильну решту.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:1c57b50d2c505615a823f06cc9d7f019"
         },
         {
           "word": "changing room",
@@ -176,7 +194,8 @@
           "sentence": "You can try on the jacket in the changing room.",
           "sentence_translate": "Ти можеш приміряти куртку в примірочній.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:e3c9b037393db95661dc82f3bd48ad9c"
         },
         {
           "word": "charge",
@@ -184,7 +203,8 @@
           "sentence": "The hotel charges extra for breakfast.",
           "sentence_translate": "Готель стягує додаткову плату за сніданок.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:00409536aee904a1c1ba59328774c4cf"
         },
         {
           "word": "checkout",
@@ -192,7 +212,8 @@
           "sentence": "There was a long queue at the checkout.",
           "sentence_translate": "Біля каси була довга черга.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:3eafb3b832483d371833d2da78a9d2e9"
         },
         {
           "word": "cost",
@@ -200,7 +221,8 @@
           "sentence": "The cost of the trip includes accommodation.",
           "sentence_translate": "У вартість поїздки входить проживання.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:9d4e3af87b924eeef2cf5288d5a5d41a"
         },
         {
           "word": "customer",
@@ -208,7 +230,8 @@
           "sentence": "The assistant helped a customer choose a new phone.",
           "sentence_translate": "Продавець допоміг покупцеві вибрати новий телефон.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:fede46805c3b14f23f21848fe749e2f8"
         },
         {
           "word": "deliver",
@@ -216,7 +239,8 @@
           "sentence": "The shop will deliver the furniture on Friday.",
           "sentence_translate": "Магазин доставить меблі в п’ятницю.",
           "рівень": "B1",
-          "тема": "Послуги"
+          "тема": "Послуги",
+          "id": "builtin:e45d6625b049ee823e964e765551fd0d"
         },
         {
           "word": "delivery",
@@ -224,7 +248,8 @@
           "sentence": "Delivery is free for orders over fifty pounds.",
           "sentence_translate": "Для замовлень на суму понад п’ятдесят фунтів доставка безкоштовна.",
           "рівень": "B1",
-          "тема": "Послуги"
+          "тема": "Послуги",
+          "id": "builtin:34e43477f45333a84bfecbf2d27a89af"
         },
         {
           "word": "department store",
@@ -232,7 +257,8 @@
           "sentence": "The department store sells everything from clothes to furniture.",
           "sentence_translate": "Універмаг продає все — від одягу до меблів.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:4cecbc86f8448956a3b22968d609ac1d"
         },
         {
           "word": "discount",
@@ -240,7 +266,8 @@
           "sentence": "Students can get a discount on museum tickets.",
           "sentence_translate": "Студенти можуть отримати знижку на квитки до музею.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:d8dae5bb6ae82a4e5a32bc21fbd7d155"
         },
         {
           "word": "drugstore",
@@ -248,7 +275,8 @@
           "sentence": "We stopped at a drugstore to buy some shampoo.",
           "sentence_translate": "Ми зайшли до аптеки-магазину, щоб купити шампунь.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:327c3b028aa57a5d8fa854bd0ea27060"
         },
         {
           "word": "duty-free",
@@ -256,7 +284,8 @@
           "sentence": "We bought some perfume at the duty-free shop.",
           "sentence_translate": "Ми купили парфуми в магазині безмитної торгівлі.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:9f7abf4b7988d9921416ff540ddb0a32"
         },
         {
           "word": "for sale",
@@ -264,7 +293,8 @@
           "sentence": "The house next door is for sale.",
           "sentence_translate": "Сусідній будинок продається.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:c8819bb906bef109323942a43279cce7"
         },
         {
           "word": "goods",
@@ -272,7 +302,8 @@
           "sentence": "The shop sells household goods and electrical equipment.",
           "sentence_translate": "Магазин продає побутові товари й електрообладнання.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:dd7220c13acbde108a0d20a6eb215b6d"
         },
         {
           "word": "grocery store",
@@ -280,7 +311,8 @@
           "sentence": "There is a grocery store opposite our apartment building.",
           "sentence_translate": "Навпроти нашого багатоквартирного будинку є продуктовий магазин.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:9764665d2cd4ce49f897c3a6c4fd1e4b"
         },
         {
           "word": "half-price",
@@ -288,7 +320,8 @@
           "sentence": "I bought a half-price ticket for the concert.",
           "sentence_translate": "Я купив квиток на концерт за пів ціни.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:d3da4ab4e91a34bbff3cf24c88b31288"
         },
         {
           "word": "inexpensive",
@@ -296,7 +329,8 @@
           "sentence": "We found an inexpensive restaurant near the station.",
           "sentence_translate": "Ми знайшли недорогий ресторан біля вокзалу.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:5473a2d6ed0fed0dfd3444eea0dcc897"
         },
         {
           "word": "mall",
@@ -304,7 +338,8 @@
           "sentence": "The mall has a cinema and several restaurants.",
           "sentence_translate": "У торговельному центрі є кінотеатр і кілька ресторанів.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:bc5ab15c8a89198a1e33246262918504"
         },
         {
           "word": "on sale",
@@ -312,7 +347,8 @@
           "sentence": "Tickets for the concert go on sale next week.",
           "sentence_translate": "Квитки на концерт надійдуть у продаж наступного тижня.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:8f6e01c3fcf9538bb8413dbe6e395f61"
         },
         {
           "word": "order",
@@ -320,7 +356,8 @@
           "sentence": "We ordered a meal before the concert began.",
           "sentence_translate": "Ми замовили їжу перед початком концерту.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:40569a19effe5a45c83af99938fd4d54"
         },
         {
           "word": "price",
@@ -328,7 +365,8 @@
           "sentence": "The price includes breakfast and use of the swimming pool.",
           "sentence_translate": "У ціну входять сніданок і користування басейном.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:20dd8d3bff793b6011888e43b289e0b1"
         },
         {
           "word": "product",
@@ -336,7 +374,8 @@
           "sentence": "This product is made from recycled plastic.",
           "sentence_translate": "Цей виріб зроблений із переробленого пластику.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:0932984e15c0931734a4fe40c79ca304"
         },
         {
           "word": "range",
@@ -344,7 +383,8 @@
           "sentence": "The shop offers a wide range of walking boots.",
           "sentence_translate": "Магазин пропонує широкий асортимент туристичних черевиків.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:221017a8febab0738dd4033a7e7d3773"
         },
         {
           "word": "receipt",
@@ -352,7 +392,8 @@
           "sentence": "Keep the receipt in case you need to return the jacket.",
           "sentence_translate": "Збережи чек на випадок, якщо потрібно буде повернути куртку.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:5493dbb17632132af6879eecd380c277"
         },
         {
           "word": "reduced",
@@ -360,7 +401,8 @@
           "sentence": "Students can buy tickets at a reduced price.",
           "sentence_translate": "Студенти можуть купити квитки за зниженою ціною.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:29966bfba505f42b8b193a5ce47dc788"
         },
         {
           "word": "refund",
@@ -368,7 +410,8 @@
           "sentence": "I asked for a refund because the headphones were broken.",
           "sentence_translate": "Я попросив повернути гроші, бо навушники були зламані.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:1940fc0128448c2e32e452ee6836c512"
         },
         {
           "word": "repair",
@@ -376,7 +419,8 @@
           "sentence": "The repairs took longer than we expected.",
           "sentence_translate": "Ремонт тривав довше, ніж ми очікували.",
           "рівень": "B1",
-          "тема": "Послуги"
+          "тема": "Послуги",
+          "id": "builtin:dac779c8e81b58e0f6d4646c9ce3f8a7"
         },
         {
           "word": "sale",
@@ -384,7 +428,8 @@
           "sentence": "I bought the jacket in the winter sale.",
           "sentence_translate": "Я купив куртку на зимовому розпродажі.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:4acafba6a49a2652b2dc9a472829dbb9"
         },
         {
           "word": "second-hand",
@@ -392,7 +437,8 @@
           "sentence": "We bought a second-hand bicycle in good condition.",
           "sentence_translate": "Ми купили вживаний велосипед у доброму стані.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:e9a5fdf2c10c3784ebe69d95fca38cf7"
         },
         {
           "word": "shopper",
@@ -400,7 +446,8 @@
           "sentence": "The shopping centre was full of shoppers before the holiday.",
           "sentence_translate": "Перед святом торговельний центр був повний покупців.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:d8754179eb6eebf6abf0352bffd1e202"
         },
         {
           "word": "stall",
@@ -408,7 +455,8 @@
           "sentence": "She bought fresh fruit from a market stall.",
           "sentence_translate": "Вона купила свіжі фрукти в торговельній ятці на ринку.",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:363b0f7f9a299a0d96748b08713bdebc"
         },
         {
           "word": "tip",
@@ -416,7 +464,8 @@
           "sentence": "We left a tip because the service was excellent.",
           "sentence_translate": "Ми залишили чайові, бо обслуговування було відмінним.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:9997ff529bd2ad0c16958de3fdf26c90"
         },
         {
           "word": "try on",
@@ -424,7 +473,8 @@
           "sentence": "Can I try on this jacket in a larger size?",
           "sentence_translate": "Можна приміряти цю куртку більшого розміру?",
           "рівень": "B1",
-          "тема": "Покупки"
+          "тема": "Покупки",
+          "id": "builtin:fe3ff158eb4fff4995a59868f232a0a3"
         },
         {
           "word": "value",
@@ -432,7 +482,8 @@
           "sentence": "The hotel offers good value for money.",
           "sentence_translate": "Готель пропонує гарне співвідношення ціни та якості.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:1302cff471f2449433bacc95371637cb"
         },
         {
           "word": "opening hours",
@@ -440,7 +491,8 @@
           "sentence": "Check the opening hours before visiting the museum.",
           "sentence_translate": "Перевір години роботи, перш ніж відвідувати музей.",
           "рівень": "B1",
-          "тема": "Час"
+          "тема": "Час",
+          "id": "builtin:4d0d47a2db9f5b6da44126c53cc2cc91"
         },
         {
           "word": "attractive",
@@ -448,7 +500,8 @@
           "sentence": "The hotel offers attractive prices in winter.",
           "sentence_translate": "Узимку готель пропонує привабливі ціни.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:45c896007f578bbb920e3a5b8f0eb11a"
         },
         {
           "word": "free",
@@ -456,7 +509,8 @@
           "sentence": "Entry to the museum is free on Sundays.",
           "sentence_translate": "У неділю вхід до музею безкоштовний.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:af05aea045c70b6260b41c801df742f5"
         },
         {
           "word": "worth",
@@ -464,7 +518,8 @@
           "sentence": "The museum is definitely worth visiting.",
           "sentence_translate": "Музей безумовно варто відвідати.",
           "рівень": "B1",
-          "тема": "Оцінка і значення"
+          "тема": "Оцінка і значення",
+          "id": "builtin:a5e10eb203e148f15b608074f0a19f60"
         },
         {
           "word": "collect",
@@ -472,7 +527,8 @@
           "sentence": "I need to collect my parcel from the post office.",
           "sentence_translate": "Мені потрібно забрати посилку з пошти.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:df5c684007cbbb420f7093295207ada5"
         }
       ]
     }

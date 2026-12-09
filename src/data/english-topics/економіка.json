@@ -16,7 +16,8 @@
           "sentence": "I am saving money for a new bicycle.",
           "sentence_translate": "Я відкладаю гроші на новий велосипед.",
           "рівень": "A2",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:8fc38b1f7fdd12c90f2afe0128545bfc"
         },
         {
           "word": "save",
@@ -24,7 +25,8 @@
           "sentence": "I save a little money every week.",
           "sentence_translate": "Я заощаджую трохи грошей щотижня.",
           "рівень": "A2",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:2e5309da53d72f5c1c4dd436a1f7dbaf"
         },
         {
           "word": "business",
@@ -32,7 +34,8 @@
           "sentence": "My parents run a small business.",
           "sentence_translate": "Мої батьки ведуть невеликий бізнес.",
           "рівень": "A2",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:f4d18f6b7d78950b34afed6048af6404"
         }
       ]
     },
@@ -45,7 +48,8 @@
           "sentence": "I opened a bank account last month.",
           "sentence_translate": "Минулого місяця я відкрив банківський рахунок.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:a101cf9dcb0201f79d878897ffc32cb8"
         },
         {
           "word": "bank account",
@@ -53,7 +57,8 @@
           "sentence": "I opened a bank account when I started my first job.",
           "sentence_translate": "Я відкрив банківський рахунок, коли почав працювати на своїй першій роботі.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:58b908b6ba5923a8cfdf6d4465199228"
         },
         {
           "word": "banking",
@@ -61,7 +66,8 @@
           "sentence": "Online banking allows you to check your balance at home.",
           "sentence_translate": "Онлайн-банкінг дозволяє перевіряти залишок на рахунку вдома.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:437c0174651b5525486f7676020287c6"
         },
         {
           "word": "card",
@@ -69,7 +75,8 @@
           "sentence": "Can I pay by card, or do I need cash?",
           "sentence_translate": "Можна заплатити карткою, чи потрібна готівка?",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:aff131db255eef422b12b54391424af1"
         },
         {
           "word": "cash",
@@ -77,7 +84,8 @@
           "sentence": "The market stall only accepts cash.",
           "sentence_translate": "Ця торговельна ятка приймає лише готівку.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:bf81467d05798ba8a1d7b2887dcba603"
         },
         {
           "word": "cash machine",
@@ -85,7 +93,8 @@
           "sentence": "There is a cash machine outside the bank.",
           "sentence_translate": "Біля банку є банкомат.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:f62041d70e08b8a11865ec328121c2b9"
         },
         {
           "word": "cashpoint",
@@ -93,7 +102,8 @@
           "sentence": "I need to find a cashpoint before we go to the market.",
           "sentence_translate": "Мені потрібно знайти банкомат, перш ніж ми підемо на ринок.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:805caa9206af130bcf194711e8584717"
         },
         {
           "word": "cent",
@@ -101,7 +111,8 @@
           "sentence": "The postcard costs fifty cents.",
           "sentence_translate": "Листівка коштує п’ятдесят центів.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:dcd758b01c69a9336f30fc63f17a87c0"
         },
         {
           "word": "cheque",
@@ -109,7 +120,8 @@
           "sentence": "He paid for the repairs by cheque.",
           "sentence_translate": "Він оплатив ремонт чеком.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:3c8963292bee262c3c433f4e7d8b1c27"
         },
         {
           "word": "coin",
@@ -117,7 +129,8 @@
           "sentence": "He put a coin into the ticket machine.",
           "sentence_translate": "Він опустив монету в квитковий автомат.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:3785b25fdaebdb48cc48a87989072622"
         },
         {
           "word": "credit",
@@ -125,7 +138,8 @@
           "sentence": "I need to add more credit to my phone.",
           "sentence_translate": "Мені потрібно поповнити рахунок телефона.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:ab67893e99c3413199d1994e5fecdb80"
         },
         {
           "word": "credit card",
@@ -133,7 +147,8 @@
           "sentence": "You can pay for the booking with a credit card.",
           "sentence_translate": "Ти можеш оплатити бронювання кредитною карткою.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:f6b32fe5bdb8b0ab4298610c5c7e10b7"
         },
         {
           "word": "currency",
@@ -141,7 +156,8 @@
           "sentence": "You can exchange foreign currency at the airport.",
           "sentence_translate": "В аеропорту можна обміняти іноземну валюту.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:10d980ed8a64f12de4b97676bdf6a893"
         },
         {
           "word": "deposit",
@@ -149,7 +165,8 @@
           "sentence": "We paid a deposit to reserve the holiday cottage.",
           "sentence_translate": "Ми внесли завдаток, щоб забронювати будиночок для відпочинку.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:12ffc87ff3a071c2d28d18bc416b8830"
         },
         {
           "word": "dollar",
@@ -157,7 +174,8 @@
           "sentence": "The entrance ticket costs fifteen dollars.",
           "sentence_translate": "Вхідний квиток коштує п’ятнадцять доларів.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:3fceaa815911bb1460333eabca323c84"
         },
         {
           "word": "earn",
@@ -165,7 +183,8 @@
           "sentence": "He earns extra money by giving music lessons.",
           "sentence_translate": "Він заробляє додаткові гроші, даючи уроки музики.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:ade026b30a113277a26bb7aa6dd7978d"
         },
         {
           "word": "euro",
@@ -173,7 +192,8 @@
           "sentence": "The entrance ticket costs twelve euros.",
           "sentence_translate": "Вхідний квиток коштує дванадцять євро.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:5801f8b148d1bce512d30347bb819309"
         },
         {
           "word": "exchange",
@@ -181,7 +201,8 @@
           "sentence": "You can exchange foreign currency at the bank.",
           "sentence_translate": "У банку можна обміняти іноземну валюту.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:7483af1b8d298a2140cc31bc61b8638c"
         },
         {
           "word": "exchange rate",
@@ -189,7 +210,8 @@
           "sentence": "Check the exchange rate before changing your money.",
           "sentence_translate": "Перевір обмінний курс, перш ніж міняти гроші.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:c411d705be7a6596add652cc12c3ee17"
         },
         {
           "word": "fee",
@@ -197,7 +219,8 @@
           "sentence": "The course fee includes all the learning materials.",
           "sentence_translate": "У плату за курс входять усі навчальні матеріали.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:eb65913a29f1ea1ec0a6c40aee9d1948"
         },
         {
           "word": "financial",
@@ -205,7 +228,8 @@
           "sentence": "Students can apply for financial support.",
           "sentence_translate": "Студенти можуть подати заявку на фінансову підтримку.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:6f8d3d1195221753a5ad23bd7f642268"
         },
         {
           "word": "grant",
@@ -213,7 +237,8 @@
           "sentence": "She received a grant to continue her studies.",
           "sentence_translate": "Вона отримала грант на продовження навчання.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:26adec6a812ea7a405dc5bfa02d5a0cb"
         },
         {
           "word": "loan",
@@ -221,7 +246,8 @@
           "sentence": "She took out a loan to start her business.",
           "sentence_translate": "Вона взяла кредит, щоб відкрити власну справу.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:8e4ef631d6137fc35aad0a665d387f70"
         },
         {
           "word": "owe",
@@ -229,7 +255,8 @@
           "sentence": "I still owe you ten pounds for the tickets.",
           "sentence_translate": "Я досі винен тобі десять фунтів за квитки.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:0d955ae9eeeb5a16005752689c4a5cde"
         },
         {
           "word": "pay",
@@ -237,7 +264,8 @@
           "sentence": "You can pay for the tickets by card.",
           "sentence_translate": "Ти можеш оплатити квитки карткою.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:7952055373cbf9a1fed8ba03dd8b62d0"
         },
         {
           "word": "pence",
@@ -245,7 +273,8 @@
           "sentence": "The postcard costs fifty pence.",
           "sentence_translate": "Листівка коштує п’ятдесят пенсів.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:2a04d9cc3e7b5768207614d82323e3d9"
         },
         {
           "word": "penny",
@@ -253,7 +282,8 @@
           "sentence": "I found a penny on the pavement.",
           "sentence_translate": "Я знайшов пенні на тротуарі.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:18d520e4bb1ca15f28f77fe2666c5f4f"
         },
         {
           "word": "pocket money",
@@ -261,7 +291,8 @@
           "sentence": "She saves some of her pocket money every week.",
           "sentence_translate": "Вона щотижня відкладає частину кишенькових грошей.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:3cb3658ffd0e278487fe946c7932338f"
         },
         {
           "word": "pound (£)",
@@ -269,7 +300,8 @@
           "sentence": "The ticket costs twenty pounds.",
           "sentence_translate": "Квиток коштує двадцять фунтів стерлінгів.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:7169f5d450e140c3449282f296a44d3f"
         },
         {
           "word": "salary",
@@ -277,7 +309,8 @@
           "sentence": "The job offers a good salary and flexible hours.",
           "sentence_translate": "Робота передбачає добру зарплату й гнучкий графік.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:f30a772ef4a6aa12f12858725493e58b"
         },
         {
           "word": "sum",
@@ -285,7 +318,8 @@
           "sentence": "They donated a large sum of money to the charity.",
           "sentence_translate": "Вони пожертвували велику суму грошей благодійній організації.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:3cc80574aa3f196fcdbf84f6b11baa5a"
         },
         {
           "word": "tax",
@@ -293,7 +327,8 @@
           "sentence": "The price includes all local taxes.",
           "sentence_translate": "У ціну входять усі місцеві податки.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:2fb74b54cf7b4fee695a042554c47f97"
         },
         {
           "word": "transfer",
@@ -301,7 +336,8 @@
           "sentence": "You can transfer money using the banking app.",
           "sentence_translate": "Ти можеш переказувати гроші через банківський застосунок.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:04fe6b3f3bddbbbe90350a364a6f2c8f"
         },
         {
           "word": "wage(s)",
@@ -309,7 +345,8 @@
           "sentence": "He saves part of his wages every month.",
           "sentence_translate": "Він щомісяця відкладає частину заробітку.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:8974e326dec295693a77fbaeec53c86d"
         },
         {
           "word": "advert",
@@ -317,7 +354,8 @@
           "sentence": "I saw an ad for a new language course.",
           "sentence_translate": "Я побачив рекламу нового мовного курсу.",
           "рівень": "B1",
-          "тема": "Реклама"
+          "тема": "Реклама",
+          "id": "builtin:cc87ecba60c185f3699764c9cdd98de2"
         },
         {
           "word": "advertise",
@@ -325,7 +363,8 @@
           "sentence": "They advertise their products on the internet.",
           "sentence_translate": "Вони рекламують свою продукцію в інтернеті.",
           "рівень": "B1",
-          "тема": "Реклама"
+          "тема": "Реклама",
+          "id": "builtin:40ed5e0eaec6980ec22a368bab46e038"
         },
         {
           "word": "logo",
@@ -333,7 +372,8 @@
           "sentence": "The company has changed the logo on its website.",
           "sentence_translate": "Компанія змінила логотип на своєму сайті.",
           "рівень": "B1",
-          "тема": "Реклама"
+          "тема": "Реклама",
+          "id": "builtin:6032a786cc46cbf015183c0f4e15c24e"
         },
         {
           "word": "company",
@@ -341,7 +381,8 @@
           "sentence": "She works for a company that designs websites.",
           "sentence_translate": "Вона працює в компанії, яка розробляє вебсайти.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:79c9f63c7e74c1264e554c78c0b30a19"
         },
         {
           "word": "contract",
@@ -349,7 +390,8 @@
           "sentence": "Read the contract carefully before you sign it.",
           "sentence_translate": "Уважно прочитай договір, перш ніж підписувати його.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:7dfb7708cfd2bd0966310c6f2ac61113"
         },
         {
           "word": "demand",
@@ -357,7 +399,8 @@
           "sentence": "There is a high demand for English classes in our town.",
           "sentence_translate": "У нашому місті великий попит на заняття з англійської.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:b9ad452c5de128fe3b63d75d188edb5f"
         },
         {
           "word": "department",
@@ -365,7 +408,8 @@
           "sentence": "She works in the sales department of a large company.",
           "sentence_translate": "Вона працює у відділі продажів великої компанії.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:4887e37c79f2bbe8de3109aa131a7b91"
         },
         {
           "word": "firm",
@@ -373,7 +417,8 @@
           "sentence": "She works for a small firm that designs furniture.",
           "sentence_translate": "Вона працює в невеликій фірмі, яка проєктує меблі.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:4e377dbaccd11bd018898901620f8cb8"
         },
         {
           "word": "industry",
@@ -381,7 +426,8 @@
           "sentence": "Tourism is an important industry in this region.",
           "sentence_translate": "Туризм — важлива галузь у цьому регіоні.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:dc6c8036f73ee9a8b99d7fcfc0b167a8"
         },
         {
           "word": "on business",
@@ -389,7 +435,8 @@
           "sentence": "She is travelling to Berlin on business.",
           "sentence_translate": "Вона їде до Берліна у відрядження.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:42935f47c0b32311f9cb6933174ed0a3"
         },
         {
           "word": "produce",
@@ -397,7 +444,8 @@
           "sentence": "The factory produces furniture from local wood.",
           "sentence_translate": "Фабрика виготовляє меблі з місцевої деревини.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:cb4717b6e3ba14a1c11d2c6c7d1f66df"
         },
         {
           "word": "production",
@@ -405,7 +453,8 @@
           "sentence": "The company plans to increase production next year.",
           "sentence_translate": "Компанія планує збільшити виробництво наступного року.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:5a8e3a87d7aeaf7edc916de1f4dbf892"
         },
         {
           "word": "promote",
@@ -413,7 +462,8 @@
           "sentence": "The company promoted her to manager.",
           "sentence_translate": "Компанія підвищила її до посади керівниці.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:a5de49289967677e5830d7dd0f80f895"
         },
         {
           "word": "set up",
@@ -421,7 +471,8 @@
           "sentence": "She set up a small business selling handmade jewellery.",
           "sentence_translate": "Вона заснувала невелику справу з продажу прикрас ручної роботи.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:ad77064c5666d64607372db945fcae53"
         },
         {
           "word": "supply",
@@ -429,7 +480,8 @@
           "sentence": "The farm supplies fresh milk to local shops.",
           "sentence_translate": "Ферма постачає свіже молоко до місцевих магазинів.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:8009f90f15493c68595fbd5161384993"
         },
         {
           "word": "trade",
@@ -437,7 +489,8 @@
           "sentence": "The port plays an important role in international trade.",
           "sentence_translate": "Порт відіграє важливу роль у міжнародній торгівлі.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:559880a9f52e797830178e643f31c493"
         },
         {
           "word": "run a business",
@@ -445,7 +498,8 @@
           "sentence": "Her family runs a small guest-house near the beach.",
           "sentence_translate": "Її родина керує маленьким гостьовим будинком біля пляжу.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:aac5cb99e73ff207fff84fa3a9f4438c"
         },
         {
           "word": "rise",
@@ -453,7 +507,8 @@
           "sentence": "The price of fuel has risen this month.",
           "sentence_translate": "Ціна на пальне цього місяця зросла.",
           "рівень": "B1",
-          "тема": "Зміни"
+          "тема": "Зміни",
+          "id": "builtin:79b93ad0778112443313fc35ec146a9b"
         }
       ]
     }

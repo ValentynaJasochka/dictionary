@@ -3,6 +3,7 @@ import { tokens as t } from '../designTokens';
 
 export const PageWrapper = styled.div`
   min-height: 100dvh;
+  padding-inline: var(--safe-left, 0px) var(--safe-right, 0px);
   background: ${t.color.background};
 `;
 export const Container = styled.div`
@@ -16,10 +17,10 @@ export const MainContent = styled.main`
 export const ContentArea = styled.section`
   flex: 1;
   min-width: 0;
-  padding: 20px clamp(24px, 4vw, 64px);
-  @media (max-width: 1023px) { padding: 16px ${t.space.xl}; }
+  padding: 20px clamp(24px, 4vw, 64px) max(20px, var(--safe-bottom, 0px));
+  @media (max-width: 1023px) { padding: 16px ${t.space.xl} max(16px, var(--safe-bottom, 0px)); }
   @media (max-width: 767px) {
-    padding: 8px max(16px, env(safe-area-inset-right)) max(32px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+    padding: 8px 16px max(32px, var(--safe-bottom, 0px));
   }
 `;
 export const PageHeading = styled.div`

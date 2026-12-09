@@ -1,3 +1,4 @@
+import { AndroidRuntime } from './mobile/AndroidRuntime';
 import { languageSettings } from './config/languages';
 import { useEffect, useState } from 'react';
 import { ENGLISH_TOPICS } from './data/english-topics';
@@ -17,6 +18,7 @@ export const App = () => {
   return (
     <>
       <GlobalStyle />
+      <AndroidRuntime />
       <DictionaryPage
         topics={ENGLISH_TOPICS}
         activeWords={activeWords}
@@ -24,9 +26,9 @@ export const App = () => {
         customWords={customWords}
         onAddWord={addWord}
         isWordHidden={isWordHidden}
-        onDeleteWord={(groupKey, entry, isCustom) => {
-          if (isCustom) removeWord(groupKey, entry.id);
-          else hideWord(groupKey, entry);
+        onDeleteWord={async (groupKey, entry, isCustom) => {
+          if (isCustom) await removeWord(groupKey, entry.id);
+          else await hideWord(groupKey, entry);
         }}
         isWordLearned={isWordLearned}
         onSetWordLearned={setWordLearned}

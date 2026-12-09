@@ -19,7 +19,8 @@
           "sentence": "There is a small island in the lake.",
           "sentence_translate": "В озері є маленький острів.",
           "рівень": "A1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:2f326ca2792f30bbbf030bffb8de862e"
         },
         {
           "word": "mountain",
@@ -27,7 +28,8 @@
           "sentence": "There is snow on the mountain.",
           "sentence_translate": "На горі є сніг.",
           "рівень": "A1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:8b2b46e06ad0fd54294abdd625f3ddf6"
         },
         {
           "word": "world",
@@ -35,7 +37,8 @@
           "sentence": "I want to travel around the world.",
           "sentence_translate": "Я хочу подорожувати світом.",
           "рівень": "A1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:50990572bf741782a04826b9c07eb418"
         },
         {
           "word": "map",
@@ -43,7 +46,8 @@
           "sentence": "We use a map to find the park.",
           "sentence_translate": "Ми користуємося картою, щоб знайти парк.",
           "рівень": "A1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:ba1d7eb49bd752340e7605bec38b53f3"
         },
         {
           "word": "beach",
@@ -51,7 +55,8 @@
           "sentence": "We go to the beach in summer.",
           "sentence_translate": "Ми ходимо на пляж улітку.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:4b5e2d65dd288a4f095576c9a273a8c9"
         },
         {
           "word": "sand",
@@ -59,7 +64,8 @@
           "sentence": "We play in the sand on the beach.",
           "sentence_translate": "Ми граємося в піску на пляжі.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:9e4ea496fe8054e5ee7883e5dc9f3b9b"
         },
         {
           "word": "sea",
@@ -67,7 +73,8 @@
           "sentence": "The sea is blue today.",
           "sentence_translate": "Сьогодні море синє.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:a4f03689813a03fd58fd8fe440e80f8a"
         },
         {
           "word": "countryside",
@@ -75,7 +82,8 @@
           "sentence": "My grandparents live in the countryside.",
           "sentence_translate": "Мої дідусь і бабуся живуть у сільській місцевості.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:2f8131e25e6216863719561f354971c8"
         },
         {
           "word": "farm",
@@ -83,7 +91,8 @@
           "sentence": "My uncle has a small farm.",
           "sentence_translate": "У мого дядька є маленька ферма.",
           "рівень": "A1",
-          "тема": "Сільське господарство"
+          "тема": "Сільське господарство",
+          "id": "builtin:b9a3f0b286f3f8cbf746983b66f7d47b"
         },
         {
           "word": "field",
@@ -91,7 +100,8 @@
           "sentence": "There are sheep in the field.",
           "sentence_translate": "У полі є вівці.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:3e7c1a1d76b4b3c12978c669e955fce0"
         },
         {
           "word": "forest",
@@ -99,7 +109,8 @@
           "sentence": "We walk in the forest at the weekend.",
           "sentence_translate": "Ми гуляємо в лісі на вихідних.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:ecb0f46caf3fc2146666add29014b28d"
         },
         {
           "word": "ground",
@@ -107,7 +118,8 @@
           "sentence": "The ball is on the ground.",
           "sentence_translate": "М’яч на землі.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:c73d11ff392d1a17a53272c07b6fa240"
         },
         {
           "word": "jungle",
@@ -115,7 +127,8 @@
           "sentence": "Monkeys live in the jungle.",
           "sentence_translate": "Мавпи живуть у джунглях.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:da75346ed831b9f1fd178cc225a5695c"
         },
         {
           "word": "lake",
@@ -123,7 +136,8 @@
           "sentence": "We swim in the lake in summer.",
           "sentence_translate": "Ми плаваємо в озері влітку.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:b9c2e5f7aab4066e5aeeb9c9d0f66533"
         },
         {
           "word": "river",
@@ -131,7 +145,8 @@
           "sentence": "The river flows through our town.",
           "sentence_translate": "Річка тече через наше місто.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:806b12508801dc3660a48c37c7379e15"
         },
         {
           "word": "rock",
@@ -139,7 +154,8 @@
           "sentence": "The lizard is sitting on a rock.",
           "sentence_translate": "Ящірка сидить на камені.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:0e60ef8565bc42d0ce92089e76bd256b"
         },
         {
           "word": "waterfall",
@@ -147,7 +163,8 @@
           "sentence": "We can see a waterfall in the forest.",
           "sentence_translate": "У лісі ми можемо побачити водоспад.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:239b5661cb1a5c65318b6965d407c00a"
         },
         {
           "word": "wave",
@@ -155,7 +172,8 @@
           "sentence": "A big wave hits the boat.",
           "sentence_translate": "Велика хвиля б’є в човен.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:fe4c3630f5c0a95085ee9e2fd38198f3"
         },
         {
           "word": "moon",
@@ -163,7 +181,8 @@
           "sentence": "The moon is bright tonight.",
           "sentence_translate": "Сьогодні вночі місяць яскравий.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:fecbc73dc22e3d8c00e7472b750d3f43"
         },
         {
           "word": "star",
@@ -171,7 +190,8 @@
           "sentence": "I can see a bright star in the sky.",
           "sentence_translate": "Я бачу яскраву зорю на небі.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:06f15044453c43ddd1121ad511317055"
         }
       ]
     },
@@ -184,7 +204,8 @@
           "sentence": "It is very hot in the desert during the day.",
           "sentence_translate": "Удень у пустелі дуже спекотно.",
           "рівень": "A2",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:5f323f88ef505fe004c5efe58bc835df"
         },
         {
           "word": "east",
@@ -192,7 +213,8 @@
           "sentence": "The sun rises in the east.",
           "sentence_translate": "Сонце сходить на сході.",
           "рівень": "A2",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:3cd8853e4487862d1f73d7cbe96ff92b"
         },
         {
           "word": "flag",
@@ -200,7 +222,8 @@
           "sentence": "The Ukrainian flag is blue and yellow.",
           "sentence_translate": "Український прапор синьо-жовтий.",
           "рівень": "A2",
-          "тема": "Країни та символи"
+          "тема": "Країни та символи",
+          "id": "builtin:b786b27ec87955e0eebd8bd9ef7a12fe"
         },
         {
           "word": "hill",
@@ -208,7 +231,8 @@
           "sentence": "We walked to the top of the hill.",
           "sentence_translate": "Ми піднялися на вершину пагорба.",
           "рівень": "A2",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:925665cf1ee5a8469f5e676446444fc6"
         },
         {
           "word": "London",
@@ -216,7 +240,8 @@
           "sentence": "London is the capital of the United Kingdom.",
           "sentence_translate": "Лондон — столиця Сполученого Королівства.",
           "рівень": "A2",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:edcd494683c4552e49f13639de9309df"
         },
         {
           "word": "north",
@@ -224,7 +249,8 @@
           "sentence": "My grandparents live in the north of the country.",
           "sentence_translate": "Мої дідусь і бабуся живуть на півночі країни.",
           "рівень": "A2",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:7f94590c665ba3fb62deb52bb9629e73"
         },
         {
           "word": "ocean",
@@ -232,7 +258,8 @@
           "sentence": "Whales live in the ocean.",
           "sentence_translate": "Кити живуть в океані.",
           "рівень": "A2",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:7774591d09841555add129d6e4409ba8"
         },
         {
           "word": "south",
@@ -240,7 +267,8 @@
           "sentence": "We travelled to the south of the country.",
           "sentence_translate": "Ми поїхали на південь країни.",
           "рівень": "A2",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:1669cf6bef1158b3871f210f74688f5c"
         },
         {
           "word": "west",
@@ -248,7 +276,8 @@
           "sentence": "The sun sets in the west.",
           "sentence_translate": "Сонце сідає на заході.",
           "рівень": "A2",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:9c041751df9d474bb27c061e7e81ffdc"
         },
         {
           "word": "view",
@@ -256,7 +285,8 @@
           "sentence": "There is a beautiful view from our hotel window.",
           "sentence_translate": "З вікна нашого готелю відкривається гарний краєвид.",
           "рівень": "A2",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:6da90bd9ac9bed82d3a7823839479efa"
         },
         {
           "word": "cave",
@@ -264,7 +294,8 @@
           "sentence": "Bats live in this dark cave.",
           "sentence_translate": "У цій темній печері живуть кажани.",
           "рівень": "A2",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:c6162ff1612667bd4732918b21c81746"
         },
         {
           "word": "path",
@@ -272,7 +303,8 @@
           "sentence": "This path leads to the lake.",
           "sentence_translate": "Ця стежка веде до озера.",
           "рівень": "A2",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:1f34ed2feb8056c7e64a93c39355707a"
         },
         {
           "word": "pond",
@@ -280,7 +312,8 @@
           "sentence": "There are frogs in the pond.",
           "sentence_translate": "У ставку є жаби.",
           "рівень": "A2",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:19bcd86f64ce81201930a316b704ecf3"
         },
         {
           "word": "stone",
@@ -288,7 +321,8 @@
           "sentence": "I found a smooth stone by the river.",
           "sentence_translate": "Я знайшов гладкий камінь біля річки.",
           "рівень": "A2",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:0282cdfe99de98d281362498fea79698"
         },
         {
           "word": "stream",
@@ -296,7 +330,8 @@
           "sentence": "A small stream flows through the forest.",
           "sentence_translate": "Через ліс тече маленький струмок.",
           "рівень": "A2",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:1d4529a243c585db18a36597b21d25e9"
         }
       ]
     },
@@ -309,7 +344,8 @@
           "sentence": "My cousin moved to Australia last year.",
           "sentence_translate": "Мій двоюрідний брат переїхав до Австралії минулого року.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:fd9819c4614eb689a25c313719b2ca35"
         },
         {
           "word": "bay",
@@ -317,7 +353,8 @@
           "sentence": "The hotel overlooks a quiet bay.",
           "sentence_translate": "З готелю відкривається вид на тиху затоку.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:341d64df959a85c6b07c7d54c9d2c49d"
         },
         {
           "word": "border",
@@ -325,7 +362,8 @@
           "sentence": "We crossed the border early in the morning.",
           "sentence_translate": "Ми перетнули кордон рано-вранці.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:f966a91e2187d33ed20b1cfaae3223cb"
         },
         {
           "word": "canal",
@@ -333,7 +371,8 @@
           "sentence": "We walked along the canal and watched the boats.",
           "sentence_translate": "Ми гуляли вздовж каналу й спостерігали за човнами.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:2c893581124dfb238f8e6d9807f0db2d"
         },
         {
           "word": "cliff",
@@ -341,7 +380,8 @@
           "sentence": "We watched the sea from the top of the cliff.",
           "sentence_translate": "Ми дивилися на море з вершини скелі.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:01a1742606ccf6ba1847ae49c1cecd29"
         },
         {
           "word": "coast",
@@ -349,7 +389,8 @@
           "sentence": "We drove along the coast and stopped at small villages.",
           "sentence_translate": "Ми їхали вздовж узбережжя й зупинялися в маленьких селах.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:629448c0bbe10d61a1352a2af981a18d"
         },
         {
           "word": "continent",
@@ -357,7 +398,8 @@
           "sentence": "Africa is a large continent with many countries.",
           "sentence_translate": "Африка — великий континент із багатьма країнами.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:c4a2699680b519f6bff42a657783a88d"
         },
         {
           "word": "eastern",
@@ -365,7 +407,8 @@
           "sentence": "The eastern part of the country has many forests.",
           "sentence_translate": "У східній частині країни багато лісів.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:641cfc378e63c58a7c79329064311191"
         },
         {
           "word": "mouth of a river",
@@ -373,7 +416,8 @@
           "sentence": "The village is near the mouth of the river.",
           "sentence_translate": "Село розташоване біля гирла річки.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:17d495c6a90d9d9364c24a2fdf303b57"
         },
         {
           "word": "northeast",
@@ -381,7 +425,8 @@
           "sentence": "The town is in the northeast of the country.",
           "sentence_translate": "Місто розташоване на північному сході країни.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:5be4d9611336b898b0cb632c19312686"
         },
         {
           "word": "northern",
@@ -389,7 +434,8 @@
           "sentence": "The northern part of the island is less crowded.",
           "sentence_translate": "У північній частині острова менше людей.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:68b36d4ab10339f1d25b88505f14e748"
         },
         {
           "word": "northwest",
@@ -397,7 +443,8 @@
           "sentence": "We explored the northwest coast during our holiday.",
           "sentence_translate": "Під час відпустки ми досліджували північно-західне узбережжя.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:f22b8c0e778d88d64d4290c8a829e2c1"
         },
         {
           "word": "peak",
@@ -405,7 +452,8 @@
           "sentence": "We reached the mountain peak before midday.",
           "sentence_translate": "Ми дісталися вершини гори до полудня.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:fad930f8e903052d80a996be9e742875"
         },
         {
           "word": "region",
@@ -413,7 +461,8 @@
           "sentence": "The region is famous for its mountains and lakes.",
           "sentence_translate": "Регіон відомий своїми горами й озерами.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:4ac475790fb95acdf3466e289e80fc0a"
         },
         {
           "word": "shore",
@@ -421,7 +470,8 @@
           "sentence": "We walked along the shore and watched the boats.",
           "sentence_translate": "Ми гуляли берегом і спостерігали за човнами.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:c9acdb34a086f06d7cdb53ec903295ec"
         },
         {
           "word": "southeast",
@@ -429,7 +479,8 @@
           "sentence": "The village is in the southeast of the country.",
           "sentence_translate": "Село розташоване на південному сході країни.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:d5760ea6dafa7d1001120b611ed39882"
         },
         {
           "word": "southern",
@@ -437,7 +488,8 @@
           "sentence": "The southern coast is popular with tourists.",
           "sentence_translate": "Південне узбережжя популярне серед туристів.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:b97e7bb2b4196e84990224938db746a3"
         },
         {
           "word": "southwest",
@@ -445,7 +497,8 @@
           "sentence": "We explored the southwest coast by bicycle.",
           "sentence_translate": "Ми досліджували південно-західне узбережжя на велосипедах.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:52b0be79f97d0aa09e54522a1c7a1abe"
         },
         {
           "word": "steep",
@@ -453,7 +506,8 @@
           "sentence": "The path up the hill was too steep for cycling.",
           "sentence_translate": "Стежка на пагорб була надто крутою для їзди на велосипеді.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:a5fa8fd9e741cad1251f95c3ebe45269"
         },
         {
           "word": "valley",
@@ -461,7 +515,8 @@
           "sentence": "A narrow river runs through the valley.",
           "sentence_translate": "Долиною тече вузька річка.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:95eb0f86de1d485796eed746538c201b"
         },
         {
           "word": "western",
@@ -469,7 +524,8 @@
           "sentence": "The western part of the island has several quiet beaches.",
           "sentence_translate": "У західній частині острова є кілька тихих пляжів.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:d35db5a87ae293e967ed8b6c33adfb8b"
         },
         {
           "word": "seaside",
@@ -477,7 +533,8 @@
           "sentence": "We spent a relaxing weekend at the seaside.",
           "sentence_translate": "Ми спокійно провели вихідні на морському узбережжі.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:f2dafdcb289ec60aebcf9f617e39ac37"
         },
         {
           "word": "river bank",
@@ -485,7 +542,8 @@
           "sentence": "We sat on the bank of the river and had a picnic.",
           "sentence_translate": "Ми сіли на березі річки й влаштували пікнік.",
           "рівень": "B1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:71a74fd85f97ccaabfdb8c4082616062"
         },
         {
           "word": "farmland",
@@ -493,7 +551,8 @@
           "sentence": "The village is surrounded by rich farmland.",
           "sentence_translate": "Село оточене родючими сільськогосподарськими угіддями.",
           "рівень": "B1",
-          "тема": "Сільське господарство"
+          "тема": "Сільське господарство",
+          "id": "builtin:50a92e95b82ceb9bbceb997ae78c0a27"
         },
         {
           "word": "flow",
@@ -501,7 +560,8 @@
           "sentence": "The river flows through the centre of the city.",
           "sentence_translate": "Річка тече через центр міста.",
           "рівень": "B1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:f69211834da679c2d9e7405679c3f9f1"
         },
         {
           "word": "landscape",
@@ -509,7 +569,8 @@
           "sentence": "The artist painted the mountain landscape at sunset.",
           "sentence_translate": "Художник намалював гірський пейзаж на заході сонця.",
           "рівень": "B1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:a474b5b24a73f7195f6dc91bbad68d1f"
         },
         {
           "word": "rainforest",
@@ -517,7 +578,8 @@
           "sentence": "The rainforest is home to many rare animals.",
           "sentence_translate": "Дощовий тропічний ліс є домівкою для багатьох рідкісних тварин.",
           "рівень": "B1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:6f486f8f90072070ccdc4ceea0f97feb"
         },
         {
           "word": "scenery",
@@ -525,7 +587,8 @@
           "sentence": "We stopped several times to admire the scenery.",
           "sentence_translate": "Ми кілька разів зупинялися, щоб помилуватися краєвидами.",
           "рівень": "B1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:8a2c935b34a172b45fb360f19e4e7981"
         },
         {
           "word": "underwater",
@@ -533,7 +596,8 @@
           "sentence": "The documentary includes beautiful underwater scenes.",
           "sentence_translate": "Документальний фільм містить гарні підводні сцени.",
           "рівень": "B1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:e92f17c7edd86f7487cd55e4c14c173c"
         },
         {
           "word": "rich in",
@@ -541,7 +605,8 @@
           "sentence": "The region is rich in natural resources.",
           "sentence_translate": "Регіон багатий на природні ресурси.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:8e9111c58842b29e52baed1cc32a4295"
         },
         {
           "word": "surround",
@@ -549,7 +614,8 @@
           "sentence": "Mountains surround the small village.",
           "sentence_translate": "Гори оточують маленьке село.",
           "рівень": "B1",
-          "тема": "Прийменники та розташування"
+          "тема": "Прийменники та розташування",
+          "id": "builtin:1b7bb81adb105352a922df65a9268f2c"
         }
       ]
     }

@@ -82,3 +82,5 @@ export const Button = styled.button`
   &:disabled { opacity: 0.35; }
   @media (max-width: 767px) { width: 52px; height: 52px; }
 `;
+
+export const CardShell = styled.div`position: relative; width: 100%; min-width: 0;`;

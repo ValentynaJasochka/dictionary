@@ -1,3 +1,5 @@
+import { useAndroidBack } from '../../mobile/backNavigation';
+import { PronunciationButton } from './PronunciationButton';
 import { languageSettings } from '../../config/languages';
 import { topicLabel } from '../../data/topicNames';
 import { useState, useEffect, useRef, useMemo } from 'react';
@@ -8,6 +10,7 @@ import { ActionButton, Actions } from './WordEditor.styled';
 import {
   CardWrapper, Card, CardInner, CardFront, CardBack, NavButtons, Button,
   Word, Sentence, Label, CardHint, ProgressHeader, ProgressTrack, Example, Counter,
+  CardShell,
 } from './Cards.styled';
 
 const renderWithBreaks = (text = '') => String(text).split(/<br\s*\/?>/).map((part, i) => (
@@ -17,7 +20,9 @@ const renderWithBreaks = (text = '') => String(text).split(/<br\s*\/?>/).map((pa
 const notLearned = () => false;
 
 export const Cards = ({ words, mode, topicName, folderName, focusWordId, focusEntry, groupKey,
-  isWordLearned = notLearned, onSetWordLearned, onDeleteWord }) => {
+  isWordLearned = notLearned, onSetWordLearned, onDeleteWord, isActive = true }) => {
+  const savingRef = useRef(false);
+  const [saving, setSaving] = useState(false);
   const [index, setIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [filter, setFilter] = useState('all');
@@ -61,15 +66,22 @@ export const Cards = ({ words, mode, topicName, folderName, focusWordId, focusEn
     if (canTrack && filter !== 'all' && !visibleWords.length) emptyRef.current?.focus();
   }, [canTrack, filter, visibleWords.length]);
   const selectFilter = value => {
+    if (savingRef.current) return;
     setFilter(value); setIndex(0); setFlipped(false); setMessage(''); setStorageError('');
     setDeleteTarget(null);
   };
   const navigate = delta => {
+    if (savingRef.current) return;
     setIndex(Math.max(0, Math.min(visibleWords.length - 1, currentIndex + delta)));
     setFlipped(false);
     setMessage('');
     setDeleteTarget(null);
   };
+  useAndroidBack(() => {
+    if (!savingRef.current) { setDeleteTarget(null); requestAnimationFrame(() => deleteRef.current?.focus()); }
+    return true;
+  }, isActive && Boolean(deleteTarget), 90);
+  useAndroidBack(() => { setFlipped(false); return true; }, isActive && flipped, 20);
   if (!words.length) return null;
   return (
     <CardWrapper onKeyDown={event => {
@@ -119,7 +131,7 @@ export const Cards = ({ words, mode, topicName, folderName, focusWordId, focusEn
         <span style={{ width: `${((currentIndex + 1) / visibleWords.length) * 100}%` }} />
       </ProgressTrack>
       {current.kind === 'grammar' ? <GrammarCard entry={current} lessonRef={cardRef}
-        key={`${filter}-${grammarCategory}-${current.id}`} /> : <Card ref={cardRef} type="button" onClick={() => setFlipped(value => !value)}
+        key={`${filter}-${grammarCategory}-${current.id}`} /> : <CardShell><Card ref={cardRef} type="button" onClick={() => setFlipped(value => !value)}
         aria-label="Flip flashcard" aria-pressed={flipped}
         onKeyDown={event => {
           if (event.key === 'Enter' || event.key === ' ') {
@@ -146,28 +158,32 @@ export const Cards = ({ words, mode, topicName, folderName, focusWordId, focusEn
             <CardHint><RotateCw size={14} />Tap to flip back</CardHint>
           </CardBack>
         </CardInner>
-      </Card>}
+      </Card>
+      {!isQuiz && !flipped && current.word && <PronunciationButton text={current.word} />}
+      </CardShell>}
       {(canTrack || canDelete) && <LearningAction data-learning-controls>
         {canTrack && <span>{currentLearned ? <><Check size={16} aria-hidden="true" />Learned</> : 'Learning'}</span>}
         <div>
           {canTrack && <button type="button" aria-pressed={currentLearned}
             aria-label={currentLearned ? 'Keep learning' : 'Mark as learned'}
-            onClick={() => {
+            disabled={saving} onClick={async () => {
+              if (savingRef.current) return;
+              savingRef.current = true; setSaving(true);
               try {
-                onSetWordLearned(groupKey, current, !currentLearned);
+                await onSetWordLearned(groupKey, current, !currentLearned);
                 setStorageError('');
                 setMessage(currentLearned ? `«${current.word}» moved back to learning` : `«${current.word}» marked as learned`);
                 setFlipped(false);
               } catch {
                 setStorageError('Could not save your progress. Please try again.');
                 setMessage('');
-              }
+              } finally { savingRef.current = false; setSaving(false); }
             }}>
             {currentLearned ? <Undo2 size={16} aria-hidden="true" /> : <Check size={16} aria-hidden="true" />}
             {currentLearned ? 'Keep learning' : 'Mark as learned'}
           </button>}
           {canDelete && <button type="button" ref={deleteRef} aria-label="Delete word"
-            title="Delete word" aria-expanded={deleteTarget === current} onClick={() => {
+            title="Delete word" disabled={saving} aria-expanded={deleteTarget === current} onClick={() => {
               setStorageError('');
               setDeleteTarget(current);
             }}>
@@ -177,7 +193,7 @@ export const Cards = ({ words, mode, topicName, folderName, focusWordId, focusEn
       </LearningAction>}
       {canDelete && deleteTarget === current && (
           <section aria-label="Confirm deletion" data-learning-controls onKeyDown={event => {
-            if (event.key === 'Escape') {
+            if (!savingRef.current && event.key === 'Escape') {
               event.preventDefault();
               setDeleteTarget(null);
               requestAnimationFrame(() => deleteRef.current?.focus());
@@ -185,28 +201,30 @@ export const Cards = ({ words, mode, topicName, folderName, focusWordId, focusEn
           }}>
             <LearningMessage>Delete “{current.word}” from this group?</LearningMessage>
             <Actions>
-              <ActionButton type="button" ref={cancelDeleteRef} onClick={() => {
+              <ActionButton type="button" ref={cancelDeleteRef} disabled={saving} onClick={() => {
                 setDeleteTarget(null);
                 requestAnimationFrame(() => deleteRef.current?.focus());
               }}>Cancel</ActionButton>
-              <ActionButton type="button" $primary onClick={() => {
+              <ActionButton type="button" $primary disabled={saving} onClick={async () => {
+                if (savingRef.current) return;
+                savingRef.current = true; setSaving(true);
                 try {
-                  onDeleteWord(current);
+                  await onDeleteWord(current);
                   setStorageError('');
                   setMessage('');
                   setDeleteTarget(null);
                   requestAnimationFrame(() => cardRef.current?.focus());
                 } catch {
                   setStorageError('Could not delete this word. Please try again.');
-                }
+                } finally { savingRef.current = false; setSaving(false); }
               }}>Confirm deletion</ActionButton>
             </Actions>
           </section>
       )}
       <NavButtons aria-label="Card navigation">
-        <Button type="button" onClick={() => navigate(-1)} disabled={currentIndex === 0} aria-label="Previous card"><ArrowLeft size={20} /></Button>
+        <Button type="button" onClick={() => navigate(-1)} disabled={saving || currentIndex === 0} aria-label="Previous card"><ArrowLeft size={20} /></Button>
         <Counter>{currentIndex + 1} of {visibleWords.length}</Counter>
-        <Button type="button" onClick={() => navigate(1)} disabled={currentIndex === visibleWords.length - 1} aria-label="Next card"><ArrowRight size={20} /></Button>
+        <Button type="button" onClick={() => navigate(1)} disabled={saving || currentIndex === visibleWords.length - 1} aria-label="Next card"><ArrowRight size={20} /></Button>
       </NavButtons>
       {!isGrammar && <CardHint as="p" $outside>Tap the card or press Space to flip</CardHint>}
       </>}

@@ -21,3 +21,14 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Local Android tools, output and signing secrets
+/.tools/
+/releases/
+*.jks
+*.keystore
+/android/keystore.properties
+
+# JVM crash diagnostics
+hs_err_pid*.log
+replay_pid*.log

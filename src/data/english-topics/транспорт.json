@@ -19,7 +19,8 @@
           "sentence": "I ride my bike to school.",
           "sentence_translate": "Я їжджу до школи на велосипеді.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:10a99f00d7d05f1c541ad4c04d583188"
         },
         {
           "word": "boat",
@@ -27,7 +28,8 @@
           "sentence": "There is a small boat on the lake.",
           "sentence_translate": "На озері є маленький човен.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:a22cc2f972b7a551be70f8d7450242a6"
         },
         {
           "word": "bus",
@@ -35,7 +37,8 @@
           "sentence": "I go to school by bus.",
           "sentence_translate": "Я їжджу до школи автобусом.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:c98588b8536f6c5222e0375c6f924446"
         },
         {
           "word": "car",
@@ -43,7 +46,8 @@
           "sentence": "Our car is red.",
           "sentence_translate": "Наша машина червона.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:31e37e2576d70a3dfbe1aed8757a49d9"
         },
         {
           "word": "come",
@@ -51,7 +55,8 @@
           "sentence": "Please come here.",
           "sentence_translate": "Будь ласка, підійди сюди.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:48c479cceac9265b76d6072dc2bf5ebc"
         },
         {
           "word": "drive",
@@ -59,7 +64,8 @@
           "sentence": "My mum can drive a car.",
           "sentence_translate": "Моя мама вміє керувати автомобілем.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:9d34bdbd453f9dc8805bf29850c2b6cd"
         },
         {
           "word": "fly",
@@ -67,7 +73,8 @@
           "sentence": "Birds can fly.",
           "sentence_translate": "Птахи вміють літати.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:1900e3f7836141f53f8db7f68b6067c1"
         },
         {
           "word": "go",
@@ -75,7 +82,8 @@
           "sentence": "We go to school together.",
           "sentence_translate": "Ми ходимо до школи разом.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:2af38d96fc5b8536000ae5ad909a5c64"
         },
         {
           "word": "helicopter",
@@ -83,7 +91,8 @@
           "sentence": "A helicopter is flying over the city.",
           "sentence_translate": "Над містом летить гелікоптер.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:61326be5cc5c41c90da88d2e9363ebeb"
         },
         {
           "word": "lorry",
@@ -91,7 +100,8 @@
           "sentence": "The lorry is carrying big boxes.",
           "sentence_translate": "Вантажівка везе великі коробки.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:61f2d21b54d4d8d67594f16429f86256"
         },
         {
           "word": "motorbike",
@@ -99,7 +109,8 @@
           "sentence": "My uncle has a motorbike.",
           "sentence_translate": "У мого дядька є мотоцикл.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:7dcff0470bc4261f0985924b9dd83b10"
         },
         {
           "word": "plane",
@@ -107,7 +118,8 @@
           "sentence": "The plane is flying over the sea.",
           "sentence_translate": "Літак летить над морем.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:482b8bd8c6c03e5eaecc92f3a2d18c07"
         },
         {
           "word": "ride",
@@ -115,7 +127,8 @@
           "sentence": "I can ride a bike.",
           "sentence_translate": "Я вмію їздити на велосипеді.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:961d43d73b007f0f1e609f30afdd21f2"
         },
         {
           "word": "ship",
@@ -123,7 +136,8 @@
           "sentence": "The ship is on the sea.",
           "sentence_translate": "Корабель у морі.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:5c4e08ab94fb7a89674465b21998df15"
         },
         {
           "word": "train",
@@ -131,7 +145,8 @@
           "sentence": "We go to the city by train.",
           "sentence_translate": "Ми їдемо до міста поїздом.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:d4a151c4d30c5b344a0ce80ad482ddbe"
         },
         {
           "word": "truck",
@@ -139,7 +154,8 @@
           "sentence": "The truck is carrying wood.",
           "sentence_translate": "Вантажівка везе деревину.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:eb9a56d679fe64040c01c7cdcc845ae6"
         },
         {
           "word": "car park",
@@ -147,7 +163,8 @@
           "sentence": "Our car is in the car park.",
           "sentence_translate": "Наша машина на автостоянці.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:02dfec361912ad2ccbb01948c38e3b49"
         },
         {
           "word": "catch",
@@ -155,7 +172,8 @@
           "sentence": "We catch the bus at eight.",
           "sentence_translate": "Ми сідаємо на автобус о восьмій.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:802170d64fb2e5dafee6c242207afb77"
         },
         {
           "word": "driver",
@@ -163,7 +181,8 @@
           "sentence": "The bus driver is very friendly.",
           "sentence_translate": "Водій автобуса дуже привітний.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:49cc0e61fa0187d59e3c28b815dc6c8b"
         },
         {
           "word": "get off",
@@ -171,7 +190,8 @@
           "sentence": "We get off the bus near our school.",
           "sentence_translate": "Ми виходимо з автобуса біля нашої школи.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:c6aa859dc9aa22eb1d91dbf02fc110d5"
         },
         {
           "word": "get on",
@@ -179,7 +199,8 @@
           "sentence": "We get on the bus at eight.",
           "sentence_translate": "Ми сідаємо в автобус о восьмій.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:f913ced427b79491f9161b90a4c2fec1"
         },
         {
           "word": "road",
@@ -187,7 +208,8 @@
           "sentence": "Look both ways before you cross the road.",
           "sentence_translate": "Подивися в обидва боки, перш ніж переходити дорогу.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:f0227a23d34b263ed4721894100013b8"
         },
         {
           "word": "station",
@@ -195,7 +217,8 @@
           "sentence": "We meet at the train station.",
           "sentence_translate": "Ми зустрічаємося на залізничному вокзалі.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:90d49f0af7d0d7420080430274f49ef5"
         },
         {
           "word": "tractor",
@@ -203,7 +226,8 @@
           "sentence": "The farmer drives a tractor.",
           "sentence_translate": "Фермер керує трактором.",
           "рівень": "A1",
-          "тема": "Сільське господарство"
+          "тема": "Сільське господарство",
+          "id": "builtin:c2299d30a62ea8335ffb63eec9010c55"
         },
         {
           "word": "fix",
@@ -211,7 +235,8 @@
           "sentence": "My dad can fix my bike.",
           "sentence_translate": "Мій тато може полагодити мій велосипед.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:fc640118ca5b6f2ca6e3fda63c01903f"
         }
       ]
     },
@@ -224,7 +249,8 @@
           "sentence": "I ride my bicycle to the park.",
           "sentence_translate": "Я їжджу до парку на велосипеді.",
           "рівень": "A2",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:a21934fba801f7220a46bd218fa0b28c"
         },
         {
           "word": "cycle",
@@ -232,7 +258,8 @@
           "sentence": "We cycle to school when the weather is good.",
           "sentence_translate": "Ми їздимо до школи на велосипедах, коли гарна погода.",
           "рівень": "A2",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:bb1018460f01ef2b2c4fd5a0af25966a"
         },
         {
           "word": "engine",
@@ -240,7 +267,8 @@
           "sentence": "The car engine is making a strange noise.",
           "sentence_translate": "Двигун автомобіля видає дивний звук.",
           "рівень": "A2",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:297a3600e4a70445969c54254b670fa1"
         },
         {
           "word": "get to",
@@ -248,7 +276,8 @@
           "sentence": "How do you get to school?",
           "sentence_translate": "Як ти дістаєшся до школи?",
           "рівень": "A2",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:b2f0772d9a5503c26d7760860fb9ced1"
         },
         {
           "word": "land",
@@ -256,7 +285,8 @@
           "sentence": "The plane will land at six.",
           "sentence_translate": "Літак приземлиться о шостій.",
           "рівень": "A2",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:5e58450a4c4c9230feed944d51cfd5dc"
         },
         {
           "word": "leave",
@@ -264,7 +294,8 @@
           "sentence": "We leave home at eight every morning.",
           "sentence_translate": "Ми виходимо з дому о восьмій щоранку.",
           "рівень": "A2",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:e6fd214180dfb6e3a87b550aac88b0c7"
         },
         {
           "word": "lift",
@@ -272,7 +303,8 @@
           "sentence": "My dad gave me a lift to school.",
           "sentence_translate": "Мій тато підвіз мене до школи.",
           "рівень": "A2",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:41f7d79a96934cf43919adcec3e5febb"
         },
         {
           "word": "motorway",
@@ -280,7 +312,8 @@
           "sentence": "We drove along the motorway to the airport.",
           "sentence_translate": "Ми їхали автомагістраллю до аеропорту.",
           "рівень": "A2",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:f9cf3fbbf40c69c8b60fa7edc86ba12e"
         },
         {
           "word": "passenger",
@@ -288,7 +321,8 @@
           "sentence": "Every passenger needs a ticket.",
           "sentence_translate": "Кожному пасажирові потрібен квиток.",
           "рівень": "A2",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:f08b8932ae9a7b295fe41514dfe23c41"
         },
         {
           "word": "platform",
@@ -296,7 +330,8 @@
           "sentence": "Our train leaves from platform three.",
           "sentence_translate": "Наш поїзд вирушає з третьої платформи.",
           "рівень": "A2",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:2e3735d928e7d8b4a1050f85622f732f"
         },
         {
           "word": "railway",
@@ -304,7 +339,8 @@
           "sentence": "The railway runs through our town.",
           "sentence_translate": "Залізниця проходить через наше місто.",
           "рівень": "A2",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:1f7135b55a858c7e959c51f0eeded35e"
         },
         {
           "word": "taxi",
@@ -312,7 +348,8 @@
           "sentence": "We took a taxi to the airport.",
           "sentence_translate": "Ми поїхали до аеропорту на таксі.",
           "рівень": "A2",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:b4fd4f3db224067f081ec1fdeac47d01"
         },
         {
           "word": "traffic",
@@ -320,7 +357,8 @@
           "sentence": "There is a lot of traffic in the city centre.",
           "sentence_translate": "У центрі міста інтенсивний дорожній рух.",
           "рівень": "A2",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:ee2a874befe88a6f4ed4143345de5204"
         },
         {
           "word": "turn",
@@ -328,7 +366,8 @@
           "sentence": "Turn left at the next street.",
           "sentence_translate": "Поверни ліворуч на наступній вулиці.",
           "рівень": "A2",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:43a5bb00fe40afb5a38fdaf2923f6187"
         },
         {
           "word": "tyre",
@@ -336,7 +375,8 @@
           "sentence": "My bicycle has a flat tyre.",
           "sentence_translate": "У мого велосипеда спущена шина.",
           "рівень": "A2",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:f92d81b8ed7b68678de5e465befeb4db"
         },
         {
           "word": "way",
@@ -344,7 +384,8 @@
           "sentence": "Can you show me the way to the station?",
           "sentence_translate": "Можеш показати мені дорогу до вокзалу?",
           "рівень": "A2",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:8965e670d9df83cb0bc73eecf70037a4"
         },
         {
           "word": "wheel",
@@ -352,7 +393,8 @@
           "sentence": "The front wheel of my bike is broken.",
           "sentence_translate": "Переднє колесо мого велосипеда зламане.",
           "рівень": "A2",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:f7fb208a1154c6b5779e616d1bfff200"
         },
         {
           "word": "repair",
@@ -360,7 +402,8 @@
           "sentence": "The mechanic will repair our car tomorrow.",
           "sentence_translate": "Механік відремонтує нашу машину завтра.",
           "рівень": "A2",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:3e89c5442f76047c9908a47557b9ae36"
         },
         {
           "word": "fast",
@@ -368,7 +411,8 @@
           "sentence": "This train travels very fast.",
           "sentence_translate": "Цей поїзд їде дуже швидко.",
           "рівень": "A2",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:5b5f7957c6b4fd8634031f27316bc657"
         }
       ]
     },
@@ -381,7 +425,8 @@
           "sentence": "The bus goes directly to the airport.",
           "sentence_translate": "Автобус їде прямо до аеропорту.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:4320a7ee1c60bf95da506e42bd801f92"
         },
         {
           "word": "aeroplane",
@@ -389,7 +434,8 @@
           "sentence": "The aeroplane landed safely despite the strong wind.",
           "sentence_translate": "Літак безпечно приземлився попри сильний вітер.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:74d353f45d891a21e0b2a1de4b2ad5bf"
         },
         {
           "word": "board",
@@ -397,7 +443,8 @@
           "sentence": "Passengers can board the plane in ten minutes.",
           "sentence_translate": "Пасажири зможуть сісти в літак за десять хвилин.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:f8f0c8bd8370c9f80deda57a45225f48"
         },
         {
           "word": "boot",
@@ -405,7 +452,8 @@
           "sentence": "Put the suitcase in the boot of the car.",
           "sentence_translate": "Поклади валізу в багажник автомобіля.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:180c4543d124a4c435b423c8b451cced"
         },
         {
           "word": "brake",
@@ -413,7 +461,8 @@
           "sentence": "The driver had to brake suddenly.",
           "sentence_translate": "Водієві довелося різко загальмувати.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:353d2aff9a3ce9d1c0c5bc32b01c43f5"
         },
         {
           "word": "break down",
@@ -421,7 +470,8 @@
           "sentence": "Our car broke down on the way to the airport.",
           "sentence_translate": "Наша машина зламалася дорогою до аеропорту.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:13b8004b307078e21ace9a0050d7e974"
         },
         {
           "word": "cab",
@@ -429,7 +479,8 @@
           "sentence": "We took a cab because we were late.",
           "sentence_translate": "Ми взяли таксі, бо запізнювалися.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:45e4f3ecd43881ac56ca27183219c62f"
         },
         {
           "word": "crew",
@@ -437,7 +488,8 @@
           "sentence": "The cabin crew helped passengers find their seats.",
           "sentence_translate": "Бортпровідники допомогли пасажирам знайти свої місця.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:4eb0669154158a61c4d614c0e36fd034"
         },
         {
           "word": "crossing",
@@ -445,7 +497,8 @@
           "sentence": "Wait at the pedestrian crossing until the light turns green.",
           "sentence_translate": "Зачекай на пішохідному переході, доки не загориться зелене світло.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:a173dbcd9abddcebd3b76b30c2ef9dbc"
         },
         {
           "word": "crossroads",
@@ -453,7 +506,8 @@
           "sentence": "Turn right at the next crossroads.",
           "sentence_translate": "Поверни праворуч на наступному перехресті.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:59ec5280eca26b5de075b7df282b6ae9"
         },
         {
           "word": "cyclist",
@@ -461,7 +515,8 @@
           "sentence": "The cyclist stopped at the red light.",
           "sentence_translate": "Велосипедист зупинився на червоне світло.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:1708b8b12523f2aa0267d292074a9840"
         },
         {
           "word": "depart",
@@ -469,7 +524,8 @@
           "sentence": "The train departs from platform four at noon.",
           "sentence_translate": "Поїзд вирушає з четвертої платформи опівдні.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:bec3daa211d7c8c2ffacb0654c77d63d"
         },
         {
           "word": "direct",
@@ -477,7 +533,8 @@
           "sentence": "There is a direct train from here to the airport.",
           "sentence_translate": "Звідси є прямий поїзд до аеропорту.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:1c1a5405338a1eb69dd21b0c2547ea3d"
         },
         {
           "word": "ferry",
@@ -485,7 +542,8 @@
           "sentence": "We took a ferry to the island.",
           "sentence_translate": "Ми дісталися острова поромом.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:ca50ac50e10aa5dcc7583abe2813e29f"
         },
         {
           "word": "fill up",
@@ -493,7 +551,8 @@
           "sentence": "We stopped to fill up the car with petrol.",
           "sentence_translate": "Ми зупинилися, щоб повністю заправити машину бензином.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:8e78ef2d26648d72d9942afeafd579e8"
         },
         {
           "word": "fuel",
@@ -501,7 +560,8 @@
           "sentence": "The new car uses less fuel than our old one.",
           "sentence_translate": "Новий автомобіль споживає менше палива, ніж наш старий.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:266d2622d7878bb09f2b92696102b798"
         },
         {
           "word": "garage",
@@ -509,7 +569,8 @@
           "sentence": "We took the car to a garage for repairs.",
           "sentence_translate": "Ми відвезли машину до автосервісу на ремонт.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:e2a5d04199d1c4d872af3d18d38b13ae"
         },
         {
           "word": "gas",
@@ -517,7 +578,8 @@
           "sentence": "We stopped to buy gas before leaving the city.",
           "sentence_translate": "Ми зупинилися купити бензин, перш ніж виїхати з міста.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:fd45b3611dd6285d19eac5a73f350401"
         },
         {
           "word": "get in",
@@ -525,7 +587,8 @@
           "sentence": "What time does your train get in?",
           "sentence_translate": "О котрій прибуває твій поїзд?",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:1d330b16a84c91d3d982072cb5170cc0"
         },
         {
           "word": "give way",
@@ -533,7 +596,8 @@
           "sentence": "Drivers must give way to pedestrians at this crossing.",
           "sentence_translate": "На цьому переході водії повинні поступатися дорогою пішоходам.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:011c2f1a22cf5eb42df8c97e85a8c8c6"
         },
         {
           "word": "handlebars",
@@ -541,7 +605,8 @@
           "sentence": "Keep both hands on the handlebars while cycling.",
           "sentence_translate": "Під час їзди на велосипеді тримай обидві руки на кермі.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:93c0c3f7f2bb0e89d17eb9051faac94d"
         },
         {
           "word": "hold up",
@@ -549,7 +614,8 @@
           "sentence": "Heavy traffic held us up for nearly an hour.",
           "sentence_translate": "Інтенсивний рух затримав нас майже на годину.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:24d2d1451e3f73cee133b9e78df717a9"
         },
         {
           "word": "jam",
@@ -557,7 +623,8 @@
           "sentence": "We got stuck in a traffic jam on the way to the airport.",
           "sentence_translate": "Ми застрягли в заторі дорогою до аеропорту.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:c636356d9d3e9e9cd039ca05c1cbf918"
         },
         {
           "word": "jet",
@@ -565,7 +632,8 @@
           "sentence": "A jet flew high above the clouds.",
           "sentence_translate": "Реактивний літак летів високо над хмарами.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:3dd9d206790f0780797a8d0381f79b03"
         },
         {
           "word": "load",
@@ -573,7 +641,8 @@
           "sentence": "The truck was carrying a heavy load of wood.",
           "sentence_translate": "Вантажівка перевозила важкий вантаж деревини.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:c7498bce16504310245fac027f9b64a3"
         },
         {
           "word": "motorcycle",
@@ -581,7 +650,8 @@
           "sentence": "They travelled across the country on a motorcycle.",
           "sentence_translate": "Вони подорожували країною на мотоциклі.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:65a7c0b72343202284541ca0ec6fae87"
         },
         {
           "word": "on foot",
@@ -589,7 +659,8 @@
           "sentence": "The station is only ten minutes away on foot.",
           "sentence_translate": "До вокзалу всього десять хвилин пішки.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:420831a32ee98f61d8bfd64164caf227"
         },
         {
           "word": "parking",
@@ -597,7 +668,8 @@
           "sentence": "Free parking is available for hotel guests.",
           "sentence_translate": "Для гостей готелю доступне безкоштовне паркування.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:5f39f8ec111d1d0e35de2bc88275790c"
         },
         {
           "word": "parking lot",
@@ -605,7 +677,8 @@
           "sentence": "The parking lot was full when we arrived.",
           "sentence_translate": "Коли ми приїхали, автостоянка була заповнена.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:b3fe923eac4acc2bfb2695e0fdc83831"
         },
         {
           "word": "pedestrian",
@@ -613,7 +686,8 @@
           "sentence": "Drivers must stop for pedestrians at this crossing.",
           "sentence_translate": "Водії повинні зупинятися перед пішоходами на цьому переході.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:50e7783790dea65136f057b238286a9d"
         },
         {
           "word": "petrol",
@@ -621,7 +695,8 @@
           "sentence": "We need to buy petrol before we reach the motorway.",
           "sentence_translate": "Нам потрібно купити бензин, перш ніж дістанемося автомагістралі.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:988df7182074085d4ec5c1e7bdc13512"
         },
         {
           "word": "pick up",
@@ -629,7 +704,8 @@
           "sentence": "I will pick you up outside the station at six.",
           "sentence_translate": "Я заберу тебе біля вокзалу о шостій.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:d016c800c2336c1c04bf20f254aa6393"
         },
         {
           "word": "public transport",
@@ -637,7 +713,8 @@
           "sentence": "Public transport is cheaper than driving in the city.",
           "sentence_translate": "У місті громадський транспорт дешевший за поїздки автомобілем.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:bdc5ab9ac4a45e0a672a83431096bec0"
         },
         {
           "word": "rail",
@@ -645,7 +722,8 @@
           "sentence": "We prefer travelling by rail to driving long distances.",
           "sentence_translate": "Ми віддаємо перевагу подорожам залізницею, а не тривалим поїздкам автомобілем.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:3d4b6e02d4fb78ac4a5508fd095494e4"
         },
         {
           "word": "railroad",
@@ -653,7 +731,8 @@
           "sentence": "The railroad connects the town with the capital.",
           "sentence_translate": "Залізниця з’єднує місто зі столицею.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:ba1f765da87023723ee8c27f627ed1e9"
         },
         {
           "word": "roundabout",
@@ -661,7 +740,8 @@
           "sentence": "Take the second exit at the roundabout.",
           "sentence_translate": "На кільцевій розв’язці скористайся другим з’їздом.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:f416d5a9303e9b5efa4b4368f4768ed6"
         },
         {
           "word": "route",
@@ -669,7 +749,8 @@
           "sentence": "We chose a different route to avoid the traffic.",
           "sentence_translate": "Ми вибрали інший маршрут, щоб уникнути заторів.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:e7c62c0e1eea7a09758ccd39cdc97c09"
         },
         {
           "word": "scooter",
@@ -677,7 +758,8 @@
           "sentence": "She rides a scooter to the station every morning.",
           "sentence_translate": "Вона щоранку їздить до вокзалу на самокаті.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:4e5de31b6e1bce01c3c9bc3a2f7bcf84"
         },
         {
           "word": "signal",
@@ -685,7 +767,8 @@
           "sentence": "The driver signalled before turning left.",
           "sentence_translate": "Водій подав сигнал перед поворотом ліворуч.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:6d086586a8f109576935c72bb17fe48f"
         },
         {
           "word": "signpost",
@@ -693,7 +776,8 @@
           "sentence": "The signpost pointed towards the railway station.",
           "sentence_translate": "Дорожній вказівник показував напрямок до вокзалу.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:048e7747d334a8396b57f07f530aec64"
         },
         {
           "word": "take off",
@@ -701,7 +785,8 @@
           "sentence": "The plane took off an hour late.",
           "sentence_translate": "Літак злетів із запізненням на годину.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:63b9449c53820ed6471710d02522b30c"
         },
         {
           "word": "traffic jam",
@@ -709,7 +794,8 @@
           "sentence": "We were late because we got stuck in a traffic jam.",
           "sentence_translate": "Ми запізнилися, бо застрягли в заторі.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:6f7125cc7269d0fd5a68d9005a68ab2b"
         },
         {
           "word": "traffic light(s)",
@@ -717,7 +803,8 @@
           "sentence": "Turn right at the next set of traffic lights.",
           "sentence_translate": "Поверни праворуч на наступному світлофорі.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:9699cb76b913aa297169fa46482cc6e9"
         },
         {
           "word": "tram",
@@ -725,7 +812,8 @@
           "sentence": "We took a tram from the station to the old town.",
           "sentence_translate": "Ми поїхали трамваєм від вокзалу до старого міста.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:b6de35668bbc2b413eb5d895b5c7a3df"
         },
         {
           "word": "transport",
@@ -733,7 +821,8 @@
           "sentence": "Public transport is reliable in this city.",
           "sentence_translate": "У цьому місті громадський транспорт надійний.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:494dbd1f12a7a9ee212301d4a4c52c0b"
         },
         {
           "word": "trunk",
@@ -741,7 +830,8 @@
           "sentence": "Put your suitcase in the trunk of the car.",
           "sentence_translate": "Поклади валізу в багажник автомобіля.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:94e2279c701ab691c1ca31d6775a640f"
         },
         {
           "word": "tunnel",
@@ -749,7 +839,8 @@
           "sentence": "The train passed through a long tunnel beneath the hill.",
           "sentence_translate": "Поїзд проїхав довгим тунелем під пагорбом.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:eb60da4be9a018311c20025c22969881"
         },
         {
           "word": "turning",
@@ -757,7 +848,8 @@
           "sentence": "Take the second turning on the left.",
           "sentence_translate": "Зверни на другому повороті ліворуч.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:0bd6a60bf4917bbf601c007f22a42f04"
         },
         {
           "word": "underground",
@@ -765,7 +857,8 @@
           "sentence": "We took the underground to the city centre.",
           "sentence_translate": "Ми поїхали на метро до центру міста.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:8f5746d40fa07b67f382e9318ea5b9a6"
         },
         {
           "word": "van",
@@ -773,7 +866,8 @@
           "sentence": "The delivery van arrived early in the morning.",
           "sentence_translate": "Фургон служби доставки приїхав рано-вранці.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:bf0ef4d3a1bd21125de6148faba508dc"
         },
         {
           "word": "vehicle",
@@ -781,7 +875,8 @@
           "sentence": "No vehicles are allowed in the park.",
           "sentence_translate": "У парку заборонені транспортні засоби.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:7287597e13b2ca26bc8678fa8a9df092"
         },
         {
           "word": "windscreen",
@@ -789,7 +884,8 @@
           "sentence": "The windscreen was covered with ice in the morning.",
           "sentence_translate": "Уранці лобове скло було вкрите льодом.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:a59a3a6ccb4ec88b519d81de330b9b45"
         },
         {
           "word": "to park",
@@ -797,7 +893,8 @@
           "sentence": "You can park your car behind the hotel.",
           "sentence_translate": "Ти можеш припаркувати машину за готелем.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:b7f167504adc791d69f5ca20ef75e372"
         },
         {
           "word": "accident",
@@ -805,7 +902,8 @@
           "sentence": "There was a car accident near the station.",
           "sentence_translate": "Біля вокзалу сталася автомобільна аварія.",
           "рівень": "B1",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:f41a1eaaa945a344fa49e75d664b1a17"
         },
         {
           "word": "seat belt",
@@ -813,7 +911,8 @@
           "sentence": "Please fasten your seat belt before we leave.",
           "sentence_translate": "Будь ласка, пристебни ремінь безпеки, перш ніж ми вирушимо.",
           "рівень": "B1",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:074701b7b440a2066d7187da6c551046"
         },
         {
           "word": "crash",
@@ -821,7 +920,8 @@
           "sentence": "No one was injured in the crash.",
           "sentence_translate": "В аварії ніхто не постраждав.",
           "рівень": "B1",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:5df8975a7c42f62d5c14d0700cb33b4d"
         },
         {
           "word": "driving licence",
@@ -829,7 +929,8 @@
           "sentence": "You need a valid driver’s licence to rent a car.",
           "sentence_translate": "Щоб орендувати автомобіль, потрібне чинне посвідчення водія.",
           "рівень": "B1",
-          "тема": "Документи"
+          "тема": "Документи",
+          "id": "builtin:f1d35102c644593b818fc22737b3c684"
         },
         {
           "word": "fasten",
@@ -837,7 +938,8 @@
           "sentence": "Please fasten your seat belt before take-off.",
           "sentence_translate": "Будь ласка, пристебни ремінь безпеки перед зльотом.",
           "рівень": "B1",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:fa9d25da06436900075e261b2829abff"
         },
         {
           "word": "licence",
@@ -845,7 +947,8 @@
           "sentence": "You need a licence to drive this type of vehicle.",
           "sentence_translate": "Щоб керувати таким транспортним засобом, потрібне посвідчення.",
           "рівень": "B1",
-          "тема": "Документи"
+          "тема": "Документи",
+          "id": "builtin:1f09f4e728240096badd220cbad2e8c3"
         },
         {
           "word": "look out",
@@ -853,7 +956,8 @@
           "sentence": "Look out! There is a bicycle coming behind you.",
           "sentence_translate": "Обережно! Позаду тебе їде велосипед.",
           "рівень": "B1",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:b9dac98dfa49adf802cf6158f5b4cbc7"
         },
         {
           "word": "fare",
@@ -861,7 +965,8 @@
           "sentence": "The bus fare includes one small bag.",
           "sentence_translate": "У вартість проїзду автобусом входить одна невелика сумка.",
           "рівень": "B1",
-          "тема": "Гроші"
+          "тема": "Гроші",
+          "id": "builtin:837bbcd755ba21c510e372fa6cc88893"
         }
       ]
     }

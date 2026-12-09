@@ -17,7 +17,8 @@
           "sentence": "I read a book every evening.",
           "sentence_translate": "Я читаю книжку щовечора.",
           "рівень": "A1",
-          "тема": "Граматика"
+          "тема": "Граматика",
+          "id": "builtin:0936100621a684f28f0fd0ea6ce4f699"
         },
         {
           "word": "a lot",
@@ -25,7 +26,8 @@
           "sentence": "I read a lot.",
           "sentence_translate": "Я багато читаю.",
           "рівень": "A1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:65856db43dac5c5e75ce109ccfd28e46"
         },
         {
           "word": "a lot of",
@@ -33,7 +35,8 @@
           "sentence": "There are a lot of books on the shelf.",
           "sentence_translate": "На полиці багато книжок.",
           "рівень": "A1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:0696831d356325a0e90a11f4f2a492ec"
         },
         {
           "word": "count",
@@ -41,7 +44,8 @@
           "sentence": "I can count to twenty.",
           "sentence_translate": "Я вмію рахувати до двадцяти.",
           "рівень": "A1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:3c6a871d5a00871654a7c2baaad49926"
         },
         {
           "word": "double",
@@ -49,7 +53,8 @@
           "sentence": "The word letter has a double t.",
           "sentence_translate": "У слові letter є подвоєна літера t.",
           "рівень": "A1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:e6cd042eef0de02506d4d94f0fe80fb8"
         },
         {
           "word": "how many",
@@ -57,7 +62,8 @@
           "sentence": "How many books have you got?",
           "sentence_translate": "Скільки в тебе книжок?",
           "рівень": "A1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:87958f0f575f4a7f711bcb361b9c3e5d"
         },
         {
           "word": "many",
@@ -65,7 +71,8 @@
           "sentence": "There are many books in the library.",
           "sentence_translate": "У бібліотеці багато книжок.",
           "рівень": "A1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:83f6d2a3c70720d3d4ea42a13f9fb06d"
         },
         {
           "word": "number",
@@ -73,7 +80,8 @@
           "sentence": "What is your phone number?",
           "sentence_translate": "Який у тебе номер телефону?",
           "рівень": "A1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:7d56520f63ed052762149269bcc0b719"
         },
         {
           "word": "one",
@@ -81,7 +89,8 @@
           "sentence": "I have one brother.",
           "sentence_translate": "У мене один брат.",
           "рівень": "A1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:8a1e0398679a8047a00506fe03d8fc75"
         },
         {
           "word": "some",
@@ -89,7 +98,8 @@
           "sentence": "There are some apples on the table.",
           "sentence_translate": "На столі є кілька яблук.",
           "рівень": "A1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:051faf0d45a49a626bd83cc318faa0cf"
         },
         {
           "word": "all",
@@ -97,7 +107,8 @@
           "sentence": "All the children are in the classroom.",
           "sentence_translate": "Усі діти в класній кімнаті.",
           "рівень": "A1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:6a4c657e39f32196e5b5b6d693b1e808"
         },
         {
           "word": "another",
@@ -105,7 +116,8 @@
           "sentence": "Can I have another apple?",
           "sentence_translate": "Можна мені ще одне яблуко?",
           "рівень": "A1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:c702539447998fa65da9d26b3d777bb4"
         },
         {
           "word": "both",
@@ -113,7 +125,8 @@
           "sentence": "Both my brothers can swim.",
           "sentence_translate": "Обидва мої брати вміють плавати.",
           "рівень": "A1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:7785eb0532c624b55147ab428f7e002e"
         },
         {
           "word": "first",
@@ -121,7 +134,8 @@
           "sentence": "First, wash your hands.",
           "sentence_translate": "Спочатку помий руки.",
           "рівень": "A1",
-          "тема": "Порядок і послідовність"
+          "тема": "Порядок і послідовність",
+          "id": "builtin:25c075611ca398c0674a88e617cc9365"
         },
         {
           "word": "how much",
@@ -129,7 +143,8 @@
           "sentence": "How much is this book?",
           "sentence_translate": "Скільки коштує ця книжка?",
           "рівень": "A1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:315936c50af1abb10053dd44075b7126"
         },
         {
           "word": "hundred",
@@ -137,7 +152,8 @@
           "sentence": "There are one hundred pages in this book.",
           "sentence_translate": "У цій книжці сто сторінок.",
           "рівень": "A1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:ca2e4584a425a32bce0921fce5cda90c"
         },
         {
           "word": "more",
@@ -145,7 +161,8 @@
           "sentence": "Can I have some more water?",
           "sentence_translate": "Можна мені ще трохи води?",
           "рівень": "A1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:9f554976a163a2175686b060269e82ab"
         },
         {
           "word": "most",
@@ -153,7 +170,8 @@
           "sentence": "Most children in my class like football.",
           "sentence_translate": "Більшість дітей у моєму класі люблять футбол.",
           "рівень": "A1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:e0b715f487d61999cd5266fa44dc224d"
         },
         {
           "word": "only",
@@ -161,7 +179,8 @@
           "sentence": "I have only one pencil.",
           "sentence_translate": "У мене лише один олівець.",
           "рівень": "A1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:b978d4da97b7fe1804033b75f8f90b98"
         },
         {
           "word": "pair",
@@ -169,7 +188,8 @@
           "sentence": "I need a new pair of shoes.",
           "sentence_translate": "Мені потрібна нова пара взуття.",
           "рівень": "A1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:a56d3408cbdd018346cebf93531e244a"
         },
         {
           "word": "second",
@@ -177,7 +197,8 @@
           "sentence": "My classroom is on the second floor.",
           "sentence_translate": "Моя класна кімната на другому поверсі.",
           "рівень": "A1",
-          "тема": "Порядок і послідовність"
+          "тема": "Порядок і послідовність",
+          "id": "builtin:1eded703227cc493aa6b384cd5c7ebc6"
         },
         {
           "word": "third",
@@ -185,7 +206,8 @@
           "sentence": "Our flat is on the third floor.",
           "sentence_translate": "Наша квартира на третьому поверсі.",
           "рівень": "A1",
-          "тема": "Порядок і послідовність"
+          "тема": "Порядок і послідовність",
+          "id": "builtin:59929e6fef786a4643b575aa0b646d2e"
         }
       ]
     },
@@ -198,7 +220,8 @@
           "sentence": "I have a few books about animals.",
           "sentence_translate": "У мене є кілька книжок про тварин.",
           "рівень": "A2",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:2bcaf04054af1f79ee62467694e6f40a"
         },
         {
           "word": "a little",
@@ -206,7 +229,8 @@
           "sentence": "There is a little milk in the fridge.",
           "sentence_translate": "У холодильнику є трохи молока.",
           "рівень": "A2",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:2a5ec1b2e038857ad882e709e76d751e"
         },
         {
           "word": "bit",
@@ -214,7 +238,8 @@
           "sentence": "Can I have a bit of your cake?",
           "sentence_translate": "Можна мені шматочок твого торта?",
           "рівень": "A2",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:50d71c77e0e2c2fc85ed99639b0fdfa8"
         },
         {
           "word": "each",
@@ -222,7 +247,8 @@
           "sentence": "Each child has a new book.",
           "sentence_translate": "У кожної дитини є нова книжка.",
           "рівень": "A2",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:5f7de097e1b46328c7f5c173907ac846"
         },
         {
           "word": "enough",
@@ -230,7 +256,8 @@
           "sentence": "We have enough chairs for everyone.",
           "sentence_translate": "У нас достатньо стільців для всіх.",
           "рівень": "A2",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:1c35837ed9b933e17a77e0f387503ccc"
         },
         {
           "word": "half",
@@ -238,7 +265,8 @@
           "sentence": "I ate half of the sandwich.",
           "sentence_translate": "Я з’їв половину бутерброда.",
           "рівень": "A2",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:55d1adbad1175232c59ed34041fe56ee"
         },
         {
           "word": "kilometre",
@@ -246,7 +274,8 @@
           "sentence": "Our school is one kilometre from our house.",
           "sentence_translate": "Наша школа за один кілометр від нашого будинку.",
           "рівень": "A2",
-          "тема": "Відстань і вимірювання"
+          "тема": "Відстань і вимірювання",
+          "id": "builtin:5668d6bfe36199f8a31089add82f8510"
         },
         {
           "word": "million",
@@ -254,7 +283,8 @@
           "sentence": "More than a million people live in this city.",
           "sentence_translate": "У цьому місті живе понад мільйон людей.",
           "рівень": "A2",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:fc11e4acb5fcb7df2233566dcbe6b27d"
         },
         {
           "word": "much",
@@ -262,7 +292,8 @@
           "sentence": "We do not have much time before the train leaves.",
           "sentence_translate": "У нас небагато часу до відправлення поїзда.",
           "рівень": "A2",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:1cf693b42c39f8a970fa4beabf3412c4"
         },
         {
           "word": "piece",
@@ -270,7 +301,8 @@
           "sentence": "Would you like a piece of cake?",
           "sentence_translate": "Хочеш шматок торта?",
           "рівень": "A2",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:448267c8c68d1e97108915e2daa00b70"
         },
         {
           "word": "quarter",
@@ -278,7 +310,8 @@
           "sentence": "I ate a quarter of the pizza.",
           "sentence_translate": "Я з’їв чверть піци.",
           "рівень": "A2",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:8128e06185f662f00e4c9faf976d4d33"
         },
         {
           "word": "several",
@@ -286,7 +319,8 @@
           "sentence": "I took several photos of the waterfall.",
           "sentence_translate": "Я зробив кілька фотографій водоспаду.",
           "рівень": "A2",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:dbe35014c1d410388cdee94c9ec08990"
         },
         {
           "word": "thousand",
@@ -294,7 +328,8 @@
           "sentence": "About a thousand people came to the concert.",
           "sentence_translate": "На концерт прийшло близько тисячі людей.",
           "рівень": "A2",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:fd9f9f6f04574767cea287d45ec79eef"
         },
         {
           "word": "zero",
@@ -302,7 +337,8 @@
           "sentence": "The temperature is below zero today.",
           "sentence_translate": "Сьогодні температура нижче нуля.",
           "рівень": "A2",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:ac996fd732b32c5c328c30fe12908acd"
         }
       ]
     },
@@ -315,7 +351,8 @@
           "sentence": "I have almost finished reading this book.",
           "sentence_translate": "Я майже закінчив читати цю книжку.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:82214b98464848fcbad0877a5c07262d"
         },
         {
           "word": "altogether",
@@ -323,7 +360,8 @@
           "sentence": "The tickets cost forty pounds altogether.",
           "sentence_translate": "Квитки коштували загалом сорок фунтів.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:2b70968e0bca00d8b187a810e1bf955d"
         },
         {
           "word": "amount",
@@ -331,7 +369,8 @@
           "sentence": "We need to reduce the amount of plastic we use.",
           "sentence_translate": "Нам потрібно зменшити кількість пластику, який ми використовуємо.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:c9db99bfeb6e4858fcb1ff7192ee41ee"
         },
         {
           "word": "approximately",
@@ -339,7 +378,8 @@
           "sentence": "The journey takes approximately two hours.",
           "sentence_translate": "Дорога займає приблизно дві години.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:34b5bb31b72284defbb11f3f6b68c422"
         },
         {
           "word": "at least",
@@ -347,7 +387,8 @@
           "sentence": "You should arrive at least ten minutes early.",
           "sentence_translate": "Тобі слід прийти принаймні на десять хвилин раніше.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:fd235d6f1ad30caa770e7c121abd0e2f"
         },
         {
           "word": "average",
@@ -355,7 +396,8 @@
           "sentence": "The average temperature in July is twenty-five degrees.",
           "sentence_translate": "Середня температура в липні становить двадцять п’ять градусів.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:56152ffe9ae1611cb135bcefa80a6bcd"
         },
         {
           "word": "bunch",
@@ -363,7 +405,8 @@
           "sentence": "He bought a bunch of flowers for his mother.",
           "sentence_translate": "Він купив букет квітів для мами.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:ae6b2fbcfac617f07203be08c0abe6c0"
         },
         {
           "word": "centimetre",
@@ -371,7 +414,8 @@
           "sentence": "The shelf is sixty centimetres wide.",
           "sentence_translate": "Ширина полиці становить шістдесят сантиметрів.",
           "рівень": "B1",
-          "тема": "Відстань і вимірювання"
+          "тема": "Відстань і вимірювання",
+          "id": "builtin:a85ca1a43657c5c09c94763e8a34c63e"
         },
         {
           "word": "couple",
@@ -379,7 +423,8 @@
           "sentence": "I will be ready in a couple of minutes.",
           "sentence_translate": "Я буду готовий за кілька хвилин.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:4d15b9b2d1e2841dbd0bc398aec23972"
         },
         {
           "word": "decrease",
@@ -387,7 +432,8 @@
           "sentence": "The number of visitors decreased during the winter.",
           "sentence_translate": "Кількість відвідувачів зменшилася взимку.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:5bd93cf9acd24d0f1666bf4d2a37d193"
         },
         {
           "word": "depth",
@@ -395,7 +441,8 @@
           "sentence": "The sign shows the depth of the swimming pool.",
           "sentence_translate": "На табличці вказано глибину басейну.",
           "рівень": "B1",
-          "тема": "Відстань і вимірювання"
+          "тема": "Відстань і вимірювання",
+          "id": "builtin:39b0bdd83982b63c6ba461066a947079"
         },
         {
           "word": "distance",
@@ -403,7 +450,8 @@
           "sentence": "What is the distance between the hotel and the airport?",
           "sentence_translate": "Яка відстань між готелем і аеропортом?",
           "рівень": "B1",
-          "тема": "Відстань і вимірювання"
+          "тема": "Відстань і вимірювання",
+          "id": "builtin:1b0b4099eb718ea1c52258fb41ab55a5"
         },
         {
           "word": "divide",
@@ -411,7 +459,8 @@
           "sentence": "We divided the class into four groups.",
           "sentence_translate": "Ми розділили клас на чотири групи.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:c02cc1ecd751677675ecf6f697938a72"
         },
         {
           "word": "dozen",
@@ -419,7 +468,8 @@
           "sentence": "We need a dozen eggs for the cakes.",
           "sentence_translate": "Для тортів нам потрібна дюжина яєць.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:5a03275aaa4f86a5782a4ae6549e53aa"
         },
         {
           "word": "extra",
@@ -427,7 +477,8 @@
           "sentence": "You have to pay extra for breakfast.",
           "sentence_translate": "За сніданок потрібно платити додатково.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:1394a08d6a8b3d8f3d7b920e3486c3b5"
         },
         {
           "word": "few",
@@ -435,7 +486,8 @@
           "sentence": "Few people knew about the small museum.",
           "sentence_translate": "Мало хто знав про цей невеликий музей.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:180245f78d581c6bbc564ef4b164b5f4"
         },
         {
           "word": "figure",
@@ -443,7 +495,8 @@
           "sentence": "The report includes figures for last year’s sales.",
           "sentence_translate": "Звіт містить дані про торішні продажі.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:2244cdd01c9243b91d50949a4a5cc387"
         },
         {
           "word": "gram",
@@ -451,7 +504,8 @@
           "sentence": "The recipe requires two hundred grams of flour.",
           "sentence_translate": "Для рецепта потрібно двісті грамів борошна.",
           "рівень": "B1",
-          "тема": "Відстань і вимірювання"
+          "тема": "Відстань і вимірювання",
+          "id": "builtin:2dec2739b73e91e4801a5ab9973fc189"
         },
         {
           "word": "height",
@@ -459,7 +513,8 @@
           "sentence": "What is the height of the tallest building in your city?",
           "sentence_translate": "Яка висота найвищої будівлі у твоєму місті?",
           "рівень": "B1",
-          "тема": "Відстань і вимірювання"
+          "тема": "Відстань і вимірювання",
+          "id": "builtin:a503614e4d148a3aa641b8e44ea866bc"
         },
         {
           "word": "in half",
@@ -467,7 +522,8 @@
           "sentence": "Fold the paper in half before putting it in the envelope.",
           "sentence_translate": "Склади папір навпіл, перш ніж покласти його в конверт.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:a1984411a80b23565b5b7bad6a445cba"
         },
         {
           "word": "in two",
@@ -475,7 +531,8 @@
           "sentence": "The branch broke in two during the storm.",
           "sentence_translate": "Під час бурі гілка розламалася надвоє.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:23307d675cd7aa3dc588bb03fde60210"
         },
         {
           "word": "inch",
@@ -483,7 +540,8 @@
           "sentence": "The screen is twenty-four inches wide.",
           "sentence_translate": "Ширина екрана становить двадцять чотири дюйми.",
           "рівень": "B1",
-          "тема": "Відстань і вимірювання"
+          "тема": "Відстань і вимірювання",
+          "id": "builtin:87c6a0bc704ea961787366fa8bb43a69"
         },
         {
           "word": "increase",
@@ -491,7 +549,8 @@
           "sentence": "The number of visitors increases in summer.",
           "sentence_translate": "Улітку кількість відвідувачів зростає.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:1e5dda987170f9cee73dcdcd38fa115d"
         },
         {
           "word": "kilogram",
@@ -499,7 +558,8 @@
           "sentence": "The suitcase weighs eighteen kilogrammes.",
           "sentence_translate": "Валіза важить вісімнадцять кілограмів.",
           "рівень": "B1",
-          "тема": "Відстань і вимірювання"
+          "тема": "Відстань і вимірювання",
+          "id": "builtin:9293546ff71df689217adde3cce39d34"
         },
         {
           "word": "lack",
@@ -507,7 +567,8 @@
           "sentence": "The trip was cancelled because of a lack of interest.",
           "sentence_translate": "Поїздку скасували через брак зацікавленості.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:e2fbc74339532c065e4ea6e35abdd472"
         },
         {
           "word": "length",
@@ -515,7 +576,8 @@
           "sentence": "What is the length of the swimming pool?",
           "sentence_translate": "Яка довжина басейну?",
           "рівень": "B1",
-          "тема": "Відстань і вимірювання"
+          "тема": "Відстань і вимірювання",
+          "id": "builtin:d22e02d418f1aac5890f04fdb816484e"
         },
         {
           "word": "less",
@@ -523,7 +585,8 @@
           "sentence": "We need to spend less money on transport.",
           "sentence_translate": "Нам потрібно витрачати менше грошей на транспорт.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:534aa7d32f752020a9cc80135976b117"
         },
         {
           "word": "limited",
@@ -531,7 +594,8 @@
           "sentence": "Places on the course are limited, so book early.",
           "sentence_translate": "Кількість місць на курсі обмежена, тому записуйся завчасно.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:47ce4f739acef0dad64e36a4d5401bf4"
         },
         {
           "word": "litre",
@@ -539,7 +603,8 @@
           "sentence": "The bottle holds one litre of water.",
           "sentence_translate": "Пляшка вміщує один літр води.",
           "рівень": "B1",
-          "тема": "Відстань і вимірювання"
+          "тема": "Відстань і вимірювання",
+          "id": "builtin:0dc0c855c93e43e847ad000ab30d7d94"
         },
         {
           "word": "little",
@@ -547,7 +612,8 @@
           "sentence": "We had little time to prepare for the meeting.",
           "sentence_translate": "У нас було мало часу на підготовку до зустрічі.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:8f7202ade1d0ebc9cf88cb94b2455173"
         },
         {
           "word": "maximum",
@@ -555,7 +621,8 @@
           "sentence": "The maximum number of students in a class is twelve.",
           "sentence_translate": "Максимальна кількість учнів у класі — дванадцять.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:9be943f2db73de13a88aa3290135783e"
         },
         {
           "word": "measure",
@@ -563,7 +630,8 @@
           "sentence": "Measure the room before buying new furniture.",
           "sentence_translate": "Виміряй кімнату, перш ніж купувати нові меблі.",
           "рівень": "B1",
-          "тема": "Відстань і вимірювання"
+          "тема": "Відстань і вимірювання",
+          "id": "builtin:9bb6a4559530a7034a18b8092cd5637a"
         },
         {
           "word": "metre",
@@ -571,7 +639,8 @@
           "sentence": "The swimming pool is twenty-five metres long.",
           "sentence_translate": "Довжина басейну становить двадцять п’ять метрів.",
           "рівень": "B1",
-          "тема": "Відстань і вимірювання"
+          "тема": "Відстань і вимірювання",
+          "id": "builtin:2d8bd9804db86d1decf8c0cd4e54e882"
         },
         {
           "word": "mile",
@@ -579,7 +648,8 @@
           "sentence": "The nearest petrol station is three miles away.",
           "sentence_translate": "Найближча автозаправна станція за три милі звідси.",
           "рівень": "B1",
-          "тема": "Відстань і вимірювання"
+          "тема": "Відстань і вимірювання",
+          "id": "builtin:3acf545780c700466706776a5721a7e7"
         },
         {
           "word": "millimetre",
@@ -587,7 +657,8 @@
           "sentence": "The glass is six millimetres thick.",
           "sentence_translate": "Товщина скла становить шість міліметрів.",
           "рівень": "B1",
-          "тема": "Відстань і вимірювання"
+          "тема": "Відстань і вимірювання",
+          "id": "builtin:49ff207498f4fb9b2fa8a87a8a06d90f"
         },
         {
           "word": "minimum",
@@ -595,7 +666,8 @@
           "sentence": "The minimum age for this course is sixteen.",
           "sentence_translate": "Мінімальний вік для цього курсу — шістнадцять років.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:e43378c6103b9acdbeccaa04b3afa05d"
         },
         {
           "word": "minus",
@@ -603,7 +675,8 @@
           "sentence": "Ten minus three equals seven.",
           "sentence_translate": "Десять мінус три дорівнює семи.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:4eef8c9e6f930beb11bf779de3d36600"
         },
         {
           "word": "multiply",
@@ -611,7 +684,8 @@
           "sentence": "Multiply the number of tickets by the price of each one.",
           "sentence_translate": "Помнож кількість квитків на ціну кожного.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:88f5782f0e6b12f808e99507a1405203"
         },
         {
           "word": "nearly",
@@ -619,7 +693,8 @@
           "sentence": "The journey took nearly four hours.",
           "sentence_translate": "Дорога зайняла майже чотири години.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:654c4735ee37edeb28ff6f9b6ba2c3d7"
         },
         {
           "word": "per",
@@ -627,7 +702,8 @@
           "sentence": "The room costs sixty euros per night.",
           "sentence_translate": "Номер коштує шістдесят євро за ніч.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:e70837a36beb498f14ce8e4ec8dc874b"
         },
         {
           "word": "percent",
@@ -635,7 +711,8 @@
           "sentence": "The price increased by ten percent.",
           "sentence_translate": "Ціна зросла на десять відсотків.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:b2622f0764d3d7c337be2388f6796ef5"
         },
         {
           "word": "pile",
@@ -643,7 +720,8 @@
           "sentence": "There was a pile of books on the desk.",
           "sentence_translate": "На письмовому столі лежав стос книжок.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:ba4daa3351b6701e7b5f954829ac47d1"
         },
         {
           "word": "plenty",
@@ -651,7 +729,8 @@
           "sentence": "There is plenty of time before the train leaves.",
           "sentence_translate": "До відправлення поїзда ще багато часу.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:3f6083a26461b7ef4b6180a5b5ed5820"
         },
         {
           "word": "plus",
@@ -659,7 +738,8 @@
           "sentence": "The room costs sixty euros plus a small booking fee.",
           "sentence_translate": "Номер коштує шістдесят євро плюс невелика плата за бронювання.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:573529b1d1cb31b9f8fb3df3e991efc0"
         },
         {
           "word": "quantity",
@@ -667,7 +747,8 @@
           "sentence": "The factory produces large quantities of paper.",
           "sentence_translate": "Фабрика виробляє велику кількість паперу.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:2b4355a4352994566c0fede2fdf3331d"
         },
         {
           "word": "subtract",
@@ -675,7 +756,8 @@
           "sentence": "Subtract the discount from the original price.",
           "sentence_translate": "Відніми знижку від початкової ціни.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:47fa001ecad3a1f8d42e07b16348f8eb"
         },
         {
           "word": "total",
@@ -683,7 +765,8 @@
           "sentence": "The total cost includes transport and accommodation.",
           "sentence_translate": "Загальна вартість включає транспорт і проживання.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:432282cd09357171416e7b9885585440"
         },
         {
           "word": "up to",
@@ -691,7 +774,8 @@
           "sentence": "The room can hold up to thirty people.",
           "sentence_translate": "Кімната вміщує до тридцяти людей.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:0867f67dc852b7a7ab7f8778e7c5cc01"
         },
         {
           "word": "weigh",
@@ -699,7 +783,8 @@
           "sentence": "Please weigh your suitcase before leaving for the airport.",
           "sentence_translate": "Будь ласка, зваж валізу перед виїздом до аеропорту.",
           "рівень": "B1",
-          "тема": "Відстань і вимірювання"
+          "тема": "Відстань і вимірювання",
+          "id": "builtin:6629ebb541d3fedeceae38383776ddfa"
         },
         {
           "word": "weight",
@@ -707,7 +792,8 @@
           "sentence": "The maximum weight for this bag is twenty kilograms.",
           "sentence_translate": "Максимальна вага цієї сумки — двадцять кілограмів.",
           "рівень": "B1",
-          "тема": "Відстань і вимірювання"
+          "тема": "Відстань і вимірювання",
+          "id": "builtin:e40c0891be323766fece7e085dc1f314"
         },
         {
           "word": "whole",
@@ -715,7 +801,8 @@
           "sentence": "We spent the whole afternoon exploring the city.",
           "sentence_translate": "Ми провели всю другу половину дня, оглядаючи місто.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:7636de4c94551d59b69706332107982a"
         },
         {
           "word": "yard",
@@ -723,7 +810,8 @@
           "sentence": "The entrance is a few yards beyond the bridge.",
           "sentence_translate": "Вхід розташований за кілька ярдів за мостом.",
           "рівень": "B1",
-          "тема": "Відстань і вимірювання"
+          "тема": "Відстань і вимірювання",
+          "id": "builtin:cddeaa4015e19ba4c4ddc85fad38ca1e"
         },
         {
           "word": "equal",
@@ -731,7 +819,8 @@
           "sentence": "Divide the cake into eight equal pieces.",
           "sentence_translate": "Розділи торт на вісім однакових шматків.",
           "рівень": "B1",
-          "тема": "Порівняння"
+          "тема": "Порівняння",
+          "id": "builtin:0796e948cfed8bd2b5c8a07cd46d268f"
         },
         {
           "word": "least",
@@ -739,7 +828,8 @@
           "sentence": "This is the least expensive hotel near the station.",
           "sentence_translate": "Це найдешевший готель біля вокзалу.",
           "рівень": "B1",
-          "тема": "Порівняння"
+          "тема": "Порівняння",
+          "id": "builtin:8b6c8e1067b82c4cc8fcd1070fc73b8a"
         }
       ]
     }

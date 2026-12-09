@@ -21,7 +21,8 @@
           "sentence": "The farmer feeds the cows every morning.",
           "sentence_translate": "Фермер годує корів щоранку.",
           "рівень": "A1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:bb9e718a9c11a9b43da2c3db1e6fb9f3"
         },
         {
           "word": "work",
@@ -29,7 +30,8 @@
           "sentence": "My dad works in a hospital.",
           "sentence_translate": "Мій тато працює в лікарні.",
           "рівень": "A1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:8942108c538f0eb6b3d1a00d069e2ccd"
         }
       ]
     },
@@ -42,7 +44,8 @@
           "sentence": "My uncle is an actor.",
           "sentence_translate": "Мій дядько — актор.",
           "рівень": "A2",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:fba7af3bfc9e967340a768fea77b49ee"
         },
         {
           "word": "artist",
@@ -50,7 +53,8 @@
           "sentence": "The artist paints pictures of the sea.",
           "sentence_translate": "Художник малює картини із зображенням моря.",
           "рівень": "A2",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:d7b55ac78707e4b0056e9ce199a13ecd"
         },
         {
           "word": "astronaut",
@@ -58,7 +62,8 @@
           "sentence": "The astronaut travels into space.",
           "sentence_translate": "Астронавт вирушає в космос.",
           "рівень": "A2",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:a0b2061fa15714012ff02e8303b697a1"
         },
         {
           "word": "businessman/woman",
@@ -66,7 +71,8 @@
           "sentence": "My aunt is a successful businesswoman.",
           "sentence_translate": "Моя тітка — успішна підприємниця.",
           "рівень": "A2",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:d53671bfdebe1e4aa580ca5fa6eedf55"
         },
         {
           "word": "designer",
@@ -74,7 +80,8 @@
           "sentence": "My aunt is a clothes designer.",
           "sentence_translate": "Моя тітка — дизайнерка одягу.",
           "рівень": "A2",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:aae4af89f3e9e18a465f63d88e878202"
         },
         {
           "word": "engineer",
@@ -82,7 +89,8 @@
           "sentence": "My father is an engineer who designs bridges.",
           "sentence_translate": "Мій батько — інженер, який проєктує мости.",
           "рівень": "A2",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:2385bb05d7e9bd1c79b8c1312107851e"
         },
         {
           "word": "factory",
@@ -90,7 +98,8 @@
           "sentence": "My uncle works in a toy factory.",
           "sentence_translate": "Мій дядько працює на фабриці іграшок.",
           "рівень": "A2",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:b8d511947e3f8b794373e3f2567d8ddf"
         },
         {
           "word": "fire fighter",
@@ -98,7 +107,8 @@
           "sentence": "The fire fighter rescued a cat from the roof.",
           "sentence_translate": "Пожежник урятував кота з даху.",
           "рівень": "A2",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:85ee392566e79c2024cf911b0de0133a"
         },
         {
           "word": "job",
@@ -106,7 +116,8 @@
           "sentence": "My uncle has a new job at the airport.",
           "sentence_translate": "У мого дядька нова робота в аеропорту.",
           "рівень": "A2",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:600826c99aeed4cd143871ae1a706f0a"
         },
         {
           "word": "journalist",
@@ -114,7 +125,8 @@
           "sentence": "The journalist writes stories for a newspaper.",
           "sentence_translate": "Журналіст пише матеріали для газети.",
           "рівень": "A2",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:19591f67c0245777f837995e33d71940"
         },
         {
           "word": "manager",
@@ -122,7 +134,8 @@
           "sentence": "The hotel manager helped us find our room.",
           "sentence_translate": "Менеджер готелю допоміг нам знайти нашу кімнату.",
           "рівень": "A2",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:34e9596f69d1b898a4c131c6861f3be9"
         },
         {
           "word": "mechanic",
@@ -130,7 +143,8 @@
           "sentence": "The mechanic is fixing our car.",
           "sentence_translate": "Механік ремонтує нашу машину.",
           "рівень": "A2",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:cedf4b135e9b134f9d75f6c8c0f51128"
         },
         {
           "word": "office",
@@ -138,7 +152,8 @@
           "sentence": "My mother works in an office near the station.",
           "sentence_translate": "Моя мама працює в офісі біля вокзалу.",
           "рівень": "A2",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:8ac51f59a0fc0f695aba4625a02ed3f2"
         },
         {
           "word": "photographer",
@@ -146,7 +161,8 @@
           "sentence": "The photographer took a picture of our family.",
           "sentence_translate": "Фотограф сфотографував нашу родину.",
           "рівень": "A2",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:ae32bd343ffbc91ac4a4fdfe9723b3ef"
         },
         {
           "word": "pilot",
@@ -154,7 +170,8 @@
           "sentence": "The pilot landed the plane safely.",
           "sentence_translate": "Пілот безпечно посадив літак.",
           "рівень": "A2",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:f7afc6fb96c96e2ebea45fd7e7bc0397"
         },
         {
           "word": "police officer",
@@ -162,7 +179,8 @@
           "sentence": "The police officer helped us find the station.",
           "sentence_translate": "Поліцейський допоміг нам знайти вокзал.",
           "рівень": "A2",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:f0f015049428bef91888f8da3b2e645b"
         },
         {
           "word": "waiter",
@@ -170,7 +188,8 @@
           "sentence": "The waiter brought us the menu.",
           "sentence_translate": "Офіціант приніс нам меню.",
           "рівень": "A2",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:77b2f6941879a3407fc2be6a5c005267"
         },
         {
           "word": "meeting",
@@ -178,7 +197,8 @@
           "sentence": "There is a meeting for parents at school tonight.",
           "sentence_translate": "Сьогодні ввечері в школі будуть батьківські збори.",
           "рівень": "A2",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:032bd36657ae9ed773d36841dba3a89d"
         }
       ]
     },
@@ -191,7 +211,8 @@
           "sentence": "My aunt works as an accountant for a small company.",
           "sentence_translate": "Моя тітка працює бухгалтеркою в невеликій компанії.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:4cf5f6891fd13da13ec18e489632ecd1"
         },
         {
           "word": "actress",
@@ -199,7 +220,8 @@
           "sentence": "The actress played the queen in the film.",
           "sentence_translate": "Акторка зіграла королеву у фільмі.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:79b2d65b1943b2bcc00c4e1e069dc574"
         },
         {
           "word": "air force",
@@ -207,7 +229,8 @@
           "sentence": "My uncle served in the air force.",
           "sentence_translate": "Мій дядько служив у повітряних силах.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:6d2718796df719c08060ab49a2d3b60d"
         },
         {
           "word": "application",
@@ -215,7 +238,8 @@
           "sentence": "I sent my application for the job yesterday.",
           "sentence_translate": "Учора я надіслав заявку на цю роботу.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:34aae3399a6023a6db2f8b3a26a1b8fe"
         },
         {
           "word": "apply",
@@ -223,7 +247,8 @@
           "sentence": "She decided to apply for a job at the museum.",
           "sentence_translate": "Вона вирішила подати заявку на роботу в музеї.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:1c56969a2976ff0c3f64ec44ad543201"
         },
         {
           "word": "architect",
@@ -231,7 +256,8 @@
           "sentence": "The architect designed a new library for our town.",
           "sentence_translate": "Архітектор спроєктував нову бібліотеку для нашого міста.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:9256e1ac3540a601c87b62e6e2b761f4"
         },
         {
           "word": "assistant",
@@ -239,7 +265,8 @@
           "sentence": "The shop assistant helped me choose a jacket.",
           "sentence_translate": "Продавець-консультант допоміг мені вибрати куртку.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:326d32c00ee0ae7ca1e800792b9fee8b"
         },
         {
           "word": "author",
@@ -247,7 +274,8 @@
           "sentence": "The author signed copies of her new book.",
           "sentence_translate": "Авторка підписувала примірники своєї нової книжки.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:6e1699de5f90bbcf038ae0e7f1e8c4c6"
         },
         {
           "word": "babysitter",
@@ -255,7 +283,8 @@
           "sentence": "We hired a babysitter for the evening.",
           "sentence_translate": "Ми найняли няню на вечір.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:2fe11964b5c648257d6cb06d01104c72"
         },
         {
           "word": "background",
@@ -263,7 +292,8 @@
           "sentence": "She has a background in teaching and wants to work at a school.",
           "sentence_translate": "Вона має досвід викладання й хоче працювати в школі.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:a6bf7467f080c9a3373324a021c3d2c9"
         },
         {
           "word": "baker",
@@ -271,7 +301,8 @@
           "sentence": "The baker starts work before sunrise.",
           "sentence_translate": "Пекар починає працювати до сходу сонця.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:4c4589dd22820067f386265252671f7e"
         },
         {
           "word": "banker",
@@ -279,7 +310,8 @@
           "sentence": "My cousin works as a banker in the city.",
           "sentence_translate": "Мій двоюрідний брат працює банкіром у місті.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:5c40d383a7d97a382e9c755390e66392"
         },
         {
           "word": "barber",
@@ -287,7 +319,8 @@
           "sentence": "He goes to the barber once a month.",
           "sentence_translate": "Він ходить до чоловічого перукаря раз на місяць.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:808574fa2c797df9f7761ffa6d773f23"
         },
         {
           "word": "boss",
@@ -295,7 +328,8 @@
           "sentence": "My boss agreed to let me leave early.",
           "sentence_translate": "Мій керівник дозволив мені піти раніше.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:03a7cf1125b37ab6de1fb42a52a54a61"
         },
         {
           "word": "businessman",
@@ -303,7 +337,8 @@
           "sentence": "The businessman opened a new shop in the town centre.",
           "sentence_translate": "Підприємець відкрив новий магазин у центрі міста.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:15bf2a5387f5e9615e764c619510f993"
         },
         {
           "word": "businesswoman",
@@ -311,7 +346,8 @@
           "sentence": "The businesswoman opened a café near the station.",
           "sentence_translate": "Підприємниця відкрила кафе біля вокзалу.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:f0220596d1ee9be0d4ba157d3c8131f0"
         },
         {
           "word": "butcher",
@@ -319,7 +355,8 @@
           "sentence": "The butcher cut the beef into small pieces.",
           "sentence_translate": "М’ясник нарізав яловичину дрібними шматочками.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:070904dfd5feb8d3855ba32d7206583f"
         },
         {
           "word": "captain",
@@ -327,7 +364,8 @@
           "sentence": "The captain welcomed the passengers onto the ship.",
           "sentence_translate": "Капітан привітав пасажирів на борту корабля.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:37f9836c0123742b5e03253595af3d07"
         },
         {
           "word": "career",
@@ -335,7 +373,8 @@
           "sentence": "She wants to begin a career in journalism.",
           "sentence_translate": "Вона хоче почати кар’єру в журналістиці.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:023fd6c68bc9b755ac17ce7181885fef"
         },
         {
           "word": "chef",
@@ -343,7 +382,8 @@
           "sentence": "The chef prepared a special meal for the guests.",
           "sentence_translate": "Шеф-кухар приготував особливу вечерю для гостей.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:a439dc1c1e81a270610fc936b6cec6af"
         },
         {
           "word": "chemist",
@@ -351,7 +391,8 @@
           "sentence": "The chemist explained how to take the medicine.",
           "sentence_translate": "Фармацевт пояснив, як приймати ліки.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:ab9f5d12fa6b8674756944dff735f270"
         },
         {
           "word": "cleaner",
@@ -359,7 +400,8 @@
           "sentence": "The cleaner comes to the office every evening.",
           "sentence_translate": "Прибиральниця приходить до офісу щовечора.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:c9226f40007bde0824ac460ab17fbc57"
         },
         {
           "word": "colleague",
@@ -367,7 +409,8 @@
           "sentence": "A colleague offered to help me finish the report.",
           "sentence_translate": "Колега запропонував допомогти мені закінчити звіт.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:a697e38b970aa891dede8e2ab413f0d8"
         },
         {
           "word": "conference",
@@ -375,7 +418,8 @@
           "sentence": "She attended a conference about teaching languages.",
           "sentence_translate": "Вона відвідала конференцію про викладання мов.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:eb3b2b1d2e7a9376d721c010819f7155"
         },
         {
           "word": "control",
@@ -383,7 +427,8 @@
           "sentence": "The driver lost control of the car on the wet road.",
           "sentence_translate": "Водій утратив контроль над автомобілем на мокрій дорозі.",
           "рівень": "B1",
-          "тема": "Керування"
+          "тема": "Керування",
+          "id": "builtin:9ef71a1579744b7f7e70520f47a62061"
         },
         {
           "word": "CV (Curriculum Vitae)",
@@ -391,7 +436,8 @@
           "sentence": "Please send your CV with your application.",
           "sentence_translate": "Будь ласка, надішли резюме разом із заявкою.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:5169919001447aa339f5b01abc1c205c"
         },
         {
           "word": "dancer",
@@ -399,7 +445,8 @@
           "sentence": "The dancer practises for several hours every day.",
           "sentence_translate": "Танцівниця тренується по кілька годин щодня.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:7a79cd404905b43a61ae6fc858d01f43"
         },
         {
           "word": "deal with (sth/sb)",
@@ -407,7 +454,8 @@
           "sentence": "She knows how to deal with difficult customers.",
           "sentence_translate": "Вона знає, як працювати зі складними клієнтами.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:66c878d334d0839ad44bfac50372defa"
         },
         {
           "word": "detective",
@@ -415,7 +463,8 @@
           "sentence": "The detective asked witnesses about the missing painting.",
           "sentence_translate": "Детектив розпитав свідків про зниклу картину.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:6f7f58134f61c850238872ceab458520"
         },
         {
           "word": "director",
@@ -423,7 +472,8 @@
           "sentence": "The director answered questions after the film.",
           "sentence_translate": "Режисер відповідав на запитання після фільму.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:d2132e31fac25894dba05e6e09d2933e"
         },
         {
           "word": "disc jockey (DJ)",
@@ -431,7 +481,8 @@
           "sentence": "The disc jockey played our favourite songs at the party.",
           "sentence_translate": "Діджей ставив наші улюблені пісні на вечірці.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:f4c08abf670877b82059069932905a75"
         },
         {
           "word": "doctor / Dr",
@@ -439,7 +490,8 @@
           "sentence": "Dr Smith is the doctor who treated my ankle.",
           "sentence_translate": "Доктор Сміт — лікар, який лікував мою щиколотку.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:05bd06f2c20f47b8af27c9f441bf7453"
         },
         {
           "word": "duty",
@@ -447,7 +499,8 @@
           "sentence": "It is my duty to check that all the doors are locked.",
           "sentence_translate": "Мій обов’язок — перевірити, чи всі двері замкнені.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:ead59ba2a2ea52fc6f0df8985610280f"
         },
         {
           "word": "employ",
@@ -455,7 +508,8 @@
           "sentence": "The company employs more than two hundred people.",
           "sentence_translate": "У компанії працює понад двісті людей.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:c03d809853d9a2e65890cb110f74c271"
         },
         {
           "word": "employee",
@@ -463,7 +517,8 @@
           "sentence": "Every employee receives training before starting work.",
           "sentence_translate": "Кожен працівник проходить навчання перед початком роботи.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:4b0a88fc4f2853d3106a43835980a039"
         },
         {
           "word": "employer",
@@ -471,7 +526,8 @@
           "sentence": "My employer allows me to work from home twice a week.",
           "sentence_translate": "Мій роботодавець дозволяє мені працювати з дому двічі на тиждень.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:c0c81ec3803bae26553c4699d6ea6f5b"
         },
         {
           "word": "employment",
@@ -479,7 +535,8 @@
           "sentence": "She is looking for full-time employment.",
           "sentence_translate": "Вона шукає роботу на повний робочий день.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:96a80c8fcf35f99883449811c9d0a694"
         },
         {
           "word": "experience",
@@ -487,7 +544,8 @@
           "sentence": "She has experience of working with young children.",
           "sentence_translate": "Вона має досвід роботи з маленькими дітьми.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:06393f81d90ad9748ce8ea53a91a60de"
         },
         {
           "word": "expert",
@@ -495,7 +553,8 @@
           "sentence": "An expert checked the old painting before it was sold.",
           "sentence_translate": "Експерт перевірив стару картину перед продажем.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:54158219fc5e389e7e0199860f021202"
         },
         {
           "word": "explorer",
@@ -503,7 +562,8 @@
           "sentence": "The explorer wrote about her journey through the desert.",
           "sentence_translate": "Дослідниця написала про свою подорож пустелею.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:9be95946d2bfe8d4f2a8d1ffeea2ba2a"
         },
         {
           "word": "film maker",
@@ -511,7 +571,8 @@
           "sentence": "The film maker spent a year studying life in the desert.",
           "sentence_translate": "Кінематографіст провів рік, вивчаючи життя в пустелі.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:74a1c54baa032caed12d78ddd0e65a45"
         },
         {
           "word": "full-time",
@@ -519,7 +580,8 @@
           "sentence": "She works full time and studies in the evenings.",
           "sentence_translate": "Вона працює повний робочий день і навчається вечорами.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:531387f3401bb511f5d90b43b7e32662"
         },
         {
           "word": "guard",
@@ -527,7 +589,8 @@
           "sentence": "The security guard checked our tickets at the entrance.",
           "sentence_translate": "Охоронець перевірив наші квитки біля входу.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:9b274af3f94d60e2d583ddc373769d70"
         },
         {
           "word": "hairdresser",
@@ -535,7 +598,8 @@
           "sentence": "The hairdresser suggested a shorter style.",
           "sentence_translate": "Перукар запропонував коротшу стрижку.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:a29e65dd5ee1fdc926dd05c71bea518c"
         },
         {
           "word": "headteacher",
@@ -543,7 +607,8 @@
           "sentence": "The headteacher welcomed the new students.",
           "sentence_translate": "Директор школи привітав нових учнів.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:144aa84aeeb4db517c110e97d95b1e2d"
         },
         {
           "word": "housewife",
@@ -551,7 +616,8 @@
           "sentence": "She was a housewife before she started her own business.",
           "sentence_translate": "Вона була домогосподаркою, перш ніж відкрити власну справу.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:c03a19fca42b4132a2c236b779df5bb8"
         },
         {
           "word": "instructor",
@@ -559,7 +625,8 @@
           "sentence": "The instructor showed us how to use the equipment safely.",
           "sentence_translate": "Інструктор показав нам, як безпечно користуватися спорядженням.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:37ea9c5870b57afe00785477ca81de6f"
         },
         {
           "word": "interview",
@@ -567,7 +634,8 @@
           "sentence": "She has a job interview on Friday morning.",
           "sentence_translate": "У п’ятницю вранці в неї співбесіда щодо роботи.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:db4787481243756a6090b2da8dee3265"
         },
         {
           "word": "interviewer",
@@ -575,7 +643,8 @@
           "sentence": "The interviewer asked about my previous experience.",
           "sentence_translate": "Людина, яка проводила співбесіду, запитала про мій попередній досвід.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:a622e5824f59f116130ee0a0cce51b83"
         },
         {
           "word": "inventor",
@@ -583,7 +652,8 @@
           "sentence": "The inventor explained how her new device worked.",
           "sentence_translate": "Винахідниця пояснила, як працює її новий пристрій.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:37ef66cb5f86013284e7b398d24bb781"
         },
         {
           "word": "involve",
@@ -591,7 +661,8 @@
           "sentence": "The job involves travelling to different parts of the country.",
           "sentence_translate": "Робота передбачає поїздки в різні частини країни.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:c4b2a1cddce73a96d640578821ee49d1"
         },
         {
           "word": "keeper",
@@ -599,7 +670,8 @@
           "sentence": "The keeper explained how the animals are fed.",
           "sentence_translate": "Доглядач пояснив, як годують тварин.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:654ebc962e19960e929eb936e8178e0d"
         },
         {
           "word": "leader",
@@ -607,7 +679,8 @@
           "sentence": "The group leader explained the plan for the day.",
           "sentence_translate": "Керівник групи пояснив план на день.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:4168870a7800f7de2a6a6f2f45a776a3"
         },
         {
           "word": "lecturer",
@@ -615,7 +688,8 @@
           "sentence": "The lecturer answered questions after the presentation.",
           "sentence_translate": "Викладач відповідав на запитання після презентації.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:b1f1a54373969b0cd2fa7ee0027dde4b"
         },
         {
           "word": "librarian",
@@ -623,7 +697,8 @@
           "sentence": "The librarian helped me find a book about architecture.",
           "sentence_translate": "Бібліотекар допоміг мені знайти книжку про архітектуру.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:0fd3ef7b8174eba0b7aead5c7b4e6bbe"
         },
         {
           "word": "model",
@@ -631,7 +706,8 @@
           "sentence": "She works as a model for a clothing company.",
           "sentence_translate": "Вона працює моделлю в компанії, яка виробляє одяг.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:96f783f533a824719079f98776acd059"
         },
         {
           "word": "musician",
@@ -639,7 +715,8 @@
           "sentence": "The musician performed several songs she had written herself.",
           "sentence_translate": "Музикантка виконала кілька пісень, які написала сама.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:63b694b2a64c6c881da502603099c1c7"
         },
         {
           "word": "novelist",
@@ -647,7 +724,8 @@
           "sentence": "The novelist signed copies of her latest book.",
           "sentence_translate": "Письменниця підписувала примірники свого найновішого роману.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:17ee45d2600eede74ce32d6fef275d52"
         },
         {
           "word": "nurse",
@@ -655,7 +733,8 @@
           "sentence": "The nurse explained what would happen during the appointment.",
           "sentence_translate": "Медсестра пояснила, що відбуватиметься під час прийому.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:6b2857231a4026f9048860de9b193f60"
         },
         {
           "word": "occupation",
@@ -663,7 +742,8 @@
           "sentence": "Please state your occupation on the application form.",
           "sentence_translate": "Будь ласка, зазнач свою професію у формі заявки.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:5086212d5ead6a46a748e41114d97112"
         },
         {
           "word": "officer",
@@ -671,7 +751,8 @@
           "sentence": "A police officer helped us find the station.",
           "sentence_translate": "Поліцейський допоміг нам знайти вокзал.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:fe6f40f93d6cc92587bb305f5f492a45"
         },
         {
           "word": "operator",
@@ -679,7 +760,8 @@
           "sentence": "The telephone operator connected me to the right department.",
           "sentence_translate": "Телефонний оператор з’єднав мене з потрібним відділом.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:26c2e6ddbcd212c7f405b1577b03b34b"
         },
         {
           "word": "out of work",
@@ -687,7 +769,8 @@
           "sentence": "He was out of work for several months.",
           "sentence_translate": "Він кілька місяців був без роботи.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:7d114d86eac90c83d7125d77950f533d"
         },
         {
           "word": "painter",
@@ -695,7 +778,8 @@
           "sentence": "The painter is known for her colourful landscapes.",
           "sentence_translate": "Художниця відома своїми барвистими пейзажами.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:5af86d143ec8bb6a161a31d537b862b4"
         },
         {
           "word": "part-time",
@@ -703,7 +787,8 @@
           "sentence": "She works part time while studying at college.",
           "sentence_translate": "Вона працює неповний робочий день під час навчання в коледжі.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:3a3a862fd69033d6791b4450b2229d7f"
         },
         {
           "word": "performer",
@@ -711,7 +796,8 @@
           "sentence": "Each performer had ten minutes on stage.",
           "sentence_translate": "Кожен артист мав десять хвилин на сцені.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:c8ca6947700a1cc2710c4306715fa50e"
         },
         {
           "word": "poet",
@@ -719,7 +805,8 @@
           "sentence": "The poet wrote about life in the countryside.",
           "sentence_translate": "Поет писав про життя в сільській місцевості.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:a2c4ec98b1e96d90ea9904e72d2f2412"
         },
         {
           "word": "policeman",
@@ -727,7 +814,8 @@
           "sentence": "The policeman helped the lost child find her parents.",
           "sentence_translate": "Поліцейський допоміг дівчинці, яка загубилася, знайти батьків.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:c0e04c32e1b785aba5389f7d9e5339ae"
         },
         {
           "word": "policewoman",
@@ -735,7 +823,8 @@
           "sentence": "The policewoman explained where we could park.",
           "sentence_translate": "Поліцейська пояснила, де ми можемо припаркуватися.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:91d9543dc55a35b0fee08d9e27d984f0"
         },
         {
           "word": "politician",
@@ -743,7 +832,8 @@
           "sentence": "The politician answered questions about public transport.",
           "sentence_translate": "Політик відповів на запитання про громадський транспорт.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:eb18fd1ad9ab18a69b7a150cb7661e19"
         },
         {
           "word": "position",
@@ -751,7 +841,8 @@
           "sentence": "She applied for a position in the sales department.",
           "sentence_translate": "Вона подала заявку на посаду у відділі продажів.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:db907e69521c4569d4314b523da67d37"
         },
         {
           "word": "postman",
@@ -759,7 +850,8 @@
           "sentence": "The postman delivered a parcel this morning.",
           "sentence_translate": "Сьогодні вранці листоноша приніс посилку.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:2b488231e66aec7e4c15ee8518161a3c"
         },
         {
           "word": "presenter",
@@ -767,7 +859,8 @@
           "sentence": "The presenter introduced the guests on the show.",
           "sentence_translate": "Ведучий представив гостей програми.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:ff471848aa504da4337bc4175b4f60b8"
         },
         {
           "word": "profession",
@@ -775,7 +868,8 @@
           "sentence": "Teaching is a profession that requires patience.",
           "sentence_translate": "Викладання — професія, яка потребує терпіння.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:0fe1e86a2a2d81effe82a41a7e47e9d9"
         },
         {
           "word": "professional",
@@ -783,7 +877,8 @@
           "sentence": "She hired a professional photographer for the wedding.",
           "sentence_translate": "Вона найняла професійного фотографа на весілля.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:d7122b13bb3ead44b8dcefe7db25e95c"
         },
         {
           "word": "professor",
@@ -791,7 +886,8 @@
           "sentence": "The professor explained the results of the experiment.",
           "sentence_translate": "Професор пояснив результати експерименту.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:b6ff88f9977bc6dd1a9aad3d2ee1df7d"
         },
         {
           "word": "programmer",
@@ -799,7 +895,8 @@
           "sentence": "The programmer fixed a problem in the app.",
           "sentence_translate": "Програміст усунув помилку в застосунку.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:9786877cb5c89aff696359f37dd558b0"
         },
         {
           "word": "publisher",
@@ -807,7 +904,8 @@
           "sentence": "The publisher agreed to produce her first novel.",
           "sentence_translate": "Видавництво погодилося видати її перший роман.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:d360db62e2b656fab16a49b8bb58d583"
         },
         {
           "word": "qualification",
@@ -815,7 +913,8 @@
           "sentence": "This job requires a qualification in engineering.",
           "sentence_translate": "Для цієї роботи потрібна інженерна кваліфікація.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:b605112fbc0fcc3f2a7a1000d59636bd"
         },
         {
           "word": "receptionist",
@@ -823,7 +922,8 @@
           "sentence": "The receptionist arranged a taxi for us.",
           "sentence_translate": "Працівник рецепції замовив нам таксі.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:d5ae5aec9c2188df6394389d7a6f56e8"
         },
         {
           "word": "reporter",
@@ -831,7 +931,8 @@
           "sentence": "The reporter interviewed visitors at the festival.",
           "sentence_translate": "Репортер розпитав відвідувачів фестивалю.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:ea2598a94c235a80ca45c4595488cd96"
         },
         {
           "word": "require",
@@ -839,7 +940,8 @@
           "sentence": "This job requires excellent communication skills.",
           "sentence_translate": "Ця робота вимагає відмінних навичок спілкування.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:8b46c3e29ea5389f22317f0f0072437d"
         },
         {
           "word": "retire",
@@ -847,7 +949,8 @@
           "sentence": "He plans to retire next year and travel more.",
           "sentence_translate": "Він планує вийти на пенсію наступного року й більше подорожувати.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:3697b81370266e47d5c05a814ce80109"
         },
         {
           "word": "sailor",
@@ -855,7 +958,8 @@
           "sentence": "The sailor checked the weather before leaving the harbour.",
           "sentence_translate": "Моряк перевірив погоду перед виходом із гавані.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:292cbb8107a41eb5d10d4e69843e4388"
         },
         {
           "word": "salesman/saleswoman",
@@ -863,7 +967,8 @@
           "sentence": "The saleswoman helped me choose a suitable laptop.",
           "sentence_translate": "Продавчиня допомогла мені вибрати підхожий ноутбук.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:4e0776b39ff2af5660c519019da157e1"
         },
         {
           "word": "scientist",
@@ -871,7 +976,8 @@
           "sentence": "The scientist collected samples from the lake.",
           "sentence_translate": "Науковець зібрав зразки з озера.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:f9ab2726327cdfbc00448edf5d456742"
         },
         {
           "word": "secretary",
@@ -879,7 +985,8 @@
           "sentence": "The secretary arranged a meeting with the manager.",
           "sentence_translate": "Секретарка організувала зустріч із керівником.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:737e261be4bc856845a4095d1149a660"
         },
         {
           "word": "security guard",
@@ -887,7 +994,8 @@
           "sentence": "The security guard showed us where to park.",
           "sentence_translate": "Охоронець показав нам, де припаркуватися.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:5914e784ec5db5f8831853021e3a0779"
         },
         {
           "word": "shop assistant",
@@ -895,7 +1003,8 @@
           "sentence": "The shop assistant helped me find the right size.",
           "sentence_translate": "Продавець-консультант допоміг мені знайти потрібний розмір.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:e95fc83e31173f8f4874e4390edd4ba9"
         },
         {
           "word": "singer",
@@ -903,7 +1012,8 @@
           "sentence": "The singer thanked the audience after the final song.",
           "sentence_translate": "Співачка подякувала глядачам після останньої пісні.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:2bf7105ad4f35140411d42bf77066f08"
         },
         {
           "word": "soldier",
@@ -911,7 +1021,8 @@
           "sentence": "The museum tells the stories of soldiers who served here.",
           "sentence_translate": "Музей розповідає історії солдатів, які тут служили.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:747872f1793c165245fbfdb8eb65114a"
         },
         {
           "word": "staff",
@@ -919,7 +1030,8 @@
           "sentence": "The hotel staff helped us arrange a tour.",
           "sentence_translate": "Персонал готелю допоміг нам організувати екскурсію.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:f686ddde7362d47f72d2c23c52a4ef91"
         },
         {
           "word": "strike",
@@ -927,7 +1039,8 @@
           "sentence": "The rail strike caused delays across the country.",
           "sentence_translate": "Страйк залізничників спричинив затримки по всій країні.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:c0a2e520e9353059fb2ee6faae9a297a"
         },
         {
           "word": "teacher",
@@ -935,7 +1048,8 @@
           "sentence": "The teacher encouraged us to practise outside the classroom.",
           "sentence_translate": "Учитель заохотив нас практикуватися поза класом.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:424b71a2a6e69947101332f3ff372e2b"
         },
         {
           "word": "tour guide",
@@ -943,7 +1057,8 @@
           "sentence": "The tour guide explained the history of the palace.",
           "sentence_translate": "Екскурсовод розповів історію палацу.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:0e1f7ceaae67a7b5eb8ad1b946fd836d"
         },
         {
           "word": "trainer",
@@ -951,7 +1066,8 @@
           "sentence": "The trainer showed us how to use the equipment safely.",
           "sentence_translate": "Тренер показав нам, як безпечно користуватися обладнанням.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:94daa2cf3614cc7cfe8625e23ebc389d"
         },
         {
           "word": "training",
@@ -959,7 +1075,8 @@
           "sentence": "The job includes two weeks of training.",
           "sentence_translate": "Робота передбачає два тижні навчання.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:d45a8159eb64fa7d46eedf26e698d114"
         },
         {
           "word": "travel agent",
@@ -967,7 +1084,8 @@
           "sentence": "The travel agent helped us choose a suitable hotel.",
           "sentence_translate": "Туристичний агент допоміг нам вибрати підхожий готель.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:4e4339a0c2d8812f8bf3c5f526465a8d"
         },
         {
           "word": "unemployed",
@@ -975,7 +1093,8 @@
           "sentence": "He has been unemployed since the factory closed.",
           "sentence_translate": "Він безробітний відтоді, як закрилася фабрика.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:a2b09e819db0b9b316f610b43a5fb675"
         },
         {
           "word": "unemployment",
@@ -983,7 +1102,8 @@
           "sentence": "Unemployment has fallen in the region this year.",
           "sentence_translate": "Цього року безробіття в регіоні зменшилося.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:a16e9928fbc5dcf7720555a28169b464"
         },
         {
           "word": "union",
@@ -991,7 +1111,8 @@
           "sentence": "The union discussed working conditions with the company.",
           "sentence_translate": "Профспілка обговорила умови праці з компанією.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:ea5be420716494acc269bda34b61805d"
         },
         {
           "word": "vet",
@@ -999,7 +1120,8 @@
           "sentence": "We took the sick kitten to the vet.",
           "sentence_translate": "Ми віднесли хворе кошеня до ветеринара.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:8e0da9511d36bb7b67392c4be71c548d"
         },
         {
           "word": "waitress",
@@ -1007,7 +1129,8 @@
           "sentence": "The waitress brought us the menu and some water.",
           "sentence_translate": "Офіціантка принесла нам меню й воду.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:4d95deef06282d06d33c23d8c24e3ada"
         },
         {
           "word": "worker",
@@ -1015,7 +1138,8 @@
           "sentence": "Each worker receives safety training.",
           "sentence_translate": "Кожен працівник проходить навчання з безпеки.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:71ea42f3e59c4eaa6f9ed676b98f1a79"
         },
         {
           "word": "working",
@@ -1023,7 +1147,8 @@
           "sentence": "The office is closed outside normal working hours.",
           "sentence_translate": "Офіс зачинений поза звичайними робочими годинами.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:33999d5abb77dbf07a94b21537568d78"
         },
         {
           "word": "writer",
@@ -1031,7 +1156,8 @@
           "sentence": "The writer answered questions about her latest novel.",
           "sentence_translate": "Письменниця відповіла на запитання про свій найновіший роман.",
           "рівень": "B1",
-          "тема": "Професії"
+          "тема": "Професії",
+          "id": "builtin:9776f8529058a7d3c5d975f91be0a8df"
         },
         {
           "word": "field of work",
@@ -1039,7 +1165,8 @@
           "sentence": "She wants to work in the field of education.",
           "sentence_translate": "Вона хоче працювати у сфері освіти.",
           "рівень": "B1",
-          "тема": "Робота"
+          "тема": "Робота",
+          "id": "builtin:26da15eb4eae627d0f0496d1d5cc2cd3"
         },
         {
           "word": "farming",
@@ -1047,7 +1174,8 @@
           "sentence": "Farming is an important part of the local economy.",
           "sentence_translate": "Сільське господарство — важлива частина місцевої економіки.",
           "рівень": "B1",
-          "тема": "Сільське господарство"
+          "тема": "Сільське господарство",
+          "id": "builtin:481e9fe78a01df8d33035c1a1c9fc41b"
         },
         {
           "word": "quit",
@@ -1055,7 +1183,8 @@
           "sentence": "She decided to quit her job and study full time.",
           "sentence_translate": "Вона вирішила звільнитися й навчатися на денній формі.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:308c9e4a0eb09f12720f38a2b82a9222"
         },
         {
           "word": "trend",
@@ -1063,7 +1192,8 @@
           "sentence": "There is a growing trend towards working from home.",
           "sentence_translate": "Дедалі більше людей переходять на роботу з дому.",
           "рівень": "B1",
-          "тема": "Зміни"
+          "тема": "Зміни",
+          "id": "builtin:245c35056bf0f0af80dea324906c8c3f"
         },
         {
           "word": "retirement",
@@ -1071,7 +1201,8 @@
           "sentence": "She took up painting after her retirement.",
           "sentence_translate": "Після виходу на пенсію вона почала займатися живописом.",
           "рівень": "B1",
-          "тема": "Етапи життя"
+          "тема": "Етапи життя",
+          "id": "builtin:2b0ac76cb68fd81f74523ab544bb5496"
         },
         {
           "word": "former",
@@ -1079,7 +1210,8 @@
           "sentence": "I met a former colleague at the station.",
           "sentence_translate": "Я зустрів колишнього колегу на вокзалі.",
           "рівень": "B1",
-          "тема": "Час"
+          "тема": "Час",
+          "id": "builtin:1d145fef30f5009ee590a4f38e28963c"
         },
         {
           "word": "permanent",
@@ -1087,7 +1219,8 @@
           "sentence": "She is looking for a permanent job near her home.",
           "sentence_translate": "Вона шукає постійну роботу поблизу дому.",
           "рівень": "B1",
-          "тема": "Час"
+          "тема": "Час",
+          "id": "builtin:25717de43eb66bb1f03b79deb9f081e2"
         },
         {
           "word": "temporary",
@@ -1095,7 +1228,8 @@
           "sentence": "She found a temporary job while looking for permanent work.",
           "sentence_translate": "Вона знайшла тимчасову роботу, поки шукала постійну.",
           "рівень": "B1",
-          "тема": "Час"
+          "тема": "Час",
+          "id": "builtin:27168848c3f5f8f10cf5476441f368ef"
         }
       ]
     }

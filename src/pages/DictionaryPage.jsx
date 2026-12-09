@@ -74,8 +74,8 @@ export const DictionaryPage = ({
   };
   const getFolderCount = (topic, folder) =>
     visibleGroups.get(wordGroupKey(languageSettings.learningLanguage, topic.name, folder.name)).length;
-  const deleteWord = entry => {
-    onDeleteWord(groupKey, entry, addedWords.includes(entry));
+  const deleteWord = async entry => {
+    await onDeleteWord(groupKey, entry, addedWords.includes(entry));
     setFocusWordId(null);
     setFocusEntry(null);
     setNotice('Word deleted');
@@ -108,8 +108,8 @@ export const DictionaryPage = ({
               {isAdding && <WordEditor
                 key={groupKey} topicName={selectedTopic.name} folderName={selectedFolder.name}
                 findDuplicates={word => search(word, { exact: true })}
-                onCancel={cancelAdding} onSave={fields => {
-                  const id = onAddWord(groupKey, fields);
+                onCancel={cancelAdding} onSave={async fields => {
+                  const id = await onAddWord(groupKey, fields);
                   setFocusEntry(null);
                   setFocusWordId(id);
                   setIsAdding(false);
@@ -118,7 +118,7 @@ export const DictionaryPage = ({
               />}
               {displayedWords.length > 0 && (
                 <div hidden={isAdding}>
-                  <Cards key={groupKey} words={displayedWords}
+                  <Cards key={groupKey} words={displayedWords} isActive={!isAdding}
                     topicName={selectedTopic?.name} folderName={selectedFolder?.name}
                     focusWordId={focusWordId} focusEntry={focusEntry} groupKey={groupKey}
                     isWordLearned={isWordLearned} onSetWordLearned={onSetWordLearned}
@@ -134,3 +134,4 @@ export const DictionaryPage = ({
     </PageWrapper>
   );
 };
+

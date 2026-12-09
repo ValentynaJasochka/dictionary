@@ -25,7 +25,8 @@
           "sentence": "I have a cold today.",
           "sentence_translate": "Сьогодні в мене застуда.",
           "рівень": "A1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:7e0960b07f814d781dcab7e2ffab1608"
         },
         {
           "word": "cough",
@@ -33,7 +34,8 @@
           "sentence": "My brother has a cough.",
           "sentence_translate": "У мого брата кашель.",
           "рівень": "A1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:3aa77c6e052f0f74892b92f7d8753217"
         },
         {
           "word": "dentist",
@@ -41,7 +43,8 @@
           "sentence": "I go to the dentist with my mum.",
           "sentence_translate": "Я йду до стоматолога з мамою.",
           "рівень": "A1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:321de9a3df32e62d39a2eab907600f5e"
         },
         {
           "word": "doctor",
@@ -49,7 +52,8 @@
           "sentence": "The doctor helps sick people.",
           "sentence_translate": "Лікар допомагає хворим людям.",
           "рівень": "A1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:08e5abfa8a36012732206f7fd3571370"
         },
         {
           "word": "dream",
@@ -57,7 +61,8 @@
           "sentence": "I had a dream about a flying dog.",
           "sentence_translate": "Мені наснився собака, що літає.",
           "рівень": "A1",
-          "тема": "Сон і мрії"
+          "тема": "Сон і мрії",
+          "id": "builtin:4eaf4ad1c9d8b85ff5e34fb4387ee245"
         },
         {
           "word": "earache",
@@ -65,7 +70,8 @@
           "sentence": "I have an earache today.",
           "sentence_translate": "Сьогодні в мене болить вухо.",
           "рівень": "A1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:f5c1febbdf4fff4f3f6d595b60af9d94"
         },
         {
           "word": "fine",
@@ -73,7 +79,8 @@
           "sentence": "I feel fine today.",
           "sentence_translate": "Сьогодні я почуваюся добре.",
           "рівень": "A1",
-          "тема": "Самопочуття"
+          "тема": "Самопочуття",
+          "id": "builtin:3f985de701bef724c79eb1c0177b3f6c"
         },
         {
           "word": "headache",
@@ -81,7 +88,8 @@
           "sentence": "I have a headache.",
           "sentence_translate": "У мене болить голова.",
           "рівень": "A1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:5dcd831942f7e2e2bc36d8f0e0328fe2"
         },
         {
           "word": "hospital",
@@ -89,7 +97,8 @@
           "sentence": "My aunt works at a hospital.",
           "sentence_translate": "Моя тітка працює в лікарні.",
           "рівень": "A1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:48dd3aa4f3629f56a79ab21283108e64"
         },
         {
           "word": "hungry",
@@ -97,7 +106,8 @@
           "sentence": "I am hungry after school.",
           "sentence_translate": "Я голодний після школи.",
           "рівень": "A1",
-          "тема": "Самопочуття"
+          "тема": "Самопочуття",
+          "id": "builtin:668ec85e89e4af722894f7e72a004d43"
         },
         {
           "word": "hurt",
@@ -105,7 +115,8 @@
           "sentence": "My feet hurt after the long walk.",
           "sentence_translate": "Після довгої прогулянки в мене болять ступні.",
           "рівень": "A1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:5ab4a8af7bae7496054b78d147ecad04"
         },
         {
           "word": "ill",
@@ -113,7 +124,8 @@
           "sentence": "My brother is ill today.",
           "sentence_translate": "Мій брат сьогодні хворий.",
           "рівень": "A1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:aefe8603bd57fe6ab7b529419465bd0e"
         },
         {
           "word": "nurse",
@@ -121,7 +133,8 @@
           "sentence": "The nurse helps the doctor.",
           "sentence_translate": "Медсестра допомагає лікарю.",
           "рівень": "A1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:e9e645466d9bb23e57feaab51b39141e"
         },
         {
           "word": "sick",
@@ -129,7 +142,8 @@
           "sentence": "I feel sick after the bus ride.",
           "sentence_translate": "Мене нудить після поїздки автобусом.",
           "рівень": "A1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:3c88485b1a93b48a488269b03811cd97"
         },
         {
           "word": "stomach-ache",
@@ -137,7 +151,8 @@
           "sentence": "I have a stomach-ache today.",
           "sentence_translate": "Сьогодні в мене болить живіт.",
           "рівень": "A1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:ebc5c2e4c25b042fbd370190fef0940c"
         },
         {
           "word": "temperature",
@@ -145,7 +160,8 @@
           "sentence": "The doctor checks my temperature.",
           "sentence_translate": "Лікар вимірює мені температуру.",
           "рівень": "A1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:0853b314a2b57ea8f66f47814b76cbd1"
         },
         {
           "word": "thirsty",
@@ -153,7 +169,8 @@
           "sentence": "I am thirsty after the game.",
           "sentence_translate": "Після гри я хочу пити.",
           "рівень": "A1",
-          "тема": "Самопочуття"
+          "тема": "Самопочуття",
+          "id": "builtin:329bb6cd6252b6cb1af0cee57ef8e88c"
         },
         {
           "word": "tired",
@@ -161,7 +178,8 @@
           "sentence": "I am tired after school.",
           "sentence_translate": "Я втомлений після школи.",
           "рівень": "A1",
-          "тема": "Самопочуття"
+          "тема": "Самопочуття",
+          "id": "builtin:c157d85983eda98001c89bea4c63194e"
         },
         {
           "word": "toothache",
@@ -169,7 +187,8 @@
           "sentence": "My brother has a toothache.",
           "sentence_translate": "У мого брата болить зуб.",
           "рівень": "A1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:887093a45c9d75bc1085d9793f076d5d"
         },
         {
           "word": "toothbrush",
@@ -177,7 +196,8 @@
           "sentence": "My toothbrush is green.",
           "sentence_translate": "Моя зубна щітка зелена.",
           "рівень": "A1",
-          "тема": "Гігієна"
+          "тема": "Гігієна",
+          "id": "builtin:ae1f6b1c42401f2059fcbf83573f658b"
         },
         {
           "word": "toothpaste",
@@ -185,7 +205,8 @@
           "sentence": "Put some toothpaste on your toothbrush.",
           "sentence_translate": "Нанеси трохи зубної пасти на щітку.",
           "рівень": "A1",
-          "тема": "Гігієна"
+          "тема": "Гігієна",
+          "id": "builtin:d8a517ad8201fb6a05853d5d95ba18ba"
         },
         {
           "word": "towel",
@@ -193,7 +214,8 @@
           "sentence": "Dry your hands with this towel.",
           "sentence_translate": "Витри руки цим рушником.",
           "рівень": "A1",
-          "тема": "Гігієна"
+          "тема": "Гігієна",
+          "id": "builtin:57056be5d114708ca8d9c4f9771cc644"
         },
         {
           "word": "wash",
@@ -201,7 +223,8 @@
           "sentence": "I wash my hands before lunch.",
           "sentence_translate": "Я мию руки перед обідом.",
           "рівень": "A1",
-          "тема": "Гігієна"
+          "тема": "Гігієна",
+          "id": "builtin:81f5c171e9013fd8d99a978863cbef72"
         },
         {
           "word": "weak",
@@ -209,7 +232,8 @@
           "sentence": "I feel weak after being ill.",
           "sentence_translate": "Після хвороби я почуваюся слабким.",
           "рівень": "A1",
-          "тема": "Самопочуття"
+          "тема": "Самопочуття",
+          "id": "builtin:a50c024df87df76df9b930d53b084041"
         }
       ]
     },
@@ -222,7 +246,8 @@
           "sentence": "An ambulance stopped outside the hospital.",
           "sentence_translate": "Біля лікарні зупинилася машина швидкої допомоги.",
           "рівень": "A2",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:cc31bef5a49d9a10bc28b9e426342fa3"
         },
         {
           "word": "bandage",
@@ -230,7 +255,8 @@
           "sentence": "The nurse put a bandage on my arm.",
           "sentence_translate": "Медсестра наклала пов’язку на мою руку.",
           "рівень": "A2",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:551d76fb9c48c890843a324c13959cef"
         },
         {
           "word": "brush",
@@ -238,7 +264,8 @@
           "sentence": "I brush my hair every morning.",
           "sentence_translate": "Я розчісую волосся щоранку.",
           "рівень": "A2",
-          "тема": "Гігієна"
+          "тема": "Гігієна",
+          "id": "builtin:f56738899bc4a5182b10ce6e62bcd6e5"
         },
         {
           "word": "chemist('s)",
@@ -246,7 +273,8 @@
           "sentence": "We bought some medicine at the chemist’s.",
           "sentence_translate": "Ми купили ліки в аптеці.",
           "рівень": "A2",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:1cde372debcaea57893216ae11bab924"
         },
         {
           "word": "comb",
@@ -254,7 +282,8 @@
           "sentence": "I use a comb to tidy my hair.",
           "sentence_translate": "Я користуюся гребінцем, щоб привести волосся до ладу.",
           "рівень": "A2",
-          "тема": "Гігієна"
+          "тема": "Гігієна",
+          "id": "builtin:c282e1ef9f801c11e499f9e34d58d35f"
         },
         {
           "word": "feel",
@@ -262,7 +291,8 @@
           "sentence": "I feel happy when I see my friends.",
           "sentence_translate": "Я почуваюся щасливим, коли бачу друзів.",
           "рівень": "A2",
-          "тема": "Самопочуття"
+          "тема": "Самопочуття",
+          "id": "builtin:cf93697838b84dde351275e7c4328806"
         },
         {
           "word": "medicine",
@@ -270,7 +300,8 @@
           "sentence": "The doctor gave me some medicine for my cough.",
           "sentence_translate": "Лікар дав мені ліки від кашлю.",
           "рівень": "A2",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:15dd04a96110a9398054b26acf1567ed"
         },
         {
           "word": "shampoo",
@@ -278,7 +309,8 @@
           "sentence": "I use this shampoo to wash my hair.",
           "sentence_translate": "Я користуюся цим шампунем, щоб мити волосся.",
           "рівень": "A2",
-          "тема": "Гігієна"
+          "тема": "Гігієна",
+          "id": "builtin:dcb77f583ec93070b6f9821c84eedeea"
         },
         {
           "word": "soap",
@@ -286,7 +318,8 @@
           "sentence": "Wash your hands with soap and water.",
           "sentence_translate": "Помий руки водою з милом.",
           "рівень": "A2",
-          "тема": "Гігієна"
+          "тема": "Гігієна",
+          "id": "builtin:961ab6e2edd00f961dd0fd23ec5c342b"
         },
         {
           "word": "sore",
@@ -294,7 +327,8 @@
           "sentence": "I have a sore throat today.",
           "sentence_translate": "Сьогодні в мене болить горло.",
           "рівень": "A2",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:27c2a4703314d9292810a31ea5af2568"
         },
         {
           "word": "x-ray",
@@ -302,7 +336,8 @@
           "sentence": "The doctor looked at an x-ray of my arm.",
           "sentence_translate": "Лікар подивився на рентгенівський знімок моєї руки.",
           "рівень": "A2",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:765983e160a6c1db008b78097568c274"
         },
         {
           "word": "fall over",
@@ -310,7 +345,8 @@
           "sentence": "Be careful not to fall over on the ice.",
           "sentence_translate": "Будь обережний, щоб не впасти на льоду.",
           "рівень": "A2",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:119cdc1b5938ae2a090bb08c680446bd"
         }
       ]
     },
@@ -323,7 +359,8 @@
           "sentence": "I felt an ache in my back after carrying the boxes.",
           "sentence_translate": "Після перенесення коробок я відчув ниючий біль у спині.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:8c4c1143be259c2bfd54e4133c9df11c"
         },
         {
           "word": "aspirin",
@@ -331,7 +368,8 @@
           "sentence": "She bought some aspirin at the chemist’s.",
           "sentence_translate": "Вона купила аспірин в аптеці.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:126048671ec384588d227c0a9db6034c"
         },
         {
           "word": "awake",
@@ -339,7 +377,8 @@
           "sentence": "I was still awake when my parents came home.",
           "sentence_translate": "Я ще не спав, коли батьки повернулися додому.",
           "рівень": "B1",
-          "тема": "Сон і відпочинок"
+          "тема": "Сон і відпочинок",
+          "id": "builtin:97b1c43c3e88671f43eb138880972864"
         },
         {
           "word": "bath",
@@ -347,7 +386,8 @@
           "sentence": "A warm bath helped me relax after the walk.",
           "sentence_translate": "Тепла ванна допомогла мені розслабитися після прогулянки.",
           "рівень": "B1",
-          "тема": "Гігієна"
+          "тема": "Гігієна",
+          "id": "builtin:39102323a090f3b0c048c8c024822a03"
         },
         {
           "word": "benefit",
@@ -355,7 +395,8 @@
           "sentence": "Regular exercise has many benefits for your health.",
           "sentence_translate": "Регулярні фізичні вправи мають багато переваг для здоров’я.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:60979296555b0ac1f1f2996fa6a00c01"
         },
         {
           "word": "bleed",
@@ -363,7 +404,8 @@
           "sentence": "My finger began to bleed after I cut it.",
           "sentence_translate": "Мій палець почав кровоточити після того, як я його порізав.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:7ccb46b3d14a2f67eae634b027d1456e"
         },
         {
           "word": "blind",
@@ -371,7 +413,8 @@
           "sentence": "The museum provides audio guides for blind visitors.",
           "sentence_translate": "Музей надає аудіогіди незрячим відвідувачам.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:a659d311b4cc93f79f0bd04250bdd9b6"
         },
         {
           "word": "blood",
@@ -379,7 +422,8 @@
           "sentence": "The doctor took a small sample of blood.",
           "sentence_translate": "Лікар узяв невеликий зразок крові.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:6275b1564870a644afbdba649450bd82"
         },
         {
           "word": "breathe",
@@ -387,7 +431,8 @@
           "sentence": "It is easier to breathe when the air is clean.",
           "sentence_translate": "Легше дихати, коли повітря чисте.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:21e2aaa542d8913b1802c058815eb6f8"
         },
         {
           "word": "clinic",
@@ -395,7 +440,8 @@
           "sentence": "She made an appointment at the local clinic.",
           "sentence_translate": "Вона записалася на прийом у місцевій клініці.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:5be4e111c29c3ca4f27021650798144e"
         },
         {
           "word": "cure",
@@ -403,7 +449,8 @@
           "sentence": "Scientists are trying to find a cure for the disease.",
           "sentence_translate": "Науковці намагаються знайти засіб лікування цієї хвороби.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:4fb31a3372683084d67aca70dc2f90c3"
         },
         {
           "word": "cut",
@@ -411,7 +458,8 @@
           "sentence": "She had a small cut on her finger.",
           "sentence_translate": "У неї був невеликий поріз на пальці.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:ce93bd9efb409bd34da018203bddc933"
         },
         {
           "word": "deaf",
@@ -419,7 +467,8 @@
           "sentence": "The theatre provides sign language interpretation for deaf visitors.",
           "sentence_translate": "Театр забезпечує переклад жестовою мовою для глухих відвідувачів.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:bb00bb9994d794f60b94f3ec5456d0ea"
         },
         {
           "word": "disease",
@@ -427,7 +476,8 @@
           "sentence": "The scientist studies diseases that affect plants.",
           "sentence_translate": "Науковець вивчає хвороби, що вражають рослини.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:5a49ea3487b1e26109dd15e214d6a54f"
         },
         {
           "word": "energy",
@@ -435,7 +485,8 @@
           "sentence": "I have more energy when I sleep well.",
           "sentence_translate": "У мене більше сил, коли я добре сплю.",
           "рівень": "B1",
-          "тема": "Самопочуття"
+          "тема": "Самопочуття",
+          "id": "builtin:122e18f2bc481db6194e0df8169b04d9"
         },
         {
           "word": "exhausted",
@@ -443,7 +494,8 @@
           "sentence": "We were exhausted after walking all day.",
           "sentence_translate": "Ми були виснажені після цілого дня ходьби.",
           "рівень": "B1",
-          "тема": "Самопочуття"
+          "тема": "Самопочуття",
+          "id": "builtin:ee40eb7dbba178feb0629494243d9581"
         },
         {
           "word": "fever",
@@ -451,7 +503,8 @@
           "sentence": "She stayed in bed because she had a fever.",
           "sentence_translate": "Вона залишилася в ліжку, бо мала підвищену температуру.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:ac574a846aa1abbe5bfe920d065f6130"
         },
         {
           "word": "flu",
@@ -459,7 +512,8 @@
           "sentence": "He missed a week of work because he had flu.",
           "sentence_translate": "Він пропустив тиждень роботи через грип.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:77e9416ad1debd644855ac7973c9eb80"
         },
         {
           "word": "health",
@@ -467,7 +521,8 @@
           "sentence": "Regular exercise is important for your health.",
           "sentence_translate": "Регулярні фізичні вправи важливі для здоров’я.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:3439b5de97623c7b602e0e6773a56412"
         },
         {
           "word": "healthy",
@@ -475,7 +530,8 @@
           "sentence": "A healthy diet includes a variety of foods.",
           "sentence_translate": "Здоровий раціон включає різноманітні продукти.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:d783ab2c7ef46c362c4a1fd90c5cc41e"
         },
         {
           "word": "hunger",
@@ -483,7 +539,8 @@
           "sentence": "The charity provides food for people suffering from hunger.",
           "sentence_translate": "Благодійна організація забезпечує їжею людей, які страждають від голоду.",
           "рівень": "B1",
-          "тема": "Самопочуття"
+          "тема": "Самопочуття",
+          "id": "builtin:2d513fcdc28c5b4b388369cb39534747"
         },
         {
           "word": "illness",
@@ -491,7 +548,8 @@
           "sentence": "He returned to work after a long illness.",
           "sentence_translate": "Він повернувся до роботи після тривалої хвороби.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:b73bc90426d671f53294b53a9df1d2fb"
         },
         {
           "word": "injure",
@@ -499,7 +557,8 @@
           "sentence": "He injured his shoulder while playing tennis.",
           "sentence_translate": "Він травмував плече під час гри в теніс.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:681047d22bc653c8a5a4b61b0237fb03"
         },
         {
           "word": "lie down",
@@ -507,7 +566,8 @@
           "sentence": "I need to lie down because I feel dizzy.",
           "sentence_translate": "Мені потрібно прилягти, бо в мене паморочиться голова.",
           "рівень": "B1",
-          "тема": "Самопочуття"
+          "тема": "Самопочуття",
+          "id": "builtin:25f8fe71e0f9e86ee9f2857968b2b8b8"
         },
         {
           "word": "nightmare",
@@ -515,7 +575,8 @@
           "sentence": "I had a nightmare about missing my final exam.",
           "sentence_translate": "Мені наснився кошмар, що я пропустив випускний іспит.",
           "рівень": "B1",
-          "тема": "Сон і мрії"
+          "тема": "Сон і мрії",
+          "id": "builtin:70f857815b89b18c1012ad8f06830138"
         },
         {
           "word": "operation",
@@ -523,7 +584,8 @@
           "sentence": "He needed an operation on his knee.",
           "sentence_translate": "Йому була потрібна операція на коліні.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:e5dcec765bab46d4e88c72b190ec1753"
         },
         {
           "word": "pain",
@@ -531,7 +593,8 @@
           "sentence": "He felt a sharp pain in his knee.",
           "sentence_translate": "Він відчув різкий біль у коліні.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:3a9fbcfd07a68c2c42a552f966571547"
         },
         {
           "word": "painful",
@@ -539,7 +602,8 @@
           "sentence": "The injury was painful, but it was not serious.",
           "sentence_translate": "Травма була болючою, але не серйозною.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:a9c4602fe86e946bc9cdea094457f504"
         },
         {
           "word": "peace",
@@ -547,7 +611,8 @@
           "sentence": "We went to the countryside for some peace and quiet.",
           "sentence_translate": "Ми поїхали за місто заради тиші й спокою.",
           "рівень": "B1",
-          "тема": "Стан і відчуття"
+          "тема": "Стан і відчуття",
+          "id": "builtin:6a294e50c3a6999c46be259350b01986"
         },
         {
           "word": "perfume",
@@ -555,7 +620,8 @@
           "sentence": "She bought a bottle of perfume as a gift.",
           "sentence_translate": "Вона купила флакон парфумів на подарунок.",
           "рівень": "B1",
-          "тема": "Догляд за собою"
+          "тема": "Догляд за собою",
+          "id": "builtin:cf6b412c3b40e10330fe6a843e8ceb5d"
         },
         {
           "word": "pharmacy",
@@ -563,7 +629,8 @@
           "sentence": "The pharmacy is open until nine this evening.",
           "sentence_translate": "Сьогодні ввечері аптека відчинена до дев’ятої.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:535e7b606cd246c4ce8feb205bfd10c4"
         },
         {
           "word": "pill",
@@ -571,7 +638,8 @@
           "sentence": "The pharmacist explained how often to take the pills.",
           "sentence_translate": "Фармацевт пояснив, як часто приймати таблетки.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:f959f96ebbd2398973cbc7284b15cf3f"
         },
         {
           "word": "prescription",
@@ -579,7 +647,8 @@
           "sentence": "You need a prescription to buy this medicine.",
           "sentence_translate": "Щоб купити ці ліки, потрібен рецепт.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:b092c22bfe4d8bdac76a27e12ba9ab11"
         },
         {
           "word": "recover",
@@ -587,7 +656,8 @@
           "sentence": "It took him several weeks to recover from the illness.",
           "sentence_translate": "Йому знадобилося кілька тижнів, щоб одужати після хвороби.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:16be9791f981bac967911faaf65b7204"
         },
         {
           "word": "shave",
@@ -595,7 +665,8 @@
           "sentence": "He shaved before going to the interview.",
           "sentence_translate": "Він поголився перед співбесідою.",
           "рівень": "B1",
-          "тема": "Гігієна"
+          "тема": "Гігієна",
+          "id": "builtin:38d0624c23a83cece8a8cb23324dce1b"
         },
         {
           "word": "sleep",
@@ -603,7 +674,8 @@
           "sentence": "A good night’s sleep helps me concentrate.",
           "sentence_translate": "Добрий нічний сон допомагає мені зосереджуватися.",
           "рівень": "B1",
-          "тема": "Сон і відпочинок"
+          "тема": "Сон і відпочинок",
+          "id": "builtin:a15349187b3519ba0dc247444af57ecd"
         },
         {
           "word": "sleepy",
@@ -611,7 +683,8 @@
           "sentence": "I felt sleepy after the long journey.",
           "sentence_translate": "Після довгої поїздки мене хилило на сон.",
           "рівень": "B1",
-          "тема": "Самопочуття"
+          "тема": "Самопочуття",
+          "id": "builtin:b5ef919eb6d959651b4fa4f7954e2d94"
         },
         {
           "word": "smoking",
@@ -619,7 +692,8 @@
           "sentence": "Smoking is not allowed inside the building.",
           "sentence_translate": "Куріння всередині будівлі заборонене.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:d9827c4074c9d9723d0f6437847d8c62"
         },
         {
           "word": "stress",
@@ -627,7 +701,8 @@
           "sentence": "Exercise helps me deal with stress.",
           "sentence_translate": "Фізичні вправи допомагають мені справлятися зі стресом.",
           "рівень": "B1",
-          "тема": "Самопочуття"
+          "тема": "Самопочуття",
+          "id": "builtin:5123c7e25adb7d0de074b8926c4403a7"
         },
         {
           "word": "suffer",
@@ -635,7 +710,8 @@
           "sentence": "Many people suffer from headaches when they are stressed.",
           "sentence_translate": "Багато людей страждають від головного болю, коли перебувають у стресі.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:a9be14da505b71ce175ee258ca6383f5"
         },
         {
           "word": "tissue",
@@ -643,7 +719,8 @@
           "sentence": "She took a tissue from her bag.",
           "sentence_translate": "Вона дістала паперову серветку із сумки.",
           "рівень": "B1",
-          "тема": "Гігієна"
+          "тема": "Гігієна",
+          "id": "builtin:5889c8469f401339445616da71cec4e4"
         },
         {
           "word": "unfit",
@@ -651,7 +728,8 @@
           "sentence": "I felt unfit after months without exercise.",
           "sentence_translate": "Після місяців без фізичних вправ я відчував, що втратив форму.",
           "рівень": "B1",
-          "тема": "Самопочуття"
+          "тема": "Самопочуття",
+          "id": "builtin:5546fea2b6fd739a2783a0842731f264"
         },
         {
           "word": "unhealthy",
@@ -659,7 +737,8 @@
           "sentence": "Eating too much fast food can be unhealthy.",
           "sentence_translate": "Надмірне споживання фастфуду може шкодити здоров’ю.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:fb6b43d953edae09b6edfbd2499c3508"
         },
         {
           "word": "unwell",
@@ -667,7 +746,8 @@
           "sentence": "She felt unwell and decided to stay at home.",
           "sentence_translate": "Вона нездужала й вирішила залишитися вдома.",
           "рівень": "B1",
-          "тема": "Здоров’я"
+          "тема": "Здоров’я",
+          "id": "builtin:fb76d9b5787b5bbaac9f48e76e64d162"
         },
         {
           "word": "wake up",
@@ -675,7 +755,8 @@
           "sentence": "The noise of the traffic woke me early.",
           "sentence_translate": "Шум дорожнього руху рано мене розбудив.",
           "рівень": "B1",
-          "тема": "Сон і відпочинок"
+          "тема": "Сон і відпочинок",
+          "id": "builtin:4a665520977d3481e4fb6acccbfa528b"
         },
         {
           "word": "warm",
@@ -683,7 +764,8 @@
           "sentence": "The host gave us a warm welcome.",
           "sentence_translate": "Господар тепло нас привітав.",
           "рівень": "B1",
-          "тема": "Температура та відчуття"
+          "тема": "Температура та відчуття",
+          "id": "builtin:8709ff5a9134af660f872230e57ade7c"
         },
         {
           "word": "slip",
@@ -691,7 +773,8 @@
           "sentence": "Be careful not to slip on the wet floor.",
           "sentence_translate": "Будь обережний, щоб не посковзнутися на мокрій підлозі.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:05aeadf4f38696c5faf37daebb4e841b"
         },
         {
           "word": "disabled",
@@ -699,7 +782,8 @@
           "sentence": "The building has a lift for disabled visitors.",
           "sentence_translate": "У будівлі є ліфт для відвідувачів з інвалідністю.",
           "рівень": "B1",
-          "тема": "Доступність"
+          "тема": "Доступність",
+          "id": "builtin:b53f2deda05790d25df92d827e02a148"
         },
         {
           "word": "wheelchair",
@@ -707,7 +791,8 @@
           "sentence": "The museum entrance is accessible to visitors using a wheelchair.",
           "sentence_translate": "Вхід до музею доступний для відвідувачів, які користуються кріслом колісним.",
           "рівень": "B1",
-          "тема": "Доступність"
+          "тема": "Доступність",
+          "id": "builtin:c3b1c00b465f9e5cd901d8828e625888"
         },
         {
           "word": "sex",
@@ -715,7 +800,8 @@
           "sentence": "The form asks for your age and sex.",
           "sentence_translate": "В анкеті запитують твій вік і стать.",
           "рівень": "B1",
-          "тема": "Особисті дані"
+          "тема": "Особисті дані",
+          "id": "builtin:7a3ca654be564bfc2167fb0ab6ab22ed"
         },
         {
           "word": "emergency",
@@ -723,7 +809,8 @@
           "sentence": "Keep this number in case of an emergency.",
           "sentence_translate": "Збережи цей номер на випадок надзвичайної ситуації.",
           "рівень": "B1",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:4371c2316a964ee96969cfc167076f6a"
         },
         {
           "word": "prevent",
@@ -731,7 +818,8 @@
           "sentence": "A helmet can help prevent serious head injuries.",
           "sentence_translate": "Шолом може допомогти запобігти серйозним травмам голови.",
           "рівень": "B1",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:4e2c70f9e2e4cbf8a3e02357b220a942"
         },
         {
           "word": "hairdryer",
@@ -739,7 +827,8 @@
           "sentence": "There is a hairdryer in the hotel bathroom.",
           "sentence_translate": "У ванній кімнаті готелю є фен.",
           "рівень": "B1",
-          "тема": "Техніка та пристрої"
+          "тема": "Техніка та пристрої",
+          "id": "builtin:72d60402e39f2d0f28dae0a30a8d8648"
         }
       ]
     }

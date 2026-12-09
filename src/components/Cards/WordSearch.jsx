@@ -1,3 +1,4 @@
+import { useAndroidBack } from '../../mobile/backNavigation';
 import { topicLabel } from '../../data/topicNames';
 import { useDeferredValue, useMemo, useRef, useState } from 'react';
 import styled from 'styled-components';
@@ -40,6 +41,7 @@ export const WordSearch = ({ search, onSelect }) => {
   const inputRef = useRef(null);
   const toggleRef = useRef(null);
   const [limit, setLimit] = useState(PAGE_SIZE);
+  useAndroidBack(() => { setOpen(false); setQuery(''); toggleRef.current?.focus(); return true; }, open || Boolean(query), 40);
   const deferredQuery = useDeferredValue(query);
   const matches = useMemo(() => search(deferredQuery), [search, deferredQuery]);
   return (

@@ -22,7 +22,8 @@
           "sentence": "The teacher is angry.",
           "sentence_translate": "Учитель сердитий.",
           "рівень": "A1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:9d717dcf6e835ab6112ff29ef4889a0f"
         },
         {
           "word": "enjoy",
@@ -30,7 +31,8 @@
           "sentence": "I enjoy reading books.",
           "sentence_translate": "Я отримую задоволення від читання книжок.",
           "рівень": "A1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:b783bd2ab7a57b2b673d11a847c446aa"
         },
         {
           "word": "favourite",
@@ -38,7 +40,8 @@
           "sentence": "What is your favourite animal?",
           "sentence_translate": "Яка твоя улюблена тварина?",
           "рівень": "A1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:d855137b5ba6a2a2106242306c51505a"
         },
         {
           "word": "happy",
@@ -46,7 +49,8 @@
           "sentence": "I am happy to see you.",
           "sentence_translate": "Я радий тебе бачити.",
           "рівень": "A1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:1a866960bacbe6d55ea2f3421cd3248b"
         },
         {
           "word": "like",
@@ -54,7 +58,8 @@
           "sentence": "I like reading books.",
           "sentence_translate": "Мені подобається читати книжки.",
           "рівень": "A1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:30ab8fcad091e8d842f1e741d3d9a174"
         },
         {
           "word": "love",
@@ -62,7 +67,8 @@
           "sentence": "I love my family.",
           "sentence_translate": "Я люблю свою родину.",
           "рівень": "A1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:2aada0f29d3fd007bd0cfd5598d86378"
         },
         {
           "word": "sad",
@@ -70,7 +76,8 @@
           "sentence": "The boy is sad because his toy is broken.",
           "sentence_translate": "Хлопчик сумний, бо його іграшка зламана.",
           "рівень": "A1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:b69ccd67a7b83509b44ade09573d8d80"
         },
         {
           "word": "smile",
@@ -78,7 +85,8 @@
           "sentence": "She has a happy smile.",
           "sentence_translate": "У неї радісна усмішка.",
           "рівень": "A1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:b39d906f308a95653481adc8bab8157f"
         },
         {
           "word": "afraid",
@@ -86,7 +94,8 @@
           "sentence": "I am afraid of spiders.",
           "sentence_translate": "Я боюся павуків.",
           "рівень": "A1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:ce6463c5d746583740aa18b0741b9035"
         },
         {
           "word": "brave",
@@ -94,7 +103,8 @@
           "sentence": "The brave girl helps the little dog.",
           "sentence_translate": "Смілива дівчинка допомагає маленькому собаці.",
           "рівень": "A1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:6ebd37bee5edffd8124f6bda502a7ed0"
         },
         {
           "word": "careful",
@@ -102,7 +112,8 @@
           "sentence": "Be careful with that glass.",
           "sentence_translate": "Будь обережний із тією склянкою.",
           "рівень": "A1",
-          "тема": "Поведінка"
+          "тема": "Поведінка",
+          "id": "builtin:12c9e3c9f8f128ef7f19dfcfb77d6322"
         },
         {
           "word": "carefully",
@@ -110,7 +121,8 @@
           "sentence": "Please listen carefully.",
           "sentence_translate": "Будь ласка, слухай уважно.",
           "рівень": "A1",
-          "тема": "Поведінка"
+          "тема": "Поведінка",
+          "id": "builtin:7776e0d9cb4ff8cbc50ad56e91eeffd5"
         },
         {
           "word": "clever",
@@ -118,7 +130,8 @@
           "sentence": "That clever dog can open the door.",
           "sentence_translate": "Той кмітливий собака вміє відчиняти двері.",
           "рівень": "A1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:c03797aa8d014e370b1df0373f4181c3"
         },
         {
           "word": "cry",
@@ -126,7 +139,8 @@
           "sentence": "The baby starts to cry.",
           "sentence_translate": "Немовля починає плакати.",
           "рівень": "A1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:8e0adaec1b66f64b2a4de69928426991"
         },
         {
           "word": "frightened",
@@ -134,7 +148,8 @@
           "sentence": "The little boy is frightened of the dog.",
           "sentence_translate": "Маленький хлопчик боїться собаки.",
           "рівень": "A1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:9d5230f71c3b94913397d4e8212c564d"
         },
         {
           "word": "laugh",
@@ -142,7 +157,8 @@
           "sentence": "We laugh at the funny clown.",
           "sentence_translate": "Ми сміємося з кумедного клоуна.",
           "рівень": "A1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:d74aed9c6ff2106144683005e653e971"
         },
         {
           "word": "naughty",
@@ -150,7 +166,8 @@
           "sentence": "The naughty puppy is chewing my shoe.",
           "sentence_translate": "Неслухняне цуценя гризе мій черевик.",
           "рівень": "A1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:032c15e7e93c6f7489ad1ee05d76aee7"
         },
         {
           "word": "surprised",
@@ -158,7 +175,8 @@
           "sentence": "I am surprised to see you here.",
           "sentence_translate": "Я здивований бачити тебе тут.",
           "рівень": "A1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:463e01f8876640f9b07c4e333411dc2b"
         },
         {
           "word": "funny",
@@ -166,7 +184,8 @@
           "sentence": "The clown is funny.",
           "sentence_translate": "Клоун кумедний.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:f387631558d3b7221131126d4b98d89b"
         },
         {
           "word": "scary",
@@ -174,7 +193,8 @@
           "sentence": "That monster is scary.",
           "sentence_translate": "Той монстр страшний.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:a77f624c72775290af030c6ef15f9d13"
         },
         {
           "word": "silly",
@@ -182,7 +202,8 @@
           "sentence": "The clown is wearing a silly hat.",
           "sentence_translate": "На клоуні кумедний капелюх.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:a670c657479ad77e2e0c309296623f84"
         }
       ]
     },
@@ -195,7 +216,8 @@
           "sentence": "I feel bored when there is nothing to do.",
           "sentence_translate": "Мені нудно, коли немає чим зайнятися.",
           "рівень": "A2",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:1e12bef01d2eae8518cad2fd194b11f9"
         },
         {
           "word": "by myself",
@@ -203,7 +225,8 @@
           "sentence": "I made this cake by myself.",
           "sentence_translate": "Я самостійно приготував цей торт.",
           "рівень": "A2",
-          "тема": "Самостійність"
+          "тема": "Самостійність",
+          "id": "builtin:78e9ee7f3ab59587ab5cbdbc812f032d"
         },
         {
           "word": "by yourself",
@@ -211,7 +234,8 @@
           "sentence": "Can you tie your shoes by yourself?",
           "sentence_translate": "Ти можеш самостійно зав’язати шнурки?",
           "рівень": "A2",
-          "тема": "Самостійність"
+          "тема": "Самостійність",
+          "id": "builtin:d09d6a50cd6915318c137f6415440399"
         },
         {
           "word": "excited",
@@ -219,7 +243,8 @@
           "sentence": "The children are excited about the school trip.",
           "sentence_translate": "Діти з радісним хвилюванням чекають на шкільну поїздку.",
           "рівень": "A2",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:2a18e1b2850462aa6354aa4ebc5cc4a0"
         },
         {
           "word": "friendly",
@@ -227,7 +252,8 @@
           "sentence": "Our new neighbour is very friendly.",
           "sentence_translate": "Наш новий сусід дуже привітний.",
           "рівень": "A2",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:0efaf89478af2b15788cd2fe8c998cde"
         },
         {
           "word": "hate",
@@ -235,7 +261,8 @@
           "sentence": "I hate getting up early on Sundays.",
           "sentence_translate": "Я дуже не люблю рано вставати в неділю.",
           "рівень": "A2",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:aa2a9ce16c4a1d43dcf16cc6132b0f76"
         },
         {
           "word": "hope",
@@ -243,7 +270,8 @@
           "sentence": "I hope the weather will be sunny tomorrow.",
           "sentence_translate": "Я сподіваюся, що завтра буде сонячно.",
           "рівень": "A2",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:47872af5308aaaf9c2bd799039bbdf91"
         },
         {
           "word": "interested",
@@ -251,7 +279,8 @@
           "sentence": "I am interested in learning about space.",
           "sentence_translate": "Я зацікавлений у вивченні космосу.",
           "рівень": "A2",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:c32b71a7f4e4a127c89ee4156950d9b9"
         },
         {
           "word": "kind",
@@ -259,7 +288,8 @@
           "sentence": "Our neighbour is kind to everyone.",
           "sentence_translate": "Наш сусід добрий до всіх.",
           "рівень": "A2",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:ae011ed512457386ab999f070a02b618"
         },
         {
           "word": "lazy",
@@ -267,7 +297,8 @@
           "sentence": "The lazy cat sleeps all afternoon.",
           "sentence_translate": "Лінивий кіт спить увесь час після полудня.",
           "рівень": "A2",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:977cd57028014686b33114fd7863adff"
         },
         {
           "word": "pleased",
@@ -275,7 +306,8 @@
           "sentence": "I am pleased with my test results.",
           "sentence_translate": "Я задоволений результатами свого тесту.",
           "рівень": "A2",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:a244aefbce12699de4fc62d1b953b195"
         },
         {
           "word": "prefer",
@@ -283,7 +315,8 @@
           "sentence": "I prefer tea to coffee.",
           "sentence_translate": "Я віддаю перевагу чаю, а не каві.",
           "рівень": "A2",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:7a749ab09c76538dc50442827dc58ec5"
         },
         {
           "word": "surprise",
@@ -291,7 +324,8 @@
           "sentence": "We planned a surprise for our teacher.",
           "sentence_translate": "Ми підготували сюрприз для нашої вчительки.",
           "рівень": "A2",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:73291f89f9cc7e6c8ee2a6ae61b60851"
         },
         {
           "word": "unfriendly",
@@ -299,7 +333,8 @@
           "sentence": "The man seemed unfriendly at first.",
           "sentence_translate": "Спочатку чоловік здавався непривітним.",
           "рівень": "A2",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:8f5db573b8f07dbd86638fd7089a86ba"
         },
         {
           "word": "unhappy",
@@ -307,7 +342,8 @@
           "sentence": "She felt unhappy when she lost her favourite toy.",
           "sentence_translate": "Вона засмутилася, коли загубила улюблену іграшку.",
           "рівень": "A2",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:07ae347da2ad8c3223bdafa8d8ad644b"
         },
         {
           "word": "unkind",
@@ -315,7 +351,8 @@
           "sentence": "It is unkind to laugh at someone’s mistakes.",
           "sentence_translate": "Недобре сміятися з чужих помилок.",
           "рівень": "A2",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:1f6e22c2977bff9f0c021448b27e547d"
         },
         {
           "word": "wish",
@@ -323,7 +360,8 @@
           "sentence": "Make a wish before you blow out the candles.",
           "sentence_translate": "Загадай бажання, перш ніж задути свічки.",
           "рівень": "A2",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:dfeda03249fd2ad20fb977bcf68b6b2e"
         },
         {
           "word": "worried",
@@ -331,7 +369,8 @@
           "sentence": "I am worried about my missing cat.",
           "sentence_translate": "Я хвилююся через те, що мій кіт зник.",
           "рівень": "A2",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:d866ae63c97a910d885010f538351b40"
         },
         {
           "word": "frightening",
@@ -339,7 +378,8 @@
           "sentence": "The storm was frightening for the little children.",
           "sentence_translate": "Гроза налякала маленьких дітей.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:750febac471958b2014862a5861d0c6b"
         }
       ]
     },
@@ -352,7 +392,8 @@
           "sentence": "My grandfather is still very active.",
           "sentence_translate": "Мій дідусь досі дуже активний.",
           "рівень": "B1",
-          "тема": "Спосіб життя"
+          "тема": "Спосіб життя",
+          "id": "builtin:fa598ed9239e9dd326a752873500560f"
         },
         {
           "word": "admire",
@@ -360,7 +401,8 @@
           "sentence": "I admire people who help others.",
           "sentence_translate": "Я захоплююся людьми, які допомагають іншим.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:040bc657fe7b88521093442f6c62ec83"
         },
         {
           "word": "amazed",
@@ -368,7 +410,8 @@
           "sentence": "We were amazed by the beautiful view.",
           "sentence_translate": "Ми були вражені гарним краєвидом.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:903c7ee97d9d8f0d5e83aea7ccbce6bd"
         },
         {
           "word": "annoy",
@@ -376,7 +419,8 @@
           "sentence": "Loud music can annoy the neighbours.",
           "sentence_translate": "Гучна музика може дратувати сусідів.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:b039957da6568d8d95e357fef4265fe2"
         },
         {
           "word": "annoyed",
@@ -384,7 +428,8 @@
           "sentence": "He was annoyed about the long wait.",
           "sentence_translate": "Він був роздратований через тривале очікування.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:cb938fa7f20d13639c068c1419a4b331"
         },
         {
           "word": "anxious",
@@ -392,7 +437,8 @@
           "sentence": "I felt anxious before my first driving lesson.",
           "sentence_translate": "Я хвилювався перед своїм першим уроком водіння.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:0977df78e0da41369a9e6d89f8007e1c"
         },
         {
           "word": "ashamed",
@@ -400,7 +446,8 @@
           "sentence": "He felt ashamed of his rude behaviour.",
           "sentence_translate": "Йому було соромно за свою грубу поведінку.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:eddd0c642878ae449c35128df4c7b25c"
         },
         {
           "word": "attitude",
@@ -408,7 +455,8 @@
           "sentence": "Her positive attitude helps the whole team.",
           "sentence_translate": "Її позитивне ставлення допомагає всій команді.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:7253a5532b88d704bbc402b2a3340e06"
         },
         {
           "word": "behave",
@@ -416,7 +464,8 @@
           "sentence": "The children behaved well during the visit.",
           "sentence_translate": "Під час візиту діти добре поводилися.",
           "рівень": "B1",
-          "тема": "Поведінка"
+          "тема": "Поведінка",
+          "id": "builtin:4084e63331c18028c5fe319111bf3a72"
         },
         {
           "word": "behaviour",
@@ -424,7 +473,8 @@
           "sentence": "The teacher praised the class for its good behaviour.",
           "sentence_translate": "Учитель похвалив клас за гарну поведінку.",
           "рівень": "B1",
-          "тема": "Поведінка"
+          "тема": "Поведінка",
+          "id": "builtin:3bd20bfca76b7e5a42e5ecade0cb0623"
         },
         {
           "word": "bossy",
@@ -432,7 +482,8 @@
           "sentence": "He can be bossy when we work in a group.",
           "sentence_translate": "Він іноді любить командувати, коли ми працюємо в групі.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:02643c151cc03dcdfece33acbfdec16a"
         },
         {
           "word": "calm",
@@ -440,7 +491,8 @@
           "sentence": "Try to stay calm before the interview.",
           "sentence_translate": "Намагайся зберігати спокій перед співбесідою.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:03fbdf2c9d1e92327bad834202f687cc"
         },
         {
           "word": "careless",
@@ -448,7 +500,8 @@
           "sentence": "A careless mistake cost our team a point.",
           "sentence_translate": "Через необачну помилку наша команда втратила очко.",
           "рівень": "B1",
-          "тема": "Поведінка"
+          "тема": "Поведінка",
+          "id": "builtin:a4db70e54cb455a9614391e8767e68d9"
         },
         {
           "word": "cheat",
@@ -456,7 +509,8 @@
           "sentence": "Students must not cheat during the exam.",
           "sentence_translate": "Учням не можна списувати під час іспиту.",
           "рівень": "B1",
-          "тема": "Поведінка"
+          "тема": "Поведінка",
+          "id": "builtin:2e84dce1b5dcdd74f8f6a753e3f4567f"
         },
         {
           "word": "cheerful",
@@ -464,7 +518,8 @@
           "sentence": "He remained cheerful despite the bad weather.",
           "sentence_translate": "Він залишався життєрадісним попри погану погоду.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:587253a744bd1bdef564a4938c760fbb"
         },
         {
           "word": "confident",
@@ -472,7 +527,8 @@
           "sentence": "I feel more confident about speaking English now.",
           "sentence_translate": "Тепер я почуваюся впевненіше, коли розмовляю англійською.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:cbb22d09537f82bc39ce3d9db967ff2a"
         },
         {
           "word": "confused",
@@ -480,7 +536,8 @@
           "sentence": "I was confused by the different prices on the website.",
           "sentence_translate": "Мене спантеличили різні ціни на сайті.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:94a7ce3d572c526f9144a2312e2761bb"
         },
         {
           "word": "courage",
@@ -488,7 +545,8 @@
           "sentence": "It takes courage to admit that you were wrong.",
           "sentence_translate": "Потрібна сміливість, щоб визнати свою помилку.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:5dce96a293b9efedfe470ce1eb24f586"
         },
         {
           "word": "creative",
@@ -496,7 +554,8 @@
           "sentence": "We need a creative solution to this problem.",
           "sentence_translate": "Нам потрібне творче рішення цієї проблеми.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:2a289ffb59132c00a12d89988825d5e5"
         },
         {
           "word": "cruel",
@@ -504,7 +563,8 @@
           "sentence": "It is cruel to hurt animals for fun.",
           "sentence_translate": "Жорстоко завдавати тваринам болю заради розваги.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:3dd010a88c64f64c716b77345b122fcf"
         },
         {
           "word": "curious",
@@ -512,7 +572,8 @@
           "sentence": "The children were curious about how the machine worked.",
           "sentence_translate": "Дітям було цікаво, як працює цей апарат.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:3c40131007a70ff9cba449e7054d6700"
         },
         {
           "word": "curiously",
@@ -520,7 +581,8 @@
           "sentence": "The kitten looked curiously into the open box.",
           "sentence_translate": "Кошеня з цікавістю зазирнуло у відкриту коробку.",
           "рівень": "B1",
-          "тема": "Поведінка"
+          "тема": "Поведінка",
+          "id": "builtin:6ad83b105f0489449f0c29f5ff7c0034"
         },
         {
           "word": "delighted",
@@ -528,7 +590,8 @@
           "sentence": "We were delighted to hear the good news.",
           "sentence_translate": "Ми були дуже раді почути гарні новини.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:04390639f155f9c4a8843ed44273ed03"
         },
         {
           "word": "depressed",
@@ -536,7 +599,8 @@
           "sentence": "He felt depressed after losing his job.",
           "sentence_translate": "Після втрати роботи він почувався пригніченим.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:862e0148a5e016fb952c339c9b997dab"
         },
         {
           "word": "deserve",
@@ -544,7 +608,8 @@
           "sentence": "You deserve a break after all that hard work.",
           "sentence_translate": "Ти заслуговуєш на відпочинок після всієї цієї важкої роботи.",
           "рівень": "B1",
-          "тема": "Оцінка вчинків"
+          "тема": "Оцінка вчинків",
+          "id": "builtin:9727de30a96a6dd8476b55b72a635549"
         },
         {
           "word": "disappoint",
@@ -552,7 +617,8 @@
           "sentence": "I did not want to disappoint my teammates.",
           "sentence_translate": "Я не хотів розчарувати товаришів по команді.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:664dddfa0d6c6656e23c5b466d263045"
         },
         {
           "word": "disappointed",
@@ -560,7 +626,8 @@
           "sentence": "We were disappointed when the concert was cancelled.",
           "sentence_translate": "Ми були розчаровані, коли концерт скасували.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:415828b2191a077cf0053714c1981a94"
         },
         {
           "word": "disappointment",
@@ -568,7 +635,8 @@
           "sentence": "She could not hide her disappointment when she heard the news.",
           "sentence_translate": "Вона не змогла приховати розчарування, коли почула новину.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:a11f31789e8229d6d4107e3a6bc45e3d"
         },
         {
           "word": "dislike",
@@ -576,7 +644,8 @@
           "sentence": "I dislike waiting in long queues.",
           "sentence_translate": "Я не люблю стояти в довгих чергах.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:5c09f5e5d5455523d5445a62cf4fc97e"
         },
         {
           "word": "easygoing",
@@ -584,7 +653,8 @@
           "sentence": "Our new manager is friendly and easygoing.",
           "sentence_translate": "Наш новий керівник привітний і невимушений.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:45fb1cc4b6293c974f86ffa322d7882e"
         },
         {
           "word": "embarrassed",
@@ -592,7 +662,8 @@
           "sentence": "I felt embarrassed when I forgot her name.",
           "sentence_translate": "Я зніяковів, коли забув її ім’я.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:52885a649aae5636d7b1a9231dd9f2db"
         },
         {
           "word": "embarrassing",
@@ -600,7 +671,8 @@
           "sentence": "It was embarrassing to arrive at the wrong meeting.",
           "sentence_translate": "Було ніяково прийти не на ту зустріч.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:9a4256abc7f280ebdb28ebcf10e8a446"
         },
         {
           "word": "excitement",
@@ -608,7 +680,8 @@
           "sentence": "There was great excitement before the final match.",
           "sentence_translate": "Перед фінальним матчем усі дуже хвилювалися.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:80eb5ab5768e31018da782c012ffbee2"
         },
         {
           "word": "fancy",
@@ -616,7 +689,8 @@
           "sentence": "Do you fancy going for a walk after dinner?",
           "sentence_translate": "Хочеш піти на прогулянку після вечері?",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:fc5e9538a2e854d930b4e6bcde17a206"
         },
         {
           "word": "fear",
@@ -624,7 +698,8 @@
           "sentence": "She overcame her fear of flying.",
           "sentence_translate": "Вона подолала страх польотів.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:3ae3e3a3e0b56985c87e4c9fba97f1f4"
         },
         {
           "word": "feel like",
@@ -632,7 +707,8 @@
           "sentence": "I feel like staying at home tonight.",
           "sentence_translate": "Сьогодні ввечері мені хочеться залишитися вдома.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:f1c18ffe49637c74f38a75952b2053cd"
         },
         {
           "word": "feeling",
@@ -640,7 +716,8 @@
           "sentence": "I had a feeling that something was wrong.",
           "sentence_translate": "У мене було відчуття, що щось не так.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:9a56f40f531d7f598d49698ebb9a621b"
         },
         {
           "word": "fond",
@@ -648,7 +725,8 @@
           "sentence": "She is very fond of her grandparents.",
           "sentence_translate": "Вона дуже любить своїх дідуся й бабусю.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:ffa9a3369fec0c6c78882176a7e2c6f5"
         },
         {
           "word": "frighten",
@@ -656,7 +734,8 @@
           "sentence": "The sudden noise frightened the children.",
           "sentence_translate": "Раптовий шум налякав дітей.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:28effa63f5d2ee55b7ab1ae2cbf3aa68"
         },
         {
           "word": "generous",
@@ -664,7 +743,8 @@
           "sentence": "It was generous of you to donate so much money.",
           "sentence_translate": "З твого боку було щедро пожертвувати стільки грошей.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:0e029ae4b218739b0e318fa206cf705a"
         },
         {
           "word": "gentle",
@@ -672,7 +752,8 @@
           "sentence": "The nurse was gentle with the frightened child.",
           "sentence_translate": "Медсестра була лагідною з наляканою дитиною.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:cb74c1b34ad567a46c1150090afd9008"
         },
         {
           "word": "give in",
@@ -680,7 +761,8 @@
           "sentence": "After a long discussion, he finally gave in.",
           "sentence_translate": "Після довгого обговорення він нарешті поступився.",
           "рівень": "B1",
-          "тема": "Поведінка"
+          "тема": "Поведінка",
+          "id": "builtin:3e2994e350574ae81b3ced7448b07c93"
         },
         {
           "word": "glad",
@@ -688,7 +770,8 @@
           "sentence": "I am glad you could come to the celebration.",
           "sentence_translate": "Я радий, що ти зміг прийти на святкування.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:55e097861fc4ab2f595765b243f63302"
         },
         {
           "word": "grateful",
@@ -696,7 +779,8 @@
           "sentence": "I am grateful for all the help you gave me.",
           "sentence_translate": "Я вдячний за всю допомогу, яку ти мені надав.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:308a227cd83bb2074fe6e6ab7282fc7f"
         },
         {
           "word": "guilty",
@@ -704,7 +788,8 @@
           "sentence": "I felt guilty about forgetting her birthday.",
           "sentence_translate": "Я відчував провину через те, що забув її день народження.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:30a3cca4831c58b828fcfcc5911d4ca5"
         },
         {
           "word": "habit",
@@ -712,7 +797,8 @@
           "sentence": "Reading before bed is a habit I enjoy.",
           "sentence_translate": "Читання перед сном — звичка, яка приносить мені задоволення.",
           "рівень": "B1",
-          "тема": "Поведінка"
+          "тема": "Поведінка",
+          "id": "builtin:bbe8b447c05f4b795b33993ff73db689"
         },
         {
           "word": "happily",
@@ -720,7 +806,8 @@
           "sentence": "The children played happily in the garden.",
           "sentence_translate": "Діти радісно гралися в саду.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:446c4142850a5f8525ca232b8c005122"
         },
         {
           "word": "happiness",
@@ -728,7 +815,8 @@
           "sentence": "Spending time with friends brings her happiness.",
           "sentence_translate": "Час із друзями приносить їй щастя.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:e685aa0fbf09db51bbe16a90b216e549"
         },
         {
           "word": "honest",
@@ -736,7 +824,8 @@
           "sentence": "Please give me your honest opinion of my work.",
           "sentence_translate": "Будь ласка, вислови свою чесну думку про мою роботу.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:e446723b30329c8a5e17e9735ec5eb52"
         },
         {
           "word": "hopeful",
@@ -744,7 +833,8 @@
           "sentence": "She is hopeful about finding a new job soon.",
           "sentence_translate": "Вона сподівається незабаром знайти нову роботу.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:419d557e58cd4c701f40fb059191e3bd"
         },
         {
           "word": "humour/humor",
@@ -752,7 +842,8 @@
           "sentence": "Her sense of humour makes difficult situations easier.",
           "sentence_translate": "Її почуття гумору допомагає легше переживати складні ситуації.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:ad37e9429c4a41f2ba2ddc3380e74b7d"
         },
         {
           "word": "hurt someone's feelings",
@@ -760,7 +851,8 @@
           "sentence": "His comment hurt my feelings.",
           "sentence_translate": "Його коментар образив мої почуття.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:395639f4e54267f11c47f537fc04a789"
         },
         {
           "word": "ignore",
@@ -768,7 +860,8 @@
           "sentence": "Do not ignore the warning signs near the cliff.",
           "sentence_translate": "Не ігноруй попереджувальні знаки біля урвища.",
           "рівень": "B1",
-          "тема": "Поведінка"
+          "тема": "Поведінка",
+          "id": "builtin:888ce96973263855443ecd9e6ba92454"
         },
         {
           "word": "impressed (by/with)",
@@ -776,7 +869,8 @@
           "sentence": "We were impressed by the quality of the service.",
           "sentence_translate": "Ми були вражені якістю обслуговування.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:13de28e14fc59e61d0ab0030e79b7cf7"
         },
         {
           "word": "independent",
@@ -784,7 +878,8 @@
           "sentence": "Living abroad helped her become more independent.",
           "sentence_translate": "Життя за кордоном допомогло їй стати самостійнішою.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:8a2adf35d0739e81fb072d5bd601ed65"
         },
         {
           "word": "interest",
@@ -792,7 +887,8 @@
           "sentence": "Her interest in photography began at school.",
           "sentence_translate": "Її інтерес до фотографії виник у школі.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:67bf1f61d762c2f8807b400aceef6ebe"
         },
         {
           "word": "jealous",
@@ -800,7 +896,8 @@
           "sentence": "He felt jealous of his friend’s success.",
           "sentence_translate": "Він заздрив успіхові свого друга.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:83f6ba99d017232569c76bb580ab8e03"
         },
         {
           "word": "keen",
@@ -808,7 +905,8 @@
           "sentence": "She is keen to improve her speaking skills.",
           "sentence_translate": "Вона дуже хоче покращити навички усного мовлення.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:a546528b96d243e9d0279957c3dee4f7"
         },
         {
           "word": "lonely",
@@ -816,7 +914,8 @@
           "sentence": "He felt lonely when he first moved abroad.",
           "sentence_translate": "Він почувався самотнім, коли вперше переїхав за кордон.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:cec72019e30d2e4e135da14d84999e13"
         },
         {
           "word": "look forward to",
@@ -824,7 +923,8 @@
           "sentence": "I look forward to meeting your family.",
           "sentence_translate": "Я з нетерпінням чекаю на знайомство з твоєю родиною.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:5ad71fe329f544c7d1c03731819b7931"
         },
         {
           "word": "luxury",
@@ -832,7 +932,8 @@
           "sentence": "A private balcony was a luxury we did not expect.",
           "sentence_translate": "Окремий балкон був розкішшю, на яку ми не очікували.",
           "рівень": "B1",
-          "тема": "Спосіб життя"
+          "тема": "Спосіб життя",
+          "id": "builtin:fd0fff50ff1abb354ec8dcebfafbaef4"
         },
         {
           "word": "mad",
@@ -840,7 +941,8 @@
           "sentence": "My brother is mad about football.",
           "sentence_translate": "Мій брат шаленіє від футболу.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:6ca1b3b1d8384edefd856b41f26d6c9d"
         },
         {
           "word": "miserable",
@@ -848,7 +950,8 @@
           "sentence": "He felt miserable after losing his job.",
           "sentence_translate": "Він почувався нещасним після втрати роботи.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:d0ce9deea2bf82af805a7712d537d185"
         },
         {
           "word": "mood",
@@ -856,7 +959,8 @@
           "sentence": "The good news put everyone in a cheerful mood.",
           "sentence_translate": "Гарна новина підняла всім настрій.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:21d676dd9a20035b6997bfa0d86d51eb"
         },
         {
           "word": "nervous",
@@ -864,7 +968,8 @@
           "sentence": "She felt nervous before her first job interview.",
           "sentence_translate": "Вона хвилювалася перед першою співбесідою щодо роботи.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:98b5034308adcfcb6941d6348bdf7348"
         },
         {
           "word": "on purpose",
@@ -872,7 +977,8 @@
           "sentence": "I did not break the glass on purpose.",
           "sentence_translate": "Я розбив склянку ненавмисно.",
           "рівень": "B1",
-          "тема": "Поведінка"
+          "тема": "Поведінка",
+          "id": "builtin:310aa6318866780130452bad4c7cc786"
         },
         {
           "word": "patient",
@@ -880,7 +986,8 @@
           "sentence": "The instructor was patient with beginners.",
           "sentence_translate": "Інструктор був терплячим із початківцями.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:bcd152f9a80426a5bea14393181bc65c"
         },
         {
           "word": "pity",
@@ -888,7 +995,8 @@
           "sentence": "It is a pity that you cannot come to the concert.",
           "sentence_translate": "Шкода, що ти не можеш прийти на концерт.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:fd471ea091397ceb27377788f83fca70"
         },
         {
           "word": "please someone",
@@ -896,7 +1004,8 @@
           "sentence": "The good results pleased both the students and the teacher.",
           "sentence_translate": "Гарні результати порадували і учнів, і вчителя.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:7482e3da5762dda3be10445db7ef7894"
         },
         {
           "word": "pleasure",
@@ -904,7 +1013,8 @@
           "sentence": "It was a pleasure to work with such a helpful team.",
           "sentence_translate": "Було приємно працювати з такою чуйною командою.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:d2364f0007b7ff306c14e3e3dbaad5ae"
         },
         {
           "word": "polite",
@@ -912,7 +1022,8 @@
           "sentence": "The receptionist was polite even when the guests complained.",
           "sentence_translate": "Працівник рецепції був ввічливим, навіть коли гості скаржилися.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:126352d7a494e603ac66b71b60defd7d"
         },
         {
           "word": "proud",
@@ -920,7 +1031,8 @@
           "sentence": "She was proud of her daughter’s achievement.",
           "sentence_translate": "Вона пишалася досягненням своєї доньки.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:8a24cda66c7ed73424dc4efe2e3bd07d"
         },
         {
           "word": "punish",
@@ -928,7 +1040,8 @@
           "sentence": "The school does not punish students for asking questions.",
           "sentence_translate": "Школа не карає учнів за те, що вони ставлять запитання.",
           "рівень": "B1",
-          "тема": "Поведінка"
+          "тема": "Поведінка",
+          "id": "builtin:405e2f81fe189c1d4151fcc2ca743121"
         },
         {
           "word": "react",
@@ -936,7 +1049,8 @@
           "sentence": "How did your family react to the news?",
           "sentence_translate": "Як твоя родина відреагувала на новину?",
           "рівень": "B1",
-          "тема": "Поведінка"
+          "тема": "Поведінка",
+          "id": "builtin:956cdcb89a14527e7c214d7a00d077d3"
         },
         {
           "word": "regret",
@@ -944,7 +1058,8 @@
           "sentence": "I regret not taking more photographs during the trip.",
           "sentence_translate": "Я шкодую, що не зробив більше фотографій під час поїздки.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:524add6371654e29ee92371863598891"
         },
         {
           "word": "relaxed",
@@ -952,7 +1067,8 @@
           "sentence": "The friendly atmosphere made everyone feel relaxed.",
           "sentence_translate": "Дружня атмосфера допомогла всім почуватися невимушено.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:58cb88e692db1df406370fd92e17cb7d"
         },
         {
           "word": "relieved",
@@ -960,7 +1076,8 @@
           "sentence": "I was relieved to hear that everyone was safe.",
           "sentence_translate": "Я відчув полегшення, дізнавшись, що всі в безпеці.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:2d922b727d77b5afac5e2ce09e0c77fc"
         },
         {
           "word": "responsible",
@@ -968,7 +1085,8 @@
           "sentence": "She is responsible for organising the school trip.",
           "sentence_translate": "Вона відповідає за організацію шкільної поїздки.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:2bb62767fe16833c72f3349344461cdb"
         },
         {
           "word": "rude",
@@ -976,7 +1094,8 @@
           "sentence": "It is rude to interrupt someone who is speaking.",
           "sentence_translate": "Неввічливо перебивати людину, яка говорить.",
           "рівень": "B1",
-          "тема": "Поведінка"
+          "тема": "Поведінка",
+          "id": "builtin:4be1c358d723b34bf6a56de6f04ad56f"
         },
         {
           "word": "satisfied",
@@ -984,7 +1103,8 @@
           "sentence": "We were satisfied with the service at the hotel.",
           "sentence_translate": "Ми були задоволені обслуговуванням у готелі.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:457c5c688033e8d70d82c857e0634487"
         },
         {
           "word": "scared",
@@ -992,7 +1112,8 @@
           "sentence": "The child was scared of the loud thunder.",
           "sentence_translate": "Дитина злякалася гучного грому.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:59741f5980dbedd0e6dcee9cc11dc210"
         },
         {
           "word": "selfish",
@@ -1000,7 +1121,8 @@
           "sentence": "It was selfish to take all the food without asking.",
           "sentence_translate": "Було егоїстично взяти всю їжу, не запитавши.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:200e3ded42012187b635e761f1705da5"
         },
         {
           "word": "sensible",
@@ -1008,7 +1130,8 @@
           "sentence": "Wearing comfortable shoes is a sensible choice for this walk.",
           "sentence_translate": "Зручне взуття — практичний вибір для цієї прогулянки.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:baf7df816197b33528236844e1d0fb60"
         },
         {
           "word": "seriously",
@@ -1016,7 +1139,8 @@
           "sentence": "You should take the safety instructions seriously.",
           "sentence_translate": "Тобі слід серйозно ставитися до інструкцій із безпеки.",
           "рівень": "B1",
-          "тема": "Поведінка"
+          "тема": "Поведінка",
+          "id": "builtin:1736ea0915b382aecd0656e2391855cb"
         },
         {
           "word": "shame",
@@ -1024,7 +1148,8 @@
           "sentence": "It is a shame that the concert was cancelled.",
           "sentence_translate": "Шкода, що концерт скасували.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:e23de9dcf82066adf0df5e447f33a5af"
         },
         {
           "word": "shock",
@@ -1032,7 +1157,8 @@
           "sentence": "The news came as a shock to the whole family.",
           "sentence_translate": "Ця новина стала потрясінням для всієї родини.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:c83b64f6214ea22a293b3accf30d90af"
         },
         {
           "word": "shocked",
@@ -1040,7 +1166,8 @@
           "sentence": "We were shocked by the damage after the storm.",
           "sentence_translate": "Ми були вражені руйнуваннями після бурі.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:09882507647355447e3d5efaf1809d52"
         },
         {
           "word": "shy",
@@ -1048,7 +1175,8 @@
           "sentence": "She was too shy to ask a question in front of the class.",
           "sentence_translate": "Вона надто соромилася, щоб поставити запитання перед класом.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:90ede522ea96df96f4c92517ea4393ca"
         },
         {
           "word": "sociable",
@@ -1056,7 +1184,8 @@
           "sentence": "She is sociable and enjoys meeting new people.",
           "sentence_translate": "Вона товариська й любить знайомитися з новими людьми.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:7cef757d395872f38a40a0b12063126b"
         },
         {
           "word": "stressed",
@@ -1064,7 +1193,8 @@
           "sentence": "She felt stressed before the final exam.",
           "sentence_translate": "Перед випускним іспитом вона почувалася напружено.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:223673de183bca927d3c7b85ef70bfd0"
         },
         {
           "word": "strict",
@@ -1072,7 +1202,8 @@
           "sentence": "Our teacher is strict about handing in work on time.",
           "sentence_translate": "Наш учитель суворо вимагає здавати роботи вчасно.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:0ad0d35fde1a1da31afa82b7a2783a2d"
         },
         {
           "word": "terrified",
@@ -1080,7 +1211,8 @@
           "sentence": "She was terrified when she heard the loud crash.",
           "sentence_translate": "Вона дуже злякалася, коли почула гучний гуркіт.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:a4988ac89c60ab350aee7202d649ba15"
         },
         {
           "word": "uninterested",
@@ -1088,7 +1220,8 @@
           "sentence": "He seemed uninterested in joining the discussion.",
           "sentence_translate": "Здавалося, він не був зацікавлений у тому, щоб приєднатися до обговорення.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:01582f345b59d859c88922bab4b8ea8f"
         },
         {
           "word": "upset",
@@ -1096,7 +1229,8 @@
           "sentence": "He was upset when the trip was cancelled.",
           "sentence_translate": "Він засмутився, коли поїздку скасували.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:21de2fcd0f4aaf9b1391491443a3424d"
         },
         {
           "word": "willing",
@@ -1104,7 +1238,8 @@
           "sentence": "She is willing to help us organise the event.",
           "sentence_translate": "Вона готова допомогти нам організувати захід.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:f4c8157b98b117d3f26a590a2faf3eb6"
         },
         {
           "word": "wise",
@@ -1112,7 +1247,8 @@
           "sentence": "Booking in advance was a wise decision.",
           "sentence_translate": "Бронювання заздалегідь було розсудливим рішенням.",
           "рівень": "B1",
-          "тема": "Характер"
+          "тема": "Характер",
+          "id": "builtin:f24bc090e1bbc23d10cde2adc5056175"
         },
         {
           "word": "worry",
@@ -1120,7 +1256,8 @@
           "sentence": "Do not worry about making a few mistakes.",
           "sentence_translate": "Не хвилюйся через кілька помилок.",
           "рівень": "B1",
-          "тема": "Емоції та вподобання"
+          "тема": "Емоції та вподобання",
+          "id": "builtin:92f6ad730765b369e8744eeed58cbcea"
         },
         {
           "word": "intelligent",
@@ -1128,7 +1265,8 @@
           "sentence": "The student asked an intelligent question about the experiment.",
           "sentence_translate": "Учень поставив розумне запитання про дослід.",
           "рівень": "B1",
-          "тема": "Здібності"
+          "тема": "Здібності",
+          "id": "builtin:71e4867d3d4f83dff3a4d87a3f43db4c"
         },
         {
           "word": "talented",
@@ -1136,7 +1274,8 @@
           "sentence": "The exhibition includes work by talented young artists.",
           "sentence_translate": "Виставка включає роботи талановитих молодих митців.",
           "рівень": "B1",
-          "тема": "Здібності"
+          "тема": "Здібності",
+          "id": "builtin:39416f0602e9a0ffa9a94399e0585fb7"
         },
         {
           "word": "disappointing",
@@ -1144,7 +1283,8 @@
           "sentence": "The final result was disappointing after all our hard work.",
           "sentence_translate": "Після всіх наших зусиль остаточний результат виявився невтішним.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:d659bfe9aae71d0ed8d14c6fb92426bb"
         },
         {
           "word": "hopeless",
@@ -1152,7 +1292,8 @@
           "sentence": "I am hopeless at remembering names.",
           "sentence_translate": "Я зовсім погано запам’ятовую імена.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:d3370ea8d9b7aa5c39e2f26be7e15882"
         },
         {
           "word": "lively",
@@ -1160,7 +1301,8 @@
           "sentence": "The market was lively and full of music.",
           "sentence_translate": "На ринку було жваво й усюди лунала музика.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:da0dbe1257ebd79cfc0098b0678526ce"
         },
         {
           "word": "negative",
@@ -1168,7 +1310,8 @@
           "sentence": "Try not to make negative comments about other people.",
           "sentence_translate": "Намагайся не робити негативних зауважень про інших людей.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:fa4a529e450143b7bf36dd3471e351b2"
         },
         {
           "word": "positive",
@@ -1176,7 +1319,8 @@
           "sentence": "The teacher gave us positive feedback on our project.",
           "sentence_translate": "Учитель дав позитивний відгук про наш проєкт.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:de4556aa6be7cfce2843cf2ed0e998fb"
         },
         {
           "word": "reliable",
@@ -1184,7 +1328,8 @@
           "sentence": "We need a reliable internet connection for online lessons.",
           "sentence_translate": "Для онлайн-занять нам потрібне надійне інтернет-з’єднання.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:f86c11afdea1174f23eb34558258232a"
         },
         {
           "word": "shocking",
@@ -1192,7 +1337,8 @@
           "sentence": "The report revealed shocking facts about pollution.",
           "sentence_translate": "Звіт розкрив приголомшливі факти про забруднення.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:daa50c76e00e1a200175121c68299a15"
         },
         {
           "word": "stressful",
@@ -1200,7 +1346,8 @@
           "sentence": "Moving to another country can be stressful.",
           "sentence_translate": "Переїзд до іншої країни може бути стресовим.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:a8d6bebf8d2c43d9c1ef9dded67a3b56"
         },
         {
           "word": "stupid",
@@ -1208,7 +1355,8 @@
           "sentence": "It was a stupid mistake, but I learned from it.",
           "sentence_translate": "Це була дурна помилка, але я зробив із неї висновки.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:453c1172b21b176400417aeec194363e"
         },
         {
           "word": "amusing",
@@ -1216,7 +1364,8 @@
           "sentence": "He told an amusing story about his first job.",
           "sentence_translate": "Він розповів кумедну історію про свою першу роботу.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:8823a73640583fdfb19d7b8a11f0ba87"
         },
         {
           "word": "admit",
@@ -1224,7 +1373,8 @@
           "sentence": "He admitted that he had made a mistake.",
           "sentence_translate": "Він визнав, що припустився помилки.",
           "рівень": "B1",
-          "тема": "Мова і спілкування"
+          "тема": "Мова і спілкування",
+          "id": "builtin:3dca520950e3707c6ea2868c7d9e3071"
         },
         {
           "word": "tell a lie",
@@ -1232,7 +1382,8 @@
           "sentence": "He admitted that he had told a lie.",
           "sentence_translate": "Він зізнався, що збрехав.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:8a8361a5ce0149566f22e97bb7d4a0f4"
         },
         {
           "word": "truth",
@@ -1240,7 +1391,8 @@
           "sentence": "Please tell me the truth about what happened.",
           "sentence_translate": "Будь ласка, скажи мені правду про те, що сталося.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:ff1be96438cccbe4ccc64f1227f79e22"
         }
       ]
     }

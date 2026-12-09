@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#243F36</item>
+        <item name="colorPrimaryDark">#243F36</item>
+        <item name="colorAccent">#243F36</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:alertDialogTheme">@style/Vocafold.SelectDialog</item>
+        <item name="alertDialogTheme">@style/Vocafold.SelectDialog.Compat</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#F7F6F2</item>
+    </style>
+    <style name="AppTheme.NoActionBar" parent="AppTheme">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="AppTheme.NoActionBarLaunch" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#243F36</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/vocafold_splash_mark</item>
+        <item name="postSplashScreenTheme">@style/AppTheme.NoActionBar</item>
+        <!-- Splash artwork belongs only to the launch window, never to widget backgrounds. -->
+    </style>
+    <!-- WebView native select menus use Android dialogs, not the web page CSS. -->
+    <style name="Vocafold.SelectDialog" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorBackground">#F1EFE9</item>
+        <item name="android:windowBackground">#F1EFE9</item>
+        <item name="android:colorAccent">#65705F</item>
+        <item name="android:textColorPrimary">#202923</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:textAppearanceListItem">@style/Vocafold.SelectText</item>
+        <item name="android:textAppearanceListItemSmall">@style/Vocafold.SelectText</item>
+        <item name="android:listPreferredItemHeight">48dp</item>
+        <item name="android:listPreferredItemHeightSmall">48dp</item>
+        <item name="android:listPreferredItemPaddingStart">16dp</item>
+        <item name="android:listPreferredItemPaddingEnd">16dp</item>
+    </style>
+    <style name="Vocafold.SelectDialog.Compat" parent="Theme.AppCompat.Light.Dialog.Alert">
+        <item name="android:colorBackground">#F1EFE9</item>
+        <item name="android:windowBackground">#F1EFE9</item>
+        <item name="colorAccent">#65705F</item>
+        <item name="android:textColorPrimary">#202923</item>
+        <item name="android:textAppearanceListItem">@style/Vocafold.SelectText</item>
+        <item name="android:textAppearanceListItemSmall">@style/Vocafold.SelectText</item>
+        <item name="listPreferredItemHeight">48dp</item>
+        <item name="listPreferredItemHeightSmall">48dp</item>
+    </style>
+    <style name="Vocafold.SelectText" parent="android:style/TextAppearance.Material.Body1">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">#202923</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

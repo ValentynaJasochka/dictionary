@@ -1,0 +1,25 @@
+{
+  "appId": "app.vocafold.android",
+  "appName": "Vocafold",
+  "webDir": "build",
+  "android": {
+    "backgroundColor": "#F7F6F2",
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "css",
+      "initialViewportFitValueHint": "cover",
+      "style": "DARK"
+    },
+    "Keyboard": { "resizeOnFullScreen": false },
+    "SplashScreen": {
+      "launchAutoHide": false,
+      "launchFadeOutDuration": 200,
+      "backgroundColor": "#243F36",
+      "androidScaleType": "CENTER_INSIDE",
+      "showSpinner": false
+    },
+    "CapacitorSQLite": { "androidIsEncryption": false }
+  }
+}

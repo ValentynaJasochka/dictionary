@@ -18,7 +18,8 @@
           "sentence": "Bye! See you tomorrow!",
           "sentence_translate": "Бувай! До завтра!",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:204bbbc45a7cfaa6d3082111ba1ba635"
         },
         {
           "word": "don’t worry",
@@ -26,7 +27,8 @@
           "sentence": "Don’t worry, I can help you.",
           "sentence_translate": "Не хвилюйся, я можу тобі допомогти.",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:8d83ba888a2d326b7a8f320d7f4da2ae"
         },
         {
           "word": "goodbye",
@@ -34,7 +36,8 @@
           "sentence": "Goodbye! See you on Monday!",
           "sentence_translate": "До побачення! До понеділка!",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:bdc1453580593848fe499758f5338c72"
         },
         {
           "word": "hello",
@@ -42,7 +45,8 @@
           "sentence": "Hello! What is your name?",
           "sentence_translate": "Привіт! Як тебе звати?",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:ba27c2ae80c7a6346813a581c16e512f"
         },
         {
           "word": "hi",
@@ -50,7 +54,8 @@
           "sentence": "Hi! How are you?",
           "sentence_translate": "Привіт! Як справи?",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:6e8727a188e8392f9081f0f69128a51b"
         },
         {
           "word": "hooray",
@@ -58,7 +63,8 @@
           "sentence": "Hooray! We can play outside!",
           "sentence_translate": "Ура! Ми можемо гратися надворі!",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:57ce7b119e25c347e7861429ba44df37"
         },
         {
           "word": "let’s",
@@ -66,7 +72,8 @@
           "sentence": "Let’s play a game.",
           "sentence_translate": "Давай пограємо в гру.",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:7059e072d44c072e8258c66a361b4742"
         },
         {
           "word": "me too",
@@ -74,7 +81,8 @@
           "sentence": "You like cats? Me too!",
           "sentence_translate": "Тобі подобаються коти? Мені теж!",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:64874bd387312de4d7bc38f26f4e06ca"
         },
         {
           "word": "Miss",
@@ -82,7 +90,8 @@
           "sentence": "Miss Green is our teacher.",
           "sentence_translate": "Міс Ґрін — наша вчителька.",
           "рівень": "A1",
-          "тема": "Звертання"
+          "тема": "Звертання",
+          "id": "builtin:910464c6f9e4be0835211f0816afa15e"
         },
         {
           "word": "Mr",
@@ -90,7 +99,8 @@
           "sentence": "Mr Brown is my teacher.",
           "sentence_translate": "Містер Браун — мій учитель.",
           "рівень": "A1",
-          "тема": "Звертання"
+          "тема": "Звертання",
+          "id": "builtin:b5b112a256f4c088ccbd3ef16a751aff"
         },
         {
           "word": "Mrs",
@@ -98,7 +108,8 @@
           "sentence": "Mrs White lives next to us.",
           "sentence_translate": "Місіс Вайт живе поруч із нами.",
           "рівень": "A1",
-          "тема": "Звертання"
+          "тема": "Звертання",
+          "id": "builtin:c3cccdf2800dd530b8d46ccb774b42fc"
         },
         {
           "word": "oh dear",
@@ -106,7 +117,8 @@
           "sentence": "Oh dear! My ice cream is on the floor!",
           "sentence_translate": "Ой лишень! Моє морозиво на підлозі!",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:c44908f5b5f4d4ada615d5e34169fff0"
         },
         {
           "word": "oh",
@@ -114,7 +126,8 @@
           "sentence": "Oh, I can see you now!",
           "sentence_translate": "О, тепер я тебе бачу!",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:15300e07667080c968bbc95ef57dd359"
         },
         {
           "word": "OK",
@@ -122,7 +135,8 @@
           "sentence": "OK, let’s go to the park.",
           "sentence_translate": "Гаразд, ходімо до парку.",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:80c1183298debf4a8703d43f7fe7ceea"
         },
         {
           "word": "pardon",
@@ -130,7 +144,8 @@
           "sentence": "Pardon? Can you say that again?",
           "sentence_translate": "Перепрошую? Можеш повторити?",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:639810d4cf2f804b5c8ef27722be0553"
         },
         {
           "word": "please",
@@ -138,7 +153,8 @@
           "sentence": "Can I have some water, please?",
           "sentence_translate": "Можна мені води, будь ласка?",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:3b419a1f18ce8abbd9cf38b4056eb87c"
         },
         {
           "word": "right",
@@ -146,7 +162,8 @@
           "sentence": "Right, let’s start the lesson.",
           "sentence_translate": "Гаразд, почнімо урок.",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:05c72d4ca037228461741f22ec01b2d0"
         },
         {
           "word": "say",
@@ -154,7 +171,8 @@
           "sentence": "Please say your name.",
           "sentence_translate": "Будь ласка, назви своє ім’я.",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:61ad540b1796d038607ab5c70fcbb62d"
         },
         {
           "word": "see you",
@@ -162,7 +180,8 @@
           "sentence": "See you tomorrow!",
           "sentence_translate": "До зустрічі завтра!",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:a44c3d776d905649e46a28d9e47526f0"
         },
         {
           "word": "so",
@@ -170,7 +189,8 @@
           "sentence": "So, what shall we do now?",
           "sentence_translate": "Отже, що ми зараз робитимемо?",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:cfd4e70a5ad2847429afdd1b5ced8fef"
         },
         {
           "word": "sorry",
@@ -178,7 +198,8 @@
           "sentence": "Sorry, I cannot find your pencil.",
           "sentence_translate": "Вибач, я не можу знайти твій олівець.",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:746288eb11bae6d4beccca8529c85d53"
         },
         {
           "word": "talk",
@@ -186,7 +207,8 @@
           "sentence": "I talk to my friend every day.",
           "sentence_translate": "Я розмовляю зі своїм другом щодня.",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:238826531ba33a148228631432ef042b"
         },
         {
           "word": "tell",
@@ -194,7 +216,8 @@
           "sentence": "Please tell me a story.",
           "sentence_translate": "Будь ласка, розкажи мені історію.",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:6f9e6e59e75c932ad25d3b256c59a350"
         },
         {
           "word": "thank you",
@@ -202,7 +225,8 @@
           "sentence": "Thank you for your help.",
           "sentence_translate": "Дякую за твою допомогу.",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:935ece9d815a4e9fb460d35f53f3be63"
         },
         {
           "word": "thanks",
@@ -210,7 +234,8 @@
           "sentence": "Thanks for the lovely present!",
           "sentence_translate": "Дякую за чудовий подарунок!",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:06fa370eca86d3503adb4392611b2225"
         },
         {
           "word": "well",
@@ -218,7 +243,8 @@
           "sentence": "Well, let’s go home now.",
           "sentence_translate": "Що ж, ходімо тепер додому.",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:012e23073a507f79a415d15b18cebaf2"
         },
         {
           "word": "well done",
@@ -226,7 +252,8 @@
           "sentence": "Well done! Your answer is correct.",
           "sentence_translate": "Молодець! Твоя відповідь правильна.",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:c12fd28b2893f1409331cd9149940f45"
         },
         {
           "word": "would like",
@@ -234,7 +261,8 @@
           "sentence": "I would like an apple, please.",
           "sentence_translate": "Я хотів би яблуко, будь ласка.",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:4d5977800897019c41fc7f4e163e4db2"
         },
         {
           "word": "wow",
@@ -242,7 +270,8 @@
           "sentence": "Wow! That is a big elephant!",
           "sentence_translate": "Ого! Який великий слон!",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:905e8d2db769575ee4c2c7c4ca58d2f6"
         },
         {
           "word": "yes",
@@ -250,7 +279,8 @@
           "sentence": "Yes, I can swim.",
           "sentence_translate": "Так, я вмію плавати.",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:73199687346c851063f14d4af9799ca3"
         },
         {
           "word": "all right",
@@ -258,7 +288,8 @@
           "sentence": "Are you all right?",
           "sentence_translate": "Ти в порядку?",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:a605cc52e1eeda8d7b390ba6afbdcd9b"
         },
         {
           "word": "call",
@@ -266,7 +297,8 @@
           "sentence": "Please call me after school.",
           "sentence_translate": "Будь ласка, зателефонуй мені після школи.",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:9ababb41647623a63b4b1366fa1e8416"
         },
         {
           "word": "come on",
@@ -274,7 +306,8 @@
           "sentence": "Come on! We are late for school!",
           "sentence_translate": "Поквапся! Ми запізнюємося до школи!",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:72b2b68942a56fb88dadc924dea1fc81"
         },
         {
           "word": "excuse me",
@@ -282,7 +315,8 @@
           "sentence": "Excuse me, where is the library?",
           "sentence_translate": "Перепрошую, де бібліотека?",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:af97a105b382acfcf8c775cc751d2ba5"
         },
         {
           "word": "wave a hand",
@@ -290,7 +324,8 @@
           "sentence": "We wave a hand to say hello.",
           "sentence_translate": "Ми махаємо рукою, щоб привітатися.",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:ecc3d216bca11ad27228d1a45d15ce44"
         }
       ]
     },
@@ -303,7 +338,8 @@
           "sentence": "I thought the bag was black, but it is actually blue.",
           "sentence_translate": "Я думав, що сумка чорна, але насправді вона синя.",
           "рівень": "A2",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:58c02235b02f38ba003e3758fce427b5"
         },
         {
           "word": "agree",
@@ -311,7 +347,8 @@
           "sentence": "I agree with your idea.",
           "sentence_translate": "Я погоджуюся з твоєю ідеєю.",
           "рівень": "A2",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:307efc380944fa2a5a6509e886f75585"
         },
         {
           "word": "chat",
@@ -319,7 +356,8 @@
           "sentence": "I chat with my friends after school.",
           "sentence_translate": "Я розмовляю з друзями після школи.",
           "рівень": "A2",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:67685970ebac7d5682697dae8fdc6edc"
         },
         {
           "word": "conversation",
@@ -327,7 +365,8 @@
           "sentence": "I had a long conversation with my friend.",
           "sentence_translate": "Я довго розмовляв зі своїм другом.",
           "рівень": "A2",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:6ca42148220c8e6b8f9937f97667e5cc"
         },
         {
           "word": "dear",
@@ -335,7 +374,8 @@
           "sentence": "Dear Anna, thank you for your letter.",
           "sentence_translate": "Дорога Анно, дякую за твого листа.",
           "рівень": "A2",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:912a2017b0a9b427feb0b1f420d4a901"
         },
         {
           "word": "go away",
@@ -343,7 +383,8 @@
           "sentence": "Go away! I need to finish my homework.",
           "sentence_translate": "Іди геть! Мені потрібно закінчити домашнє завдання.",
           "рівень": "A2",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:a7edc217f41022221e824efda47c172b"
         },
         {
           "word": "if you want",
@@ -351,7 +392,8 @@
           "sentence": "You can sit next to me if you want.",
           "sentence_translate": "Можеш сісти поруч зі мною, якщо хочеш.",
           "рівень": "A2",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:7d30207bd102da282636e1f629c55b87"
         },
         {
           "word": "do you mind",
@@ -359,7 +401,8 @@
           "sentence": "Do you mind if I sit here?",
           "sentence_translate": "Ти не проти, якщо я сяду тут?",
           "рівень": "A2",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:75ce11167d56db1a8a4e30e1355d1aff"
         },
         {
           "word": "no problem",
@@ -367,7 +410,8 @@
           "sentence": "No problem, I can help you carry that bag.",
           "sentence_translate": "Без проблем, я можу допомогти тобі нести ту сумку.",
           "рівень": "A2",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:dc3c8fa9f473c035b08356777844b9ea"
         },
         {
           "word": "of course",
@@ -375,7 +419,8 @@
           "sentence": "Of course you can borrow my book.",
           "sentence_translate": "Звичайно, ти можеш позичити мою книжку.",
           "рівень": "A2",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:872c09c293b5f3fa40e126ba9a0d735e"
         },
         {
           "word": "speak",
@@ -383,7 +428,8 @@
           "sentence": "Can you speak English?",
           "sentence_translate": "Ти вмієш розмовляти англійською?",
           "рівень": "A2",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:f8b5f051c00648caab7aa43f00b06e3f"
         },
         {
           "word": "thank",
@@ -391,7 +437,8 @@
           "sentence": "I want to thank you for your help.",
           "sentence_translate": "Я хочу подякувати тобі за допомогу.",
           "рівень": "A2",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:8281d0c6ab9708e45df03aeefbcb11ea"
         },
         {
           "word": "whisper",
@@ -399,7 +446,8 @@
           "sentence": "Please whisper because the baby is asleep.",
           "sentence_translate": "Будь ласка, говори пошепки, бо немовля спить.",
           "рівень": "A2",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:c87740126bcc130f8aeeea50b19d58e3"
         },
         {
           "word": "you’re welcome",
@@ -407,7 +455,8 @@
           "sentence": "You’re welcome! I am happy to help.",
           "sentence_translate": "Нема за що! Я радий допомогти.",
           "рівень": "A2",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:6b2ca6a3905e4a1f2e80d845a2f231f5"
         }
       ]
     },
@@ -420,7 +469,8 @@
           "sentence": "According to the timetable, the train leaves at six.",
           "sentence_translate": "Згідно з розкладом, поїзд вирушає о шостій.",
           "рівень": "B1",
-          "тема": "Мова і спілкування"
+          "тема": "Мова і спілкування",
+          "id": "builtin:75db2bb54335d86054c32ba06b4b567c"
         },
         {
           "word": "anyway",
@@ -428,7 +478,8 @@
           "sentence": "It was raining, but we went for a walk anyway.",
           "sentence_translate": "Ішов дощ, але ми все одно пішли на прогулянку.",
           "рівень": "B1",
-          "тема": "Мова і спілкування"
+          "тема": "Мова і спілкування",
+          "id": "builtin:67a215647e8678d6e7b720480558b705"
         },
         {
           "word": "apologise",
@@ -436,7 +487,8 @@
           "sentence": "I want to apologise for being late.",
           "sentence_translate": "Я хочу вибачитися за запізнення.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:0762ef6bff629b395c2b0b431b30ae5e"
         },
         {
           "word": "apology",
@@ -444,7 +496,8 @@
           "sentence": "She sent a written apology for her mistake.",
           "sentence_translate": "Вона надіслала письмове вибачення за свою помилку.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:62d4ab06cae4f75ba7f1dffab5ddb45e"
         },
         {
           "word": "certainly (not)",
@@ -452,7 +505,8 @@
           "sentence": "I will certainly call you when I arrive.",
           "sentence_translate": "Я неодмінно зателефоную тобі, коли приїду.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:46555dbdc01b0e1add72bbb2a26e14ec"
         },
         {
           "word": "cheers",
@@ -460,7 +514,8 @@
           "sentence": "Cheers! Thanks for helping me carry these boxes.",
           "sentence_translate": "Дякую! Спасибі, що допоміг мені перенести ці коробки.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:3868d7e46663e4ae0697ef70699c384e"
         },
         {
           "word": "communicate",
@@ -468,7 +523,8 @@
           "sentence": "We communicate by email when we cannot meet.",
           "sentence_translate": "Ми спілкуємося електронною поштою, коли не можемо зустрітися.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:b39f3a0dc73aac86e63e23777ab3790a"
         },
         {
           "word": "communication",
@@ -476,7 +532,8 @@
           "sentence": "Good communication helps a team work effectively.",
           "sentence_translate": "Гарне спілкування допомагає команді працювати ефективно.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:9471794ca78b78a679de17c58a7c26a0"
         },
         {
           "word": "complain",
@@ -484,7 +541,8 @@
           "sentence": "We complained to the manager about the noise.",
           "sentence_translate": "Ми поскаржилися керівникові на шум.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:827b33653ff10f23fdbb79f6a55fa84e"
         },
         {
           "word": "complaint",
@@ -492,7 +550,8 @@
           "sentence": "The hotel received a complaint about the cold water.",
           "sentence_translate": "Готель отримав скаргу на холодну воду.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:b46b1f1b09201749ca50159b5c63eecb"
         },
         {
           "word": "congratulations",
@@ -500,7 +559,8 @@
           "sentence": "Congratulations! You passed your driving test!",
           "sentence_translate": "Вітаю! Ти склав іспит із водіння!",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:36d6d6c4e1d467670d517351231aedcc"
         },
         {
           "word": "contact",
@@ -508,7 +568,8 @@
           "sentence": "Please contact the office if you need more information.",
           "sentence_translate": "Будь ласка, зв’яжися з офісом, якщо потрібна додаткова інформація.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:7086bccb0607b6d4300e5c0f93d8cb62"
         },
         {
           "word": "definitely",
@@ -516,7 +577,8 @@
           "sentence": "I will definitely come to your concert.",
           "sentence_translate": "Я неодмінно прийду на твій концерт.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:21e21ad72bc6ca65ecaacab30d432384"
         },
         {
           "word": "disagree",
@@ -524,7 +586,8 @@
           "sentence": "I disagree with your opinion, but I understand your reasons.",
           "sentence_translate": "Я не погоджуюся з твоєю думкою, але розумію твої причини.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:edad64f668a4cdde108f897144081ff1"
         },
         {
           "word": "discuss",
@@ -532,7 +595,8 @@
           "sentence": "We will discuss the travel arrangements at tomorrow’s meeting.",
           "sentence_translate": "Ми обговоримо організацію поїздки на завтрашній зустрічі.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:ed6c62a81b138c5757bceda54dbbfaee"
         },
         {
           "word": "discussion",
@@ -540,7 +604,8 @@
           "sentence": "We had a useful discussion about the project.",
           "sentence_translate": "Ми плідно обговорили проєкт.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:49e019093b0103813c174cd1c88c15b4"
         },
         {
           "word": "excuse",
@@ -548,7 +613,8 @@
           "sentence": "He made an excuse for arriving late.",
           "sentence_translate": "Він вигадав виправдання своєму запізненню.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:6679f7dc3861973dbc0fa013e595e3f5"
         },
         {
           "word": "face to face",
@@ -556,7 +622,8 @@
           "sentence": "I would prefer to discuss the problem face to face.",
           "sentence_translate": "Я волів би обговорити проблему особисто.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:0b6e71c751ca287a1f164c251506baf8"
         },
         {
           "word": "good afternoon",
@@ -564,7 +631,8 @@
           "sentence": "Good afternoon! I have an appointment with the manager.",
           "sentence_translate": "Добрий день! У мене призначена зустріч із керівником.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:ce2d898794c70b68a5a7b7a5602e5c54"
         },
         {
           "word": "good evening",
@@ -572,7 +640,8 @@
           "sentence": "Good evening! Have you booked a table?",
           "sentence_translate": "Добрий вечір! Ви забронювали столик?",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:1df72372e9775165c5ad7cc09e45a6cc"
         },
         {
           "word": "good morning",
@@ -580,7 +649,8 @@
           "sentence": "Good morning! I hope you enjoyed your stay.",
           "sentence_translate": "Доброго ранку! Сподіваюся, вам сподобалося перебування в нас.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:79d42fa07a1ea1f649ed37af78d07ae0"
         },
         {
           "word": "good night",
@@ -588,7 +658,8 @@
           "sentence": "Good night! See you at breakfast tomorrow.",
           "sentence_translate": "На добраніч! Побачимося завтра за сніданком.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:260abd28538849bc7a31b5e6c5e83524"
         },
         {
           "word": "greet",
@@ -596,7 +667,8 @@
           "sentence": "Our host came to the door to greet us.",
           "sentence_translate": "Господар вийшов до дверей, щоб привітати нас.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:ca4c94d15d3a0595307354feabb727fe"
         },
         {
           "word": "greeting",
@@ -604,7 +676,8 @@
           "sentence": "She sent a friendly greeting to everyone in the group.",
           "sentence_translate": "Вона надіслала дружнє привітання всім у групі.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:9f23b0137d1768400cadc0a57aa7ed7f"
         },
         {
           "word": "hang up",
@@ -612,7 +685,8 @@
           "sentence": "Do not hang up until I have written down your number.",
           "sentence_translate": "Не клади слухавку, доки я не запишу твій номер.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:35e07fd25c0d1c0aefd4bba28eb210bf"
         },
         {
           "word": "hey",
@@ -620,7 +694,8 @@
           "sentence": "Hey, you have left your bag on the bus!",
           "sentence_translate": "Гей, ти залишив сумку в автобусі!",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:dbe8f9b7d6b638a8b3e45af6f7367feb"
         },
         {
           "word": "honestly",
@@ -628,7 +703,8 @@
           "sentence": "I honestly did not know that the meeting had changed.",
           "sentence_translate": "Я справді не знав, що зустріч перенесли.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:fc082855b4edab73ab8afae423d8ce22"
         },
         {
           "word": "in fact",
@@ -636,7 +712,8 @@
           "sentence": "The room looked small, but in fact it was quite spacious.",
           "sentence_translate": "Кімната здавалася маленькою, але насправді була досить просторою.",
           "рівень": "B1",
-          "тема": "Мова і спілкування"
+          "тема": "Мова і спілкування",
+          "id": "builtin:a6e6bd1a8ebce2ae8b851ce918913d6c"
         },
         {
           "word": "indeed",
@@ -644,7 +721,8 @@
           "sentence": "Thank you very much indeed for your help.",
           "sentence_translate": "Щиро дякую тобі за допомогу.",
           "рівень": "B1",
-          "тема": "Мова і спілкування"
+          "тема": "Мова і спілкування",
+          "id": "builtin:89ebfd1fae1443278e0cdf42515b916a"
         },
         {
           "word": "insist",
@@ -652,7 +730,8 @@
           "sentence": "She insisted on paying for the meal.",
           "sentence_translate": "Вона наполягла на тому, щоб оплатити їжу.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:d4685023cf389e366cf6246293e7e402"
         },
         {
           "word": "interrupt",
@@ -660,7 +739,8 @@
           "sentence": "Please do not interrupt while someone else is speaking.",
           "sentence_translate": "Будь ласка, не перебивай, поки говорить хтось інший.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:12ad4fc9a5e0336851ea95aa03a58a50"
         },
         {
           "word": "Madam",
@@ -668,7 +748,8 @@
           "sentence": "Dear Madam, I am writing about your advertisement.",
           "sentence_translate": "Шановна пані, я пишу щодо Вашого оголошення.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:2dc843048d2196900ca8ea697bf9dab4"
         },
         {
           "word": "mention",
@@ -676,7 +757,8 @@
           "sentence": "She mentioned that the meeting had been cancelled.",
           "sentence_translate": "Вона згадала, що зустріч скасували.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:fbdc6a2d2276b69c82ef000dcebdb735"
         },
         {
           "word": "Ms",
@@ -684,7 +766,8 @@
           "sentence": "Ms Taylor is our new department manager.",
           "sentence_translate": "Пані Тейлор — наша нова керівниця відділу.",
           "рівень": "B1",
-          "тема": "Звертання"
+          "тема": "Звертання",
+          "id": "builtin:ce5ab87d961ada91daa7f18348d63494"
         },
         {
           "word": "pass on",
@@ -692,7 +775,8 @@
           "sentence": "Please pass on my message to the manager.",
           "sentence_translate": "Будь ласка, передай моє повідомлення керівникові.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:a0c8f96d09692c0659952a05fd903745"
         },
         {
           "word": "possibly",
@@ -700,7 +784,8 @@
           "sentence": "Could you possibly help me carry this suitcase?",
           "sentence_translate": "Чи не міг би ти допомогти мені понести цю валізу?",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:3ac16d7e8c0b77ae5e0f2f3f5c51e66b"
         },
         {
           "word": "put through",
@@ -708,7 +793,8 @@
           "sentence": "Could you put me through to the manager, please?",
           "sentence_translate": "Можете з’єднати мене з керівником, будь ласка?",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:ae470b89e965d9f467eef8ac24a5d25f"
         },
         {
           "word": "regarding",
@@ -716,7 +802,8 @@
           "sentence": "I am writing regarding your advertisement for an assistant.",
           "sentence_translate": "Я пишу щодо вашого оголошення про вакансію помічника.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:26f29779e3344716a8c5da6825f620ce"
         },
         {
           "word": "regards",
@@ -724,7 +811,8 @@
           "sentence": "Please give my regards to your family.",
           "sentence_translate": "Будь ласка, передай мої вітання своїй родині.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:80f8ebcec9ba84c7198d3360bd6aaece"
         },
         {
           "word": "reply",
@@ -732,7 +820,8 @@
           "sentence": "I am still waiting for a reply to my email.",
           "sentence_translate": "Я досі чекаю на відповідь на свого електронного листа.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:7bbba12198424c43876ab9e198a96106"
         },
         {
           "word": "request",
@@ -740,7 +829,8 @@
           "sentence": "We requested a quiet room away from the road.",
           "sentence_translate": "Ми попросили тихий номер подалі від дороги.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:65a9a91350154beb1c8b34845a46cac5"
         },
         {
           "word": "to ring",
@@ -748,7 +838,8 @@
           "sentence": "The phone rang while I was preparing dinner.",
           "sentence_translate": "Телефон задзвонив, коли я готував вечерю.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:042ec29385150a7df8db3e5f7ab02484"
         },
         {
           "word": "ring back",
@@ -756,7 +847,8 @@
           "sentence": "I will ring you back after the meeting.",
           "sentence_translate": "Я передзвоню тобі після зустрічі.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:6d96d271441ae49e1b25cf557f3fbe25"
         },
         {
           "word": "ring up",
@@ -764,7 +856,8 @@
           "sentence": "She rang up the hotel to confirm the booking.",
           "sentence_translate": "Вона зателефонувала до готелю, щоб підтвердити бронювання.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:68d24fd83d8eb76c35ca5366a68a5d2b"
         },
         {
           "word": "sincerely",
@@ -772,7 +865,8 @@
           "sentence": "I sincerely hope you enjoy the course.",
           "sentence_translate": "Я щиро сподіваюся, що курс тобі сподобається.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:a5878bdb939f13a38917f7db036d454c"
         },
         {
           "word": "sir",
@@ -780,7 +874,8 @@
           "sentence": "Excuse me, sir, you have left your ticket behind.",
           "sentence_translate": "Перепрошую, пане, ви залишили квиток.",
           "рівень": "B1",
-          "тема": "Звертання"
+          "тема": "Звертання",
+          "id": "builtin:f797d0523bdab4198a8a08d73364efcb"
         },
         {
           "word": "unfortunately",
@@ -788,7 +883,8 @@
           "sentence": "Unfortunately, all the tickets had been sold.",
           "sentence_translate": "На жаль, усі квитки вже продали.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:cb2aa0c03fe3d1cb93f923df39e7fb42"
         },
         {
           "word": "welcome",
@@ -796,7 +892,8 @@
           "sentence": "The guide welcomed us and explained the plan for the day.",
           "sentence_translate": "Екскурсовод привітав нас і пояснив план на день.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:d15eaee52405c75235e36b4e99bab218"
         },
         {
           "word": "yeah",
@@ -804,7 +901,8 @@
           "sentence": "Yeah, I would be happy to help with the project.",
           "sentence_translate": "Так, я залюбки допоможу з проєктом.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:21a5e1c7dd3b83f7bb83c6ac5e6a1d28"
         },
         {
           "word": "you know",
@@ -812,7 +910,8 @@
           "sentence": "It was, you know, quite difficult at first.",
           "sentence_translate": "Спочатку це було, знаєш, доволі складно.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:8ad59b5f2d28085ae9a9a2772a02191c"
         },
         {
           "word": "accept",
@@ -820,7 +919,8 @@
           "sentence": "He was pleased to accept the invitation.",
           "sentence_translate": "Він із задоволенням прийняв запрошення.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:cafd4b49289edb933419bb8aa6a7b98c"
         },
         {
           "word": "refuse",
@@ -828,7 +928,8 @@
           "sentence": "He refused to pay for the damaged goods.",
           "sentence_translate": "Він відмовився платити за пошкоджені товари.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:08360cba1ca7696dc0cb56889baee1da"
         },
         {
           "word": "shake hands",
@@ -836,7 +937,8 @@
           "sentence": "We shake hands when we meet.",
           "sentence_translate": "Ми потискаємо руки під час зустрічі.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:bce86e31f87869c1881ce04ee912a7b9"
         },
         {
           "word": "your turn",
@@ -844,7 +946,8 @@
           "sentence": "It is your turn to answer the next question.",
           "sentence_translate": "Твоя черга відповідати на наступне запитання.",
           "рівень": "B1",
-          "тема": "Порядок і послідовність"
+          "тема": "Порядок і послідовність",
+          "id": "builtin:44948caba506e112d8dddb573a873015"
         }
       ]
     }

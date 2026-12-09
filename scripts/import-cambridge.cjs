@@ -1,3 +1,4 @@
+const { createIdAssigner } = require('./stable-card-ids.cjs');
 const fs = require('fs');
 const path = require('path');
 
@@ -59,6 +60,7 @@ for (const { topic, words } of customVocabulary) {
 }
 const output = path.resolve(__dirname, '../src/data/english-topics');
 fs.mkdirSync(output, { recursive: true });
+const assignIds = createIdAssigner(output);
 const imports = [];
 const counts = {};
 const filenames = new Set();
@@ -82,6 +84,7 @@ const filenames = new Set();
   }
   deduplicateRelocatedWords(topic);
   topic.folders.forEach(folder => { counts[folder.name] = (counts[folder.name] || 0) + folder.words.length; });
+  assignIds(topic);
   fs.writeFileSync(path.join(output, filename), JSON.stringify(topic, null, 2) + '\n');
   imports.push(`import topic${index} from "./${filename}";`);
 });

@@ -30,7 +30,8 @@
           "sentence": "This is a beautiful flower.",
           "sentence_translate": "Це красива квітка.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:fd0e2f78c48aff25816c08896281c175"
         },
         {
           "word": "big",
@@ -38,7 +39,8 @@
           "sentence": "They have a big house.",
           "sentence_translate": "У них великий будинок.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:c9f8461912a7fcaf90a489e3cc9a8ed9"
         },
         {
           "word": "black",
@@ -46,7 +48,8 @@
           "sentence": "My cat is black.",
           "sentence_translate": "Мій кіт чорний.",
           "рівень": "A1",
-          "тема": "Кольори"
+          "тема": "Кольори",
+          "id": "builtin:bb281dc41e089e736a040809485eabb2"
         },
         {
           "word": "blue",
@@ -54,7 +57,8 @@
           "sentence": "The sky is blue.",
           "sentence_translate": "Небо блакитне.",
           "рівень": "A1",
-          "тема": "Кольори"
+          "тема": "Кольори",
+          "id": "builtin:3a65a4cd7a23419c76308a2aaee28c0f"
         },
         {
           "word": "brown",
@@ -62,7 +66,8 @@
           "sentence": "The dog has brown eyes.",
           "sentence_translate": "У собаки коричневі очі.",
           "рівень": "A1",
-          "тема": "Кольори"
+          "тема": "Кольори",
+          "id": "builtin:e7fccf9dc64c2f05cd7cd5a6b7f2faaf"
         },
         {
           "word": "closed",
@@ -70,7 +75,8 @@
           "sentence": "The shop is closed today.",
           "sentence_translate": "Сьогодні магазин зачинений.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:3c91c6039a8e747b69db4e48ff5729da"
         },
         {
           "word": "colour",
@@ -78,7 +84,8 @@
           "sentence": "What colour is your bag?",
           "sentence_translate": "Якого кольору твоя сумка?",
           "рівень": "A1",
-          "тема": "Кольори"
+          "тема": "Кольори",
+          "id": "builtin:c40e147ec41eec62213c723fdcc551d8"
         },
         {
           "word": "cool",
@@ -86,7 +93,8 @@
           "sentence": "Your new bike is cool!",
           "sentence_translate": "Твій новий велосипед класний!",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:b971e743703c54efa256070ec8a4211d"
         },
         {
           "word": "fantastic",
@@ -94,7 +102,8 @@
           "sentence": "Your picture is fantastic!",
           "sentence_translate": "Твій малюнок чудовий!",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:c78a562cecbd528ea09f263fcd7b85e9"
         },
         {
           "word": "good",
@@ -102,7 +111,8 @@
           "sentence": "This is a good book.",
           "sentence_translate": "Це хороша книжка.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:728914289ca6219f8d7900f7183181d5"
         },
         {
           "word": "grey",
@@ -110,7 +120,8 @@
           "sentence": "The cat has gray fur.",
           "sentence_translate": "У кота сіре хутро.",
           "рівень": "A1",
-          "тема": "Кольори"
+          "тема": "Кольори",
+          "id": "builtin:ca97971a81fc35f06acd1de3f65a8621"
         },
         {
           "word": "great",
@@ -118,7 +129,8 @@
           "sentence": "That is a great idea!",
           "sentence_translate": "Це чудова ідея!",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:17a683cfe9fea4341eecf1ca296c1308"
         },
         {
           "word": "green",
@@ -126,7 +138,8 @@
           "sentence": "The grass is green.",
           "sentence_translate": "Трава зелена.",
           "рівень": "A1",
-          "тема": "Кольори"
+          "тема": "Кольори",
+          "id": "builtin:2dfeb1cae5cba5d4eb8cf44cc4da2b60"
         },
         {
           "word": "long",
@@ -134,7 +147,8 @@
           "sentence": "The snake has a long body.",
           "sentence_translate": "У змії довге тіло.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:88f74e3ff5e40de48be725f277b61059"
         },
         {
           "word": "new",
@@ -142,7 +156,8 @@
           "sentence": "I have got a new school bag.",
           "sentence_translate": "У мене є новий шкільний рюкзак.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:6eecc81af27fc3dc7f13ae1bdd576f5f"
         },
         {
           "word": "nice",
@@ -150,7 +165,8 @@
           "sentence": "Our new teacher is very nice.",
           "sentence_translate": "Наша нова вчителька дуже приємна.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:801e2123d846e6be86d3012f9ae781eb"
         },
         {
           "word": "old",
@@ -158,7 +174,8 @@
           "sentence": "My grandfather has an old car.",
           "sentence_translate": "У мого дідуся є стара машина.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:eb1163f97bbedb1c4666053d229394c3"
         },
         {
           "word": "part",
@@ -166,7 +183,8 @@
           "sentence": "This is my favourite part of the story.",
           "sentence_translate": "Це моя улюблена частина історії.",
           "рівень": "A1",
-          "тема": "Частини й ціле"
+          "тема": "Частини й ціле",
+          "id": "builtin:ac14f2c4e2c2b9ab444f43bb1a6f550c"
         },
         {
           "word": "pink",
@@ -174,7 +192,8 @@
           "sentence": "She has a pink dress.",
           "sentence_translate": "У неї є рожева сукня.",
           "рівень": "A1",
-          "тема": "Кольори"
+          "тема": "Кольори",
+          "id": "builtin:fa950aed98315a9d123cdc2876947b88"
         },
         {
           "word": "purple",
@@ -182,7 +201,8 @@
           "sentence": "My favourite colour is purple.",
           "sentence_translate": "Мій улюблений колір — фіолетовий.",
           "рівень": "A1",
-          "тема": "Кольори"
+          "тема": "Кольори",
+          "id": "builtin:26b55f3cec39767680ea51e2074b0dad"
         },
         {
           "word": "red",
@@ -190,7 +210,8 @@
           "sentence": "The apple is red.",
           "sentence_translate": "Яблуко червоне.",
           "рівень": "A1",
-          "тема": "Кольори"
+          "тема": "Кольори",
+          "id": "builtin:18eaf8dbe32b0dba69459a05bed82e1c"
         },
         {
           "word": "right",
@@ -198,7 +219,8 @@
           "sentence": "You have the right answer.",
           "sentence_translate": "У тебе правильна відповідь.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:79770b3c22a44a718ccc3fbbe04d1b25"
         },
         {
           "word": "short",
@@ -206,7 +228,8 @@
           "sentence": "My brother has short hair.",
           "sentence_translate": "У мого брата коротке волосся.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:b833e2de4cf2866f782cb2aaeb418aab"
         },
         {
           "word": "small",
@@ -214,7 +237,8 @@
           "sentence": "We have a small garden.",
           "sentence_translate": "У нас маленький сад.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:aaf41e4c3607138f1ebd73f85d0f0d89"
         },
         {
           "word": "white",
@@ -222,7 +246,8 @@
           "sentence": "The rabbit has white fur.",
           "sentence_translate": "У кролика біле хутро.",
           "рівень": "A1",
-          "тема": "Кольори"
+          "тема": "Кольори",
+          "id": "builtin:d3b6888beeec5baf9f2766db97f2a336"
         },
         {
           "word": "yellow",
@@ -230,7 +255,8 @@
           "sentence": "The banana is yellow.",
           "sentence_translate": "Банан жовтий.",
           "рівень": "A1",
-          "тема": "Кольори"
+          "тема": "Кольори",
+          "id": "builtin:8f500438fe48482348223ee561c2cfa6"
         },
         {
           "word": "bad",
@@ -238,7 +264,8 @@
           "sentence": "The weather is bad today.",
           "sentence_translate": "Сьогодні погана погода.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:928c8a710ff9b0105ef63a6dffedebd6"
         },
         {
           "word": "best",
@@ -246,7 +273,8 @@
           "sentence": "This is the best cake in the shop.",
           "sentence_translate": "Це найкращий торт у магазині.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:f9540d1b68d17a0b7effa50a82ed5664"
         },
         {
           "word": "better",
@@ -254,7 +282,8 @@
           "sentence": "I feel better today.",
           "sentence_translate": "Сьогодні я почуваюся краще.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:26a28412e3695a04a298a389c39ce7e9"
         },
         {
           "word": "boring",
@@ -262,7 +291,8 @@
           "sentence": "This film is boring.",
           "sentence_translate": "Цей фільм нудний.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:fc00f857fc18e7497cde97e139f22bf6"
         },
         {
           "word": "brilliant",
@@ -270,7 +300,8 @@
           "sentence": "That is a brilliant idea!",
           "sentence_translate": "Це чудова ідея!",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:1cbaea51ebeed6a5f4d5f5eac0b34e4a"
         },
         {
           "word": "circle",
@@ -278,7 +309,8 @@
           "sentence": "Draw a circle on the paper.",
           "sentence_translate": "Намалюй коло на папері.",
           "рівень": "A1",
-          "тема": "Форми"
+          "тема": "Форми",
+          "id": "builtin:39c945376929a4e6a6db1d475bf0c913"
         },
         {
           "word": "difference",
@@ -286,7 +318,8 @@
           "sentence": "Can you find a difference between these pictures?",
           "sentence_translate": "Можеш знайти відмінність між цими малюнками?",
           "рівень": "A1",
-          "тема": "Порівняння"
+          "тема": "Порівняння",
+          "id": "builtin:888376b0a7e35d406a17a4a22d5258e7"
         },
         {
           "word": "different",
@@ -294,7 +327,8 @@
           "sentence": "My sister and I like different colours.",
           "sentence_translate": "Ми із сестрою любимо різні кольори.",
           "рівень": "A1",
-          "тема": "Порівняння"
+          "тема": "Порівняння",
+          "id": "builtin:45ae18d05b0c64d180c04d1e97074b23"
         },
         {
           "word": "difficult",
@@ -302,7 +336,8 @@
           "sentence": "This question is difficult.",
           "sentence_translate": "Це запитання складне.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:81e78d1f7916e1d759d01736030c5dde"
         },
         {
           "word": "easy",
@@ -310,7 +345,8 @@
           "sentence": "This question is easy.",
           "sentence_translate": "Це запитання просте.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:6b9136bc80d00cee00473a8abfd83b45"
         },
         {
           "word": "exciting",
@@ -318,7 +354,8 @@
           "sentence": "This game is exciting.",
           "sentence_translate": "Ця гра захоплива.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:f1d94aa6e585d7cef1f64471b9b22d04"
         },
         {
           "word": "huge",
@@ -326,7 +363,8 @@
           "sentence": "The elephant is huge.",
           "sentence_translate": "Слон величезний.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:0a9065e33d343440f84aa7ab19bb2fe2"
         },
         {
           "word": "little",
@@ -334,7 +372,8 @@
           "sentence": "My little sister is three years old.",
           "sentence_translate": "Моїй маленькій сестрі три роки.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:80d7952244ab109acbd10ba3016eb733"
         },
         {
           "word": "loud",
@@ -342,7 +381,8 @@
           "sentence": "The music is too loud.",
           "sentence_translate": "Музика занадто гучна.",
           "рівень": "A1",
-          "тема": "Звуки"
+          "тема": "Звуки",
+          "id": "builtin:412f65a57d8368b4e59ed1b1f6747f33"
         },
         {
           "word": "noise",
@@ -350,7 +390,8 @@
           "sentence": "There is a strange noise outside.",
           "sentence_translate": "Надворі чути дивний шум.",
           "рівень": "A1",
-          "тема": "Звуки"
+          "тема": "Звуки",
+          "id": "builtin:11ba1ef14952ae902f4c4b29cf47624f"
         },
         {
           "word": "pretty",
@@ -358,7 +399,8 @@
           "sentence": "There is a pretty flower in the garden.",
           "sentence_translate": "У саду є гарна квітка.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:2aeb2dd003d4f49787fe993021be23cf"
         },
         {
           "word": "quick",
@@ -366,7 +408,8 @@
           "sentence": "Let’s have a quick lunch.",
           "sentence_translate": "Давай швидко пообідаємо.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:48713640cbf2cb568874fb42926f6601"
         },
         {
           "word": "quiet",
@@ -374,7 +417,8 @@
           "sentence": "The library is very quiet.",
           "sentence_translate": "У бібліотеці дуже тихо.",
           "рівень": "A1",
-          "тема": "Звуки"
+          "тема": "Звуки",
+          "id": "builtin:085599e63f5d1bfa88ae3093a4f2449b"
         },
         {
           "word": "round",
@@ -382,7 +426,8 @@
           "sentence": "Our kitchen table is round.",
           "sentence_translate": "Наш кухонний стіл круглий.",
           "рівень": "A1",
-          "тема": "Форми"
+          "тема": "Форми",
+          "id": "builtin:121e913c9d1116ce8ed1a4c3e3cd0b93"
         },
         {
           "word": "shape",
@@ -390,7 +435,8 @@
           "sentence": "What shape is this window?",
           "sentence_translate": "Якої форми це вікно?",
           "рівень": "A1",
-          "тема": "Форми"
+          "тема": "Форми",
+          "id": "builtin:522677f462e191828a3310626cb35c77"
         },
         {
           "word": "slow",
@@ -398,7 +444,8 @@
           "sentence": "This old bus is very slow.",
           "sentence_translate": "Цей старий автобус дуже повільний.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:55550bcc6a919b6a56820ff42eb148a8"
         },
         {
           "word": "square",
@@ -406,7 +453,8 @@
           "sentence": "Draw a square on the paper.",
           "sentence_translate": "Намалюй квадрат на папері.",
           "рівень": "A1",
-          "тема": "Форми"
+          "тема": "Форми",
+          "id": "builtin:4b40765adbe88d9b315ed14187b367df"
         },
         {
           "word": "terrible",
@@ -414,7 +462,8 @@
           "sentence": "The weather is terrible today.",
           "sentence_translate": "Сьогодні жахлива погода.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:70fc9d95a27361ea79bcdf311b5e3e5f"
         },
         {
           "word": "thin",
@@ -422,7 +471,8 @@
           "sentence": "This book is very thin.",
           "sentence_translate": "Ця книжка дуже тонка.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:9a42eb12af04afcc48a6ad65d7b57b27"
         },
         {
           "word": "wet",
@@ -430,7 +480,8 @@
           "sentence": "My shoes are wet from the rain.",
           "sentence_translate": "Моє взуття мокре від дощу.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:385f824e1dab37bc4225cf22cffee18f"
         },
         {
           "word": "worse",
@@ -438,7 +489,8 @@
           "sentence": "The weather is worse today.",
           "sentence_translate": "Сьогодні погода гірша.",
           "рівень": "A1",
-          "тема": "Порівняння"
+          "тема": "Порівняння",
+          "id": "builtin:10f73cc2dae67b6162bdab0e5a4a2fcd"
         },
         {
           "word": "worst",
@@ -446,7 +498,8 @@
           "sentence": "This is the worst day of the week.",
           "sentence_translate": "Це найгірший день тижня.",
           "рівень": "A1",
-          "тема": "Порівняння"
+          "тема": "Порівняння",
+          "id": "builtin:d8474d0e72140992ee0cde015a8d14f2"
         },
         {
           "word": "kind of",
@@ -454,7 +507,8 @@
           "sentence": "What kind of music do you like?",
           "sentence_translate": "Яка музика тобі подобається?",
           "рівень": "A1",
-          "тема": "Види й категорії"
+          "тема": "Види й категорії",
+          "id": "builtin:114e5e48e945e5d46697bdb21eea8053"
         }
       ]
     },
@@ -467,7 +521,8 @@
           "sentence": "The view from the mountain is amazing.",
           "sentence_translate": "Краєвид із гори неймовірний.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:1c853c488ce88a0537d10ded8c18cff7"
         },
         {
           "word": "broken",
@@ -475,7 +530,8 @@
           "sentence": "My bike is broken, so I cannot ride it.",
           "sentence_translate": "Мій велосипед зламаний, тому я не можу на ньому їздити.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:5c0085c872aad0a49ced714610355fba"
         },
         {
           "word": "dark",
@@ -483,7 +539,8 @@
           "sentence": "It is dark outside now.",
           "sentence_translate": "Зараз надворі темно.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:cb24380ff8695371aa2cb18ab97c46f7"
         },
         {
           "word": "deep",
@@ -491,7 +548,8 @@
           "sentence": "This lake is very deep.",
           "sentence_translate": "Це озеро дуже глибоке.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:4e5922f2b739b4f9d8de874c48510124"
         },
         {
           "word": "empty",
@@ -499,7 +557,8 @@
           "sentence": "The bottle is empty.",
           "sentence_translate": "Пляшка порожня.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:96214481322472e118cb2592b7135b3a"
         },
         {
           "word": "enormous",
@@ -507,7 +566,8 @@
           "sentence": "We saw an enormous whale in the sea.",
           "sentence_translate": "Ми побачили величезного кита в морі.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:3b93179507a4c330db8bb26ad72e5226"
         },
         {
           "word": "excellent",
@@ -515,7 +575,8 @@
           "sentence": "You did an excellent job on this project.",
           "sentence_translate": "Ти чудово виконав цей проєкт.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:6bf52bc62a971b3503f321a4e6f9df9a"
         },
         {
           "word": "glass",
@@ -523,7 +584,8 @@
           "sentence": "There is a glass door at the entrance.",
           "sentence_translate": "Біля входу є скляні двері.",
           "рівень": "A2",
-          "тема": "Матеріали"
+          "тема": "Матеріали",
+          "id": "builtin:a642adf3f373070d449c27471ba57ee2"
         },
         {
           "word": "gold",
@@ -531,7 +593,8 @@
           "sentence": "She is wearing a gold ring.",
           "sentence_translate": "На ній золота каблучка.",
           "рівень": "A2",
-          "тема": "Матеріали"
+          "тема": "Матеріали",
+          "id": "builtin:bbbfde6567c884c6eeefdc6b71c7287e"
         },
         {
           "word": "hard",
@@ -539,7 +602,8 @@
           "sentence": "This homework is hard, but I can do it.",
           "sentence_translate": "Це домашнє завдання складне, але я можу його виконати.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:54d4d9549deb015bed3d8bd3a4a8de27"
         },
         {
           "word": "heavy",
@@ -547,7 +611,8 @@
           "sentence": "This suitcase is too heavy for me to carry.",
           "sentence_translate": "Ця валіза занадто важка, щоб я міг її нести.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:130e82e87dc59ac8e7a333739739b624"
         },
         {
           "word": "high",
@@ -555,7 +620,8 @@
           "sentence": "There is a high wall around the castle.",
           "sentence_translate": "Навколо замку є високий мур.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:b7511c79b8453710b2be88b9a3f21f82"
         },
         {
           "word": "horrible",
@@ -563,7 +629,8 @@
           "sentence": "There was a horrible smell in the room.",
           "sentence_translate": "У кімнаті був жахливий запах.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:918b7e5b1642f049969ac7ff206bb27a"
         },
         {
           "word": "important",
@@ -571,7 +638,8 @@
           "sentence": "It is important to wear a helmet.",
           "sentence_translate": "Важливо носити шолом.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:1449bc190dbd5b8eb96fb3e1207a120f"
         },
         {
           "word": "interesting",
@@ -579,7 +647,8 @@
           "sentence": "This book has an interesting story.",
           "sentence_translate": "У цій книжці цікава історія.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:fad3c52baf9636860c3da11a44fc2c1c"
         },
         {
           "word": "large",
@@ -587,7 +656,8 @@
           "sentence": "There is a large table in the kitchen.",
           "sentence_translate": "На кухні є великий стіл.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:16918e648000466a424bdd1a0be45afe"
         },
         {
           "word": "light",
@@ -595,7 +665,8 @@
           "sentence": "This bag is light enough for me to carry.",
           "sentence_translate": "Ця сумка достатньо легка, щоб я міг її нести.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:92165c321dccd1e6e91a1accf74f25af"
         },
         {
           "word": "lovely",
@@ -603,7 +674,8 @@
           "sentence": "We had a lovely day at the beach.",
           "sentence_translate": "Ми чудово провели день на пляжі.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:c5e762baf4090363a9ea3bf4840697fe"
         },
         {
           "word": "low",
@@ -611,7 +683,8 @@
           "sentence": "The wall is low enough to climb over.",
           "sentence_translate": "Мур достатньо низький, щоб через нього перелізти.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:00543a7b4cbb6246cedfb4c664dd6722"
         },
         {
           "word": "metal",
@@ -619,7 +692,8 @@
           "sentence": "This box is made of metal.",
           "sentence_translate": "Ця коробка зроблена з металу.",
           "рівень": "A2",
-          "тема": "Матеріали"
+          "тема": "Матеріали",
+          "id": "builtin:ae43505de8a1c9f14e4d32b99bdd24fe"
         },
         {
           "word": "missing",
@@ -627,7 +701,8 @@
           "sentence": "One piece of the puzzle is missing.",
           "sentence_translate": "Одного шматочка пазла не вистачає.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:7d21a8e5f395c5de6269476fb0f9a549"
         },
         {
           "word": "noisy",
@@ -635,7 +710,8 @@
           "sentence": "The classroom was noisy during the break.",
           "sentence_translate": "Під час перерви в класі було шумно.",
           "рівень": "A2",
-          "тема": "Звуки"
+          "тема": "Звуки",
+          "id": "builtin:36d9c8a03e755473f27bb8225de580fd"
         },
         {
           "word": "plastic",
@@ -643,7 +719,8 @@
           "sentence": "This bottle is made of plastic.",
           "sentence_translate": "Ця пляшка зроблена з пластику.",
           "рівень": "A2",
-          "тема": "Матеріали"
+          "тема": "Матеріали",
+          "id": "builtin:88bc8fde83c97a1d8e9b8fe08c973e61"
         },
         {
           "word": "same",
@@ -651,7 +728,8 @@
           "sentence": "We are in the same class.",
           "sentence_translate": "Ми навчаємося в одному класі.",
           "рівень": "A2",
-          "тема": "Порівняння"
+          "тема": "Порівняння",
+          "id": "builtin:dd50e7fbe688f9ebdf96ebcd1ebae448"
         },
         {
           "word": "silver",
@@ -659,7 +737,8 @@
           "sentence": "My grandmother gave me a silver bracelet.",
           "sentence_translate": "Моя бабуся подарувала мені срібний браслет.",
           "рівень": "A2",
-          "тема": "Матеріали"
+          "тема": "Матеріали",
+          "id": "builtin:2ab58e4a2aefc49da5a81e835b492cf8"
         },
         {
           "word": "soft",
@@ -667,7 +746,8 @@
           "sentence": "This cushion is very soft.",
           "sentence_translate": "Ця подушка дуже м’яка.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:fdd34bc5a8b01899bbb2ff7afaf5c0e0"
         },
         {
           "word": "sound",
@@ -675,7 +755,8 @@
           "sentence": "I heard a strange sound outside.",
           "sentence_translate": "Я почув дивний звук надворі.",
           "рівень": "A2",
-          "тема": "Звуки"
+          "тема": "Звуки",
+          "id": "builtin:2972ddbaba02e61773d96d8592a46a4a"
         },
         {
           "word": "special",
@@ -683,7 +764,8 @@
           "sentence": "We made a special cake for Grandma.",
           "sentence_translate": "Ми приготували особливий торт для бабусі.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:614757cfbb3a92877832e674bdadd97e"
         },
         {
           "word": "strange",
@@ -691,7 +773,8 @@
           "sentence": "I heard a strange noise in the garden.",
           "sentence_translate": "Я почув дивний шум у саду.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:c0ab628d3ccd4cd565b87ddd4c89a1e0"
         },
         {
           "word": "unusual",
@@ -699,7 +782,8 @@
           "sentence": "This bird has an unusual colour.",
           "sentence_translate": "У цього птаха незвичайне забарвлення.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:2f6630882860283de88227032aac481d"
         },
         {
           "word": "wonderful",
@@ -707,7 +791,8 @@
           "sentence": "We had a wonderful holiday by the sea.",
           "sentence_translate": "Ми чудово відпочили біля моря.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:0aaefc36aa2ece021498800f4996aec3"
         },
         {
           "word": "wood",
@@ -715,7 +800,8 @@
           "sentence": "This table is made of wood.",
           "sentence_translate": "Цей стіл зроблений із деревини.",
           "рівень": "A2",
-          "тема": "Матеріали"
+          "тема": "Матеріали",
+          "id": "builtin:e59dc8d0ff89f600cf46d4316e20c917"
         },
         {
           "word": "full",
@@ -723,7 +809,8 @@
           "sentence": "The bus is full, so we must wait for the next one.",
           "sentence_translate": "Автобус повний, тому ми мусимо чекати на наступний.",
           "рівень": "A2",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:7e244a934f27729910b7d54514b36384"
         }
       ]
     },
@@ -736,7 +823,8 @@
           "sentence": "This solution is acceptable to everyone.",
           "sentence_translate": "Це рішення прийнятне для всіх.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:cb118669044b8e2c4c3dbf67d9e4ed10"
         },
         {
           "word": "accurate",
@@ -744,7 +832,8 @@
           "sentence": "We need accurate information about the journey.",
           "sentence_translate": "Нам потрібна точна інформація про подорож.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:8a9214e73efa3cb0552212a14ba53bcc"
         },
         {
           "word": "alike",
@@ -752,7 +841,8 @@
           "sentence": "The twins dress alike.",
           "sentence_translate": "Близнюки одягаються однаково.",
           "рівень": "B1",
-          "тема": "Порівняння"
+          "тема": "Порівняння",
+          "id": "builtin:5286c87637c40aae5181f9228dbe436c"
         },
         {
           "word": "atmosphere",
@@ -760,7 +850,8 @@
           "sentence": "The café has a warm and friendly atmosphere.",
           "sentence_translate": "У кафе тепла й привітна атмосфера.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:127b9adf555e33857788238c67a6cd85"
         },
         {
           "word": "awesome",
@@ -768,7 +859,8 @@
           "sentence": "The view from the top of the mountain was awesome.",
           "sentence_translate": "Краєвид із вершини гори був неймовірний.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:72f9a3994fc9a2225522ec37d3a992af"
         },
         {
           "word": "awful",
@@ -776,7 +868,8 @@
           "sentence": "The weather was awful during our trip.",
           "sentence_translate": "Під час нашої поїздки погода була жахливою.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:877ccaaeebcc58b068c33b93a76ed135"
         },
         {
           "word": "beauty",
@@ -784,7 +877,8 @@
           "sentence": "We stopped to admire the beauty of the mountains.",
           "sentence_translate": "Ми зупинилися, щоб помилуватися красою гір.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:8d00ff248e38afbc677c3dc02b387481"
         },
         {
           "word": "blank",
@@ -792,7 +886,8 @@
           "sentence": "Please write your answer in the blank space.",
           "sentence_translate": "Будь ласка, напиши відповідь у порожньому місці.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:d0fe85900d1a8bee23ea55359abf1407"
         },
         {
           "word": "brand new",
@@ -800,7 +895,8 @@
           "sentence": "He arrived at school on a brand new bicycle.",
           "sentence_translate": "Він приїхав до школи на новісінькому велосипеді.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:b1253ca47d2993896ea9914e18f29ba2"
         },
         {
           "word": "bright",
@@ -808,7 +904,8 @@
           "sentence": "The room is bright because it has large windows.",
           "sentence_translate": "Кімната світла, бо в ній великі вікна.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:6ac3f9f68e7a8f5f394e04625be68a3d"
         },
         {
           "word": "broad",
@@ -816,7 +913,8 @@
           "sentence": "A broad river flows through the city.",
           "sentence_translate": "Через місто тече широка річка.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:35484155178ba8ff1a40c1be16dbab8b"
         },
         {
           "word": "cardboard",
@@ -824,7 +922,8 @@
           "sentence": "We packed the books in a cardboard box.",
           "sentence_translate": "Ми спакували книжки в картонну коробку.",
           "рівень": "B1",
-          "тема": "Матеріали"
+          "тема": "Матеріали",
+          "id": "builtin:19ca77f5e723d229e3d24793b2157076"
         },
         {
           "word": "charming",
@@ -832,7 +931,8 @@
           "sentence": "We stayed in a charming village by the sea.",
           "sentence_translate": "Ми зупинилися в чарівному селі біля моря.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:88d88f06abfba7f4d1da7b778d94a636"
         },
         {
           "word": "clear",
@@ -840,7 +940,8 @@
           "sentence": "The teacher gave us clear instructions.",
           "sentence_translate": "Учитель дав нам зрозумілі інструкції.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:319b198e5b042350375c86ed243c3ee2"
         },
         {
           "word": "colourful",
@@ -848,7 +949,8 @@
           "sentence": "The market was full of colourful fruit and flowers.",
           "sentence_translate": "Ринок був повний барвистих фруктів і квітів.",
           "рівень": "B1",
-          "тема": "Кольори"
+          "тема": "Кольори",
+          "id": "builtin:f2126bd6bd296accad90c8ffb68233d3"
         },
         {
           "word": "complicated",
@@ -856,7 +958,8 @@
           "sentence": "The instructions were too complicated to follow.",
           "sentence_translate": "Інструкції були надто складними, щоб їх виконати.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:1370ad110600619f5c9fcb40cf7b4ef3"
         },
         {
           "word": "condition",
@@ -864,7 +967,8 @@
           "sentence": "The bicycle is old but in good condition.",
           "sentence_translate": "Велосипед старий, але в доброму стані.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:6eacc3347186d172bf6c7e43bdd87242"
         },
         {
           "word": "consist",
@@ -872,7 +976,8 @@
           "sentence": "The course consists of ten weekly lessons.",
           "sentence_translate": "Курс складається з десяти щотижневих уроків.",
           "рівень": "B1",
-          "тема": "Склад і частини"
+          "тема": "Склад і частини",
+          "id": "builtin:73b8046fbcf8d7be37d9498083f5b748"
         },
         {
           "word": "contain",
@@ -880,7 +985,8 @@
           "sentence": "This drink does not contain any sugar.",
           "sentence_translate": "Цей напій не містить цукру.",
           "рівень": "B1",
-          "тема": "Склад і частини"
+          "тема": "Склад і частини",
+          "id": "builtin:04340be3bc07840314b750f1df872061"
         },
         {
           "word": "convenient",
@@ -888,7 +994,8 @@
           "sentence": "Is Friday a convenient day for our meeting?",
           "sentence_translate": "П’ятниця — зручний день для нашої зустрічі?",
           "рівень": "B1",
-          "тема": "Зручність"
+          "тема": "Зручність",
+          "id": "builtin:ff2df3e5797d8de11026e02f522ccd46"
         },
         {
           "word": "cute",
@@ -896,7 +1003,8 @@
           "sentence": "The puppy looked cute in its tiny coat.",
           "sentence_translate": "Цуценя мало милий вигляд у своєму крихітному пальтечку.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:8073ad427be371ab74db2dbcf9681aa2"
         },
         {
           "word": "damaged",
@@ -904,7 +1012,8 @@
           "sentence": "We returned the damaged suitcase to the shop.",
           "sentence_translate": "Ми повернули пошкоджену валізу до магазину.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:5e929ef70c071a92136768a3e9f4d438"
         },
         {
           "word": "disgusting",
@@ -912,7 +1021,8 @@
           "sentence": "There was a disgusting smell coming from the bin.",
           "sentence_translate": "Із смітника йшов огидний запах.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:c52e480773d7e96bf4ba7a7992d1ee52"
         },
         {
           "word": "dull",
@@ -920,7 +1030,8 @@
           "sentence": "The lecture was dull, and I found it hard to concentrate.",
           "sentence_translate": "Лекція була нудною, і мені було важко зосередитися.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:27b9e8d6ee518f306cacba74ff472b36"
         },
         {
           "word": "enjoyable",
@@ -928,7 +1039,8 @@
           "sentence": "The course was both useful and enjoyable.",
           "sentence_translate": "Курс був і корисним, і приємним.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:fcc652b93f9b65185961757577062a7c"
         },
         {
           "word": "essential",
@@ -936,7 +1048,8 @@
           "sentence": "A valid passport is essential for this journey.",
           "sentence_translate": "Для цієї подорожі необхідний чинний паспорт.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:eba35ce5ae8dadb34da0f942855e3152"
         },
         {
           "word": "exact",
@@ -944,7 +1057,8 @@
           "sentence": "Please tell me the exact time of departure.",
           "sentence_translate": "Будь ласка, скажи мені точний час відправлення.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:18864f8461634aba138bb8e394f52dfa"
         },
         {
           "word": "extraordinary",
@@ -952,7 +1066,8 @@
           "sentence": "The scientist made an extraordinary discovery.",
           "sentence_translate": "Науковець зробив надзвичайне відкриття.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:e140fb1e9ac18a027cfea66ff7d809d7"
         },
         {
           "word": "flat",
@@ -960,7 +1075,8 @@
           "sentence": "The road is flat, so cycling is easy here.",
           "sentence_translate": "Дорога рівна, тому тут легко їздити на велосипеді.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:e1a94030ea1cf8c55ceef850130ce6c3"
         },
         {
           "word": "general",
@@ -968,7 +1084,8 @@
           "sentence": "The course gives a general introduction to photography.",
           "sentence_translate": "Курс дає загальне уявлення про фотографію.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:9759c2d3d0c8521fdb7dd8b9ed5d1b6e"
         },
         {
           "word": "giant",
@@ -976,7 +1093,8 @@
           "sentence": "A giant screen showed the match in the square.",
           "sentence_translate": "На величезному екрані на площі показували матч.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:204460740c5ef02c24f93cdc6494971d"
         },
         {
           "word": "golden",
@@ -984,7 +1102,8 @@
           "sentence": "The leaves turned golden in the autumn sunshine.",
           "sentence_translate": "В осінньому сонячному світлі листя стало золотавим.",
           "рівень": "B1",
-          "тема": "Кольори"
+          "тема": "Кольори",
+          "id": "builtin:b46ade5dc15f4a12b545fd5331ba9303"
         },
         {
           "word": "gorgeous",
@@ -992,7 +1111,8 @@
           "sentence": "We had a gorgeous view of the mountains from our room.",
           "sentence_translate": "Із нашої кімнати відкривався чудовий краєвид на гори.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:fb789f7947959046a174ee92bcf59b9e"
         },
         {
           "word": "hidden",
@@ -1000,7 +1120,8 @@
           "sentence": "We discovered a hidden path behind the waterfall.",
           "sentence_translate": "Ми знайшли приховану стежку за водоспадом.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:9ff620126982f87ad0e0fd1a7f7935f8"
         },
         {
           "word": "importance",
@@ -1008,7 +1129,8 @@
           "sentence": "The teacher explained the importance of regular practice.",
           "sentence_translate": "Учитель пояснив важливість регулярної практики.",
           "рівень": "B1",
-          "тема": "Оцінка і значення"
+          "тема": "Оцінка і значення",
+          "id": "builtin:cd4fecc66168b6f1ae4af33ae0888903"
         },
         {
           "word": "include",
@@ -1016,7 +1138,8 @@
           "sentence": "The price includes breakfast and airport transport.",
           "sentence_translate": "У вартість входять сніданок і трансфер до аеропорту.",
           "рівень": "B1",
-          "тема": "Склад і частини"
+          "тема": "Склад і частини",
+          "id": "builtin:ea6082a99a9cc7c5bfbb96eac612d7ec"
         },
         {
           "word": "including",
@@ -1024,7 +1147,8 @@
           "sentence": "Ten people joined the trip, including our teacher.",
           "sentence_translate": "До поїздки приєдналися десятеро людей, зокрема наш учитель.",
           "рівень": "B1",
-          "тема": "Склад і частини"
+          "тема": "Склад і частини",
+          "id": "builtin:b540030f14a9bbebb56bbf6d13ffb5fa"
         },
         {
           "word": "incredible",
@@ -1032,7 +1156,8 @@
           "sentence": "The view from the top of the tower was incredible.",
           "sentence_translate": "Краєвид із вершини вежі був неймовірний.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:a33cf0a94e970c0303b6eeb51c018f0a"
         },
         {
           "word": "liquid",
@@ -1040,7 +1165,8 @@
           "sentence": "Pour the liquid into a clean bottle.",
           "sentence_translate": "Перелий рідину в чисту пляшку.",
           "рівень": "B1",
-          "тема": "Матеріали"
+          "тема": "Матеріали",
+          "id": "builtin:16fc8b6fb1a89320bc7f895f7372ffa8"
         },
         {
           "word": "loose",
@@ -1048,7 +1174,8 @@
           "sentence": "One of the screws in the chair is loose.",
           "sentence_translate": "Один із гвинтів у стільці розхитався.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:c65455d94488e1c526c1781f1c8033eb"
         },
         {
           "word": "made of/from/out of",
@@ -1056,7 +1183,8 @@
           "sentence": "This table is made of wood.",
           "sentence_translate": "Цей стіл зроблений із деревини.",
           "рівень": "B1",
-          "тема": "Матеріали"
+          "тема": "Матеріали",
+          "id": "builtin:6d38facd5af264887830c49162355e5f"
         },
         {
           "word": "magnificent",
@@ -1064,7 +1192,8 @@
           "sentence": "The palace has a magnificent view of the river.",
           "sentence_translate": "Із палацу відкривається чудовий краєвид на річку.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:09fd1a2b772838582bcf9605d63adc2d"
         },
         {
           "word": "main",
@@ -1072,7 +1201,8 @@
           "sentence": "The main entrance is opposite the bus stop.",
           "sentence_translate": "Головний вхід розташований навпроти автобусної зупинки.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:6146ddfc6a05a27b2c248da514c422d8"
         },
         {
           "word": "marvellous",
@@ -1080,7 +1210,8 @@
           "sentence": "We had a marvellous time exploring the coast.",
           "sentence_translate": "Ми чудово провели час, досліджуючи узбережжя.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:8a871b12f7b16c68eba2995fe90a6c27"
         },
         {
           "word": "material",
@@ -1088,7 +1219,8 @@
           "sentence": "This material is light but very strong.",
           "sentence_translate": "Цей матеріал легкий, але дуже міцний.",
           "рівень": "B1",
-          "тема": "Матеріали"
+          "тема": "Матеріали",
+          "id": "builtin:a7119349c50daa07aaff0d61a6d212b0"
         },
         {
           "word": "medium",
@@ -1096,7 +1228,8 @@
           "sentence": "I would like a medium coffee, please.",
           "sentence_translate": "Я хотів би каву середнього розміру, будь ласка.",
           "рівень": "B1",
-          "тема": "Розміри"
+          "тема": "Розміри",
+          "id": "builtin:8d0c6d450647789886edf0904286501d"
         },
         {
           "word": "modern",
@@ -1104,7 +1237,8 @@
           "sentence": "The museum combines modern design with traditional materials.",
           "sentence_translate": "Музей поєднує сучасний дизайн із традиційними матеріалами.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:87b94d55e99d2882bcf284fc3a3c84e2"
         },
         {
           "word": "narrow",
@@ -1112,7 +1246,8 @@
           "sentence": "The road became narrow as we approached the village.",
           "sentence_translate": "Дорога стала вузькою, коли ми наблизилися до села.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:0aa074aa8f1fab7e62da4e36f7c651d5"
         },
         {
           "word": "nasty",
@@ -1120,7 +1255,8 @@
           "sentence": "There was a nasty smell coming from the fridge.",
           "sentence_translate": "Із холодильника йшов неприємний запах.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:cbd7254d8eb70973236cd0549a281f9d"
         },
         {
           "word": "navy blue",
@@ -1128,7 +1264,8 @@
           "sentence": "He wore a navy blue suit to the interview.",
           "sentence_translate": "Він одягнув темно-синій костюм на співбесіду.",
           "рівень": "B1",
-          "тема": "Кольори"
+          "тема": "Кольори",
+          "id": "builtin:ddceefbeca84f1da79874017f8daf73d"
         },
         {
           "word": "necessary",
@@ -1136,7 +1273,8 @@
           "sentence": "It is necessary to book in advance during the summer.",
           "sentence_translate": "Улітку необхідно бронювати заздалегідь.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:68b0b3fea15db58b1c74a9ce318b188c"
         },
         {
           "word": "normal",
@@ -1144,7 +1282,8 @@
           "sentence": "It is normal to feel nervous before an exam.",
           "sentence_translate": "Хвилюватися перед іспитом — нормально.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:652a735f6c4293377c3cbb74bba319b2"
         },
         {
           "word": "old-fashioned",
@@ -1152,7 +1291,8 @@
           "sentence": "The hotel has old-fashioned furniture but modern bathrooms.",
           "sentence_translate": "У готелі старомодні меблі, але сучасні ванні кімнати.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:1046863c40f7bf2a0d2fc8dccf280aab"
         },
         {
           "word": "orange",
@@ -1160,7 +1300,8 @@
           "sentence": "The sky turned orange as the sun went down.",
           "sentence_translate": "Небо стало помаранчевим, коли сонце сідало.",
           "рівень": "B1",
-          "тема": "Кольори"
+          "тема": "Кольори",
+          "id": "builtin:da060fb6729b2709d28d5a7026211f35"
         },
         {
           "word": "ordinary",
@@ -1168,7 +1309,8 @@
           "sentence": "It began as an ordinary day at work.",
           "sentence_translate": "Це почалося як звичайний робочий день.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:88737a9a1629ccdffca610282afe84e9"
         },
         {
           "word": "original",
@@ -1176,7 +1318,8 @@
           "sentence": "Our original plan was to stay for only two nights.",
           "sentence_translate": "Наш початковий план передбачав перебування лише на дві ночі.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:03efcf41f0abe1f5b8889b2863bdf8d1"
         },
         {
           "word": "particular",
@@ -1184,7 +1327,8 @@
           "sentence": "Is there a particular course you are interested in?",
           "sentence_translate": "Тебе цікавить якийсь конкретний курс?",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:85b2b7c1cfe0b2149e16a426db0699f1"
         },
         {
           "word": "peaceful",
@@ -1192,7 +1336,8 @@
           "sentence": "The village was peaceful after the tourists had left.",
           "sentence_translate": "Після від’їзду туристів у селі стало тихо й спокійно.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:ce443a66185002dfe4c1d3a379a390e0"
         },
         {
           "word": "perfect",
@@ -1200,7 +1345,8 @@
           "sentence": "The weather was perfect for a walk along the coast.",
           "sentence_translate": "Погода була ідеальною для прогулянки вздовж узбережжя.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:0dcc91b63d39e5f20f56c321a68bc383"
         },
         {
           "word": "pleasant",
@@ -1208,7 +1354,8 @@
           "sentence": "We had a pleasant walk along the river.",
           "sentence_translate": "Ми приємно прогулялися вздовж річки.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:c4a1ca0e3626d1e956883bb55ee35ae7"
         },
         {
           "word": "poor quality",
@@ -1216,7 +1363,8 @@
           "sentence": "The poor quality of the recording made it hard to understand.",
           "sentence_translate": "Через погану якість запису його було важко зрозуміти.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:8e7515aa4574ba9d35e3beda32917fff"
         },
         {
           "word": "principal",
@@ -1224,7 +1372,8 @@
           "sentence": "The principal reason for the delay was the weather.",
           "sentence_translate": "Головною причиною затримки була погода.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:f35760e7d50c67fc556d8971991427d5"
         },
         {
           "word": "private",
@@ -1232,7 +1381,8 @@
           "sentence": "Our hotel room had a private balcony.",
           "sentence_translate": "У нашому готельному номері був окремий балкон.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:0fb69851b1c012146eaaee37b47baaae"
         },
         {
           "word": "proper",
@@ -1240,7 +1390,8 @@
           "sentence": "You need proper equipment for climbing in the mountains.",
           "sentence_translate": "Для сходження в гори потрібне належне спорядження.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:4598e85c06fd253f21296e5275690ec3"
         },
         {
           "word": "pure",
@@ -1248,7 +1399,8 @@
           "sentence": "This scarf is made of pure silk.",
           "sentence_translate": "Цей шарф зроблений із чистого шовку.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:ebde63f53f68c4477332a3355a869bf2"
         },
         {
           "word": "quality",
@@ -1256,7 +1408,8 @@
           "sentence": "The quality of the food was excellent.",
           "sentence_translate": "Якість їжі була відмінною.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:18ba03266ae494ad511181f8321a582a"
         },
         {
           "word": "rare",
@@ -1264,7 +1417,8 @@
           "sentence": "We saw a rare bird during our walk in the forest.",
           "sentence_translate": "Під час прогулянки в лісі ми побачили рідкісного птаха.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:adc8063b67fd4b11976b10cb3ffbdfbb"
         },
         {
           "word": "real",
@@ -1272,7 +1426,8 @@
           "sentence": "The film is based on a real event.",
           "sentence_translate": "Фільм заснований на справжній події.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:551f6b533f97de04542d2e39b3c69031"
         },
         {
           "word": "rough",
@@ -1280,7 +1435,8 @@
           "sentence": "The sea was too rough for the ferry to leave.",
           "sentence_translate": "Море було надто бурхливим, щоб пором міг вирушити.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:9ab5f1b89157550b48eb995ad80aba27"
         },
         {
           "word": "rubber",
@@ -1288,7 +1444,8 @@
           "sentence": "The handle is covered with rubber to make it easier to hold.",
           "sentence_translate": "Ручка вкрита гумою, щоб її було легше тримати.",
           "рівень": "B1",
-          "тема": "Матеріали"
+          "тема": "Матеріали",
+          "id": "builtin:ea5f525bd6cec6b9a622e9577e484876"
         },
         {
           "word": "satisfactory",
@@ -1296,7 +1453,8 @@
           "sentence": "The repairs were completed to a satisfactory standard.",
           "sentence_translate": "Ремонт виконали на задовільному рівні.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:b1d2520412169c2d1e93a8722bd6d77d"
         },
         {
           "word": "section",
@@ -1304,7 +1462,8 @@
           "sentence": "You can find the information in the final section of the guide.",
           "sentence_translate": "Інформацію можна знайти в останньому розділі путівника.",
           "рівень": "B1",
-          "тема": "Склад і частини"
+          "тема": "Склад і частини",
+          "id": "builtin:69be56b15d9aa27427f90ba889534b2f"
         },
         {
           "word": "separate",
@@ -1312,7 +1471,8 @@
           "sentence": "We booked separate rooms at the guest-house.",
           "sentence_translate": "Ми забронювали окремі кімнати в гостьовому будинку.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:a78f0efe9be48132bfad5fe21a82348f"
         },
         {
           "word": "serious",
@@ -1320,7 +1480,8 @@
           "sentence": "The mechanic found a serious problem with the brakes.",
           "sentence_translate": "Механік виявив серйозну несправність гальм.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:ffcfc2791a9828bc8bd4dbfbbde9f25b"
         },
         {
           "word": "sharp",
@@ -1328,7 +1489,8 @@
           "sentence": "Be careful because this knife is very sharp.",
           "sentence_translate": "Будь обережний, бо цей ніж дуже гострий.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:6123f072af002068d9d7e8c4037c8a63"
         },
         {
           "word": "shiny",
@@ -1336,7 +1498,8 @@
           "sentence": "The new car had shiny silver wheels.",
           "sentence_translate": "У нової машини були блискучі сріблясті колеса.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:e3c83df78c47c85cf1773893f1475b81"
         },
         {
           "word": "silence",
@@ -1344,7 +1507,8 @@
           "sentence": "There was a moment of silence before she answered.",
           "sentence_translate": "Перед тим як вона відповіла, на мить запанувала тиша.",
           "рівень": "B1",
-          "тема": "Звуки"
+          "тема": "Звуки",
+          "id": "builtin:1af3417ada99afad9b67686b24aea347"
         },
         {
           "word": "silent",
@@ -1352,7 +1516,8 @@
           "sentence": "Everyone remained silent while the music played.",
           "sentence_translate": "Усі мовчали, поки грала музика.",
           "рівень": "B1",
-          "тема": "Звуки"
+          "тема": "Звуки",
+          "id": "builtin:f4df4d37752390c10a1dc1a2a5a29cf5"
         },
         {
           "word": "similar",
@@ -1360,7 +1525,8 @@
           "sentence": "Your idea is similar to the one we discussed yesterday.",
           "sentence_translate": "Твоя ідея схожа на ту, яку ми обговорювали вчора.",
           "рівень": "B1",
-          "тема": "Порівняння"
+          "тема": "Порівняння",
+          "id": "builtin:e81c68f41eb7701658fa85666a7eafa1"
         },
         {
           "word": "simple",
@@ -1368,7 +1534,8 @@
           "sentence": "The website provides simple instructions for beginners.",
           "sentence_translate": "Сайт надає прості інструкції для початківців.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:65a4595e30640f0762d1813e2e8c961f"
         },
         {
           "word": "smooth",
@@ -1376,7 +1543,8 @@
           "sentence": "The surface of the table felt smooth.",
           "sentence_translate": "Поверхня столу була гладкою на дотик.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:1540df6ea9a3f70b96bb72434518deeb"
         },
         {
           "word": "so-so",
@@ -1384,7 +1552,8 @@
           "sentence": "The food was so-so, but the service was excellent.",
           "sentence_translate": "Їжа була так собі, але обслуговування було відмінним.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:e85a67e998912bd83d4cea7bf37e3bd9"
         },
         {
           "word": "sort",
@@ -1392,7 +1561,8 @@
           "sentence": "What sort of accommodation would you prefer?",
           "sentence_translate": "Якому типу житла ти віддав би перевагу?",
           "рівень": "B1",
-          "тема": "Види й категорії"
+          "тема": "Види й категорії",
+          "id": "builtin:ed5d36cc2eed009434aa92a5fe3cb0f2"
         },
         {
           "word": "spectacular",
@@ -1400,7 +1570,8 @@
           "sentence": "The view from the mountain was spectacular.",
           "sentence_translate": "Краєвид із гори був вражаючим.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:e75d58de025cd35833843ee27e4d7c15"
         },
         {
           "word": "sticky",
@@ -1408,7 +1579,8 @@
           "sentence": "My hands were sticky after eating the mango.",
           "sentence_translate": "Після того як я з’їв манго, руки були липкими.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:11d2a1331ee4a41eddfb6c17cef04afe"
         },
         {
           "word": "still",
@@ -1416,7 +1588,8 @@
           "sentence": "Please keep still while I take the photograph.",
           "sentence_translate": "Будь ласка, не рухайся, поки я фотографую.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:a5c9250427922afd2eada698eb62afcb"
         },
         {
           "word": "suitable",
@@ -1424,7 +1597,8 @@
           "sentence": "These boots are suitable for walking in the mountains.",
           "sentence_translate": "Ці черевики підходять для ходьби в горах.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:aff9a1517ee2ad08fac52ea1719840eb"
         },
         {
           "word": "surprising",
@@ -1432,7 +1606,8 @@
           "sentence": "The survey produced some surprising results.",
           "sentence_translate": "Опитування дало деякі несподівані результати.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:13bd240cfddf989c4f132a2ac2a86fe5"
         },
         {
           "word": "terrific",
@@ -1440,7 +1615,8 @@
           "sentence": "The band gave a terrific performance at the festival.",
           "sentence_translate": "Гурт чудово виступив на фестивалі.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:a20b5cc81058718e1bf304a3d5657fe9"
         },
         {
           "word": "thick",
@@ -1448,7 +1624,8 @@
           "sentence": "Thick fog made it difficult to see the road.",
           "sentence_translate": "Через густий туман було важко бачити дорогу.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:4b4f39378ec7cd703e1c84515a64f72b"
         },
         {
           "word": "tiny",
@@ -1456,7 +1633,8 @@
           "sentence": "The guest-house had a tiny garden behind it.",
           "sentence_translate": "За гостьовим будинком був крихітний сад.",
           "рівень": "B1",
-          "тема": "Розміри"
+          "тема": "Розміри",
+          "id": "builtin:d8f2aff33dfefe25d911e62b13a2446f"
         },
         {
           "word": "typical",
@@ -1464,7 +1642,8 @@
           "sentence": "This dish is typical of the region.",
           "sentence_translate": "Ця страва характерна для цього регіону.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:845c0cb64d306fc5256aca9bd321134b"
         },
         {
           "word": "unbelievable",
@@ -1472,7 +1651,8 @@
           "sentence": "The view from the top of the mountain was unbelievable.",
           "sentence_translate": "Краєвид із вершини гори був неймовірний.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:adab08eec83b9b795936a0461dcf67a6"
         },
         {
           "word": "unimportant",
@@ -1480,7 +1660,8 @@
           "sentence": "The detail seemed unimportant at the time.",
           "sentence_translate": "Тоді ця подробиця здавалася неважливою.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:5486c05d2eba51961af05687ce25380c"
         },
         {
           "word": "uninteresting",
@@ -1488,7 +1669,8 @@
           "sentence": "The lecture was uninteresting, despite the useful topic.",
           "sentence_translate": "Лекція була нецікавою попри корисну тему.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:7dd18e77bc3b652483d032ae665c33c6"
         },
         {
           "word": "unnecessary",
@@ -1496,7 +1678,8 @@
           "sentence": "Printing every email creates unnecessary waste.",
           "sentence_translate": "Друкування кожного електронного листа створює зайві відходи.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:7f7022d9c577dc96c7df6844412b2764"
         },
         {
           "word": "unpleasant",
@@ -1504,7 +1687,8 @@
           "sentence": "There was an unpleasant smell in the corridor.",
           "sentence_translate": "У коридорі був неприємний запах.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:8f8cf2585452a34d38ee166d6f1e7223"
         },
         {
           "word": "useful",
@@ -1512,7 +1696,8 @@
           "sentence": "The guidebook contains useful information about local transport.",
           "sentence_translate": "Путівник містить корисну інформацію про місцевий транспорт.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:465cfcc397c9ded6c393b0498f923419"
         },
         {
           "word": "usual",
@@ -1520,7 +1705,8 @@
           "sentence": "We met at our usual café after work.",
           "sentence_translate": "Ми зустрілися в нашому звичному кафе після роботи.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:3912b30222001ce319c558e40f7bc967"
         },
         {
           "word": "valuable",
@@ -1528,7 +1714,8 @@
           "sentence": "The course gave me valuable experience.",
           "sentence_translate": "Курс дав мені цінний досвід.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:6d4e6b8b21967e3bc16a0ae4197a0bfb"
         },
         {
           "word": "variety",
@@ -1536,7 +1723,8 @@
           "sentence": "The market offers a wide variety of fresh vegetables.",
           "sentence_translate": "Ринок пропонує велике різноманіття свіжих овочів.",
           "рівень": "B1",
-          "тема": "Види й категорії"
+          "тема": "Види й категорії",
+          "id": "builtin:6ac6ac5166dfb475d99441e6101588a1"
         },
         {
           "word": "various",
@@ -1544,7 +1732,8 @@
           "sentence": "We discussed various ways to solve the problem.",
           "sentence_translate": "Ми обговорили різні способи розв’язання проблеми.",
           "рівень": "B1",
-          "тема": "Види й категорії"
+          "тема": "Види й категорії",
+          "id": "builtin:41491cf9f22400bb6165ab2134fcd210"
         },
         {
           "word": "well made / well-made",
@@ -1552,7 +1741,8 @@
           "sentence": "These boots are well made and should last for years.",
           "sentence_translate": "Ці черевики якісно виготовлені й мають прослужити багато років.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:7da0aa9d748d611203203462f6333eb3"
         },
         {
           "word": "wide",
@@ -1560,7 +1750,8 @@
           "sentence": "The road is wide enough for two cars to pass.",
           "sentence_translate": "Дорога достатньо широка, щоб дві машини могли розминутися.",
           "рівень": "B1",
-          "тема": "Розміри"
+          "тема": "Розміри",
+          "id": "builtin:7e1e5251e48f6a1ffc9712dcb1914981"
         },
         {
           "word": "wooden",
@@ -1568,7 +1759,8 @@
           "sentence": "We crossed a wooden bridge over the stream.",
           "sentence_translate": "Ми перейшли дерев’яним мостом через струмок.",
           "рівень": "B1",
-          "тема": "Матеріали"
+          "тема": "Матеріали",
+          "id": "builtin:1ec222f3c3efee7b433dce54ee3f928f"
         },
         {
           "word": "out of date",
@@ -1576,7 +1768,8 @@
           "sentence": "The information in this guidebook is out of date.",
           "sentence_translate": "Інформація в цьому путівнику застаріла.",
           "рівень": "B1",
-          "тема": "Час"
+          "тема": "Час",
+          "id": "builtin:8ab8bfa8d1b1f435356c49faf7ac127c"
         },
         {
           "word": "spare",
@@ -1584,7 +1777,8 @@
           "sentence": "Do you have a spare pen I could borrow?",
           "sentence_translate": "У тебе є запасна ручка, яку я міг би позичити?",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:f9bbb344cc60913d152d6ac189c509f9"
         },
         {
           "word": "sudden",
@@ -1592,7 +1786,8 @@
           "sentence": "A sudden change in the weather surprised us.",
           "sentence_translate": "Раптова зміна погоди нас здивувала.",
           "рівень": "B1",
-          "тема": "Події"
+          "тема": "Події",
+          "id": "builtin:343a645d3c3cd4bf84d901e9b50ed4b9"
         },
         {
           "word": "unexpected",
@@ -1600,7 +1795,8 @@
           "sentence": "We had an unexpected visitor just before dinner.",
           "sentence_translate": "Перед самою вечерею до нас прийшов несподіваний гість.",
           "рівень": "B1",
-          "тема": "Події"
+          "тема": "Події",
+          "id": "builtin:43cee27a3e34c4b0d2f8656fcd36446a"
         }
       ]
     }

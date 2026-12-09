@@ -33,7 +33,8 @@
           "sentence": "I have an idea for a new game.",
           "sentence_translate": "У мене є ідея для нової гри.",
           "рівень": "A1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:f1b065e3a8bf105f492c1f61766616df"
         },
         {
           "word": "what is the matter?",
@@ -41,7 +42,8 @@
           "sentence": "What is the matter with your bike?",
           "sentence_translate": "Що сталося з твоїм велосипедом?",
           "рівень": "A1",
-          "тема": "Проблеми"
+          "тема": "Проблеми",
+          "id": "builtin:f83ed88d664e4e24e57c88098d1a4882"
         },
         {
           "word": "think",
@@ -49,7 +51,8 @@
           "sentence": "I think this game is fun.",
           "sentence_translate": "Я думаю, що ця гра весела.",
           "рівень": "A1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:b902640bd934821b409f32c6461e8c97"
         },
         {
           "word": "choose",
@@ -57,7 +60,8 @@
           "sentence": "Please choose a book to read.",
           "sentence_translate": "Будь ласка, вибери книжку для читання.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:b0495663c149a9386760b3a947589262"
         }
       ]
     },
@@ -70,7 +74,8 @@
           "sentence": "I believe your story.",
           "sentence_translate": "Я вірю твоїй історії.",
           "рівень": "A2",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:58bdcefcbf53e2c80e9ec0c60237bb8e"
         },
         {
           "word": "decide",
@@ -78,7 +83,8 @@
           "sentence": "We need to decide which film to watch.",
           "sentence_translate": "Нам потрібно вирішити, який фільм подивитися.",
           "рівень": "A2",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:045644686d07f31700f6bf1c1db48b04"
         },
         {
           "word": "forget",
@@ -86,7 +92,8 @@
           "sentence": "Do not forget your umbrella.",
           "sentence_translate": "Не забудь парасольку.",
           "рівень": "A2",
-          "тема": "Пам’ять"
+          "тема": "Пам’ять",
+          "id": "builtin:a1c1434463736292a5830571919abd46"
         },
         {
           "word": "guess",
@@ -94,7 +101,8 @@
           "sentence": "Can you guess what is in this box?",
           "sentence_translate": "Можеш вгадати, що в цій коробці?",
           "рівень": "A2",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:eb0d0ac86ccb41095b1a899065da2d7c"
         },
         {
           "word": "instead",
@@ -102,7 +110,8 @@
           "sentence": "We did not go out, so we played a board game instead.",
           "sentence_translate": "Ми не пішли надвір, а натомість пограли в настільну гру.",
           "рівень": "A2",
-          "тема": "Вибір"
+          "тема": "Вибір",
+          "id": "builtin:fb076d8aab2c7623c0a28ac6f9358840"
         },
         {
           "word": "lucky",
@@ -110,7 +119,8 @@
           "sentence": "You are lucky to live near the sea.",
           "sentence_translate": "Тобі пощастило жити біля моря.",
           "рівень": "A2",
-          "тема": "Удача"
+          "тема": "Удача",
+          "id": "builtin:1f6598dde449a0abad5d76058ccc715d"
         },
         {
           "word": "perhaps",
@@ -118,7 +128,8 @@
           "sentence": "Perhaps we can visit the museum tomorrow.",
           "sentence_translate": "Можливо, завтра ми зможемо відвідати музей.",
           "рівень": "A2",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:7c4711675f27d68b20254cca18d4810a"
         },
         {
           "word": "problem",
@@ -126,7 +137,8 @@
           "sentence": "Can you help me solve this problem?",
           "sentence_translate": "Можеш допомогти мені розв’язати цю проблему?",
           "рівень": "A2",
-          "тема": "Проблеми"
+          "тема": "Проблеми",
+          "id": "builtin:7e56552cabd2a803c7e3ed27575d1ac3"
         },
         {
           "word": "remember",
@@ -134,7 +146,8 @@
           "sentence": "I remember my first day at school.",
           "sentence_translate": "Я пам’ятаю свій перший день у школі.",
           "рівень": "A2",
-          "тема": "Пам’ять"
+          "тема": "Пам’ять",
+          "id": "builtin:c1a531778cf23f29d402d0ef2c90aad5"
         },
         {
           "word": "sure",
@@ -142,7 +155,8 @@
           "sentence": "Are you sure this is the right bus?",
           "sentence_translate": "Ти впевнений, що це потрібний автобус?",
           "рівень": "A2",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:f10ec53acd245058394375e22f7be0b6"
         },
         {
           "word": "make sure",
@@ -150,7 +164,8 @@
           "sentence": "Make sure you have your ticket before you leave.",
           "sentence_translate": "Переконайся, що маєш квиток, перш ніж вийти.",
           "рівень": "A2",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:d2daba7afdcc2e5ba2f25a3c7dd66f3b"
         }
       ]
     },
@@ -163,7 +178,8 @@
           "sentence": "You can achieve your goals if you practise regularly.",
           "sentence_translate": "Ти можеш досягти своїх цілей, якщо регулярно тренуватимешся.",
           "рівень": "B1",
-          "тема": "Досягнення"
+          "тема": "Досягнення",
+          "id": "builtin:80e0aefdf8c4f9474596261e220bc5bb"
         },
         {
           "word": "achievement",
@@ -171,7 +187,8 @@
           "sentence": "Winning the competition was a great achievement.",
           "sentence_translate": "Перемога в конкурсі була великим досягненням.",
           "рівень": "B1",
-          "тема": "Досягнення"
+          "тема": "Досягнення",
+          "id": "builtin:774495b10bdbda9cce5e9e6be66d2e5e"
         },
         {
           "word": "action",
@@ -179,7 +196,8 @@
           "sentence": "We need to take action to protect the forest.",
           "sentence_translate": "Нам потрібно вжити заходів, щоб захистити ліс.",
           "рівень": "B1",
-          "тема": "Дії та рішення"
+          "тема": "Дії та рішення",
+          "id": "builtin:4c3330da69a44ce328aa71aa6cc640c0"
         },
         {
           "word": "in advance",
@@ -187,7 +205,8 @@
           "sentence": "We booked our tickets in advance.",
           "sentence_translate": "Ми забронювали квитки заздалегідь.",
           "рівень": "B1",
-          "тема": "Планування"
+          "тема": "Планування",
+          "id": "builtin:d0c9b20c027620f99ca773c6bdd39254"
         },
         {
           "word": "affect",
@@ -195,7 +214,8 @@
           "sentence": "The weather can affect our travel plans.",
           "sentence_translate": "Погода може вплинути на наші плани подорожі.",
           "рівень": "B1",
-          "тема": "Причини й наслідки"
+          "тема": "Причини й наслідки",
+          "id": "builtin:cf930ba878f9d3c47fb497b74f925498"
         },
         {
           "word": "aim",
@@ -203,7 +223,8 @@
           "sentence": "My main aim is to improve my speaking skills.",
           "sentence_translate": "Моя головна мета — покращити навички усного мовлення.",
           "рівень": "B1",
-          "тема": "Цілі та плани"
+          "тема": "Цілі та плани",
+          "id": "builtin:d25630021c36603bc02daa8e2a1520e4"
         },
         {
           "word": "ambition",
@@ -211,7 +232,8 @@
           "sentence": "Her ambition is to become a doctor.",
           "sentence_translate": "Її заповітна мета — стати лікаркою.",
           "рівень": "B1",
-          "тема": "Цілі та плани"
+          "тема": "Цілі та плани",
+          "id": "builtin:1a7afbb863740fc6eda0fdc40eccc09b"
         },
         {
           "word": "appointment",
@@ -219,7 +241,8 @@
           "sentence": "I have an appointment with the dentist at three.",
           "sentence_translate": "Я записаний до стоматолога на третю годину.",
           "рівень": "B1",
-          "тема": "Планування"
+          "тема": "Планування",
+          "id": "builtin:fa674b6b2315c0c32e36240c356b4596"
         },
         {
           "word": "approve",
@@ -227,7 +250,8 @@
           "sentence": "My parents approve of my plan to study abroad.",
           "sentence_translate": "Мої батьки схвалюють мій план навчатися за кордоном.",
           "рівень": "B1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:b828502b44a8599403f704f789d7199e"
         },
         {
           "word": "arrange",
@@ -235,7 +259,8 @@
           "sentence": "We arranged to meet outside the theatre.",
           "sentence_translate": "Ми домовилися зустрітися біля театру.",
           "рівень": "B1",
-          "тема": "Планування"
+          "тема": "Планування",
+          "id": "builtin:189af2e0384e41bb16a7b9cd55f45915"
         },
         {
           "word": "arrangement",
@@ -243,7 +268,8 @@
           "sentence": "We need to make travel arrangements for next week.",
           "sentence_translate": "Нам потрібно організувати поїздку на наступний тиждень.",
           "рівень": "B1",
-          "тема": "Планування"
+          "тема": "Планування",
+          "id": "builtin:f652b509da8d8ed4d8826a3523da1361"
         },
         {
           "word": "attempt",
@@ -251,7 +277,8 @@
           "sentence": "He attempted to repair the old radio himself.",
           "sentence_translate": "Він спробував самостійно відремонтувати старе радіо.",
           "рівень": "B1",
-          "тема": "Досягнення"
+          "тема": "Досягнення",
+          "id": "builtin:562ea22949f371773990ac3415b72de8"
         },
         {
           "word": "base on",
@@ -259,7 +286,8 @@
           "sentence": "The writer decided to base the story on her own experience.",
           "sentence_translate": "Письменниця вирішила побудувати історію на власному досвіді.",
           "рівень": "B1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:9840c962a125905be7f1abd219c2ba7f"
         },
         {
           "word": "because of",
@@ -267,7 +295,8 @@
           "sentence": "The match was cancelled because of heavy rain.",
           "sentence_translate": "Матч скасували через сильний дощ.",
           "рівень": "B1",
-          "тема": "Причини й наслідки"
+          "тема": "Причини й наслідки",
+          "id": "builtin:579d20620f3cfd65530bfa0001cc2f17"
         },
         {
           "word": "make a booking",
@@ -275,7 +304,8 @@
           "sentence": "We need to make a booking at the restaurant.",
           "sentence_translate": "Нам потрібно зробити бронювання в ресторані.",
           "рівень": "B1",
-          "тема": "Планування"
+          "тема": "Планування",
+          "id": "builtin:02aea175133d78b8cdd242f3f855d9d2"
         },
         {
           "word": "cancel",
@@ -283,7 +313,8 @@
           "sentence": "They had to cancel the concert because of the storm.",
           "sentence_translate": "Їм довелося скасувати концерт через бурю.",
           "рівень": "B1",
-          "тема": "Планування"
+          "тема": "Планування",
+          "id": "builtin:ef40519fd1fc466ab8c32d19dcfe8bb1"
         },
         {
           "word": "certain",
@@ -291,7 +322,8 @@
           "sentence": "Are you certain that this is the right address?",
           "sentence_translate": "Ти впевнений, що це правильна адреса?",
           "рівень": "B1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:c9260f87d822081771d1314393b1c952"
         },
         {
           "word": "challenge",
@@ -299,7 +331,8 @@
           "sentence": "Learning to live abroad was a big challenge for me.",
           "sentence_translate": "Навчитися жити за кордоном було для мене великим викликом.",
           "рівень": "B1",
-          "тема": "Досягнення"
+          "тема": "Досягнення",
+          "id": "builtin:864758256ab6ad0704a8ebe53b6918dc"
         },
         {
           "word": "chance",
@@ -307,7 +340,8 @@
           "sentence": "This course gives you a chance to meet new people.",
           "sentence_translate": "Цей курс дає тобі нагоду познайомитися з новими людьми.",
           "рівень": "B1",
-          "тема": "Можливості"
+          "тема": "Можливості",
+          "id": "builtin:d0c19d05719a0793d9716aa410cbac23"
         },
         {
           "word": "choice",
@@ -315,7 +349,8 @@
           "sentence": "The restaurant offers a wide choice of vegetarian meals.",
           "sentence_translate": "Ресторан пропонує широкий вибір вегетаріанських страв.",
           "рівень": "B1",
-          "тема": "Вибір"
+          "тема": "Вибір",
+          "id": "builtin:4ff97d4c1fcceb685b6b0757a9217ed4"
         },
         {
           "word": "conclusion",
@@ -323,7 +358,8 @@
           "sentence": "We came to the conclusion that we needed more time.",
           "sentence_translate": "Ми дійшли висновку, що нам потрібно більше часу.",
           "рівень": "B1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:fefae9e5f1405ea241b24e95ba02fd8c"
         },
         {
           "word": "confirm",
@@ -331,7 +367,8 @@
           "sentence": "Please confirm your booking by email.",
           "sentence_translate": "Будь ласка, підтвердь бронювання електронною поштою.",
           "рівень": "B1",
-          "тема": "Планування"
+          "тема": "Планування",
+          "id": "builtin:45691a2eacef00eeda7433a3c6393a17"
         },
         {
           "word": "consider",
@@ -339,7 +376,8 @@
           "sentence": "We are considering moving to a smaller town.",
           "sentence_translate": "Ми обмірковуємо переїзд до меншого міста.",
           "рівень": "B1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:cef48c05f1013b59f892f2aa4f811f07"
         },
         {
           "word": "damage",
@@ -347,7 +385,8 @@
           "sentence": "The storm caused serious damage to the roof.",
           "sentence_translate": "Буря завдала даху серйозних пошкоджень.",
           "рівень": "B1",
-          "тема": "Проблеми"
+          "тема": "Проблеми",
+          "id": "builtin:86aa3c638db67f8d871d7c762c8c3c76"
         },
         {
           "word": "decision",
@@ -355,7 +394,8 @@
           "sentence": "Moving abroad was a difficult decision for the family.",
           "sentence_translate": "Переїзд за кордон був складним рішенням для родини.",
           "рівень": "B1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:4708cd23db99fff3702251d28380c4fc"
         },
         {
           "word": "depend (on/upon)",
@@ -363,7 +403,8 @@
           "sentence": "Our plans depend on the weather.",
           "sentence_translate": "Наші плани залежать від погоди.",
           "рівень": "B1",
-          "тема": "Причини й наслідки"
+          "тема": "Причини й наслідки",
+          "id": "builtin:8038f9f1d94f3c503edc372ac84a2247"
         },
         {
           "word": "difficulty",
@@ -371,7 +412,8 @@
           "sentence": "She had difficulty understanding the announcement.",
           "sentence_translate": "Їй було важко зрозуміти оголошення.",
           "рівень": "B1",
-          "тема": "Проблеми"
+          "тема": "Проблеми",
+          "id": "builtin:a19ab7d1b5e8d296ebbc63fb242c2acb"
         },
         {
           "word": "doubt",
@@ -379,7 +421,8 @@
           "sentence": "I doubt that we will arrive before six.",
           "sentence_translate": "Я сумніваюся, що ми прибудемо до шостої.",
           "рівень": "B1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:0be14300d152a5223210aff5525c7c60"
         },
         {
           "word": "due to",
@@ -387,7 +430,8 @@
           "sentence": "The match was cancelled due to heavy rain.",
           "sentence_translate": "Матч скасували через сильний дощ.",
           "рівень": "B1",
-          "тема": "Причини й наслідки"
+          "тема": "Причини й наслідки",
+          "id": "builtin:ad1738a574016adbba579121d18bf25d"
         },
         {
           "word": "effect",
@@ -395,7 +439,8 @@
           "sentence": "The new timetable had a positive effect on attendance.",
           "sentence_translate": "Новий розклад позитивно вплинув на відвідуваність.",
           "рівень": "B1",
-          "тема": "Причини й наслідки"
+          "тема": "Причини й наслідки",
+          "id": "builtin:0caf3d1f8ce87759c60fdf41cd23ccf2"
         },
         {
           "word": "effort",
@@ -403,7 +448,8 @@
           "sentence": "Learning a language takes time and effort.",
           "sentence_translate": "Вивчення мови потребує часу й зусиль.",
           "рівень": "B1",
-          "тема": "Досягнення"
+          "тема": "Досягнення",
+          "id": "builtin:748012f1ba5c822208ebadf9a2c71dce"
         },
         {
           "word": "expect",
@@ -411,7 +457,8 @@
           "sentence": "We expect the parcel to arrive tomorrow.",
           "sentence_translate": "Ми очікуємо, що посилка прибуде завтра.",
           "рівень": "B1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:65c9de1c371a571184c32d88b427f42e"
         },
         {
           "word": "fail",
@@ -419,7 +466,8 @@
           "sentence": "He failed his first driving test but passed the second one.",
           "sentence_translate": "Він не склав перший іспит із водіння, але склав другий.",
           "рівень": "B1",
-          "тема": "Досягнення"
+          "тема": "Досягнення",
+          "id": "builtin:54f515eef2b9e26c9b6423ab6e4b99fa"
         },
         {
           "word": "fault",
@@ -427,7 +475,8 @@
           "sentence": "The delay was not the driver’s fault.",
           "sentence_translate": "Водій не був винен у затримці.",
           "рівень": "B1",
-          "тема": "Проблеми"
+          "тема": "Проблеми",
+          "id": "builtin:103e1422a675cd6e522692d254bda3e0"
         },
         {
           "word": "focus (sth) on/upon sth/sb",
@@ -435,7 +484,8 @@
           "sentence": "Try to focus on one task at a time.",
           "sentence_translate": "Намагайся зосереджуватися на одному завданні за раз.",
           "рівень": "B1",
-          "тема": "Увага"
+          "тема": "Увага",
+          "id": "builtin:656a66c7bb19b45282da2b75b1767f9d"
         },
         {
           "word": "fortunately",
@@ -443,7 +493,8 @@
           "sentence": "Fortunately, we found a hotel with a room available.",
           "sentence_translate": "На щастя, ми знайшли готель із вільним номером.",
           "рівень": "B1",
-          "тема": "Удача"
+          "тема": "Удача",
+          "id": "builtin:0cf845b0c209a215f200247d143ac134"
         },
         {
           "word": "gain",
@@ -451,7 +502,8 @@
           "sentence": "You will gain useful experience during the course.",
           "sentence_translate": "Під час курсу ти здобудеш корисний досвід.",
           "рівень": "B1",
-          "тема": "Досягнення"
+          "тема": "Досягнення",
+          "id": "builtin:ffaa6d28256f3913fd0d8aa565f10313"
         },
         {
           "word": "give up",
@@ -459,7 +511,8 @@
           "sentence": "Do not give up just because the task is difficult.",
           "sentence_translate": "Не здавайся лише через те, що завдання складне.",
           "рівень": "B1",
-          "тема": "Досягнення"
+          "тема": "Досягнення",
+          "id": "builtin:a4a0d63bfc46513aaf548965e26f62fc"
         },
         {
           "word": "go for",
@@ -467,7 +520,8 @@
           "sentence": "I think I will go for the vegetable soup.",
           "sentence_translate": "Думаю, я виберу овочевий суп.",
           "рівень": "B1",
-          "тема": "Вибір"
+          "тема": "Вибір",
+          "id": "builtin:d6cf1de49489cd46802693a588040232"
         },
         {
           "word": "hopefully",
@@ -475,7 +529,8 @@
           "sentence": "Hopefully, the weather will improve before our trip.",
           "sentence_translate": "Сподіваюся, погода покращиться до нашої поїздки.",
           "рівень": "B1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:bd19c59eb1761139ef50d5e0bf06bc73"
         },
         {
           "word": "imagine",
@@ -483,7 +538,8 @@
           "sentence": "Imagine living in a house beside the sea.",
           "sentence_translate": "Уяви, що живеш у будинку біля моря.",
           "рівень": "B1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:3cf2d9c848eff17c62c8bcdb433805b4"
         },
         {
           "word": "impossible",
@@ -491,7 +547,8 @@
           "sentence": "It is impossible to finish this project in one hour.",
           "sentence_translate": "Неможливо завершити цей проєкт за одну годину.",
           "рівень": "B1",
-          "тема": "Можливості"
+          "тема": "Можливості",
+          "id": "builtin:af1f5a02615df11242de423c2f34bb73"
         },
         {
           "word": "improvement",
@@ -499,7 +556,8 @@
           "sentence": "There has been a clear improvement in his writing.",
           "sentence_translate": "У його письмі помітне явне покращення.",
           "рівень": "B1",
-          "тема": "Досягнення"
+          "тема": "Досягнення",
+          "id": "builtin:e45fdf4e43d0fc321c3985a64a7a0d17"
         },
         {
           "word": "influence",
@@ -507,7 +565,8 @@
           "sentence": "His teacher had a strong influence on his career choice.",
           "sentence_translate": "Його вчитель значно вплинув на його вибір професії.",
           "рівень": "B1",
-          "тема": "Причини й наслідки"
+          "тема": "Причини й наслідки",
+          "id": "builtin:850acdf43611d1760a49b846977769cd"
         },
         {
           "word": "instead of",
@@ -515,7 +574,8 @@
           "sentence": "We walked instead of waiting for the bus.",
           "sentence_translate": "Ми пішли пішки замість того, щоб чекати на автобус.",
           "рівень": "B1",
-          "тема": "Вибір"
+          "тема": "Вибір",
+          "id": "builtin:c7905a6867c31b6aff63aab801731f11"
         },
         {
           "word": "intend",
@@ -523,7 +583,8 @@
           "sentence": "I intend to apply for the job next week.",
           "sentence_translate": "Я маю намір подати заявку на цю роботу наступного тижня.",
           "рівень": "B1",
-          "тема": "Цілі та плани"
+          "тема": "Цілі та плани",
+          "id": "builtin:f64ed94383d4142ff34f2fb58e332414"
         },
         {
           "word": "keep on",
@@ -531,7 +592,8 @@
           "sentence": "He kept on trying until he solved the problem.",
           "sentence_translate": "Він продовжував намагатися, доки не розв’язав проблему.",
           "рівень": "B1",
-          "тема": "Досягнення"
+          "тема": "Досягнення",
+          "id": "builtin:f6a13baec05a2d2292c0c36e5f6e8748"
         },
         {
           "word": "likely",
@@ -539,7 +601,8 @@
           "sentence": "The train is likely to be crowded this evening.",
           "sentence_translate": "Сьогодні ввечері поїзд, імовірно, буде переповнений.",
           "рівень": "B1",
-          "тема": "Імовірність"
+          "тема": "Імовірність",
+          "id": "builtin:6cd0e55d5c665a34dbb86521be5e1487"
         },
         {
           "word": "list",
@@ -547,7 +610,8 @@
           "sentence": "I made a list of everything we needed for the trip.",
           "sentence_translate": "Я склав список усього, що нам було потрібно для поїздки.",
           "рівень": "B1",
-          "тема": "Планування"
+          "тема": "Планування",
+          "id": "builtin:cff7f6ab8363f043d462f9e30bd0b123"
         },
         {
           "word": "luck",
@@ -555,7 +619,8 @@
           "sentence": "Good luck with your interview tomorrow!",
           "sentence_translate": "Удачі на завтрашній співбесіді!",
           "рівень": "B1",
-          "тема": "Удача"
+          "тема": "Удача",
+          "id": "builtin:8df83c79016eb3b6e934e75a6ecd4d47"
         },
         {
           "word": "luckily",
@@ -563,7 +628,8 @@
           "sentence": "Luckily, someone found my bag and handed it in.",
           "sentence_translate": "На щастя, хтось знайшов мою сумку й здав її працівникам.",
           "рівень": "B1",
-          "тема": "Удача"
+          "тема": "Удача",
+          "id": "builtin:14897024c64d4c87dee8743dc88e7b51"
         },
         {
           "word": "maybe",
@@ -571,7 +637,8 @@
           "sentence": "Maybe we should book our tickets today.",
           "sentence_translate": "Можливо, нам слід забронювати квитки сьогодні.",
           "рівень": "B1",
-          "тема": "Імовірність"
+          "тема": "Імовірність",
+          "id": "builtin:045b203c5bcb341c37703a8f9c65ca62"
         },
         {
           "word": "memory",
@@ -579,7 +646,8 @@
           "sentence": "I have a clear memory of my first day at school.",
           "sentence_translate": "Я чітко пам’ятаю свій перший день у школі.",
           "рівень": "B1",
-          "тема": "Пам’ять"
+          "тема": "Пам’ять",
+          "id": "builtin:b9bc7cefdf0abe52fde36de33d24f802"
         },
         {
           "word": "opinion",
@@ -587,7 +655,8 @@
           "sentence": "In my opinion, the course was worth the money.",
           "sentence_translate": "На мою думку, курс був вартий витрачених грошей.",
           "рівень": "B1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:d0f8726d0d5ac82fc42a76635238b232"
         },
         {
           "word": "opportunity",
@@ -595,7 +664,8 @@
           "sentence": "The trip gave us an opportunity to practise our English.",
           "sentence_translate": "Поїздка дала нам нагоду попрактикувати англійську.",
           "рівень": "B1",
-          "тема": "Можливості"
+          "тема": "Можливості",
+          "id": "builtin:e6ca5cfa125d20a50df96cde0def150c"
         },
         {
           "word": "option",
@@ -603,7 +673,8 @@
           "sentence": "Travelling by train is the cheapest option.",
           "sentence_translate": "Подорож поїздом — найдешевший варіант.",
           "рівень": "B1",
-          "тема": "Вибір"
+          "тема": "Вибір",
+          "id": "builtin:6c5e1642eeac0318e28e6a4ba2395c4d"
         },
         {
           "word": "organise",
@@ -611,7 +682,8 @@
           "sentence": "We organised a meeting to discuss the project.",
           "sentence_translate": "Ми організували зустріч, щоб обговорити проєкт.",
           "рівень": "B1",
-          "тема": "Планування"
+          "тема": "Планування",
+          "id": "builtin:673ca7098ee441d94a2947d894955454"
         },
         {
           "word": "pass",
@@ -619,7 +691,8 @@
           "sentence": "She passed her driving test on her first attempt.",
           "sentence_translate": "Вона склала іспит із водіння з першої спроби.",
           "рівень": "B1",
-          "тема": "Досягнення"
+          "тема": "Досягнення",
+          "id": "builtin:bd07504ff15dca75206ee8d21d0ca0bb"
         },
         {
           "word": "personally",
@@ -627,7 +700,8 @@
           "sentence": "Personally, I prefer travelling by train.",
           "sentence_translate": "Особисто я віддаю перевагу подорожам поїздом.",
           "рівень": "B1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:9088cc4b11b170eaed9379692102cd51"
         },
         {
           "word": "plan",
@@ -635,7 +709,8 @@
           "sentence": "We plan to visit the museum tomorrow morning.",
           "sentence_translate": "Ми плануємо відвідати музей завтра вранці.",
           "рівень": "B1",
-          "тема": "Планування"
+          "тема": "Планування",
+          "id": "builtin:df4aa4b895d63a249dfab5721520f6e8"
         },
         {
           "word": "possibility",
@@ -643,7 +718,8 @@
           "sentence": "There is a possibility that the flight will be delayed.",
           "sentence_translate": "Є ймовірність, що рейс затримають.",
           "рівень": "B1",
-          "тема": "Імовірність"
+          "тема": "Імовірність",
+          "id": "builtin:b83667a0a04ee487a9cc57b1b951adbd"
         },
         {
           "word": "possible",
@@ -651,7 +727,8 @@
           "sentence": "Is it possible to change the date of our booking?",
           "sentence_translate": "Чи можливо змінити дату нашого бронювання?",
           "рівень": "B1",
-          "тема": "Можливості"
+          "тема": "Можливості",
+          "id": "builtin:ecedb9935c2740044b6ec286b48d0514"
         },
         {
           "word": "postpone",
@@ -659,7 +736,8 @@
           "sentence": "We had to postpone the trip because of the storm.",
           "sentence_translate": "Нам довелося перенести поїздку через бурю.",
           "рівень": "B1",
-          "тема": "Планування"
+          "тема": "Планування",
+          "id": "builtin:8259ed05977e95882b651de79beb9a80"
         },
         {
           "word": "predict",
@@ -667,7 +745,8 @@
           "sentence": "It is difficult to predict the weather in the mountains.",
           "sentence_translate": "У горах важко передбачити погоду.",
           "рівень": "B1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:9c4357d4b53953a9500e75e537efda0b"
         },
         {
           "word": "preparation",
@@ -675,7 +754,8 @@
           "sentence": "Careful preparation helped us complete the project on time.",
           "sentence_translate": "Ретельна підготовка допомогла нам завершити проєкт вчасно.",
           "рівень": "B1",
-          "тема": "Планування"
+          "тема": "Планування",
+          "id": "builtin:18d067d3250698d0b5910231379aecf4"
         },
         {
           "word": "probably",
@@ -683,7 +763,8 @@
           "sentence": "We will probably arrive before six.",
           "sentence_translate": "Ми, мабуть, прибудемо до шостої.",
           "рівень": "B1",
-          "тема": "Імовірність"
+          "тема": "Імовірність",
+          "id": "builtin:2f7279774a031357516b2dc640ace608"
         },
         {
           "word": "progress",
@@ -691,7 +772,8 @@
           "sentence": "You have made good progress since the course began.",
           "sentence_translate": "Ти досягнув значного прогресу від початку курсу.",
           "рівень": "B1",
-          "тема": "Досягнення"
+          "тема": "Досягнення",
+          "id": "builtin:abc43ee08dad777ee56fc73572dfc100"
         },
         {
           "word": "purpose",
@@ -699,7 +781,8 @@
           "sentence": "The purpose of the meeting is to discuss our travel plans.",
           "sentence_translate": "Мета зустрічі — обговорити наші плани подорожі.",
           "рівень": "B1",
-          "тема": "Цілі та плани"
+          "тема": "Цілі та плани",
+          "id": "builtin:9640e895ade8187de0c35c7465733a66"
         },
         {
           "word": "put off",
@@ -707,7 +790,8 @@
           "sentence": "We had to put off the trip until next month.",
           "sentence_translate": "Нам довелося відкласти поїздку до наступного місяця.",
           "рівень": "B1",
-          "тема": "Планування"
+          "тема": "Планування",
+          "id": "builtin:c57874e2cc7a3015f4516ff8e0bbbcfd"
         },
         {
           "word": "realise",
@@ -715,7 +799,8 @@
           "sentence": "I realised that I had left my passport at home.",
           "sentence_translate": "Я зрозумів, що залишив паспорт удома.",
           "рівень": "B1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:315e5e4b9a31eaadb1f2215d5fb16360"
         },
         {
           "word": "reality",
@@ -723,7 +808,8 @@
           "sentence": "The job sounded easy, but the reality was different.",
           "sentence_translate": "Робота здавалася легкою, але реальність була іншою.",
           "рівень": "B1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:406eafb964fc0ca7ce7629bccd666c19"
         },
         {
           "word": "reason",
@@ -731,7 +817,8 @@
           "sentence": "What was the reason for the delay?",
           "sentence_translate": "Якою була причина затримки?",
           "рівень": "B1",
-          "тема": "Причини й наслідки"
+          "тема": "Причини й наслідки",
+          "id": "builtin:7508b07ff31f6847ecdce6fcffe2fa5a"
         },
         {
           "word": "remind",
@@ -739,7 +826,8 @@
           "sentence": "Please remind me to book the tickets tomorrow.",
           "sentence_translate": "Будь ласка, нагадай мені завтра забронювати квитки.",
           "рівень": "B1",
-          "тема": "Пам’ять"
+          "тема": "Пам’ять",
+          "id": "builtin:1b7df04e091f932537bc102e9767a44a"
         },
         {
           "word": "result",
@@ -747,7 +835,8 @@
           "sentence": "The results of the exam will be available next week.",
           "sentence_translate": "Результати іспиту будуть доступні наступного тижня.",
           "рівень": "B1",
-          "тема": "Досягнення"
+          "тема": "Досягнення",
+          "id": "builtin:d81e5dcc600b29e8b8727086ac3c45b9"
         },
         {
           "word": "reward",
@@ -755,7 +844,8 @@
           "sentence": "She received a reward for finding the missing dog.",
           "sentence_translate": "Вона отримала винагороду за знайденого собаку.",
           "рівень": "B1",
-          "тема": "Досягнення"
+          "тема": "Досягнення",
+          "id": "builtin:c6872fa489c649170576fb7cb141ef0f"
         },
         {
           "word": "exam score",
@@ -763,7 +853,8 @@
           "sentence": "She achieved the highest exam score in the class.",
           "sentence_translate": "Вона отримала найвищий бал за іспит у класі.",
           "рівень": "B1",
-          "тема": "Досягнення"
+          "тема": "Досягнення",
+          "id": "builtin:17fc911a2884a50198f8b0b86cbfdee4"
         },
         {
           "word": "select",
@@ -771,7 +862,8 @@
           "sentence": "Select the date you would like to travel.",
           "sentence_translate": "Вибери дату, коли хочеш подорожувати.",
           "рівень": "B1",
-          "тема": "Вибір"
+          "тема": "Вибір",
+          "id": "builtin:8082eee739668c2871ecc9fb3c86deb7"
         },
         {
           "word": "solution",
@@ -779,7 +871,8 @@
           "sentence": "We found a simple solution to the problem.",
           "sentence_translate": "Ми знайшли просте розв’язання проблеми.",
           "рівень": "B1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:4b64cb006ad31b514b9ef33b47604f90"
         },
         {
           "word": "solve",
@@ -787,7 +880,8 @@
           "sentence": "The students worked together to solve the puzzle.",
           "sentence_translate": "Учні працювали разом, щоб розв’язати головоломку.",
           "рівень": "B1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:2b39706c4c528db010304e71e46e6b77"
         },
         {
           "word": "succeed",
@@ -795,7 +889,8 @@
           "sentence": "She succeeded in finding a job near her home.",
           "sentence_translate": "Їй вдалося знайти роботу поблизу дому.",
           "рівень": "B1",
-          "тема": "Досягнення"
+          "тема": "Досягнення",
+          "id": "builtin:e4e37de8db7aa32e67d317f11d7c1a32"
         },
         {
           "word": "success",
@@ -803,7 +898,8 @@
           "sentence": "The festival was a great success despite the rain.",
           "sentence_translate": "Фестиваль мав великий успіх попри дощ.",
           "рівень": "B1",
-          "тема": "Досягнення"
+          "тема": "Досягнення",
+          "id": "builtin:5f44cf7d31e548669b9b2a47b4d33824"
         },
         {
           "word": "successful",
@@ -811,7 +907,8 @@
           "sentence": "The project was successful because everyone worked together.",
           "sentence_translate": "Проєкт був успішним, бо всі працювали разом.",
           "рівень": "B1",
-          "тема": "Досягнення"
+          "тема": "Досягнення",
+          "id": "builtin:75e77f2bb9ea695a29dcde0f440ac3f1"
         },
         {
           "word": "suppose",
@@ -819,7 +916,8 @@
           "sentence": "I suppose we should check the timetable again.",
           "sentence_translate": "Гадаю, нам слід ще раз перевірити розклад.",
           "рівень": "B1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:681fa4ae4f0ceaf70e4763874bccad7b"
         },
         {
           "word": "thought",
@@ -827,7 +925,8 @@
           "sentence": "Have you given any thought to studying abroad?",
           "sentence_translate": "Ти замислювався про навчання за кордоном?",
           "рівень": "B1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:888af1751e7b22156016c00ca5e7c0fa"
         },
         {
           "word": "trouble",
@@ -835,7 +934,8 @@
           "sentence": "We had trouble finding the entrance in the dark.",
           "sentence_translate": "Нам було важко знайти вхід у темряві.",
           "рівень": "B1",
-          "тема": "Проблеми"
+          "тема": "Проблеми",
+          "id": "builtin:d245bc8d2efa7e85961d6686342bacd8"
         },
         {
           "word": "unable",
@@ -843,7 +943,8 @@
           "sentence": "I was unable to attend the meeting because I was ill.",
           "sentence_translate": "Я не зміг бути на зустрічі, бо захворів.",
           "рівень": "B1",
-          "тема": "Можливості"
+          "тема": "Можливості",
+          "id": "builtin:4c9a1deaa64b4825664a61c9927bd21b"
         },
         {
           "word": "unlikely",
@@ -851,7 +952,8 @@
           "sentence": "It is unlikely that the shop will be open this late.",
           "sentence_translate": "Малоймовірно, що магазин буде відчинений так пізно.",
           "рівень": "B1",
-          "тема": "Імовірність"
+          "тема": "Імовірність",
+          "id": "builtin:654b289420d19b190958472b945cb481"
         },
         {
           "word": "unlucky",
@@ -859,7 +961,8 @@
           "sentence": "We were unlucky with the weather during our holiday.",
           "sentence_translate": "Нам не пощастило з погодою під час відпустки.",
           "рівень": "B1",
-          "тема": "Удача"
+          "тема": "Удача",
+          "id": "builtin:7d6d09e23383ce195a522a6979955641"
         },
         {
           "word": "unsure",
@@ -867,7 +970,8 @@
           "sentence": "I am unsure which course would suit me best.",
           "sentence_translate": "Я не впевнений, який курс підійде мені найкраще.",
           "рівень": "B1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:c0f29bd0d0e94024b22e52872ba5f949"
         },
         {
           "word": "wonder",
@@ -875,7 +979,8 @@
           "sentence": "I wonder whether the museum is open today.",
           "sentence_translate": "Цікаво, чи музей сьогодні відчинений.",
           "рівень": "B1",
-          "тема": "Думки та ідеї"
+          "тема": "Думки та ідеї",
+          "id": "builtin:c00013d9b9190357d8dea21079810995"
         },
         {
           "word": "work out",
@@ -883,7 +988,8 @@
           "sentence": "We worked out the total cost before booking the trip.",
           "sentence_translate": "Ми підрахували загальну вартість перед бронюванням поїздки.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:c6841b669b828e942ec0892e976c7dc9"
         },
         {
           "word": "advantage",
@@ -891,7 +997,8 @@
           "sentence": "Living near the station has a clear advantage.",
           "sentence_translate": "Життя поблизу вокзалу має очевидну перевагу.",
           "рівень": "B1",
-          "тема": "Порівняння"
+          "тема": "Порівняння",
+          "id": "builtin:24ebf99c30439a7958078af75b3ef0f6"
         },
         {
           "word": "compare",
@@ -899,7 +1006,8 @@
           "sentence": "Compare the prices before you book your flight.",
           "sentence_translate": "Порівняй ціни, перш ніж бронювати авіаквиток.",
           "рівень": "B1",
-          "тема": "Порівняння"
+          "тема": "Порівняння",
+          "id": "builtin:927e138345d45f8fb329e4acb067a5a3"
         },
         {
           "word": "confusing",
@@ -907,7 +1015,8 @@
           "sentence": "The map was confusing, so we asked for directions.",
           "sentence_translate": "Карта була незрозумілою, тому ми запитали дорогу.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:be343c1d12e09ed067d8f60b95ebab94"
         },
         {
           "word": "disadvantage",
@@ -915,7 +1024,8 @@
           "sentence": "One disadvantage of living here is the lack of public transport.",
           "sentence_translate": "Один із недоліків життя тут — відсутність громадського транспорту.",
           "рівень": "B1",
-          "тема": "Порівняння"
+          "тема": "Порівняння",
+          "id": "builtin:bbbbf860bdcd31d94d8a37c0f6d3be07"
         },
         {
           "word": "matter",
@@ -923,7 +1033,8 @@
           "sentence": "It does not matter if you make a few mistakes.",
           "sentence_translate": "Нічого страшного, якщо ти зробиш кілька помилок.",
           "рівень": "B1",
-          "тема": "Оцінка і значення"
+          "тема": "Оцінка і значення",
+          "id": "builtin:0b2fb631f037e8757d1a9253ba11667d"
         },
         {
           "word": "obvious",
@@ -931,7 +1042,8 @@
           "sentence": "The reason for the delay was not obvious.",
           "sentence_translate": "Причина затримки не була очевидною.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:ba6793ae55a504cecb723d0ee83ced6b"
         },
         {
           "word": "obviously",
@@ -939,7 +1051,8 @@
           "sentence": "She was obviously pleased with the results.",
           "sentence_translate": "Вона була явно задоволена результатами.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:6ef63e6e9e8fcf4958b69706ebaa8b9c"
         },
         {
           "word": "realistic",
@@ -947,7 +1060,8 @@
           "sentence": "We need to set a realistic target for the project.",
           "sentence_translate": "Нам потрібно поставити реалістичну мету для проєкту.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:e4709d47e048f2fa3e9ebc210f1fbcbd"
         },
         {
           "word": "reasonable",
@@ -955,7 +1069,8 @@
           "sentence": "The hotel offers comfortable rooms at reasonable prices.",
           "sentence_translate": "Готель пропонує зручні номери за помірними цінами.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:2c9db200056c88439aae6914a4f00366"
         },
         {
           "word": "seem",
@@ -963,7 +1078,8 @@
           "sentence": "The instructions seem complicated at first.",
           "sentence_translate": "Спочатку інструкції здаються складними.",
           "рівень": "B1",
-          "тема": "Сприйняття"
+          "тема": "Сприйняття",
+          "id": "builtin:24a643b2f388c6bbdf59c1c673bc8917"
         },
         {
           "word": "sense",
@@ -971,7 +1087,8 @@
           "sentence": "This explanation makes more sense to me now.",
           "sentence_translate": "Тепер це пояснення для мене зрозуміліше.",
           "рівень": "B1",
-          "тема": "Сприйняття"
+          "тема": "Сприйняття",
+          "id": "builtin:b287a7f995b9959d717f6dce28cae6cc"
         },
         {
           "word": "advice",
@@ -979,7 +1096,8 @@
           "sentence": "My teacher gave me useful advice about the exam.",
           "sentence_translate": "Учитель дав мені корисні поради щодо іспиту.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:ace58116265e54dd329ac7759afa9a3b"
         },
         {
           "word": "advise",
@@ -987,7 +1105,8 @@
           "sentence": "The doctor advised me to get more rest.",
           "sentence_translate": "Лікар порадив мені більше відпочивати.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:ec681f0efb9338fec5693a4e49e7e6fd"
         },
         {
           "word": "convince",
@@ -995,7 +1114,8 @@
           "sentence": "I tried to convince him to join our team.",
           "sentence_translate": "Я намагався переконати його приєднатися до нашої команди.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:8429a3a732491834043d31eacb7f7742"
         },
         {
           "word": "issue",
@@ -1003,7 +1123,8 @@
           "sentence": "We discussed the issue at our weekly meeting.",
           "sentence_translate": "Ми обговорили це питання на нашій щотижневій зустрічі.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:7a04dfad535b36d7caa526a2fbc8636e"
         },
         {
           "word": "persuade",
@@ -1011,7 +1132,8 @@
           "sentence": "She persuaded me to apply for the course.",
           "sentence_translate": "Вона переконала мене подати заявку на курс.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:d7022759786c2d98bc478dc5459e86a7"
         },
         {
           "word": "main point",
@@ -1019,7 +1141,8 @@
           "sentence": "Could you explain your main point again?",
           "sentence_translate": "Можеш ще раз пояснити свою головну думку?",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:33e08b7848e610f4d15cbb7b19f4eaeb"
         },
         {
           "word": "recommend",
@@ -1027,7 +1150,8 @@
           "sentence": "Can you recommend a quiet restaurant near the station?",
           "sentence_translate": "Можеш порекомендувати тихий ресторан біля вокзалу?",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:19f1c5b5b14a32ebf2bc06279c1b0233"
         },
         {
           "word": "suggest",
@@ -1035,7 +1159,8 @@
           "sentence": "I suggest booking the tickets today.",
           "sentence_translate": "Я пропоную забронювати квитки сьогодні.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:fd2901e1c7e232828c61852d0d8da2e4"
         },
         {
           "word": "suggestion",
@@ -1043,7 +1168,8 @@
           "sentence": "Thank you for your suggestion about the timetable.",
           "sentence_translate": "Дякую за твою пропозицію щодо розкладу.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:753b7571f871d23069c0580e394c82b5"
         },
         {
           "word": "by accident",
@@ -1051,7 +1177,8 @@
           "sentence": "I broke the glass by accident.",
           "sentence_translate": "Я випадково розбив склянку.",
           "рівень": "B1",
-          "тема": "Події"
+          "тема": "Події",
+          "id": "builtin:4a65769be79317f6eb5eb8ae9062a7b9"
         },
         {
           "word": "by mistake",
@@ -1059,7 +1186,8 @@
           "sentence": "I took your bag by mistake.",
           "sentence_translate": "Я помилково взяв твою сумку.",
           "рівень": "B1",
-          "тема": "Події"
+          "тема": "Події",
+          "id": "builtin:81099c7d91282d2acd5ea179250e2dab"
         },
         {
           "word": "situation",
@@ -1067,7 +1195,8 @@
           "sentence": "The manager handled the difficult situation calmly.",
           "sentence_translate": "Керівник спокійно впорався зі складною ситуацією.",
           "рівень": "B1",
-          "тема": "Події"
+          "тема": "Події",
+          "id": "builtin:7b844d05bc68fb7604c12fd06fbfed21"
         },
         {
           "word": "stage",
@@ -1075,7 +1204,8 @@
           "sentence": "At this stage of the project, we need more information.",
           "sentence_translate": "На цьому етапі проєкту нам потрібна додаткова інформація.",
           "рівень": "B1",
-          "тема": "Порядок і послідовність"
+          "тема": "Порядок і послідовність",
+          "id": "builtin:a3597146c387bfd2f03b56f624285f72"
         },
         {
           "word": "step",
@@ -1083,7 +1213,8 @@
           "sentence": "Learning the basics is the first step towards improvement.",
           "sentence_translate": "Вивчення основ — перший крок до покращення.",
           "рівень": "B1",
-          "тема": "Порядок і послідовність"
+          "тема": "Порядок і послідовність",
+          "id": "builtin:52ed8365fdeea8cc5525c59073f31a81"
         }
       ]
     }

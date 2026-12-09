@@ -23,7 +23,8 @@
           "sentence": "My friend lives on this street.",
           "sentence_translate": "Мій друг живе на цій вулиці.",
           "рівень": "A1",
-          "тема": "Місто"
+          "тема": "Місто",
+          "id": "builtin:2b568e19d13ae61b1215c30badeb77d9"
         },
         {
           "word": "building",
@@ -31,7 +32,8 @@
           "sentence": "Our school is a big building.",
           "sentence_translate": "Наша школа — велика будівля.",
           "рівень": "A1",
-          "тема": "Місто"
+          "тема": "Місто",
+          "id": "builtin:45476205a8ca01ecc41d81fc59c4a15b"
         },
         {
           "word": "café",
@@ -39,7 +41,8 @@
           "sentence": "We have lunch at a small café.",
           "sentence_translate": "Ми обідаємо в маленькому кафе.",
           "рівень": "A1",
-          "тема": "Місто"
+          "тема": "Місто",
+          "id": "builtin:c4a9c4fe63fe05675c96adb6caf01064"
         },
         {
           "word": "city/town centre",
@@ -47,7 +50,8 @@
           "sentence": "The library is in the town centre.",
           "sentence_translate": "Бібліотека в центрі міста.",
           "рівень": "A1",
-          "тема": "Місто"
+          "тема": "Місто",
+          "id": "builtin:f078ca9c5dd8cfe8a4a330254b57c876"
         },
         {
           "word": "city",
@@ -55,7 +59,8 @@
           "sentence": "My aunt lives in a big city.",
           "sentence_translate": "Моя тітка живе у великому місті.",
           "рівень": "A1",
-          "тема": "Місто"
+          "тема": "Місто",
+          "id": "builtin:6bd0843ec83a689781058d3560d3332f"
         },
         {
           "word": "country",
@@ -63,7 +68,8 @@
           "sentence": "What country are you from?",
           "sentence_translate": "З якої ти країни?",
           "рівень": "A1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:8fe351cbdd1792b007c3d57918fef649"
         },
         {
           "word": "town",
@@ -71,7 +77,8 @@
           "sentence": "Our town has a small cinema.",
           "sentence_translate": "У нашому містечку є маленький кінотеатр.",
           "рівень": "A1",
-          "тема": "Місто"
+          "тема": "Місто",
+          "id": "builtin:a4a5593c5bcbf0b5abec8d328e5031da"
         },
         {
           "word": "village",
@@ -79,7 +86,8 @@
           "sentence": "My grandparents live in a small village.",
           "sentence_translate": "Мої дідусь і бабуся живуть у маленькому селі.",
           "рівень": "A1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:4526efcdd77e3f567aed7eb5a1610d5b"
         },
         {
           "word": "park",
@@ -87,7 +95,8 @@
           "sentence": "We walk in the park every day.",
           "sentence_translate": "Ми гуляємо в парку щодня.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:9ee1a7963cae834b83495a8a93ebe925"
         },
         {
           "word": "build",
@@ -95,7 +104,8 @@
           "sentence": "Let’s build a house with these blocks.",
           "sentence_translate": "Давай побудуємо будинок із цих кубиків.",
           "рівень": "A1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:9bc31410718a2ae869e0b8e4873ec48f"
         },
         {
           "word": "bus station",
@@ -103,7 +113,8 @@
           "sentence": "We meet at the bus station.",
           "sentence_translate": "Ми зустрічаємося на автостанції.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:d9697f2d5f47b1d6ebda15e4e79c73b9"
         },
         {
           "word": "bus stop",
@@ -111,7 +122,8 @@
           "sentence": "The bus stop is next to the shop.",
           "sentence_translate": "Автобусна зупинка поруч із магазином.",
           "рівень": "A1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:725b6dae52202be0cbe7867dd35c5176"
         }
       ]
     },
@@ -124,7 +136,8 @@
           "sentence": "My mum went to the bank this morning.",
           "sentence_translate": "Моя мама ходила до банку сьогодні вранці.",
           "рівень": "A2",
-          "тема": "Місто"
+          "тема": "Місто",
+          "id": "builtin:dd68f0ce0e6ef537aa43a36ad656d0a7"
         },
         {
           "word": "bridge",
@@ -132,7 +145,8 @@
           "sentence": "We crossed the bridge over the river.",
           "sentence_translate": "Ми перейшли міст через річку.",
           "рівень": "A2",
-          "тема": "Місто"
+          "тема": "Місто",
+          "id": "builtin:e8d45a6420ada2a88153272c68ce2f36"
         },
         {
           "word": "fire station",
@@ -140,7 +154,8 @@
           "sentence": "The fire station is opposite the hospital.",
           "sentence_translate": "Пожежна частина навпроти лікарні.",
           "рівень": "A2",
-          "тема": "Місто"
+          "тема": "Місто",
+          "id": "builtin:a1a248168fb18060bd45e530dd3c8dc0"
         },
         {
           "word": "police station",
@@ -148,7 +163,8 @@
           "sentence": "The police station is opposite the bank.",
           "sentence_translate": "Відділок поліції навпроти банку.",
           "рівень": "A2",
-          "тема": "Місто"
+          "тема": "Місто",
+          "id": "builtin:a3212354cdacca6567cfb5cce3d191d4"
         },
         {
           "word": "post office",
@@ -156,7 +172,8 @@
           "sentence": "I bought some stamps at the post office.",
           "sentence_translate": "Я купив марки на пошті.",
           "рівень": "A2",
-          "тема": "Місто"
+          "тема": "Місто",
+          "id": "builtin:0971a76da6a23227d29a929419538e3b"
         },
         {
           "word": "skyscraper",
@@ -164,7 +181,8 @@
           "sentence": "There is a tall skyscraper in the city centre.",
           "sentence_translate": "У центрі міста є високий хмарочос.",
           "рівень": "A2",
-          "тема": "Місто"
+          "тема": "Місто",
+          "id": "builtin:6d0ca0fe09794434a1f4fd701004b075"
         },
         {
           "word": "hotel",
@@ -172,7 +190,8 @@
           "sentence": "We stayed in a small hotel near the sea.",
           "sentence_translate": "Ми зупинилися в маленькому готелі біля моря.",
           "рівень": "A2",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:6e5d8364d17e55dc9b8cfc6aa4533188"
         },
         {
           "word": "castle",
@@ -180,7 +199,8 @@
           "sentence": "We visited an old castle on our trip.",
           "sentence_translate": "Під час поїздки ми відвідали старий замок.",
           "рівень": "A2",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:9b01f63226efc60a25eecd656a1a4273"
         },
         {
           "word": "step",
@@ -188,7 +208,8 @@
           "sentence": "Be careful on the last step.",
           "sentence_translate": "Будь обережний на останній сходинці.",
           "рівень": "A2",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:a95cb1011dc7d747004b8e5f08726aaf"
         },
         {
           "word": "envelope",
@@ -196,7 +217,8 @@
           "sentence": "Put the letter in an envelope.",
           "sentence_translate": "Поклади лист у конверт.",
           "рівень": "A2",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:4a0079f9ae30a5de5bcc90336568c0c0"
         },
         {
           "word": "letter",
@@ -204,7 +226,8 @@
           "sentence": "I wrote a letter to my grandmother.",
           "sentence_translate": "Я написав листа своїй бабусі.",
           "рівень": "A2",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:508e053e6a20975ee1d2e1c5982550e3"
         },
         {
           "word": "post",
@@ -212,7 +235,8 @@
           "sentence": "I will post this letter tomorrow.",
           "sentence_translate": "Я надішлю цього листа поштою завтра.",
           "рівень": "A2",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:3e883c2ff05accd8a45030797c8a84bb"
         },
         {
           "word": "stamp",
@@ -220,7 +244,8 @@
           "sentence": "Put a stamp on the envelope.",
           "sentence_translate": "Наклей марку на конверт.",
           "рівень": "A2",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:8a564dcc4824e9c36f35233ce5428192"
         },
         {
           "word": "corner",
@@ -228,7 +253,8 @@
           "sentence": "The shop is on the corner of the street.",
           "sentence_translate": "Магазин на розі вулиці.",
           "рівень": "A2",
-          "тема": "Прийменники та розташування"
+          "тема": "Прийменники та розташування",
+          "id": "builtin:b67cd4706ab9dbe23ccebb8cf075c5e3"
         },
         {
           "word": "entrance",
@@ -236,7 +262,8 @@
           "sentence": "We will meet at the entrance to the museum.",
           "sentence_translate": "Ми зустрінемося біля входу до музею.",
           "рівень": "A2",
-          "тема": "Прийменники та розташування"
+          "тема": "Прийменники та розташування",
+          "id": "builtin:899af2a3022830f6b2c76807e8df5492"
         },
         {
           "word": "exit",
@@ -244,7 +271,8 @@
           "sentence": "The exit is next to the stairs.",
           "sentence_translate": "Вихід поруч зі сходами.",
           "рівень": "A2",
-          "тема": "Прийменники та розташування"
+          "тема": "Прийменники та розташування",
+          "id": "builtin:782cf845c9e5cf74d6b5034096b0ef9a"
         }
       ]
     },
@@ -257,7 +285,8 @@
           "sentence": "This area is popular with tourists.",
           "sentence_translate": "Ця місцевість популярна серед туристів.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:4c6013aaa23cf4ea81086b7b2df6d94d"
         },
         {
           "word": "block",
@@ -265,7 +294,8 @@
           "sentence": "She lives in a block of flats near the park.",
           "sentence_translate": "Вона живе в багатоквартирному будинку біля парку.",
           "рівень": "B1",
-          "тема": "Місто"
+          "тема": "Місто",
+          "id": "builtin:decfc511d4e84a8d8cd99c7805cac88b"
         },
         {
           "word": "cathedral",
@@ -273,7 +303,8 @@
           "sentence": "The cathedral is the oldest building in the city.",
           "sentence_translate": "Кафедральний собор — найстаріша будівля міста.",
           "рівень": "B1",
-          "тема": "Місто"
+          "тема": "Місто",
+          "id": "builtin:ad4190d575d3fbc471528f7c0003b0ae"
         },
         {
           "word": "district",
@@ -281,7 +312,8 @@
           "sentence": "She lives in a quiet district near the river.",
           "sentence_translate": "Вона живе в тихому районі біля річки.",
           "рівень": "B1",
-          "тема": "Місто"
+          "тема": "Місто",
+          "id": "builtin:31b39f3e7ac021046c27d2d58ce856e2"
         },
         {
           "word": "fountain",
@@ -289,7 +321,8 @@
           "sentence": "We agreed to meet beside the fountain in the square.",
           "sentence_translate": "Ми домовилися зустрітися біля фонтана на площі.",
           "рівень": "B1",
-          "тема": "Місто"
+          "тема": "Місто",
+          "id": "builtin:6197b0d8c5f9bdf13ee386a08209afa9"
         },
         {
           "word": "harbour",
@@ -297,7 +330,8 @@
           "sentence": "Small fishing boats were returning to the harbour.",
           "sentence_translate": "Маленькі рибальські човни поверталися до гавані.",
           "рівень": "B1",
-          "тема": "Географія"
+          "тема": "Географія",
+          "id": "builtin:4b16619a69f1785e88c2967106b77457"
         },
         {
           "word": "knock down",
@@ -305,7 +339,8 @@
           "sentence": "They knocked down the old factory to build new flats.",
           "sentence_translate": "Вони знесли стару фабрику, щоб побудувати нові квартири.",
           "рівень": "B1",
-          "тема": "Місто"
+          "тема": "Місто",
+          "id": "builtin:5f965468bfb8cd81e0d9d54ce4d99481"
         },
         {
           "word": "pavement",
@@ -313,7 +348,8 @@
           "sentence": "Please keep your bicycle off the pavement.",
           "sentence_translate": "Будь ласка, не їзди велосипедом по тротуару.",
           "рівень": "B1",
-          "тема": "Місто"
+          "тема": "Місто",
+          "id": "builtin:2c355f12a2e7881bfab073e75564054d"
         },
         {
           "word": "rebuild",
@@ -321,7 +357,8 @@
           "sentence": "The town plans to rebuild the bridge after the flood.",
           "sentence_translate": "Місто планує відбудувати міст після повені.",
           "рівень": "B1",
-          "тема": "Місто"
+          "тема": "Місто",
+          "id": "builtin:358db7b990df6c2e20f59df5ea4b46e7"
         },
         {
           "word": "square",
@@ -329,7 +366,8 @@
           "sentence": "The concert took place in the main square.",
           "sentence_translate": "Концерт відбувся на головній площі.",
           "рівень": "B1",
-          "тема": "Місто"
+          "тема": "Місто",
+          "id": "builtin:ec18f489f7043c378647ef0af42d8eb8"
         },
         {
           "word": "tower",
@@ -337,7 +375,8 @@
           "sentence": "We climbed the tower to enjoy the view.",
           "sentence_translate": "Ми піднялися на вежу, щоб помилуватися краєвидом.",
           "рівень": "B1",
-          "тема": "Місто"
+          "тема": "Місто",
+          "id": "builtin:7ddf25d9120c42558a3cae1cb29c6eb7"
         },
         {
           "word": "neighbourhood",
@@ -345,7 +384,8 @@
           "sentence": "The neighbourhood has several parks and good public transport.",
           "sentence_translate": "У районі є кілька парків і добре працює громадський транспорт.",
           "рівень": "B1",
-          "тема": "Місто"
+          "тема": "Місто",
+          "id": "builtin:bbdd90fc11a4f4a9d4e5286ea8dce0c6"
         },
         {
           "word": "grow",
@@ -353,7 +393,8 @@
           "sentence": "The town has grown rapidly in recent years.",
           "sentence_translate": "Останніми роками місто швидко розрослося.",
           "рівень": "B1",
-          "тема": "Зміни"
+          "тема": "Зміни",
+          "id": "builtin:87bb2e84c314baee7adce44eb1830599"
         },
         {
           "word": "turn into",
@@ -361,7 +402,8 @@
           "sentence": "The old factory was turned into a museum.",
           "sentence_translate": "Стару фабрику перетворили на музей.",
           "рівень": "B1",
-          "тема": "Зміни"
+          "тема": "Зміни",
+          "id": "builtin:c31f8a69d330835cbc77f0f5c4513028"
         },
         {
           "word": "access",
@@ -369,7 +411,8 @@
           "sentence": "Students have access to the library after school.",
           "sentence_translate": "Учні мають доступ до бібліотеки після уроків.",
           "рівень": "B1",
-          "тема": "Послуги та можливості"
+          "тема": "Послуги та можливості",
+          "id": "builtin:4d00b3f3b471622452a5edd730daad13"
         },
         {
           "word": "waiting room",
@@ -377,7 +420,8 @@
           "sentence": "Please take a seat in the waiting room.",
           "sentence_translate": "Будь ласка, сядь у кімнаті очікування.",
           "рівень": "B1",
-          "тема": "Послуги"
+          "тема": "Послуги",
+          "id": "builtin:b0a2076fba6e69567223da1c360b5639"
         },
         {
           "word": "gas station",
@@ -385,7 +429,8 @@
           "sentence": "There is a gas station just beyond the bridge.",
           "sentence_translate": "Відразу за мостом є автозаправна станція.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:2977a1de8db67c9118cf0bab950a2145"
         },
         {
           "word": "petrol station",
@@ -393,7 +438,8 @@
           "sentence": "The nearest petrol station is five kilometres away.",
           "sentence_translate": "Найближча автозаправна станція за п’ять кілометрів звідси.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:ce1213eb1c7eed16afa59049cad196ce"
         },
         {
           "word": "port",
@@ -401,7 +447,8 @@
           "sentence": "The ship arrived at the port early in the morning.",
           "sentence_translate": "Корабель прибув до порту рано-вранці.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:92912106d6e7a118698769ada692f862"
         },
         {
           "word": "subway",
@@ -409,7 +456,8 @@
           "sentence": "We took the subway to the city centre.",
           "sentence_translate": "Ми поїхали на метро до центру міста.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:f8f5990eed6a70a40dd0add1158afaa1"
         },
         {
           "word": "mail",
@@ -417,7 +465,8 @@
           "sentence": "I will mail the documents to you tomorrow.",
           "sentence_translate": "Я надішлю тобі документи поштою завтра.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:266af988e427d212984b87ebcad514f8"
         },
         {
           "word": "parcel",
@@ -425,7 +474,8 @@
           "sentence": "A parcel arrived for you this morning.",
           "sentence_translate": "Сьогодні вранці для тебе прийшла посилка.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:2f49e260108d748db6b6c75ccc01fe46"
         },
         {
           "word": "central",
@@ -433,7 +483,8 @@
           "sentence": "Our hotel is in a central location near the station.",
           "sentence_translate": "Наш готель розташований у центрі, поблизу вокзалу.",
           "рівень": "B1",
-          "тема": "Прийменники та розташування"
+          "тема": "Прийменники та розташування",
+          "id": "builtin:ae262a6ab976935723c2fcb3a4b139a6"
         },
         {
           "word": "local",
@@ -441,7 +492,8 @@
           "sentence": "We bought vegetables from a local farmer.",
           "sentence_translate": "Ми купили овочі в місцевого фермера.",
           "рівень": "B1",
-          "тема": "Прийменники та розташування"
+          "тема": "Прийменники та розташування",
+          "id": "builtin:074e1a9dabcf99ab0e3b286c489c4738"
         },
         {
           "word": "zone",
@@ -449,7 +501,8 @@
           "sentence": "The city centre is a pedestrian zone.",
           "sentence_translate": "Центр міста є пішохідною зоною.",
           "рівень": "B1",
-          "тема": "Прийменники та розташування"
+          "тема": "Прийменники та розташування",
+          "id": "builtin:375054d30b223b3b767007996106ce82"
         }
       ]
     }

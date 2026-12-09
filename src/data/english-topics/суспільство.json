@@ -23,7 +23,8 @@
           "sentence": "It is dangerous to play on the road.",
           "sentence_translate": "Гратися на дорозі небезпечно.",
           "рівень": "A1",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:6d8d9124ec67495790b1fe0cdef40267"
         },
         {
           "word": "helmet",
@@ -31,7 +32,8 @@
           "sentence": "Wear a helmet when you ride your bike.",
           "sentence_translate": "Одягай шолом, коли їздиш на велосипеді.",
           "рівень": "A1",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:5bc176d79c4f1c20782fe4fc3feb10bd"
         },
         {
           "word": "safe",
@@ -39,7 +41,8 @@
           "sentence": "Your kitten is safe with us.",
           "sentence_translate": "Твоє кошеня з нами в безпеці.",
           "рівень": "A1",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:1e4c8467c23157dfb39492b371b0e761"
         },
         {
           "word": "famous",
@@ -47,7 +50,8 @@
           "sentence": "My favourite singer is very famous.",
           "sentence_translate": "Мій улюблений співак дуже відомий.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:8b97469b406e410dbb0dac40ff3c64aa"
         }
       ]
     },
@@ -60,7 +64,8 @@
           "sentence": "The court is next to the town hall.",
           "sentence_translate": "Суд розташований поруч із ратушею.",
           "рівень": "A2",
-          "тема": "Закон і порядок"
+          "тема": "Закон і порядок",
+          "id": "builtin:9ce5bebbaf380b5c35cd206c0243f7de"
         },
         {
           "word": "judge",
@@ -68,7 +73,8 @@
           "sentence": "The judge listens to both people.",
           "sentence_translate": "Суддя вислуховує обох людей.",
           "рівень": "A2",
-          "тема": "Закон і порядок"
+          "тема": "Закон і порядок",
+          "id": "builtin:4320f0cae7ec030ca5e24ca6e9efe310"
         },
         {
           "word": "lawyer",
@@ -76,7 +82,8 @@
           "sentence": "We need a lawyer to help us.",
           "sentence_translate": "Нам потрібен адвокат, щоб допомогти нам.",
           "рівень": "A2",
-          "тема": "Закон і порядок"
+          "тема": "Закон і порядок",
+          "id": "builtin:54b28cbf03ec36ca9aeb743d2a766a39"
         },
         {
           "word": "citizen",
@@ -84,7 +91,8 @@
           "sentence": "She is a citizen of Poland.",
           "sentence_translate": "Вона громадянка Польщі.",
           "рівень": "A2",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:541b8e6f1353450d5a3e1699a3c02817"
         },
         {
           "word": "voter",
@@ -92,7 +100,8 @@
           "sentence": "Each voter can choose one person.",
           "sentence_translate": "Кожен виборець може обрати одну людину.",
           "рівень": "A2",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:3fd8df4f43bc9fa9771cdbca8b0de1f0"
         },
         {
           "word": "mayor",
@@ -100,7 +109,8 @@
           "sentence": "The mayor works at the town hall.",
           "sentence_translate": "Мер працює в ратуші.",
           "рівень": "A2",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:f1d80f84f1f12cd40b2aa0fea4157782"
         },
         {
           "word": "council",
@@ -108,7 +118,8 @@
           "sentence": "The council looks after our local parks.",
           "sentence_translate": "Місцева рада дбає про наші парки.",
           "рівень": "A2",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:830c8a862f1c9f4569791938b7843d39"
         },
         {
           "word": "minister",
@@ -116,7 +127,8 @@
           "sentence": "The minister visited our school today.",
           "sentence_translate": "Міністр сьогодні відвідав нашу школу.",
           "рівень": "A2",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:15c93aa108de5824fb6a7173157eb70f"
         },
         {
           "word": "parliament",
@@ -124,7 +136,8 @@
           "sentence": "Parliament makes laws for the country.",
           "sentence_translate": "Парламент ухвалює закони для країни.",
           "рівень": "A2",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:4cccfac1728bb37bcbfc30d570f5de92"
         },
         {
           "word": "political party",
@@ -132,7 +145,8 @@
           "sentence": "My uncle belongs to a political party.",
           "sentence_translate": "Мій дядько належить до політичної партії.",
           "рівень": "A2",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:b568c8793708c922111e60755768b0c4"
         },
         {
           "word": "community",
@@ -140,7 +154,8 @@
           "sentence": "People in our community help each other.",
           "sentence_translate": "Люди в нашій громаді допомагають одне одному.",
           "рівень": "A2",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:5d202f72605f2313cfd5db2d827bff2f"
         },
         {
           "word": "public service",
@@ -148,7 +163,8 @@
           "sentence": "The town provides a free public service for older people.",
           "sentence_translate": "Місто надає безкоштовну громадську послугу літнім людям.",
           "рівень": "A2",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:bd5323a9abe318146c1523af00aa537c"
         },
         {
           "word": "legal",
@@ -156,7 +172,8 @@
           "sentence": "Is it legal to park here?",
           "sentence_translate": "Чи законно тут паркуватися?",
           "рівень": "A2",
-          "тема": "Закон і порядок"
+          "тема": "Закон і порядок",
+          "id": "builtin:32860d556f3645d4bcb60af85316c4a8"
         },
         {
           "word": "illegal",
@@ -164,7 +181,8 @@
           "sentence": "It is illegal to steal a bike.",
           "sentence_translate": "Красти велосипед незаконно.",
           "рівень": "A2",
-          "тема": "Закон і порядок"
+          "тема": "Закон і порядок",
+          "id": "builtin:e157ce1c4c0146bc35f18837cff393dd"
         },
         {
           "word": "election day",
@@ -172,7 +190,8 @@
           "sentence": "Many people vote on election day.",
           "sentence_translate": "Багато людей голосують у день виборів.",
           "рівень": "A2",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:26ed77b0007951db42ce30ac2feba3d7"
         },
         {
           "word": "public meeting",
@@ -180,7 +199,8 @@
           "sentence": "There is a public meeting at the library tonight.",
           "sentence_translate": "Сьогодні ввечері в бібліотеці відбудуться громадські збори.",
           "рівень": "A2",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:3525ba16cde6fa7f78dbaf780a043f25"
         },
         {
           "word": "local government",
@@ -188,7 +208,8 @@
           "sentence": "The local government wants to open a new park.",
           "sentence_translate": "Місцева влада хоче відкрити новий парк.",
           "рівень": "A2",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:6cff7f3cefdb1134f21a00e8fcc4b7ef"
         },
         {
           "word": "human rights",
@@ -196,7 +217,8 @@
           "sentence": "We learn about human rights at school.",
           "sentence_translate": "У школі ми вивчаємо права людини.",
           "рівень": "A2",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:ea4751de25a11d9e032636f27b86a7d5"
         },
         {
           "word": "equality",
@@ -204,7 +226,8 @@
           "sentence": "Equality means that everyone has the same rights.",
           "sentence_translate": "Рівність означає, що всі мають однакові права.",
           "рівень": "A2",
-          "тема": "Справедливість"
+          "тема": "Справедливість",
+          "id": "builtin:379a1ad6a8208f0897ded18e823df6a1"
         },
         {
           "word": "justice",
@@ -212,7 +235,8 @@
           "sentence": "People want justice for their families.",
           "sentence_translate": "Люди хочуть справедливості для своїх родин.",
           "рівень": "A2",
-          "тема": "Справедливість"
+          "тема": "Справедливість",
+          "id": "builtin:c12e8eabf45284a0d1242bda777842fc"
         },
         {
           "word": "popular",
@@ -220,7 +244,8 @@
           "sentence": "Football is a popular sport in our town.",
           "sentence_translate": "Футбол — популярний вид спорту в нашому місті.",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:12ed36d8e049e276e885e76edf50b608"
         }
       ]
     },
@@ -233,7 +258,8 @@
           "sentence": "The museum does not allow visitors to take photos.",
           "sentence_translate": "Музей не дозволяє відвідувачам фотографувати.",
           "рівень": "B1",
-          "тема": "Правила"
+          "тема": "Правила",
+          "id": "builtin:91dc8093b42dc0f141eec31de9afad14"
         },
         {
           "word": "army",
@@ -241,7 +267,8 @@
           "sentence": "My grandfather served in the army when he was young.",
           "sentence_translate": "Мій дідусь служив в армії в молодості.",
           "рівень": "B1",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:51e60009644fa4ca1fbe0894a22bdabf"
         },
         {
           "word": "arrest",
@@ -249,7 +276,8 @@
           "sentence": "The police arrested a man after the robbery.",
           "sentence_translate": "Поліція заарештувала чоловіка після пограбування.",
           "рівень": "B1",
-          "тема": "Закон і порядок"
+          "тема": "Закон і порядок",
+          "id": "builtin:68d72d13ca5373e59b2e86795b837361"
         },
         {
           "word": "break in",
@@ -257,7 +285,8 @@
           "sentence": "Someone tried to break in through the back window.",
           "sentence_translate": "Хтось намагався вдертися через заднє вікно.",
           "рівень": "B1",
-          "тема": "Закон і порядок"
+          "тема": "Закон і порядок",
+          "id": "builtin:09df03fadd654b894bca070a0d707fbf"
         },
         {
           "word": "copy",
@@ -265,7 +294,8 @@
           "sentence": "Please send me a copy of the timetable.",
           "sentence_translate": "Будь ласка, надішли мені копію розкладу.",
           "рівень": "B1",
-          "тема": "Документи"
+          "тема": "Документи",
+          "id": "builtin:906c0a024112d6ddd5be370b7725f626"
         },
         {
           "word": "crime",
@@ -273,7 +303,8 @@
           "sentence": "The police are investigating the crime.",
           "sentence_translate": "Поліція розслідує злочин.",
           "рівень": "B1",
-          "тема": "Закон і порядок"
+          "тема": "Закон і порядок",
+          "id": "builtin:9396365ba4e440f09646ad4ff8c64b72"
         },
         {
           "word": "criminal",
@@ -281,7 +312,8 @@
           "sentence": "The police arrested the criminal near the station.",
           "sentence_translate": "Поліція заарештувала злочинця біля вокзалу.",
           "рівень": "B1",
-          "тема": "Закон і порядок"
+          "тема": "Закон і порядок",
+          "id": "builtin:7243ceed96b014c3fcb369c54d4e2a37"
         },
         {
           "word": "document",
@@ -289,7 +321,8 @@
           "sentence": "Keep a copy of every important document.",
           "sentence_translate": "Зберігай копію кожного важливого документа.",
           "рівень": "B1",
-          "тема": "Документи"
+          "тема": "Документи",
+          "id": "builtin:262b391e78dca0d65bcc96852ce88c70"
         },
         {
           "word": "election",
@@ -297,7 +330,8 @@
           "sentence": "The school held an election for student president.",
           "sentence_translate": "У школі провели вибори президента учнівського самоврядування.",
           "рівень": "B1",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:d6b48d284647b4cd2538f5340b9548ef"
         },
         {
           "word": "fair chance",
@@ -305,7 +339,8 @@
           "sentence": "The teacher gave everyone a fair chance to answer.",
           "sentence_translate": "Учитель дав усім рівну можливість відповісти.",
           "рівень": "B1",
-          "тема": "Справедливість"
+          "тема": "Справедливість",
+          "id": "builtin:9df47c0c6747f009d12dcbab94164c90"
         },
         {
           "word": "fill in",
@@ -313,7 +348,8 @@
           "sentence": "Please fill in this form before your appointment.",
           "sentence_translate": "Будь ласка, заповни цей бланк перед прийомом.",
           "рівень": "B1",
-          "тема": "Документи"
+          "тема": "Документи",
+          "id": "builtin:91b25aee3d059e90761c5cea47c7e3ed"
         },
         {
           "word": "forbidden",
@@ -321,7 +357,8 @@
           "sentence": "Smoking is forbidden inside the building.",
           "sentence_translate": "Куріння всередині будівлі заборонене.",
           "рівень": "B1",
-          "тема": "Правила"
+          "тема": "Правила",
+          "id": "builtin:6ca5a425aaf45949d1514c03a817bf05"
         },
         {
           "word": "form",
@@ -329,7 +366,8 @@
           "sentence": "Please complete the form before the interview.",
           "sentence_translate": "Будь ласка, заповни бланк перед співбесідою.",
           "рівень": "B1",
-          "тема": "Документи"
+          "тема": "Документи",
+          "id": "builtin:5c154343d181d7537e4cde9ad7b12ee9"
         },
         {
           "word": "generation",
@@ -337,7 +375,8 @@
           "sentence": "Each generation has its own favourite music.",
           "sentence_translate": "Кожне покоління має свою улюблену музику.",
           "рівень": "B1",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:6c9fb6008ad7589591f42e606f0c8ba7"
         },
         {
           "word": "government",
@@ -345,7 +384,8 @@
           "sentence": "The government announced plans to improve public transport.",
           "sentence_translate": "Уряд оголосив про плани покращити громадський транспорт.",
           "рівень": "B1",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:a8c807d1337e2d099f205b9d64fa41bc"
         },
         {
           "word": "ID card",
@@ -353,7 +393,8 @@
           "sentence": "You must show your ID when you collect the tickets.",
           "sentence_translate": "Під час отримання квитків потрібно показати посвідчення особи.",
           "рівень": "B1",
-          "тема": "Документи"
+          "тема": "Документи",
+          "id": "builtin:f6197465288c422003fee0677c523f57"
         },
         {
           "word": "identification",
@@ -361,7 +402,8 @@
           "sentence": "The bank requires proof of identification to open an account.",
           "sentence_translate": "Для відкриття рахунку банк вимагає документ, що посвідчує особу.",
           "рівень": "B1",
-          "тема": "Документи"
+          "тема": "Документи",
+          "id": "builtin:0dc7a5b6b501bc82df3c9f6155f88dec"
         },
         {
           "word": "international",
@@ -369,7 +411,8 @@
           "sentence": "The city hosts an international film festival every year.",
           "sentence_translate": "Щороку в місті проходить міжнародний кінофестиваль.",
           "рівень": "B1",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:2c4515934d40eeb32508f0299e4278ce"
         },
         {
           "word": "jail",
@@ -377,7 +420,8 @@
           "sentence": "He was sent to jail after the trial.",
           "sentence_translate": "Після суду його відправили до в’язниці.",
           "рівень": "B1",
-          "тема": "Закон і порядок"
+          "тема": "Закон і порядок",
+          "id": "builtin:b48f3189a2c76d4df08f591fc56ca003"
         },
         {
           "word": "law",
@@ -385,7 +429,8 @@
           "sentence": "The law requires drivers to wear seat belts.",
           "sentence_translate": "Закон зобов’язує водіїв пристібатися ременями безпеки.",
           "рівень": "B1",
-          "тема": "Закон і порядок"
+          "тема": "Закон і порядок",
+          "id": "builtin:90064f045a2226fc9cb3e9ea921b17c6"
         },
         {
           "word": "national",
@@ -393,7 +438,8 @@
           "sentence": "She won a national competition for young artists.",
           "sentence_translate": "Вона перемогла в національному конкурсі молодих художників.",
           "рівень": "B1",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:bea78f5a3e7c00467c3d4bc934de5f5c"
         },
         {
           "word": "organisation",
@@ -401,7 +447,8 @@
           "sentence": "The organisation supports families in need.",
           "sentence_translate": "Організація підтримує родини, які потребують допомоги.",
           "рівень": "B1",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:2f64bc40b16d0673cd04fa336c9352dd"
         },
         {
           "word": "permission",
@@ -409,7 +456,8 @@
           "sentence": "You need permission to take photographs inside the museum.",
           "sentence_translate": "Для фотографування всередині музею потрібен дозвіл.",
           "рівень": "B1",
-          "тема": "Правила"
+          "тема": "Правила",
+          "id": "builtin:a518252d58bfec6ab197a27ed2d1a2f1"
         },
         {
           "word": "permit",
@@ -417,7 +465,8 @@
           "sentence": "The rules do not permit visitors to feed the animals.",
           "sentence_translate": "Правила не дозволяють відвідувачам годувати тварин.",
           "рівень": "B1",
-          "тема": "Правила"
+          "тема": "Правила",
+          "id": "builtin:67ceb8196a271860a9eafd0a37141397"
         },
         {
           "word": "permitted",
@@ -425,7 +474,8 @@
           "sentence": "Only permitted items may be taken into the exam room.",
           "sentence_translate": "До екзаменаційної аудиторії можна брати лише дозволені речі.",
           "рівень": "B1",
-          "тема": "Правила"
+          "тема": "Правила",
+          "id": "builtin:2ded197a99c8408c34281325c71e0025"
         },
         {
           "word": "photocopy",
@@ -433,7 +483,8 @@
           "sentence": "Please bring a photocopy of your passport.",
           "sentence_translate": "Будь ласка, принеси ксерокопію паспорта.",
           "рівень": "B1",
-          "тема": "Документи"
+          "тема": "Документи",
+          "id": "builtin:14b88ae13d61d9406fd4c6de340fe78c"
         },
         {
           "word": "police",
@@ -441,7 +492,8 @@
           "sentence": "The police asked witnesses to contact them.",
           "sentence_translate": "Поліція попросила свідків зв’язатися з нею.",
           "рівень": "B1",
-          "тема": "Закон і порядок"
+          "тема": "Закон і порядок",
+          "id": "builtin:71b5a069586b2e3e0ac64c87b5416eb1"
         },
         {
           "word": "political",
@@ -449,7 +501,8 @@
           "sentence": "The article discusses recent political changes.",
           "sentence_translate": "Стаття розглядає нещодавні політичні зміни.",
           "рівень": "B1",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:c8a9d7f176520ee401962a2d128f09c9"
         },
         {
           "word": "politics",
@@ -457,7 +510,8 @@
           "sentence": "He became interested in politics while at university.",
           "sentence_translate": "Він зацікавився політикою під час навчання в університеті.",
           "рівень": "B1",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:0a673965327b9880c711233113d65c37"
         },
         {
           "word": "population",
@@ -465,7 +519,8 @@
           "sentence": "The population of the town has grown quickly.",
           "sentence_translate": "Населення міста швидко зросло.",
           "рівень": "B1",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:2abc17d0ef77a4de541e26567370bd31"
         },
         {
           "word": "president",
@@ -473,7 +528,8 @@
           "sentence": "The club elected a new president last month.",
           "sentence_translate": "Минулого місяця клуб обрав нового президента.",
           "рівень": "B1",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:5f024d4701ae6d28ac2e88d4446e674b"
         },
         {
           "word": "prison",
@@ -481,7 +537,8 @@
           "sentence": "He spent several years in prison.",
           "sentence_translate": "Він провів кілька років у в’язниці.",
           "рівень": "B1",
-          "тема": "Закон і порядок"
+          "тема": "Закон і порядок",
+          "id": "builtin:58f7c9dd20057705c6ae10593c8d19bc"
         },
         {
           "word": "prisoner",
@@ -489,7 +546,8 @@
           "sentence": "The prisoner was allowed to receive letters from his family.",
           "sentence_translate": "В’язневі дозволили отримувати листи від родини.",
           "рівень": "B1",
-          "тема": "Закон і порядок"
+          "тема": "Закон і порядок",
+          "id": "builtin:293e79400ce0bb5ffcdf25b03546c204"
         },
         {
           "word": "prohibited",
@@ -497,7 +555,8 @@
           "sentence": "Photography is prohibited in this part of the museum.",
           "sentence_translate": "У цій частині музею фотографування заборонене.",
           "рівень": "B1",
-          "тема": "Правила"
+          "тема": "Правила",
+          "id": "builtin:35a594f7a1ff0d3bf88e4ce649dbae7c"
         },
         {
           "word": "public",
@@ -505,7 +564,8 @@
           "sentence": "The gardens are open to the public in summer.",
           "sentence_translate": "Улітку сади відкриті для відвідувачів.",
           "рівень": "B1",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:356024a3e9da4f11ff3e037d56d9c8df"
         },
         {
           "word": "register",
@@ -513,7 +573,8 @@
           "sentence": "You must register online before joining the course.",
           "sentence_translate": "Перед початком курсу потрібно зареєструватися онлайн.",
           "рівень": "B1",
-          "тема": "Документи"
+          "тема": "Документи",
+          "id": "builtin:45f83d92bc089f694443159886b47f19"
         },
         {
           "word": "registration",
@@ -521,7 +582,8 @@
           "sentence": "Registration closes two weeks before the exam.",
           "sentence_translate": "Реєстрація закінчується за два тижні до іспиту.",
           "рівень": "B1",
-          "тема": "Документи"
+          "тема": "Документи",
+          "id": "builtin:517c3a8925afa2bbbd092b2534357599"
         },
         {
           "word": "legal right",
@@ -529,7 +591,8 @@
           "sentence": "You have the legal right to ask for information.",
           "sentence_translate": "Ти маєш законне право попросити інформацію.",
           "рівень": "B1",
-          "тема": "Правила"
+          "тема": "Правила",
+          "id": "builtin:f82f60e3a1da24887379c3eaf08397ee"
         },
         {
           "word": "rob",
@@ -537,7 +600,8 @@
           "sentence": "Someone tried to rob the shop last night.",
           "sentence_translate": "Хтось намагався пограбувати магазин минулої ночі.",
           "рівень": "B1",
-          "тема": "Закон і порядок"
+          "тема": "Закон і порядок",
+          "id": "builtin:ff67c954ea87b9932c40ba101cd86120"
         },
         {
           "word": "rule",
@@ -545,7 +609,8 @@
           "sentence": "Everyone must follow the safety rules.",
           "sentence_translate": "Усі мають дотримуватися правил безпеки.",
           "рівень": "B1",
-          "тема": "Правила"
+          "тема": "Правила",
+          "id": "builtin:7bb3d16727e87af728af6830711b884e"
         },
         {
           "word": "sign",
@@ -553,7 +618,8 @@
           "sentence": "Please sign the form at the bottom of the page.",
           "sentence_translate": "Будь ласка, підпиши бланк унизу сторінки.",
           "рівень": "B1",
-          "тема": "Документи"
+          "тема": "Документи",
+          "id": "builtin:3ec4597cc5fc339ce7fea62df4ba8dbd"
         },
         {
           "word": "signature",
@@ -561,7 +627,8 @@
           "sentence": "Your signature is required on the final page.",
           "sentence_translate": "На останній сторінці потрібен твій підпис.",
           "рівень": "B1",
-          "тема": "Документи"
+          "тема": "Документи",
+          "id": "builtin:7b32d98aa5c00ee541b4e853fa3c797a"
         },
         {
           "word": "social",
@@ -569,7 +636,8 @@
           "sentence": "The club organises social events for its members.",
           "sentence_translate": "Клуб організовує зустрічі для спілкування своїх учасників.",
           "рівень": "B1",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:acbc009a7a13f8c0bca5d22365224191"
         },
         {
           "word": "society",
@@ -577,7 +645,8 @@
           "sentence": "Education plays an important role in society.",
           "sentence_translate": "Освіта відіграє важливу роль у суспільстві.",
           "рівень": "B1",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:06827d8743efa56bee900c137047c3a8"
         },
         {
           "word": "steal",
@@ -585,7 +654,8 @@
           "sentence": "Someone tried to steal a bicycle outside the shop.",
           "sentence_translate": "Хтось намагався вкрасти велосипед біля магазину.",
           "рівень": "B1",
-          "тема": "Закон і порядок"
+          "тема": "Закон і порядок",
+          "id": "builtin:256a20937235671b33e6cf856f6ab399"
         },
         {
           "word": "thief",
@@ -593,7 +663,8 @@
           "sentence": "The thief stole a bicycle from outside the shop.",
           "sentence_translate": "Злодій украв велосипед біля магазину.",
           "рівень": "B1",
-          "тема": "Закон і порядок"
+          "тема": "Закон і порядок",
+          "id": "builtin:616bf4486c43e7e985419c04b150fdfa"
         },
         {
           "word": "unfair",
@@ -601,7 +672,8 @@
           "sentence": "It is unfair to blame one person for the whole problem.",
           "sentence_translate": "Несправедливо звинувачувати одну людину в усій проблемі.",
           "рівень": "B1",
-          "тема": "Справедливість"
+          "тема": "Справедливість",
+          "id": "builtin:2bfa42b133602c15be7c06373cac74db"
         },
         {
           "word": "vote",
@@ -609,7 +681,8 @@
           "sentence": "The members voted for a new club president.",
           "sentence_translate": "Учасники проголосували за нового президента клубу.",
           "рівень": "B1",
-          "тема": "Суспільство"
+          "тема": "Суспільство",
+          "id": "builtin:c4c9dd003c4ca58dce371d7f732e2362"
         },
         {
           "word": "written",
@@ -617,7 +690,8 @@
           "sentence": "You need written permission to use these photographs.",
           "sentence_translate": "Для використання цих фотографій потрібен письмовий дозвіл.",
           "рівень": "B1",
-          "тема": "Документи"
+          "тема": "Документи",
+          "id": "builtin:4dae4d9f1eaa1d7db237951533d8d82c"
         },
         {
           "word": "war",
@@ -625,7 +699,8 @@
           "sentence": "The museum explains how the war affected local families.",
           "sentence_translate": "Музей пояснює, як війна вплинула на місцеві родини.",
           "рівень": "B1",
-          "тема": "Історія"
+          "тема": "Історія",
+          "id": "builtin:a6956d78c641562eb197aea7c0cdc1a6"
         },
         {
           "word": "identify",
@@ -633,7 +708,8 @@
           "sentence": "The witness was able to identify the driver.",
           "sentence_translate": "Свідок зміг упізнати водія.",
           "рівень": "B1",
-          "тема": "Інформація"
+          "тема": "Інформація",
+          "id": "builtin:33b508a869e989f26ae46c87272f3f4e"
         },
         {
           "word": "inform",
@@ -641,7 +717,8 @@
           "sentence": "Please inform us if your travel plans change.",
           "sentence_translate": "Будь ласка, повідом нас, якщо твої плани подорожі зміняться.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:70dedb9fa051d354997c65c3d58e3470"
         },
         {
           "word": "belong",
@@ -649,7 +726,8 @@
           "sentence": "Does this notebook belong to you?",
           "sentence_translate": "Цей зошит належить тобі?",
           "рівень": "B1",
-          "тема": "Належність"
+          "тема": "Належність",
+          "id": "builtin:595f22b15eee9e0d622f955a7a9d38f0"
         },
         {
           "word": "own",
@@ -657,7 +735,8 @@
           "sentence": "She hopes to own a small café one day.",
           "sentence_translate": "Вона сподівається колись мати власне маленьке кафе.",
           "рівень": "B1",
-          "тема": "Належність"
+          "тема": "Належність",
+          "id": "builtin:985242271c623a7e717416f5052f05d4"
         },
         {
           "word": "owner",
@@ -665,7 +744,8 @@
           "sentence": "The owner of the guest-house welcomed us warmly.",
           "sentence_translate": "Власник гостьового будинку тепло нас привітав.",
           "рівень": "B1",
-          "тема": "Належність"
+          "тема": "Належність",
+          "id": "builtin:af28deb450ccea45e6bc1f802a1888e5"
         },
         {
           "word": "property",
@@ -673,7 +753,8 @@
           "sentence": "Please take care of your personal property during the trip.",
           "sentence_translate": "Будь ласка, бережи свої особисті речі під час поїздки.",
           "рівень": "B1",
-          "тема": "Належність"
+          "тема": "Належність",
+          "id": "builtin:d2bf25276032aeb207a3d6cdee6bb436"
         }
       ]
     }

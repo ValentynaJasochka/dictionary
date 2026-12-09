@@ -30,7 +30,8 @@ export const SelectField = styled.div`
   select {
     appearance: none; width: 100%; min-width: 0; min-height: 46px;
     border: 1px solid ${t.color.border}; border-radius: ${t.radius.md};
-    background: ${t.color.panel}; color: ${t.color.text}; font-size: 16px;
+    background: #F1EFE9; color: ${t.color.text}; font-size: 16px;
+    color-scheme: light;
     padding: 10px 32px 10px ${t.space.md}; text-overflow: ellipsis; cursor: pointer;
     &:hover:not(:disabled) { border-color: ${t.color.accent}; }
     &:disabled { opacity: 0.55; cursor: default; }

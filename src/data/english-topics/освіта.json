@@ -23,7 +23,8 @@
           "sentence": "We are learning the English alphabet.",
           "sentence_translate": "Ми вивчаємо англійський алфавіт.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:cf98d5d258d2f9b981796cbeb41e0d2e"
         },
         {
           "word": "answer",
@@ -31,7 +32,8 @@
           "sentence": "Please answer my question.",
           "sentence_translate": "Будь ласка, дай відповідь на моє запитання.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:35befbc6a596fad3bd93f8b1f525cb00"
         },
         {
           "word": "ask",
@@ -39,7 +41,8 @@
           "sentence": "Can I ask a question?",
           "sentence_translate": "Можна поставити запитання?",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:a47968acc1ae4c5962d9401f0606041d"
         },
         {
           "word": "board",
@@ -47,7 +50,8 @@
           "sentence": "The teacher writes on the board.",
           "sentence_translate": "Учитель пише на дошці.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:99cd1a9d9dec38132e1f53254949d48d"
         },
         {
           "word": "book",
@@ -55,7 +59,8 @@
           "sentence": "I read a book before bed.",
           "sentence_translate": "Я читаю книжку перед сном.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:8f62e5da93c82e87d1614852f30c198a"
         },
         {
           "word": "class",
@@ -63,7 +68,8 @@
           "sentence": "There are twenty children in my class.",
           "sentence_translate": "У моєму класі двадцять дітей.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:394f7f621e96334a1a597670699231a2"
         },
         {
           "word": "classmate",
@@ -71,7 +77,8 @@
           "sentence": "Alice is my classmate.",
           "sentence_translate": "Аліса — моя однокласниця.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:94421b29c0d155f2acc74fad20ac9634"
         },
         {
           "word": "classroom",
@@ -79,7 +86,8 @@
           "sentence": "Our classroom is big and bright.",
           "sentence_translate": "Наша класна кімната велика і світла.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:732b03686af5abda76e636a8423a75a2"
         },
         {
           "word": "complete",
@@ -87,7 +95,8 @@
           "sentence": "Complete the sentence with one word.",
           "sentence_translate": "Доповни речення одним словом.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:3aed1bce08a3774ff0849f6ac25ccbed"
         },
         {
           "word": "correct",
@@ -95,7 +104,8 @@
           "sentence": "Your answer is correct.",
           "sentence_translate": "Твоя відповідь правильна.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:6ca55166c45f6bd65c928c082b574e88"
         },
         {
           "word": "crayon",
@@ -103,7 +113,8 @@
           "sentence": "I draw a sun with a yellow crayon.",
           "sentence_translate": "Я малюю сонце жовтим восковим олівцем.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:8d730c1dd66e613281510e8c4c10165e"
         },
         {
           "word": "cross",
@@ -111,7 +122,8 @@
           "sentence": "Put a cross in the box.",
           "sentence_translate": "Постав хрестик у клітинці.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:034d6b52eb17709e59949ec14b5d9c06"
         },
         {
           "word": "desk",
@@ -119,7 +131,8 @@
           "sentence": "My book is on the desk.",
           "sentence_translate": "Моя книжка на парті.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:49aefa47643909c66bd88ed488627d0f"
         },
         {
           "word": "English",
@@ -127,7 +140,8 @@
           "sentence": "We learn English at school.",
           "sentence_translate": "Ми вивчаємо англійську мову в школі.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:65898bbbf005de59734747711e2558a4"
         },
         {
           "word": "eraser",
@@ -135,7 +149,8 @@
           "sentence": "Can I use your eraser?",
           "sentence_translate": "Можна скористатися твоєю гумкою?",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:69ec00346c4db3285ae83b34b0fc2b3e"
         },
         {
           "word": "example",
@@ -143,7 +158,8 @@
           "sentence": "Can you give me an example?",
           "sentence_translate": "Можеш навести мені приклад?",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:3b763a65c7cf621d725a24c5b496073c"
         },
         {
           "word": "learn",
@@ -151,7 +167,8 @@
           "sentence": "We learn new words every day.",
           "sentence_translate": "Ми вивчаємо нові слова щодня.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:fc1d2c285cb10788f0254f0a76724ab0"
         },
         {
           "word": "lesson",
@@ -159,7 +176,8 @@
           "sentence": "Our English lesson starts at nine.",
           "sentence_translate": "Наш урок англійської починається о дев’ятій.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:d5d982900b540c9d19803a9d75f6dacf"
         },
         {
           "word": "letter",
@@ -167,7 +185,8 @@
           "sentence": "The first letter of my name is A.",
           "sentence_translate": "Перша літера мого імені — A.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:ef4a697d7b5e22ddc53257bef91c4ada"
         },
         {
           "word": "page",
@@ -175,7 +194,8 @@
           "sentence": "Open your book at page ten.",
           "sentence_translate": "Відкрий книжку на десятій сторінці.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:46cc4465a43b03011599988412011a05"
         },
         {
           "word": "paper",
@@ -183,7 +203,8 @@
           "sentence": "I need a piece of paper.",
           "sentence_translate": "Мені потрібен аркуш паперу.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:abcb0f9e558f29e0c8084e05357d1769"
         },
         {
           "word": "pen",
@@ -191,7 +212,8 @@
           "sentence": "Please write your name with a pen.",
           "sentence_translate": "Будь ласка, напиши своє ім’я ручкою.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:ae96164277537b1c4e7a516c616c24b8"
         },
         {
           "word": "pencil",
@@ -199,7 +221,8 @@
           "sentence": "My pencil is in my bag.",
           "sentence_translate": "Мій олівець у сумці.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:481f76149b92e283f739264d8ab134c0"
         },
         {
           "word": "poster",
@@ -207,7 +230,8 @@
           "sentence": "There is a poster in our classroom.",
           "sentence_translate": "У нашій класній кімнаті є плакат.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:5a2696cc6f5c6012b3801c0709f95ff7"
         },
         {
           "word": "question",
@@ -215,7 +239,8 @@
           "sentence": "Can I ask a question?",
           "sentence_translate": "Можна поставити запитання?",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:72f27fa45a9161fac05255cbf5a696a9"
         },
         {
           "word": "read",
@@ -223,7 +248,8 @@
           "sentence": "I read a story every evening.",
           "sentence_translate": "Я читаю оповідання щовечора.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:4f11304c4185760858a8315de7c3bb8c"
         },
         {
           "word": "ruler",
@@ -231,7 +257,8 @@
           "sentence": "Use a ruler to draw a straight line.",
           "sentence_translate": "Скористайся лінійкою, щоб намалювати пряму лінію.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:3d7507770e27405d2f97034165c8f3b7"
         },
         {
           "word": "school",
@@ -239,7 +266,8 @@
           "sentence": "I walk to school with my friends.",
           "sentence_translate": "Я ходжу до школи пішки з друзями.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:4707226a78e223cc6e9f977c91139940"
         },
         {
           "word": "sentence",
@@ -247,7 +275,8 @@
           "sentence": "Write a sentence about your family.",
           "sentence_translate": "Напиши речення про свою родину.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:488eb6b9e16f9fa673f40ca840034b57"
         },
         {
           "word": "spell",
@@ -255,7 +284,8 @@
           "sentence": "Can you spell your name?",
           "sentence_translate": "Можеш назвати своє ім’я по літерах?",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:02993e009cbbffd68acbdb724000979a"
         },
         {
           "word": "teacher",
@@ -263,7 +293,8 @@
           "sentence": "Our teacher is very kind.",
           "sentence_translate": "Наша вчителька дуже добра.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:82b445c87878f23aa73fb9468c8ea965"
         },
         {
           "word": "tick",
@@ -271,7 +302,8 @@
           "sentence": "Put a tick next to the correct answer.",
           "sentence_translate": "Постав галочку біля правильної відповіді.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:e7a93091def99f8085acbab8b5126183"
         },
         {
           "word": "understand",
@@ -279,7 +311,8 @@
           "sentence": "I understand this question.",
           "sentence_translate": "Я розумію це запитання.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:a00bd7eb13260936ff3b2841abba4c24"
         },
         {
           "word": "word",
@@ -287,7 +320,8 @@
           "sentence": "Write one word in each box.",
           "sentence_translate": "Напиши по одному слову в кожній клітинці.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:a86224f66a7e0acce93187f446aac90a"
         },
         {
           "word": "write",
@@ -295,7 +329,8 @@
           "sentence": "Please write your name here.",
           "sentence_translate": "Будь ласка, напиши тут своє ім’я.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:9da54193b6c38110a634350b33a4e23a"
         },
         {
           "word": "break",
@@ -303,7 +338,8 @@
           "sentence": "We play outside during the break.",
           "sentence_translate": "Ми граємося надворі під час перерви.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:27ea9f06c4696a1718a55582b4e5a636"
         },
         {
           "word": "e-book",
@@ -311,7 +347,8 @@
           "sentence": "I read an e-book on my tablet.",
           "sentence_translate": "Я читаю електронну книжку на планшеті.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:bb4593faae3ad78a635994e497fb213c"
         },
         {
           "word": "homework",
@@ -319,7 +356,8 @@
           "sentence": "I do my homework after lunch.",
           "sentence_translate": "Я роблю домашнє завдання після обіду.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:9fcdf17eedd2f8e7529be824035d9a8f"
         },
         {
           "word": "library",
@@ -327,7 +365,8 @@
           "sentence": "I borrow books from the library.",
           "sentence_translate": "Я беру книжки в бібліотеці.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:9f7b9f19833578137eaad46f05d26d8b"
         },
         {
           "word": "mistake",
@@ -335,7 +374,8 @@
           "sentence": "There is a mistake in this sentence.",
           "sentence_translate": "У цьому реченні є помилка.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:1cd49c76be20e2c07f6cc2536712646d"
         },
         {
           "word": "practice",
@@ -343,7 +383,8 @@
           "sentence": "We have football practice on Tuesday.",
           "sentence_translate": "У вівторок у нас тренування з футболу.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:380981252447556c01c4160e4d089a62"
         },
         {
           "word": "practise",
@@ -351,7 +392,8 @@
           "sentence": "I practise the piano every day.",
           "sentence_translate": "Я щодня вправляюся в грі на піаніно.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:1cc4ef0ae707ec13c911f5e16c01d9f5"
         },
         {
           "word": "teach",
@@ -359,7 +401,8 @@
           "sentence": "My mum teaches English.",
           "sentence_translate": "Моя мама викладає англійську.",
           "рівень": "A1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:be31c11d1e4a2ac461843309bf559525"
         },
         {
           "word": "know",
@@ -367,7 +410,8 @@
           "sentence": "I know the answer.",
           "sentence_translate": "Я знаю відповідь.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:a4419367eac5a784336c8b21e0136c18"
         },
         {
           "word": "wrong",
@@ -375,7 +419,8 @@
           "sentence": "This answer is wrong.",
           "sentence_translate": "Ця відповідь неправильна.",
           "рівень": "A1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:554e480d181bd314c1c3f5fc5fbdf80f"
         },
         {
           "word": "mean",
@@ -383,7 +428,8 @@
           "sentence": "What does this word mean?",
           "sentence_translate": "Що означає це слово?",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:e17ab45ea88ded1911b11afec246fe09"
         }
       ]
     },
@@ -396,7 +442,8 @@
           "sentence": "My sister studies art at college.",
           "sentence_translate": "Моя сестра вивчає мистецтво в коледжі.",
           "рівень": "A2",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:2824e9d68410a61f4b82496dbf057550"
         },
         {
           "word": "dictionary",
@@ -404,7 +451,8 @@
           "sentence": "I use a dictionary to check new words.",
           "sentence_translate": "Я користуюся словником, щоб перевіряти нові слова.",
           "рівень": "A2",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:6156b3b2b689b2afaba081ec35d393da"
         },
         {
           "word": "find out",
@@ -412,7 +460,8 @@
           "sentence": "We need to find out when the museum opens.",
           "sentence_translate": "Нам потрібно дізнатися, коли відкривається музей.",
           "рівень": "A2",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:2dbe86f100650022081a83b20ec42090"
         },
         {
           "word": "geography",
@@ -420,7 +469,8 @@
           "sentence": "In geography, we learn about different countries.",
           "sentence_translate": "На географії ми вивчаємо різні країни.",
           "рівень": "A2",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:3e52df975452517632ee271a215cbdda"
         },
         {
           "word": "history",
@@ -428,7 +478,8 @@
           "sentence": "We learn about ancient castles in history.",
           "sentence_translate": "На історії ми дізнаємося про стародавні замки.",
           "рівень": "A2",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:7b61cdf7f2f144a980b9028de42e14b8"
         },
         {
           "word": "improve",
@@ -436,7 +487,8 @@
           "sentence": "I read every day to improve my English.",
           "sentence_translate": "Я читаю щодня, щоб покращити свою англійську.",
           "рівень": "A2",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:bc79b3c1c8b6c6c92cdfb3f1721647a9"
         },
         {
           "word": "language",
@@ -444,7 +496,8 @@
           "sentence": "What language do you speak at home?",
           "sentence_translate": "Якою мовою ти розмовляєш удома?",
           "рівень": "A2",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:1d79a95f7274f93039fdc75b90ea49d9"
         },
         {
           "word": "maths",
@@ -452,7 +505,8 @@
           "sentence": "Maths is my favourite subject at school.",
           "sentence_translate": "Математика — мій улюблений шкільний предмет.",
           "рівень": "A2",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:b6dd8569c43439a380b1d05c6cbfc8fc"
         },
         {
           "word": "project",
@@ -460,7 +514,8 @@
           "sentence": "Our class is working on a project about space.",
           "sentence_translate": "Наш клас працює над проєктом про космос.",
           "рівень": "A2",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:342f6d48ea1fef48d6402a67164ca34e"
         },
         {
           "word": "quiz",
@@ -468,7 +523,8 @@
           "sentence": "We had a quiz about animals at school.",
           "sentence_translate": "У школі в нас була вікторина про тварин.",
           "рівень": "A2",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:47047e2001e8c27519a935d2ca96a830"
         },
         {
           "word": "student",
@@ -476,7 +532,8 @@
           "sentence": "Every student needs a notebook for this lesson.",
           "sentence_translate": "Кожному учневі потрібен зошит для цього уроку.",
           "рівень": "A2",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:9115225ff61e756cd2a7e5c1ef4e42f6"
         },
         {
           "word": "study",
@@ -484,7 +541,8 @@
           "sentence": "I study English every day.",
           "sentence_translate": "Я вивчаю англійську щодня.",
           "рівень": "A2",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:4f82956e0bac1e46f21a5074fafdea21"
         },
         {
           "word": "subject",
@@ -492,7 +550,8 @@
           "sentence": "What is your favourite school subject?",
           "sentence_translate": "Який твій улюблений шкільний предмет?",
           "рівень": "A2",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:d432fb68ffed479deb5b47e69bdaeae8"
         },
         {
           "word": "university",
@@ -500,7 +559,8 @@
           "sentence": "My sister studies science at university.",
           "sentence_translate": "Моя сестра вивчає природничі науки в університеті.",
           "рівень": "A2",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:6d9597f7b1478eb08ba7102e134f834d"
         },
         {
           "word": "information",
@@ -508,7 +568,8 @@
           "sentence": "This website has information about animals.",
           "sentence_translate": "На цьому сайті є інформація про тварин.",
           "рівень": "A2",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:ab50aad79fb6bb511981338efc75ec23"
         },
         {
           "word": "prepare",
@@ -516,7 +577,8 @@
           "sentence": "We need to prepare for the school concert.",
           "sentence_translate": "Нам потрібно підготуватися до шкільного концерту.",
           "рівень": "A2",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:4d7da8a8ce03a45132ea9ad8b9129b09"
         },
         {
           "word": "use",
@@ -524,7 +586,8 @@
           "sentence": "I use a dictionary to check new words.",
           "sentence_translate": "Я користуюся словником, щоб перевіряти нові слова.",
           "рівень": "A2",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:4ba6b536dcbf2ff015a50673fdac1de7"
         },
         {
           "word": "explain",
@@ -532,7 +595,8 @@
           "sentence": "Can you explain the rules of this game?",
           "sentence_translate": "Можеш пояснити правила цієї гри?",
           "рівень": "A2",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:9a8122ebad494d2aad53f22e6c7b09d2"
         },
         {
           "word": "repeat",
@@ -540,7 +604,8 @@
           "sentence": "Could you repeat the question, please?",
           "sentence_translate": "Можеш повторити запитання, будь ласка?",
           "рівень": "A2",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:f3fe22a1f447440d268750ba484a572d"
         }
       ]
     },
@@ -553,7 +618,8 @@
           "sentence": "She received a diploma after completing the course.",
           "sentence_translate": "Вона отримала диплом після завершення курсу.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:9412422a159c332f8fd1835ace84c8d4"
         },
         {
           "word": "ability",
@@ -561,7 +627,8 @@
           "sentence": "Her ability to explain difficult ideas is impressive.",
           "sentence_translate": "Її вміння пояснювати складні ідеї вражає.",
           "рівень": "B1",
-          "тема": "Здібності"
+          "тема": "Здібності",
+          "id": "builtin:69b7912da05e0ccfa4396a56dc4e0d54"
         },
         {
           "word": "able",
@@ -569,7 +636,8 @@
           "sentence": "I will be able to help you tomorrow.",
           "sentence_translate": "Я зможу допомогти тобі завтра.",
           "рівень": "B1",
-          "тема": "Здібності"
+          "тема": "Здібності",
+          "id": "builtin:8177f321df7b37114fe3fff602929177"
         },
         {
           "word": "absent",
@@ -577,7 +645,8 @@
           "sentence": "Two students were absent from class yesterday.",
           "sentence_translate": "Учора двоє учнів були відсутні на уроці.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:85de5797c08da6c2a7aa43b7beaa8c4f"
         },
         {
           "word": "advanced",
@@ -585,7 +654,8 @@
           "sentence": "She joined an advanced English class.",
           "sentence_translate": "Вона записалася на заняття з англійської високого рівня.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:67dd702a585c0565e4048f851bf0499f"
         },
         {
           "word": "arithmetic",
@@ -593,7 +663,8 @@
           "sentence": "Children learn basic arithmetic at primary school.",
           "sentence_translate": "Діти вивчають основи арифметики в початковій школі.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:718597e6754acb389502f1c7a4e6a8c7"
         },
         {
           "word": "attend",
@@ -601,7 +672,8 @@
           "sentence": "All students must attend the meeting.",
           "sentence_translate": "Усі учні мають бути присутні на зборах.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:ff345956024d68c8bb5537bdf62cca3e"
         },
         {
           "word": "attention",
@@ -609,7 +681,8 @@
           "sentence": "Please pay attention to the safety instructions.",
           "sentence_translate": "Будь ласка, зверни увагу на інструкції з безпеки.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:82434f33cb78516095cb2e1b207642f7"
         },
         {
           "word": "basic",
@@ -617,7 +690,8 @@
           "sentence": "The course teaches basic computer skills.",
           "sentence_translate": "На курсі навчають базових комп’ютерних навичок.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:6fc83ea28c5a3a42288ba4f3e4db87a8"
         },
         {
           "word": "beginner",
@@ -625,7 +699,8 @@
           "sentence": "This swimming course is suitable for beginners.",
           "sentence_translate": "Цей курс плавання підходить для початківців.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:c1526940bba4b0460ff39e6264be03c1"
         },
         {
           "word": "blackboard",
@@ -633,7 +708,8 @@
           "sentence": "The teacher wrote the new words on the blackboard.",
           "sentence_translate": "Учитель написав нові слова крейдою на дошці.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:08f08cfb03a69f93766d221066210485"
         },
         {
           "word": "bold",
@@ -641,7 +717,8 @@
           "sentence": "The important words are printed in bold type.",
           "sentence_translate": "Важливі слова надруковано жирним шрифтом.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:7ea994fbb00bae6710a54c724b963bc4"
         },
         {
           "word": "calculator",
@@ -649,7 +726,8 @@
           "sentence": "You may use a calculator for this exercise.",
           "sentence_translate": "Для цієї вправи можна користуватися калькулятором.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:e6259f77caee6b3705c9bcfba34c6b39"
         },
         {
           "word": "candidate",
@@ -657,7 +735,8 @@
           "sentence": "Each candidate must bring identification to the exam.",
           "sentence_translate": "Кожен учасник іспиту має принести документ, що посвідчує особу.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:0f00da0610d83844d6236b722efdae50"
         },
         {
           "word": "certificate",
@@ -665,7 +744,8 @@
           "sentence": "She received a certificate after completing the course.",
           "sentence_translate": "Вона отримала сертифікат після завершення курсу.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:0264a2d15203c6b100ca7e0cbb7deba6"
         },
         {
           "word": "composition",
@@ -673,7 +753,8 @@
           "sentence": "We wrote a composition about our summer holidays.",
           "sentence_translate": "Ми написали твір про наші літні канікули.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:39cb4c51260560443739301ab9f110bc"
         },
         {
           "word": "concentrate",
@@ -681,7 +762,8 @@
           "sentence": "I cannot concentrate when the music is loud.",
           "sentence_translate": "Я не можу зосередитися, коли музика гучна.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:f1116393d02f740fab34abf19abea990"
         },
         {
           "word": "correction",
@@ -689,7 +771,8 @@
           "sentence": "The teacher made a correction to my sentence.",
           "sentence_translate": "Учитель виправив моє речення.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:f155bdbf64e34590e129eb364e2086b6"
         },
         {
           "word": "course",
@@ -697,7 +780,8 @@
           "sentence": "I am taking a course in photography.",
           "sentence_translate": "Я проходжу курс із фотографії.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:9b26b7a460c3e825dbf6d6fa09e54153"
         },
         {
           "word": "cross out",
@@ -705,7 +789,8 @@
           "sentence": "Cross out the wrong word and write the correct one.",
           "sentence_translate": "Закресли неправильне слово й напиши правильне.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:4d32cd86fa48f27c55aed6b06a7b30cc"
         },
         {
           "word": "curriculum",
@@ -713,7 +798,8 @@
           "sentence": "The school curriculum includes art and music.",
           "sentence_translate": "Шкільна навчальна програма включає образотворче мистецтво й музику.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:0787009b3cd14bbbbc1fef7fc969fd56"
         },
         {
           "word": "degree",
@@ -721,7 +807,8 @@
           "sentence": "She has a degree in biology.",
           "sentence_translate": "Вона має університетський диплом із біології.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:8994c5f8e93df1f158bc4b81b9460209"
         },
         {
           "word": "develop",
@@ -729,7 +816,8 @@
           "sentence": "This course will help you develop your communication skills.",
           "sentence_translate": "Цей курс допоможе тобі розвинути навички спілкування.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:a80802f1e5e30a6a45a48366f3cd8296"
         },
         {
           "word": "development",
@@ -737,7 +825,8 @@
           "sentence": "Regular reading supports a child’s language development.",
           "sentence_translate": "Регулярне читання сприяє мовленнєвому розвитку дитини.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:af6f15e6b020d5f53cf5b6679ed44d61"
         },
         {
           "word": "diagram",
@@ -745,7 +834,8 @@
           "sentence": "The diagram shows how the machine works.",
           "sentence_translate": "Схема показує, як працює апарат.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:79560599dfd1dc58f77d05d82871952c"
         },
         {
           "word": "economics",
@@ -753,7 +843,8 @@
           "sentence": "She is studying economics at university.",
           "sentence_translate": "Вона вивчає економіку в університеті.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:e31f09cd662e1f9c806f73f037e55a2e"
         },
         {
           "word": "education",
@@ -761,7 +852,8 @@
           "sentence": "Education can give people more opportunities.",
           "sentence_translate": "Освіта може дати людям більше можливостей.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:60ef25ccc2cfe9ff5890b27efa6d2581"
         },
         {
           "word": "elementary",
@@ -769,7 +861,8 @@
           "sentence": "This course is suitable for learners at an elementary level.",
           "sentence_translate": "Цей курс підходить для тих, хто має початковий рівень.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:7c2108f085559b13a7b5ce6221934386"
         },
         {
           "word": "essay",
@@ -777,7 +870,8 @@
           "sentence": "We have to write an essay about our future plans.",
           "sentence_translate": "Нам потрібно написати твір про наші майбутні плани.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:f08bd26f91971d68f0e3d01bc9f6f2d1"
         },
         {
           "word": "examination/exam",
@@ -785,7 +879,8 @@
           "sentence": "She passed her final exam with a high score.",
           "sentence_translate": "Вона склала випускний іспит із високим балом.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:4b3c3c724b975ca0d10d34b269714d72"
         },
         {
           "word": "examiner",
@@ -793,7 +888,8 @@
           "sentence": "The examiner asked me to describe a photograph.",
           "sentence_translate": "Екзаменатор попросив мене описати фотографію.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:5260fbaafd26d25a643d1042ea64faa3"
         },
         {
           "word": "exchange",
@@ -801,7 +897,8 @@
           "sentence": "Our school organised an exchange with a school in Spain.",
           "sentence_translate": "Наша школа організувала обмін зі школою в Іспанії.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:d1e4259e81961973bc521a53a80c75ba"
         },
         {
           "word": "experienced",
@@ -809,7 +906,8 @@
           "sentence": "An experienced guide led us through the forest.",
           "sentence_translate": "Досвідчений провідник вів нас через ліс.",
           "рівень": "B1",
-          "тема": "Здібності"
+          "тема": "Здібності",
+          "id": "builtin:ef3ca027af4ce46e860fe14729fe54fe"
         },
         {
           "word": "familiar (with)",
@@ -817,7 +915,8 @@
           "sentence": "Are you familiar with this computer program?",
           "sentence_translate": "Ти знайомий із цією комп’ютерною програмою?",
           "рівень": "B1",
-          "тема": "Знання"
+          "тема": "Знання",
+          "id": "builtin:a98a4f245b655b84959c329f28547eac"
         },
         {
           "word": "foreign",
@@ -825,7 +924,8 @@
           "sentence": "Learning a foreign language takes regular practice.",
           "sentence_translate": "Вивчення іноземної мови потребує регулярної практики.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:4c698eb5faf03291144fe2e3d5618f0f"
         },
         {
           "word": "gift",
@@ -833,7 +933,8 @@
           "sentence": "She has a gift for learning languages.",
           "sentence_translate": "Вона має хист до вивчення мов.",
           "рівень": "B1",
-          "тема": "Здібності"
+          "тема": "Здібності",
+          "id": "builtin:7e5a130edb389483dfe21c25c2dabd5e"
         },
         {
           "word": "grade",
@@ -841,7 +942,8 @@
           "sentence": "She received a high grade for her final project.",
           "sentence_translate": "Вона отримала високу оцінку за підсумковий проєкт.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:4c04f2d0933c79aa791dbb1e54a1c245"
         },
         {
           "word": "graduate",
@@ -849,7 +951,8 @@
           "sentence": "He graduated from university last summer.",
           "sentence_translate": "Минулого літа він закінчив університет.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:10be971fe33c8c71ea562c56c2c4bd83"
         },
         {
           "word": "graduation",
@@ -857,7 +960,8 @@
           "sentence": "Her family attended the graduation ceremony.",
           "sentence_translate": "Її родина була присутня на церемонії вручення дипломів.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:bd22fbdaa7fc7ff5bedc0536865f1f03"
         },
         {
           "word": "hand in",
@@ -865,7 +969,8 @@
           "sentence": "We must hand in our essays by Friday.",
           "sentence_translate": "Ми маємо здати есе до п’ятниці.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:6ada8d2bee1f4521704cb18f09b16a6d"
         },
         {
           "word": "handwriting",
@@ -873,7 +978,8 @@
           "sentence": "Her handwriting is neat and easy to read.",
           "sentence_translate": "Її почерк охайний і легко читається.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:8746351051587d69bcff6093faf7eaf1"
         },
         {
           "word": "in ink",
@@ -881,7 +987,8 @@
           "sentence": "Please write your answers in ink.",
           "sentence_translate": "Будь ласка, пиши відповіді ручкою.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:ad40afa16bb9fa3df61507e87a510249"
         },
         {
           "word": "in pencil",
@@ -889,7 +996,8 @@
           "sentence": "Write your first draft in pencil.",
           "sentence_translate": "Напиши першу чернетку олівцем.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:80f3d6d1e29cffcdf107a9ec8f0f69ca"
         },
         {
           "word": "intermediate",
@@ -897,7 +1005,8 @@
           "sentence": "This course is for learners at an intermediate level.",
           "sentence_translate": "Цей курс призначений для учнів середнього рівня.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:7897495b3af37b081ee97f86ad7783de"
         },
         {
           "word": "knowledge",
@@ -905,7 +1014,8 @@
           "sentence": "The job requires a good knowledge of English.",
           "sentence_translate": "Робота вимагає доброго знання англійської.",
           "рівень": "B1",
-          "тема": "Знання"
+          "тема": "Знання",
+          "id": "builtin:be0bc3f4ed57d1edc30161ebfd40321c"
         },
         {
           "word": "lecture",
@@ -913,7 +1023,8 @@
           "sentence": "The lecture on local history was very interesting.",
           "sentence_translate": "Лекція про місцеву історію була дуже цікавою.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:67f55ddbede6117cb7ee382cbead9921"
         },
         {
           "word": "level",
@@ -921,7 +1032,8 @@
           "sentence": "This course is suitable for students at an intermediate level.",
           "sentence_translate": "Цей курс підходить студентам середнього рівня.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:3eb6e2ae7b9e4731847cb3ae8afb0a25"
         },
         {
           "word": "look up",
@@ -929,7 +1041,8 @@
           "sentence": "You can look up the word in an online dictionary.",
           "sentence_translate": "Ти можеш знайти це слово в онлайн-словнику.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:8ea820086f464c021f5715b57dfed680"
         },
         {
           "word": "mark",
@@ -937,7 +1050,8 @@
           "sentence": "She received a high mark for her essay.",
           "sentence_translate": "Вона отримала високу оцінку за есе.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:14d5c6bdbe492b5092ce8996b4d99d49"
         },
         {
           "word": "meaning",
@@ -945,7 +1059,8 @@
           "sentence": "The meaning of this word depends on the context.",
           "sentence_translate": "Значення цього слова залежить від контексту.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:ca6146019ab81fdd8537d7d67a21dba3"
         },
         {
           "word": "method",
@@ -953,7 +1068,8 @@
           "sentence": "This method makes it easier to remember new words.",
           "sentence_translate": "Цей метод полегшує запам’ятовування нових слів.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:112fd53c0cb2ddbc2ca488114f5f1800"
         },
         {
           "word": "notebook",
@@ -961,7 +1077,8 @@
           "sentence": "I keep a notebook for new vocabulary.",
           "sentence_translate": "Я веду зошит для нової лексики.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:a2c4c7350e2bbe62db02ff053d681bba"
         },
         {
           "word": "pencil case",
@@ -969,7 +1086,8 @@
           "sentence": "Keep your pens and ruler in your pencil case.",
           "sentence_translate": "Тримай ручки й лінійку в пеналі.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:c1783ef78ff33c41c6a6183479cabdc0"
         },
         {
           "word": "primary school",
@@ -977,7 +1095,8 @@
           "sentence": "My nephew started primary school this year.",
           "sentence_translate": "Мій племінник пішов до початкової школи цього року.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:32730ba8b6d48772b689a5fc5ceda41d"
         },
         {
           "word": "pronounce",
@@ -985,7 +1104,8 @@
           "sentence": "Could you show me how to pronounce this word?",
           "sentence_translate": "Можеш показати мені, як вимовляти це слово?",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:885808d11e98bd6871d715f0cf340df1"
         },
         {
           "word": "pronunciation",
@@ -993,7 +1113,8 @@
           "sentence": "Listening to podcasts can improve your pronunciation.",
           "sentence_translate": "Слухання подкастів може покращити твою вимову.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:fe74e6d36d33c0f85a627a06bbf6de1b"
         },
         {
           "word": "pupil",
@@ -1001,7 +1122,8 @@
           "sentence": "Every pupil received a certificate at the end of the course.",
           "sentence_translate": "Кожен учень отримав сертифікат наприкінці курсу.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:097cdb3f548a0550695c49810d15ce4d"
         },
         {
           "word": "qualified",
@@ -1009,7 +1131,8 @@
           "sentence": "Only a qualified mechanic should repair the brakes.",
           "sentence_translate": "Ремонтувати гальма має лише кваліфікований механік.",
           "рівень": "B1",
-          "тема": "Здібності"
+          "тема": "Здібності",
+          "id": "builtin:1760e159c6df06b847dfbcc4b515da70"
         },
         {
           "word": "reading",
@@ -1017,7 +1140,8 @@
           "sentence": "Reading in English helps me learn new vocabulary.",
           "sentence_translate": "Читання англійською допомагає мені вивчати нову лексику.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:ea47431e7e888746aeb138b079ab1df8"
         },
         {
           "word": "revise",
@@ -1025,7 +1149,8 @@
           "sentence": "I need to revise for my history exam.",
           "sentence_translate": "Мені потрібно повторити матеріал до іспиту з історії.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:2491dccff5f82e4646fe0e18ac2d93ca"
         },
         {
           "word": "revision",
@@ -1033,7 +1158,8 @@
           "sentence": "Regular revision helps me remember new vocabulary.",
           "sentence_translate": "Регулярне повторення допомагає мені запам’ятовувати нову лексику.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:3ff13a824bb73d600ae02748cb949d39"
         },
         {
           "word": "schoolchild",
@@ -1041,7 +1167,8 @@
           "sentence": "Every schoolchild received a free museum ticket.",
           "sentence_translate": "Кожен школяр отримав безкоштовний квиток до музею.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:2e18c2378b71c94194b47f5bd9ddae96"
         },
         {
           "word": "secondary",
@@ -1049,7 +1176,8 @@
           "sentence": "She teaches science at a secondary school.",
           "sentence_translate": "Вона викладає природничі науки в середній школі.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:e99f2c8b2e9091cd12974117148f5d64"
         },
         {
           "word": "session",
@@ -1057,7 +1185,8 @@
           "sentence": "Each training session lasts ninety minutes.",
           "sentence_translate": "Кожне тренувальне заняття триває дев’яносто хвилин.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:e2145e4f83881eab87ca8a552c6b8302"
         },
         {
           "word": "sign up",
@@ -1065,7 +1194,8 @@
           "sentence": "I signed up for an evening photography course.",
           "sentence_translate": "Я записався на вечірній курс фотографії.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:4ecd9c50014f61c56b2e114678eacd55"
         },
         {
           "word": "skill",
@@ -1073,7 +1203,8 @@
           "sentence": "This course will help you develop practical skills.",
           "sentence_translate": "Цей курс допоможе тобі розвинути практичні навички.",
           "рівень": "B1",
-          "тема": "Здібності"
+          "тема": "Здібності",
+          "id": "builtin:1af1d01b910f2d3b581664b2849f5ba8"
         },
         {
           "word": "spelling",
@@ -1081,7 +1212,8 @@
           "sentence": "Check the spelling before you send the email.",
           "sentence_translate": "Перевір правопис, перш ніж надсилати електронного листа.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:01b1a346b8cd36158c19057a3de9b7ff"
         },
         {
           "word": "studies",
@@ -1089,7 +1221,8 @@
           "sentence": "She plans to continue her studies abroad.",
           "sentence_translate": "Вона планує продовжити навчання за кордоном.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:77f387a6442545e21c0ef86fc8f3951d"
         },
         {
           "word": "talent",
@@ -1097,7 +1230,8 @@
           "sentence": "He has a natural talent for languages.",
           "sentence_translate": "Він має природний талант до мов.",
           "рівень": "B1",
-          "тема": "Здібності"
+          "тема": "Здібності",
+          "id": "builtin:02fa557739939e7dc1cf596dd6decb69"
         },
         {
           "word": "teaching",
@@ -1105,7 +1239,8 @@
           "sentence": "Teaching requires patience and good communication skills.",
           "sentence_translate": "Викладання потребує терпіння й добрих навичок спілкування.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:470cd44f8f94d649fe352a7088bd080b"
         },
         {
           "word": "technique",
@@ -1113,7 +1248,8 @@
           "sentence": "The instructor showed us a better swimming technique.",
           "sentence_translate": "Інструктор показав нам кращу техніку плавання.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:a640ccff41ef774ffaac577ddd7b935f"
         },
         {
           "word": "term",
@@ -1121,7 +1257,8 @@
           "sentence": "The new term begins in September.",
           "sentence_translate": "Новий навчальний період починається у вересні.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:5313045f9f1f2d051b9bf7cd528e2c7f"
         },
         {
           "word": "test",
@@ -1129,7 +1266,8 @@
           "sentence": "The mechanic tested the brakes before returning the car.",
           "sentence_translate": "Механік перевірив гальма перед поверненням машини.",
           "рівень": "B1",
-          "тема": "Перевірка"
+          "тема": "Перевірка",
+          "id": "builtin:742ddea02ffe75b9b15185faf9f97669"
         },
         {
           "word": "textbook",
@@ -1137,7 +1275,8 @@
           "sentence": "The textbook includes exercises for every chapter.",
           "sentence_translate": "Підручник містить вправи до кожного розділу.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:74b290ee8699676f699634c2fdc77c55"
         },
         {
           "word": "topic",
@@ -1145,7 +1284,8 @@
           "sentence": "Choose a topic for your final presentation.",
           "sentence_translate": "Вибери тему для підсумкової презентації.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:1280083bc9c48d173c181a23a491e764"
         },
         {
           "word": "train",
@@ -1153,7 +1293,8 @@
           "sentence": "The company trains new employees before they start work.",
           "sentence_translate": "Компанія навчає нових працівників перед початком роботи.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:bf9f05e938a22717ffc85facdfe257ad"
         },
         {
           "word": "translate",
@@ -1161,7 +1302,8 @@
           "sentence": "Could you translate this message into English?",
           "sentence_translate": "Можеш перекласти це повідомлення англійською?",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:3a3e0a074ab9ba175f18f35b437f3ca8"
         },
         {
           "word": "translation",
@@ -1169,7 +1311,8 @@
           "sentence": "The guidebook includes a translation of the old inscription.",
           "sentence_translate": "Путівник містить переклад старого напису.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:d1cb0d85058cbab2d402b08216424cd4"
         },
         {
           "word": "underline",
@@ -1177,7 +1320,8 @@
           "sentence": "Underline the words you do not understand.",
           "sentence_translate": "Підкресли слова, яких не розумієш.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:6d7e4a21a14d7d541237b85da5d2298c"
         },
         {
           "word": "unit",
@@ -1185,7 +1329,8 @@
           "sentence": "Each unit in the textbook includes speaking practice.",
           "sentence_translate": "Кожен розділ підручника включає практику усного мовлення.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:a0fd3f52edcc1b88134dcd745fab7179"
         },
         {
           "word": "unknown",
@@ -1193,7 +1338,8 @@
           "sentence": "The cause of the problem is still unknown.",
           "sentence_translate": "Причина проблеми досі невідома.",
           "рівень": "B1",
-          "тема": "Знання"
+          "тема": "Знання",
+          "id": "builtin:5caae2477bdb817fdd535e6b25362a87"
         },
         {
           "word": "vocabulary",
@@ -1201,7 +1347,8 @@
           "sentence": "Reading regularly helps you build your vocabulary.",
           "sentence_translate": "Регулярне читання допомагає розширювати словниковий запас.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:0f12cd7abb8335100ec7f67bf86b8fdb"
         },
         {
           "word": "write down",
@@ -1209,7 +1356,8 @@
           "sentence": "I wrote down the address so I would not forget it.",
           "sentence_translate": "Я записав адресу, щоб не забути її.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:aeb52995e2487dbb0f4367644a59bfe0"
         },
         {
           "word": "writing",
@@ -1217,7 +1365,8 @@
           "sentence": "The course helped me improve my writing.",
           "sentence_translate": "Курс допоміг мені покращити навички письма.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:487260db5650c42b685ec03107503326"
         },
         {
           "word": "comma",
@@ -1225,7 +1374,8 @@
           "sentence": "Put a comma between the items in the list.",
           "sentence_translate": "Постав кому між елементами списку.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:e3d772786e5ec8c8eddc7eb75402c771"
         },
         {
           "word": "consonant",
@@ -1233,7 +1383,8 @@
           "sentence": "The word cat begins with a consonant.",
           "sentence_translate": "Слово cat починається з приголосного звука.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:0bee043a5073c12c0d42ada8deab1f34"
         },
         {
           "word": "full stop",
@@ -1241,7 +1392,8 @@
           "sentence": "Remember to put a full stop at the end of the sentence.",
           "sentence_translate": "Не забудь поставити крапку в кінці речення.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:174994f3b9e9f011766ac3791707d015"
         },
         {
           "word": "grammar",
@@ -1249,7 +1401,8 @@
           "sentence": "We reviewed the grammar before practising conversation.",
           "sentence_translate": "Ми повторили граматику перед практикою розмовного мовлення.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:e0d58f6f2332b2775dd3dc310cca8312"
         },
         {
           "word": "paragraph",
@@ -1257,7 +1410,8 @@
           "sentence": "The first paragraph introduces the main topic.",
           "sentence_translate": "Перший абзац представляє головну тему.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:6fa4a9f28d3c36158be95b9fd6b50f72"
         },
         {
           "word": "phrase",
@@ -1265,7 +1419,8 @@
           "sentence": "This phrase is useful when asking for directions.",
           "sentence_translate": "Ця фраза корисна, коли запитуєш дорогу.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:af27e4c4caaf2218d4c20b41f4fd2a4a"
         },
         {
           "word": "tense",
@@ -1273,7 +1428,8 @@
           "sentence": "Which tense should I use to describe a past event?",
           "sentence_translate": "Який граматичний час слід використати для опису минулої події?",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:779b35b4a33a514f3daa28d1b4cdf833"
         },
         {
           "word": "vowel",
@@ -1281,7 +1437,8 @@
           "sentence": "The word apple begins with a vowel.",
           "sentence_translate": "Слово apple починається з голосного звука.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:dce340bd54a0b894ce7dadd33b817475"
         },
         {
           "word": "capital letter",
@@ -1289,7 +1446,8 @@
           "sentence": "Write your name in capital letters.",
           "sentence_translate": "Напиши своє ім’я великими літерами.",
           "рівень": "B1",
-          "тема": "Навчання"
+          "тема": "Навчання",
+          "id": "builtin:e75b8b06a773224bd185cf3f3b726709"
         },
         {
           "word": "carry out",
@@ -1297,7 +1455,8 @@
           "sentence": "The students carried out an experiment in science class.",
           "sentence_translate": "Учні провели дослід на уроці природничих наук.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:64623a8b85d5b61ac68682568c8e8c83"
         },
         {
           "word": "check",
@@ -1305,7 +1464,8 @@
           "sentence": "Please check your answers before you hand in the test.",
           "sentence_translate": "Будь ласка, перевір відповіді, перш ніж здати тест.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:4e654b49a4706b1101ddb9eb81e46be5"
         },
         {
           "word": "hand out",
@@ -1313,7 +1473,8 @@
           "sentence": "The teacher handed out the exam papers.",
           "sentence_translate": "Учитель роздав екзаменаційні аркуші.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:be299f546b61e6dada6fa302189037e3"
         },
         {
           "word": "put down",
@@ -1321,7 +1482,8 @@
           "sentence": "Please put down your name and telephone number.",
           "sentence_translate": "Будь ласка, запиши своє ім’я й номер телефону.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:6abfee52f41d06fc9ab386a51e3f4479"
         },
         {
           "word": "return",
@@ -1329,7 +1491,8 @@
           "sentence": "Please return the books to the library by Friday.",
           "sentence_translate": "Будь ласка, поверни книжки до бібліотеки до п’ятниці.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:3ebfeaf0f63fe498d7ffa1dab671eb3e"
         },
         {
           "word": "bell",
@@ -1337,7 +1500,8 @@
           "sentence": "The bell rang at the end of the lesson.",
           "sentence_translate": "Наприкінці уроку пролунав дзвоник.",
           "рівень": "B1",
-          "тема": "Звуки"
+          "тема": "Звуки",
+          "id": "builtin:32987b2e5ada97026ac1872b3e467708"
         },
         {
           "word": "incorrect",
@@ -1345,7 +1509,8 @@
           "sentence": "The address on the envelope was incorrect.",
           "sentence_translate": "Адреса на конверті була неправильною.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:bdda972917f350d8ac0377940d9fd821"
         },
         {
           "word": "neat",
@@ -1353,7 +1518,8 @@
           "sentence": "Her handwriting is neat and easy to read.",
           "sentence_translate": "Її почерк охайний і легко читається.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:396d44d17446e932f7ae19e796c360fd"
         },
         {
           "word": "challenging",
@@ -1361,7 +1527,8 @@
           "sentence": "The course is challenging, but I am learning a lot.",
           "sentence_translate": "Курс складний, але я багато чого вчуся.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:2afb10285339e3e338f51444d61d4392"
         },
         {
           "word": "individual",
@@ -1369,7 +1536,8 @@
           "sentence": "Each student receives individual feedback on their work.",
           "sentence_translate": "Кожен учень отримує індивідуальний відгук про свою роботу.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:6bad90c33e94692252ec5ffbbf6afb3c"
         },
         {
           "word": "accent",
@@ -1377,7 +1545,8 @@
           "sentence": "She speaks English with a French accent.",
           "sentence_translate": "Вона розмовляє англійською з французьким акцентом.",
           "рівень": "B1",
-          "тема": "Мова і спілкування"
+          "тема": "Мова і спілкування",
+          "id": "builtin:4320e8641fedc96d9df0f41177ab13c7"
         },
         {
           "word": "aloud",
@@ -1385,7 +1554,8 @@
           "sentence": "The teacher asked me to read the paragraph aloud.",
           "sentence_translate": "Учитель попросив мене прочитати абзац уголос.",
           "рівень": "B1",
-          "тема": "Мова і спілкування"
+          "тема": "Мова і спілкування",
+          "id": "builtin:2993c065335d784b69e4799e3e9b9123"
         },
         {
           "word": "clearly",
@@ -1393,7 +1563,8 @@
           "sentence": "Please speak clearly so everyone can hear you.",
           "sentence_translate": "Будь ласка, говори чітко, щоб усі могли тебе почути.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:e28590906b37e0ba42810751e94955e4"
         },
         {
           "word": "describe",
@@ -1401,7 +1572,8 @@
           "sentence": "Can you describe the person you saw?",
           "sentence_translate": "Можеш описати людину, яку бачив?",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:6217e59c3ba91a4961ef00c5a6da1ea8"
         },
         {
           "word": "description",
@@ -1409,7 +1581,8 @@
           "sentence": "The website includes a detailed description of the course.",
           "sentence_translate": "Сайт містить докладний опис курсу.",
           "рівень": "B1",
-          "тема": "Інформація"
+          "тема": "Інформація",
+          "id": "builtin:538488490b8080ff9abfb453cabe9321"
         },
         {
           "word": "detail",
@@ -1417,7 +1590,8 @@
           "sentence": "Please explain the plan in more detail.",
           "sentence_translate": "Будь ласка, поясни план докладніше.",
           "рівень": "B1",
-          "тема": "Інформація"
+          "тема": "Інформація",
+          "id": "builtin:c86150cda553d554b406a51589bcb10f"
         },
         {
           "word": "explanation",
@@ -1425,7 +1599,8 @@
           "sentence": "Thank you for your clear explanation of the rules.",
           "sentence_translate": "Дякую за зрозуміле пояснення правил.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:e7c4393455ce479699c9ab4bb04c3bba"
         },
         {
           "word": "fact",
@@ -1433,7 +1608,8 @@
           "sentence": "Check the facts before you share the article.",
           "sentence_translate": "Перевір факти, перш ніж ділитися статтею.",
           "рівень": "B1",
-          "тема": "Інформація"
+          "тема": "Інформація",
+          "id": "builtin:849973fee356e21078321250b0c681a9"
         },
         {
           "word": "instance",
@@ -1441,7 +1617,8 @@
           "sentence": "Some sports, for instance swimming, are suitable for all ages.",
           "sentence_translate": "Деякі види спорту, наприклад плавання, підходять для будь-якого віку.",
           "рівень": "B1",
-          "тема": "Мова і спілкування"
+          "тема": "Мова і спілкування",
+          "id": "builtin:b68be934a7277e9f8930e8d3fae369cc"
         },
         {
           "word": "instructions",
@@ -1449,7 +1626,8 @@
           "sentence": "Read the instructions carefully before assembling the furniture.",
           "sentence_translate": "Уважно прочитай інструкції, перш ніж збирати меблі.",
           "рівень": "B1",
-          "тема": "Інформація"
+          "тема": "Інформація",
+          "id": "builtin:be8a8a8fb5b0c7bf5da0e637bcbbdbdc"
         },
         {
           "word": "introduction",
@@ -1457,7 +1635,8 @@
           "sentence": "The book begins with a short introduction to local history.",
           "sentence_translate": "Книжка починається з короткого вступу до місцевої історії.",
           "рівень": "B1",
-          "тема": "Інформація"
+          "тема": "Інформація",
+          "id": "builtin:46b0d28d71c58d6ad8f9a6cac86d51fa"
         },
         {
           "word": "note",
@@ -1465,7 +1644,8 @@
           "sentence": "Please note that the opening hours have changed.",
           "sentence_translate": "Будь ласка, зверни увагу, що години роботи змінилися.",
           "рівень": "B1",
-          "тема": "Інформація"
+          "тема": "Інформація",
+          "id": "builtin:4b684e880ad0315a7e7c7833b913d0d9"
         },
         {
           "word": "noticeboard",
@@ -1473,7 +1653,8 @@
           "sentence": "The exam results are on the noticeboard.",
           "sentence_translate": "Результати іспиту розміщені на дошці оголошень.",
           "рівень": "B1",
-          "тема": "Інформація"
+          "тема": "Інформація",
+          "id": "builtin:0d21ac72dd019acc295bd6359a7ca6b4"
         },
         {
           "word": "present a project",
@@ -1481,7 +1662,8 @@
           "sentence": "Each group will present its project on Friday.",
           "sentence_translate": "Кожна група представить свій проєкт у п’ятницю.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:024f8b10a0d2065d2baa954b7a7a858f"
         },
         {
           "word": "presentation",
@@ -1489,7 +1671,8 @@
           "sentence": "She gave a presentation about renewable energy.",
           "sentence_translate": "Вона виступила з презентацією про відновлювану енергію.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:5527ba4676d53c6dd18a978674cc027d"
         },
         {
           "word": "questionnaire",
@@ -1497,7 +1680,8 @@
           "sentence": "Please complete this questionnaire about your experience.",
           "sentence_translate": "Будь ласка, заповни цю анкету про свої враження.",
           "рівень": "B1",
-          "тема": "Інформація"
+          "тема": "Інформація",
+          "id": "builtin:7a31a9e96b725616251b96bb37b42789"
         },
         {
           "word": "report",
@@ -1505,7 +1689,8 @@
           "sentence": "She wrote a report about the results of the survey.",
           "sentence_translate": "Вона написала звіт про результати опитування.",
           "рівень": "B1",
-          "тема": "Інформація"
+          "тема": "Інформація",
+          "id": "builtin:5c07a79402a2d38b093bb20eb86475ec"
         },
         {
           "word": "presentation slide",
@@ -1513,7 +1698,8 @@
           "sentence": "The presenter showed a slide with the main results.",
           "sentence_translate": "Доповідач показав слайд із головними результатами.",
           "рівень": "B1",
-          "тема": "Інформація"
+          "тема": "Інформація",
+          "id": "builtin:202085bf946d74c1bb92b8b05f026da9"
         },
         {
           "word": "speaker",
@@ -1521,7 +1707,8 @@
           "sentence": "The speaker answered questions after the presentation.",
           "sentence_translate": "Доповідач відповідав на запитання після презентації.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:0d8d2235a60cfb9ff85f81cbc3e46952"
         },
         {
           "word": "speech",
@@ -1529,7 +1716,8 @@
           "sentence": "She gave a short speech at the graduation ceremony.",
           "sentence_translate": "Вона виголосила коротку промову на церемонії вручення дипломів.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:b6d56d72801ed2a57b4eb4b075b4d36f"
         },
         {
           "word": "data table",
@@ -1537,7 +1725,8 @@
           "sentence": "The table shows the results of the survey.",
           "sentence_translate": "У таблиці наведено результати опитування.",
           "рівень": "B1",
-          "тема": "Інформація"
+          "тема": "Інформація",
+          "id": "builtin:aa968e7fe5330ae63a501003596fb022"
         },
         {
           "word": "tip",
@@ -1545,7 +1734,8 @@
           "sentence": "The teacher gave us a useful tip for remembering new words.",
           "sentence_translate": "Учитель дав нам корисну пораду для запам’ятовування нових слів.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:afb5f86d4beff525f585d09c383507b4"
         },
         {
           "word": "brief",
@@ -1553,7 +1743,8 @@
           "sentence": "The teacher gave us a brief explanation of the task.",
           "sentence_translate": "Учитель дав нам стисле пояснення завдання.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:c31386ad8928a53965789924bfc917c4"
         },
         {
           "word": "false",
@@ -1561,7 +1752,8 @@
           "sentence": "Some of the information in the report was false.",
           "sentence_translate": "Частина інформації у звіті була неправдивою.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:550ec3a0b1714002da7782a5a5c9c2b5"
         },
         {
           "word": "true",
@@ -1569,7 +1761,8 @@
           "sentence": "The film is based on a true story.",
           "sentence_translate": "Фільм заснований на правдивій історії.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:ba4fb0de98817f307065eee172413a54"
         },
         {
           "word": "in order",
@@ -1577,7 +1770,8 @@
           "sentence": "Put the names in order from A to Z.",
           "sentence_translate": "Розташуй імена в алфавітному порядку від A до Z.",
           "рівень": "B1",
-          "тема": "Порядок і послідовність"
+          "тема": "Порядок і послідовність",
+          "id": "builtin:a866c6514eaf1420048d58df024afbdd"
         },
         {
           "word": "further",
@@ -1585,7 +1779,8 @@
           "sentence": "Please contact the office for further information.",
           "sentence_translate": "Будь ласка, звернися до офісу по додаткову інформацію.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:7e86290340be6fb3424a3bddf3959f18"
         }
       ]
     }

@@ -17,7 +17,8 @@
           "sentence": "We play badminton on Sundays.",
           "sentence_translate": "Ми граємо в бадмінтон щонеділі.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:68d2e4dfa943881824b1e9e3efb8885d"
         },
         {
           "word": "ball",
@@ -25,7 +26,8 @@
           "sentence": "Kick the ball to me.",
           "sentence_translate": "Удар ногою по м’ячу в мій бік.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:4a2ec73e8609e1360f5efd3b6d1d90ac"
         },
         {
           "word": "baseball",
@@ -33,7 +35,8 @@
           "sentence": "They play baseball after school.",
           "sentence_translate": "Вони грають у бейсбол після школи.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:a774891b62dd275fb37a3fdcfb45e670"
         },
         {
           "word": "basketball",
@@ -41,7 +44,8 @@
           "sentence": "I like playing basketball.",
           "sentence_translate": "Мені подобається грати в баскетбол.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:8f6213a32f21eb6299ced7a6d95e43f4"
         },
         {
           "word": "baseball bat",
@@ -49,7 +53,8 @@
           "sentence": "This baseball bat is new.",
           "sentence_translate": "Ця бейсбольна бита нова.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:2015531e91da6d1106f20367c6bd559d"
         },
         {
           "word": "bounce",
@@ -57,7 +62,8 @@
           "sentence": "I can bounce the ball.",
           "sentence_translate": "Я вмію відбивати м’яч від підлоги.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:fd4eb2695f4ce7da24d1c78c4bdb453e"
         },
         {
           "word": "catch a ball",
@@ -65,7 +71,8 @@
           "sentence": "Can you catch the ball?",
           "sentence_translate": "Ти можеш зловити м’яч?",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:1e2dc4800c783820edc17b6433b0f907"
         },
         {
           "word": "football",
@@ -73,7 +80,8 @@
           "sentence": "We play football in the park.",
           "sentence_translate": "Ми граємо у футбол у парку.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:09430cc8dd53eddeb22b6d8ec66a63da"
         },
         {
           "word": "hit",
@@ -81,7 +89,8 @@
           "sentence": "Hit the ball with the bat.",
           "sentence_translate": "Вдар по м’ячу битою.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:518ed310b26416400b9e7f7823a8803f"
         },
         {
           "word": "hockey",
@@ -89,7 +98,8 @@
           "sentence": "My brother plays hockey.",
           "sentence_translate": "Мій брат грає в хокей.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:c8226e878feccb2a1b2cb620173b72b3"
         },
         {
           "word": "kick",
@@ -97,7 +107,8 @@
           "sentence": "Kick the ball to your friend.",
           "sentence_translate": "Передай м’яч другові ударом ноги.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:420fbaba5693db66ee110e3ce3cb14f9"
         },
         {
           "word": "skateboard",
@@ -105,7 +116,8 @@
           "sentence": "My skateboard is under the bed.",
           "sentence_translate": "Мій скейтборд під ліжком.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:74cb8122e847cae6cb659fb1d10f9473"
         },
         {
           "word": "skateboarding",
@@ -113,7 +125,8 @@
           "sentence": "I like skateboarding with my friends.",
           "sentence_translate": "Мені подобається кататися на скейтборді з друзями.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:6c1613a512e9b35f272f0c710879e833"
         },
         {
           "word": "soccer",
@@ -121,7 +134,8 @@
           "sentence": "We play soccer after school.",
           "sentence_translate": "Ми граємо у футбол після школи.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:8027015a00adce7a5c12e72d30fa6343"
         },
         {
           "word": "sport",
@@ -129,7 +143,8 @@
           "sentence": "What is your favourite sport?",
           "sentence_translate": "Який твій улюблений вид спорту?",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:1987b31f63b8208ef1ae0c931a16e914"
         },
         {
           "word": "swim",
@@ -137,7 +152,8 @@
           "sentence": "I can swim in the pool.",
           "sentence_translate": "Я вмію плавати в басейні.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:456a63ad365a890a256181362dcfa764"
         },
         {
           "word": "table tennis",
@@ -145,7 +161,8 @@
           "sentence": "We play table tennis after school.",
           "sentence_translate": "Ми граємо в настільний теніс після школи.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:e7c0060c4dff679942e3f4cdc0f4e924"
         },
         {
           "word": "tennis",
@@ -153,7 +170,8 @@
           "sentence": "My sister plays tennis on Saturdays.",
           "sentence_translate": "Моя сестра грає в теніс щосуботи.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:a62265687e5803c69790249b087e2f3a"
         },
         {
           "word": "tennis racket",
@@ -161,7 +179,8 @@
           "sentence": "This tennis racket is new.",
           "sentence_translate": "Ця тенісна ракетка нова.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:06d6a7674d01edaf8ccf97e89a6cf151"
         },
         {
           "word": "goal",
@@ -169,7 +188,8 @@
           "sentence": "Our team scores a goal.",
           "sentence_translate": "Наша команда забиває гол.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:5cdffc0d59d3f6541a541066d07e3176"
         },
         {
           "word": "ice skates",
@@ -177,7 +197,8 @@
           "sentence": "My ice skates are in my bag.",
           "sentence_translate": "Мої ковзани в сумці.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:67ae5328ba9ef6f6dfe17986af3eac65"
         },
         {
           "word": "ice skating",
@@ -185,7 +206,8 @@
           "sentence": "I like ice skating in winter.",
           "sentence_translate": "Мені подобається кататися на ковзанах узимку.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:2dff6752e2dbd63292820a3b6bb34d8e"
         },
         {
           "word": "net",
@@ -193,7 +215,8 @@
           "sentence": "The ball goes over the net.",
           "sentence_translate": "М’яч перелітає через сітку.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:ead50a6bfe8ffeb8b04033bb5d949b9c"
         },
         {
           "word": "player",
@@ -201,7 +224,8 @@
           "sentence": "My brother is a good tennis player.",
           "sentence_translate": "Мій брат — хороший тенісист.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:b1add5714e2553749e215f432cca246a"
         },
         {
           "word": "swimming pool",
@@ -209,7 +233,8 @@
           "sentence": "We swim in the pool after school.",
           "sentence_translate": "Ми плаваємо в басейні після школи.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:7b21c23fb7c3b0f25caf623f035ce16a"
         },
         {
           "word": "roller skates",
@@ -217,7 +242,8 @@
           "sentence": "My roller skates are blue.",
           "sentence_translate": "Мої роликові ковзани сині.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:adfb9a6dad52154cb4eac4a9ea4a1944"
         },
         {
           "word": "roller skating",
@@ -225,7 +251,8 @@
           "sentence": "We go roller skating in the park.",
           "sentence_translate": "Ми катаємося на роликових ковзанах у парку.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:f213589b3a3b7f0e20a1fe44598fac3c"
         },
         {
           "word": "score",
@@ -233,7 +260,8 @@
           "sentence": "Our team can score another goal.",
           "sentence_translate": "Наша команда може забити ще один гол.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:1584869c036f88a6302c7052977a7125"
         },
         {
           "word": "skate",
@@ -241,7 +269,8 @@
           "sentence": "I can skate on the ice.",
           "sentence_translate": "Я вмію кататися на ковзанах по льоду.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:fa26992f615a958e9c887379ac42465b"
         },
         {
           "word": "skip",
@@ -249,7 +278,8 @@
           "sentence": "We skip with a rope in the playground.",
           "sentence_translate": "Ми стрибаємо через скакалку на ігровому майданчику.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:97836a08a79cd2873e79a6c26fe36a61"
         },
         {
           "word": "sports centre",
@@ -257,7 +287,8 @@
           "sentence": "We play basketball at the sports centre.",
           "sentence_translate": "Ми граємо в баскетбол у спортивному центрі.",
           "рівень": "A1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:21f3f54412f78ce2f3035db572e5eded"
         },
         {
           "word": "jump",
@@ -265,7 +296,8 @@
           "sentence": "I can jump very high.",
           "sentence_translate": "Я вмію стрибати дуже високо.",
           "рівень": "A1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:a11f816e5ac6045bbdd9b838837b4641"
         },
         {
           "word": "hop",
@@ -273,7 +305,8 @@
           "sentence": "Can you hop on one foot?",
           "sentence_translate": "Ти вмієш стрибати на одній нозі?",
           "рівень": "A1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:0571833d83fd1f6f36bea0ce1c2a8b6b"
         },
         {
           "word": "run",
@@ -281,7 +314,8 @@
           "sentence": "I run in the park with my dog.",
           "sentence_translate": "Я бігаю в парку зі своїм собакою.",
           "рівень": "A1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:f043fbf02cea06a7899b980c43813d77"
         },
         {
           "word": "throw",
@@ -289,7 +323,8 @@
           "sentence": "Throw the ball to me.",
           "sentence_translate": "Кинь мені м’яч.",
           "рівень": "A1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:67c2dcdfb422cd49032d32a412f3f1ab"
         }
       ]
     },
@@ -302,7 +337,8 @@
           "sentence": "My grandfather plays golf on Sundays.",
           "sentence_translate": "Мій дідусь грає в гольф щонеділі.",
           "рівень": "A2",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:cc0a7413ff4f82577d8c5f56f43d2693"
         },
         {
           "word": "gym",
@@ -310,7 +346,8 @@
           "sentence": "We play basketball in the school gym.",
           "sentence_translate": "Ми граємо в баскетбол у шкільному спортивному залі.",
           "рівень": "A2",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:09104246cf0d165e995fd8c48d6956f2"
         },
         {
           "word": "match",
@@ -318,7 +355,8 @@
           "sentence": "We watched a football match on TV.",
           "sentence_translate": "Ми дивилися футбольний матч по телевізору.",
           "рівень": "A2",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:9044ca2996e1cd372bd991ab408b5de2"
         },
         {
           "word": "race",
@@ -326,7 +364,8 @@
           "sentence": "My brother won the race.",
           "sentence_translate": "Мій брат виграв забіг.",
           "рівень": "A2",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:88878b76b32ec515a241239c5cf338d3"
         },
         {
           "word": "racing",
@@ -334,7 +373,8 @@
           "sentence": "He dreams of driving a racing car.",
           "sentence_translate": "Він мріє керувати гоночним автомобілем.",
           "рівень": "A2",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:18ddc05d73bca25ab6c9d30240e3075a"
         },
         {
           "word": "ski",
@@ -342,7 +382,8 @@
           "sentence": "We ski in the mountains every winter.",
           "sentence_translate": "Ми катаємося на лижах у горах щозими.",
           "рівень": "A2",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:00f5e90bdf5d32c269c9b2089d18c05e"
         },
         {
           "word": "snowboard",
@@ -350,7 +391,8 @@
           "sentence": "My snowboard is ready for our winter holiday.",
           "sentence_translate": "Мій сноуборд готовий до нашого зимового відпочинку.",
           "рівень": "A2",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:020f83573cbf14b52fd6a4a4f89e7761"
         },
         {
           "word": "snowboarding",
@@ -358,7 +400,8 @@
           "sentence": "My sister wants to try snowboarding.",
           "sentence_translate": "Моя сестра хоче спробувати кататися на сноуборді.",
           "рівень": "A2",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:f37207e74bdac17a469e7600bc44bad2"
         },
         {
           "word": "stadium",
@@ -366,7 +409,8 @@
           "sentence": "We watched a football match at the stadium.",
           "sentence_translate": "Ми дивилися футбольний матч на стадіоні.",
           "рівень": "A2",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:9a172f59694c495247200da7a9e8d079"
         },
         {
           "word": "team",
@@ -374,7 +418,8 @@
           "sentence": "Our team won the match.",
           "sentence_translate": "Наша команда виграла матч.",
           "рівень": "A2",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:0d4a8c25896e0014d5937f6617b349dd"
         },
         {
           "word": "volleyball",
@@ -382,7 +427,8 @@
           "sentence": "We play volleyball on the beach.",
           "sentence_translate": "Ми граємо у волейбол на пляжі.",
           "рівень": "A2",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:3311ff10cb08cbfb8f99ce7a1c576617"
         },
         {
           "word": "win",
@@ -390,7 +436,8 @@
           "sentence": "Our team hopes to win the match.",
           "sentence_translate": "Наша команда сподівається виграти матч.",
           "рівень": "A2",
-          "тема": "Змагання"
+          "тема": "Змагання",
+          "id": "builtin:710d1f5f370340beaf2d406c536076af"
         },
         {
           "word": "winner",
@@ -398,7 +445,8 @@
           "sentence": "The winner of the race received a medal.",
           "sentence_translate": "Переможець забігу отримав медаль.",
           "рівень": "A2",
-          "тема": "Змагання"
+          "тема": "Змагання",
+          "id": "builtin:fa50dfa64ca01853166b2d64c3be530d"
         },
         {
           "word": "sledge",
@@ -406,7 +454,8 @@
           "sentence": "We took our sledge to the snowy hill.",
           "sentence_translate": "Ми взяли санчата й пішли на засніжений пагорб.",
           "рівень": "A2",
-          "тема": "Зимові розваги"
+          "тема": "Зимові розваги",
+          "id": "builtin:82b5744a9416ddfeb667ea5f02ff508f"
         }
       ]
     },
@@ -419,7 +468,8 @@
           "sentence": "The athlete trains for several hours every day.",
           "sentence_translate": "Спортсмен тренується по кілька годин щодня.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:00b9e74827a910eb6dc1c2e476ad8b97"
         },
         {
           "word": "athletics",
@@ -427,7 +477,8 @@
           "sentence": "She enjoys athletics, especially running and jumping.",
           "sentence_translate": "Їй подобається легка атлетика, особливо біг і стрибки.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:6403df02b8ac9114fa3fae3486ff78f4"
         },
         {
           "word": "beat",
@@ -435,7 +486,8 @@
           "sentence": "Our team beat the visitors by two goals.",
           "sentence_translate": "Наша команда перемогла гостей із перевагою у два голи.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:f2afb00e82c4cc6a23bb3bc53e21a187"
         },
         {
           "word": "boxing",
@@ -443,7 +495,8 @@
           "sentence": "He started boxing to improve his fitness.",
           "sentence_translate": "Він почав займатися боксом, щоб покращити фізичну форму.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:7f43726663e64d6b120d5b5cd80494a4"
         },
         {
           "word": "champion",
@@ -451,7 +504,8 @@
           "sentence": "She became the national swimming champion.",
           "sentence_translate": "Вона стала чемпіонкою країни з плавання.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:7ee4823aeeef2f39bb69c1f5f7e08a4f"
         },
         {
           "word": "championship",
@@ -459,7 +513,8 @@
           "sentence": "Our team reached the final of the championship.",
           "sentence_translate": "Наша команда вийшла до фіналу чемпіонату.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:82dc89c2ef1b0e810ac787029ee116e2"
         },
         {
           "word": "climbing",
@@ -467,7 +522,8 @@
           "sentence": "Climbing requires strength and careful planning.",
           "sentence_translate": "Скелелазіння потребує сили й ретельного планування.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:5a83b8045676750fd0309b8238d0f2c6"
         },
         {
           "word": "coach",
@@ -475,7 +531,8 @@
           "sentence": "The coach encouraged the team before the match.",
           "sentence_translate": "Тренер підбадьорив команду перед матчем.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:f58e062080713eaff1efa375b9a62a2b"
         },
         {
           "word": "compete",
@@ -483,7 +540,8 @@
           "sentence": "Athletes from twenty countries will compete in the event.",
           "sentence_translate": "У цих змаганнях візьмуть участь спортсмени з двадцяти країн.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:3e3fa779ed99f175857a2ee7fc1ef413"
         },
         {
           "word": "competitor",
@@ -491,7 +549,8 @@
           "sentence": "Each competitor must wear a number during the race.",
           "sentence_translate": "Кожен учасник повинен мати на собі номер під час забігу.",
           "рівень": "B1",
-          "тема": "Змагання"
+          "тема": "Змагання",
+          "id": "builtin:66143b3775d5c7269e34619823ee429a"
         },
         {
           "word": "cricket",
@@ -499,7 +558,8 @@
           "sentence": "They played cricket in the park all afternoon.",
           "sentence_translate": "Вони грали в крикет у парку всю другу половину дня.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:53ec68aeb45908ca3b6b5fd83205899f"
         },
         {
           "word": "cycling",
@@ -507,7 +567,8 @@
           "sentence": "Cycling is a good way to stay active.",
           "sentence_translate": "Їзда на велосипеді — гарний спосіб залишатися активним.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:fad72ab1f767064c175c348ac568b7e3"
         },
         {
           "word": "defeat",
@@ -515,7 +576,8 @@
           "sentence": "Our team suffered its first defeat of the season.",
           "sentence_translate": "Наша команда зазнала першої поразки в сезоні.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:6e0fcd0f406b5482def843f0d03fd514"
         },
         {
           "word": "defence",
@@ -523,7 +585,8 @@
           "sentence": "The team’s strong defence prevented another goal.",
           "sentence_translate": "Надійний захист команди не дозволив забити ще один гол.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:741f27668b839dfb401aa556a36ba647"
         },
         {
           "word": "defend",
@@ -531,7 +594,8 @@
           "sentence": "The players worked together to defend their goal.",
           "sentence_translate": "Гравці діяли разом, щоб захистити свої ворота.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:e4520b12eb2d91b425b8cc52e5895633"
         },
         {
           "word": "dive",
@@ -539,7 +603,8 @@
           "sentence": "He learned to dive into the pool safely.",
           "sentence_translate": "Він навчився безпечно пірнати в басейн.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:4b1420ee7378754fde454a4125ea32c6"
         },
         {
           "word": "diver",
@@ -547,7 +612,8 @@
           "sentence": "The diver explored the rocks beneath the water.",
           "sentence_translate": "Водолаз дослідив скелі під водою.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:c654ee441a31b22e030dc4ec09f894ee"
         },
         {
           "word": "diving",
@@ -555,7 +621,8 @@
           "sentence": "She tried diving during her holiday by the sea.",
           "sentence_translate": "Вона спробувала дайвінг під час відпочинку на морі.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:602733443fc23949d7c028b6ad31acd2"
         },
         {
           "word": "exercise",
@@ -563,7 +630,8 @@
           "sentence": "Regular exercise can improve your mood.",
           "sentence_translate": "Регулярні фізичні вправи можуть покращити настрій.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:068448d795e6f1b91e6d20871f52ecae"
         },
         {
           "word": "extreme sport",
@@ -571,7 +639,8 @@
           "sentence": "Rock climbing can be an extreme sport.",
           "sentence_translate": "Скелелазіння може бути екстремальним видом спорту.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:83d1e1e3beece94715fad542c14cd6df"
         },
         {
           "word": "fan",
@@ -579,7 +648,8 @@
           "sentence": "Thousands of fans came to watch the final match.",
           "sentence_translate": "Тисячі вболівальників прийшли подивитися фінальний матч.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:1f657b87af89743ef3e35f204675df22"
         },
         {
           "word": "final",
@@ -587,7 +657,8 @@
           "sentence": "Our team reached the final of the competition.",
           "sentence_translate": "Наша команда вийшла у фінал змагання.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:db644781d7a8fad81be65e22ae394f8a"
         },
         {
           "word": "fitness",
@@ -595,7 +666,8 @@
           "sentence": "Regular swimming can improve your fitness.",
           "sentence_translate": "Регулярне плавання може покращити фізичну форму.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:5c81e6887778a5a6a4aedb62a465efe1"
         },
         {
           "word": "football player",
@@ -603,7 +675,8 @@
           "sentence": "The young football player trains every afternoon.",
           "sentence_translate": "Молодий футболіст тренується щодня після полудня.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:3b46045651a26d8053b114284b76939d"
         },
         {
           "word": "footballer",
@@ -611,7 +684,8 @@
           "sentence": "He hopes to become a professional footballer.",
           "sentence_translate": "Він сподівається стати професійним футболістом.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:ca8f35c31153c8bb7bcbb4217b59631d"
         },
         {
           "word": "get fit",
@@ -619,7 +693,8 @@
           "sentence": "She started swimming regularly to get fit.",
           "sentence_translate": "Вона почала регулярно плавати, щоб покращити фізичну форму.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:bca62a5d96cff4266a085447f6d2ca9d"
         },
         {
           "word": "goalkeeper",
@@ -627,7 +702,8 @@
           "sentence": "The goalkeeper saved the final shot.",
           "sentence_translate": "Воротар відбив останній удар.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:255371ac0f7d0e78a57ac482c56d1295"
         },
         {
           "word": "gymnastics",
@@ -635,7 +711,8 @@
           "sentence": "She has practised gymnastics since she was five.",
           "sentence_translate": "Вона займається гімнастикою з п’яти років.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:fcd7a60e7f93470d9aa20fc1ba42e5b4"
         },
         {
           "word": "high jump",
@@ -643,7 +720,8 @@
           "sentence": "She won a medal in the high jump.",
           "sentence_translate": "Вона здобула медаль у стрибках у висоту.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:27709147eacb330d823b4f8f3d557e64"
         },
         {
           "word": "horse-riding",
@@ -651,7 +729,8 @@
           "sentence": "We tried horse-riding during our stay on the farm.",
           "sentence_translate": "Під час перебування на фермі ми спробували верхову їзду.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:d39397c7603b101a53b4cf8471867741"
         },
         {
           "word": "ice hockey",
@@ -659,7 +738,8 @@
           "sentence": "He joined an ice hockey team last winter.",
           "sentence_translate": "Минулої зими він приєднався до команди з хокею із шайбою.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:a10acf7e9d2388b1104200e6262f3bf1"
         },
         {
           "word": "jog",
@@ -667,7 +747,8 @@
           "sentence": "I jog in the park before going to work.",
           "sentence_translate": "Я бігаю підтюпцем у парку перед роботою.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:951160afd307d603905d4571507b595a"
         },
         {
           "word": "jogging",
@@ -675,7 +756,8 @@
           "sentence": "Jogging helps me relax after a busy day.",
           "sentence_translate": "Біг підтюпцем допомагає мені розслабитися після напруженого дня.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:b4ca8190b52ac37fd8b5744f0a5b7111"
         },
         {
           "word": "kit",
@@ -683,7 +765,8 @@
           "sentence": "Remember to bring your sports kit tomorrow.",
           "sentence_translate": "Не забудь принести спортивну форму завтра.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:bb3a392589d1f5cde9231de685398f2a"
         },
         {
           "word": "league",
@@ -691,7 +774,8 @@
           "sentence": "Our team is at the top of the league.",
           "sentence_translate": "Наша команда посідає перше місце в лізі.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:f6605be05d111b2b12fc8dccae1d0ea9"
         },
         {
           "word": "long jump",
@@ -699,7 +783,8 @@
           "sentence": "She won a medal in the long jump.",
           "sentence_translate": "Вона здобула медаль у стрибках у довжину.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:4d1724545f34d9e5a1483ca388311a40"
         },
         {
           "word": "motor-racing",
@@ -707,7 +792,8 @@
           "sentence": "He has been interested in motor-racing since childhood.",
           "sentence_translate": "Він цікавиться автоперегонами з дитинства.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:6684d7ffc887d35bd328f6dee55c045f"
         },
         {
           "word": "pitch",
@@ -715,7 +801,8 @@
           "sentence": "The football pitch was too wet to use.",
           "sentence_translate": "Футбольне поле було надто мокрим для гри.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:521920b86ff9ebea0d2735753d98e348"
         },
         {
           "word": "racket",
@@ -723,7 +810,8 @@
           "sentence": "I need a new racket before the tennis competition.",
           "sentence_translate": "Мені потрібна нова ракетка перед тенісними змаганнями.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:7f53ef85a0f812a5e816e0f8ef1b799a"
         },
         {
           "word": "rider",
@@ -731,7 +819,8 @@
           "sentence": "Every rider must wear a helmet during the race.",
           "sentence_translate": "Кожен учасник має носити шолом під час перегонів.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:2bc0e5c74e6a528cdebe10f3c3d9e377"
         },
         {
           "word": "rugby",
@@ -739,7 +828,8 @@
           "sentence": "He joined the local rugby team last year.",
           "sentence_translate": "Минулого року він приєднався до місцевої команди з регбі.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:9c8c541f2b55326eed98d966b12685c0"
         },
         {
           "word": "runner",
@@ -747,7 +837,8 @@
           "sentence": "The runner crossed the finish line just ahead of the others.",
           "sentence_translate": "Бігун перетнув фінішну лінію трохи раніше за інших.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:606bb16ae0c8b31a1a3b986b5b0c27a3"
         },
         {
           "word": "running",
@@ -755,7 +846,8 @@
           "sentence": "Running regularly helps me feel less stressed.",
           "sentence_translate": "Регулярний біг допомагає мені відчувати менше стресу.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:102136e1a702a6c194e099865668e47d"
         },
         {
           "word": "sailing",
@@ -763,7 +855,8 @@
           "sentence": "Sailing requires an understanding of the wind.",
           "sentence_translate": "Вітрильний спорт потребує розуміння вітру.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:e460d45c7cd7fe76e62c7bf700acc116"
         },
         {
           "word": "skating",
@@ -771,7 +864,8 @@
           "sentence": "We went skating at the new sports centre.",
           "sentence_translate": "Ми пішли кататися на ковзанах до нового спортивного центру.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:201a8b77ad10d2a70bea0016c4755175"
         },
         {
           "word": "skiing",
@@ -779,7 +873,8 @@
           "sentence": "Skiing can be expensive if you need to hire equipment.",
           "sentence_translate": "Катання на лижах може бути дорогим, якщо потрібно орендувати спорядження.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:56de8ea719b5bccfd9e2757c47d283b8"
         },
         {
           "word": "squash",
@@ -787,7 +882,8 @@
           "sentence": "He plays squash at the sports centre twice a week.",
           "sentence_translate": "Він грає у сквош у спортивному центрі двічі на тиждень.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:3ac09861a8d9e03e976ec3f0bdaa0b89"
         },
         {
           "word": "supporter",
@@ -795,7 +891,8 @@
           "sentence": "Supporters gathered outside the stadium before the match.",
           "sentence_translate": "Уболівальники зібралися біля стадіону перед матчем.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:e9c1715785814d6b126788087d19eb9f"
         },
         {
           "word": "surf",
@@ -803,7 +900,8 @@
           "sentence": "He learned to surf during his holiday in Australia.",
           "sentence_translate": "Він навчився серфінгу під час відпустки в Австралії.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:5a1f59960043b8b806a1077c1978a82b"
         },
         {
           "word": "surfboard",
@@ -811,7 +909,8 @@
           "sentence": "You can hire a surfboard near the beach.",
           "sentence_translate": "Біля пляжу можна орендувати дошку для серфінгу.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:ac93bdd5def230bd637bad206ee3909d"
         },
         {
           "word": "surfing",
@@ -819,7 +918,8 @@
           "sentence": "Surfing is popular along this part of the coast.",
           "sentence_translate": "На цій частині узбережжя популярний серфінг.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:4c2a4226b8d439e7762c4d696d777a76"
         },
         {
           "word": "swimmer",
@@ -827,7 +927,8 @@
           "sentence": "She is a strong swimmer and trains every morning.",
           "sentence_translate": "Вона добре плаває й тренується щоранку.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:8f160b405fe93587414132f47dca72db"
         },
         {
           "word": "swimming",
@@ -835,7 +936,8 @@
           "sentence": "Swimming helps me stay fit without putting pressure on my knees.",
           "sentence_translate": "Плавання допомагає мені підтримувати форму без навантаження на коліна.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:cb3ac36d1f56032f0f8d77e73e2df4f8"
         },
         {
           "word": "tournament",
@@ -843,7 +945,8 @@
           "sentence": "Our team reached the final of the tournament.",
           "sentence_translate": "Наша команда вийшла у фінал турніру.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:8cd5c2cc960c4b0ea83e69ba53ef71d0"
         },
         {
           "word": "track",
@@ -851,7 +954,8 @@
           "sentence": "The runners trained on the new athletics track.",
           "sentence_translate": "Бігуни тренувалися на новій легкоатлетичній доріжці.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:cf8ebd66197480346b719d2f40b8dcfd"
         },
         {
           "word": "v/versus",
@@ -859,7 +963,8 @@
           "sentence": "Tonight’s match is City versus United.",
           "sentence_translate": "Сьогодні ввечері відбудеться матч «Сіті» проти «Юнайтед».",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:7fd8e01bb57794affc5b2a906af08623"
         },
         {
           "word": "wetsuit/wet suit",
@@ -867,7 +972,8 @@
           "sentence": "You can hire a wetsuit before your surfing lesson.",
           "sentence_translate": "Перед уроком серфінгу можна орендувати гідрокостюм.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:a69138590453125154a1634731d9cc2b"
         },
         {
           "word": "windsurfing",
@@ -875,7 +981,8 @@
           "sentence": "She tried windsurfing during her holiday by the sea.",
           "sentence_translate": "Вона спробувала віндсерфінг під час відпочинку на морі.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:4c484e0ff488ab4f206780c56cd82166"
         },
         {
           "word": "workout",
@@ -883,7 +990,8 @@
           "sentence": "A short workout helps me feel more energetic.",
           "sentence_translate": "Коротке тренування допомагає мені почуватися енергійніше.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:f1af6ffa4fe4c58fb54adc061982c4a9"
         },
         {
           "word": "yoga",
@@ -891,7 +999,8 @@
           "sentence": "She practises yoga to relax after work.",
           "sentence_translate": "Вона займається йогою, щоб розслабитися після роботи.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:ae9722495d3d051147f636aa9cc26a80"
         },
         {
           "word": "tennis court",
@@ -899,7 +1008,8 @@
           "sentence": "We booked a tennis court for Saturday morning.",
           "sentence_translate": "Ми забронювали тенісний корт на ранок суботи.",
           "рівень": "B1",
-          "тема": "Спорт"
+          "тема": "Спорт",
+          "id": "builtin:c1bdb6fad73571cffbeca786496841d8"
         },
         {
           "word": "facilities",
@@ -907,7 +1017,8 @@
           "sentence": "The sports centre has excellent facilities for swimming.",
           "sentence_translate": "У спортивному центрі чудові умови для плавання.",
           "рівень": "B1",
-          "тема": "Послуги"
+          "тема": "Послуги",
+          "id": "builtin:8fda18e16c4b96c5eb314dfeade11474"
         },
         {
           "word": "membership",
@@ -915,7 +1026,8 @@
           "sentence": "Gym membership includes access to the swimming pool.",
           "sentence_translate": "Абонемент до спортзалу включає доступ до басейну.",
           "рівень": "B1",
-          "тема": "Послуги"
+          "тема": "Послуги",
+          "id": "builtin:d6b09f05671e848b57976c0534a05fc1"
         }
       ]
     }

@@ -21,7 +21,8 @@
           "sentence": "This apple is green.",
           "sentence_translate": "Це яблуко зелене.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:5b2457e5e330464f1692cfadd67311bd"
         },
         {
           "word": "banana",
@@ -29,7 +30,8 @@
           "sentence": "I want a banana.",
           "sentence_translate": "Я хочу банан.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:aa4fe34b37ff3d342e1ae5e7460901c8"
         },
         {
           "word": "bean",
@@ -37,7 +39,8 @@
           "sentence": "There is a bean on my plate.",
           "sentence_translate": "На моїй тарілці є квасолина.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:60af8af0fe8eca626ea2caa6120afc6e"
         },
         {
           "word": "bread",
@@ -45,7 +48,8 @@
           "sentence": "I eat bread with cheese.",
           "sentence_translate": "Я їм хліб із сиром.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:80b53d6782826aae986aaca941b238bd"
         },
         {
           "word": "breakfast",
@@ -53,7 +57,8 @@
           "sentence": "We have breakfast at eight.",
           "sentence_translate": "Ми снідаємо о восьмій.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:33603515b581e963aa7845778e3d5648"
         },
         {
           "word": "burger",
@@ -61,7 +66,8 @@
           "sentence": "I want a burger for lunch.",
           "sentence_translate": "Я хочу бургер на обід.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:a0f8b3770ddaadf433b1651b8d976b52"
         },
         {
           "word": "cake",
@@ -69,7 +75,8 @@
           "sentence": "This cake is delicious.",
           "sentence_translate": "Цей торт смачний.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:12e47c551ecb5b6e89d91207ce05de47"
         },
         {
           "word": "candy",
@@ -77,7 +84,8 @@
           "sentence": "She gives me a piece of candy.",
           "sentence_translate": "Вона дає мені цукерку.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:db0c628970f5841faf68df9c13467154"
         },
         {
           "word": "carrot",
@@ -85,7 +93,8 @@
           "sentence": "The rabbit is eating a carrot.",
           "sentence_translate": "Кролик їсть морквину.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:70568546c3ffa24d9f59ba51b40edcd4"
         },
         {
           "word": "chips",
@@ -93,7 +102,8 @@
           "sentence": "I would like some chips with my burger.",
           "sentence_translate": "Я хотів би трохи картоплі фрі до бургера.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:f8785879d5989bc8f0e50335689a408e"
         },
         {
           "word": "chocolate",
@@ -101,7 +111,8 @@
           "sentence": "I like chocolate ice cream.",
           "sentence_translate": "Я люблю шоколадне морозиво.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:7417583bf59ca5d1872d773c90e054f0"
         },
         {
           "word": "coconut",
@@ -109,7 +120,8 @@
           "sentence": "This coconut is very big.",
           "sentence_translate": "Цей кокос дуже великий.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:65a9794ab935a51c1fc76961022d52fd"
         },
         {
           "word": "dinner",
@@ -117,7 +129,8 @@
           "sentence": "Dinner is ready.",
           "sentence_translate": "Вечеря готова.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:aade679b1ef67d6802cfbb12b67c9619"
         },
         {
           "word": "drink",
@@ -125,7 +138,8 @@
           "sentence": "I drink water every day.",
           "sentence_translate": "Я п’ю воду щодня.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:98feafccccc6dea488ec819eae32fdce"
         },
         {
           "word": "eat",
@@ -133,7 +147,8 @@
           "sentence": "We eat lunch at school.",
           "sentence_translate": "Ми обідаємо в школі.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:45765e07d4706ace6ab01ffde7502940"
         },
         {
           "word": "egg",
@@ -141,7 +156,8 @@
           "sentence": "I have an egg for breakfast.",
           "sentence_translate": "Я їм яйце на сніданок.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:c8c870ce3d844d293f5c0c5c091b93b1"
         },
         {
           "word": "food",
@@ -149,7 +165,8 @@
           "sentence": "The food smells good.",
           "sentence_translate": "Їжа добре пахне.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:deee8396181e8243069566384cd882f1"
         },
         {
           "word": "fries",
@@ -157,7 +174,8 @@
           "sentence": "Would you like some fries?",
           "sentence_translate": "Хочеш трохи картоплі фрі?",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:d53f3b15584ff9ea9ae7c7e34a2a8b22"
         },
         {
           "word": "fruit",
@@ -165,7 +183,8 @@
           "sentence": "I eat fruit every day.",
           "sentence_translate": "Я їм фрукти щодня.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:56fd088c7f5971a49110893a2439d2a5"
         },
         {
           "word": "grape",
@@ -173,7 +192,8 @@
           "sentence": "There is one grape on the plate.",
           "sentence_translate": "На тарілці є одна виноградина.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:81c22fef11c359e0b4690bbf378a01bd"
         },
         {
           "word": "ice cream",
@@ -181,7 +201,8 @@
           "sentence": "I would like some ice cream.",
           "sentence_translate": "Я хотів би трохи морозива.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:0fabd6438fb5f22145e8534369760a4a"
         },
         {
           "word": "juice",
@@ -189,7 +210,8 @@
           "sentence": "I drink orange juice at breakfast.",
           "sentence_translate": "Я п’ю апельсиновий сік за сніданком.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:3027ee132309251c22500fb026d9c044"
         },
         {
           "word": "kiwi",
@@ -197,7 +219,8 @@
           "sentence": "I eat a kiwi for breakfast.",
           "sentence_translate": "Я їм ківі на сніданок.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:53ddd6351af49c74845430ed3ec5b6f5"
         },
         {
           "word": "lemon",
@@ -205,7 +228,8 @@
           "sentence": "This lemon is yellow.",
           "sentence_translate": "Цей лимон жовтий.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:f669f75f78ddfe1dad247ab1fc167bb9"
         },
         {
           "word": "lemonade",
@@ -213,7 +237,8 @@
           "sentence": "Would you like some lemonade?",
           "sentence_translate": "Хочеш трохи лимонаду?",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:ca2220438c506b42fb732dc84469a8fa"
         },
         {
           "word": "lime",
@@ -221,7 +246,8 @@
           "sentence": "This lime is green.",
           "sentence_translate": "Цей лайм зелений.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:4e1cc6ff73e4bbe02fe230a372cdbd42"
         },
         {
           "word": "lunch",
@@ -229,7 +255,8 @@
           "sentence": "We have lunch at school.",
           "sentence_translate": "Ми обідаємо в школі.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:23c1425c657a0bd54e545a306457d90d"
         },
         {
           "word": "mango",
@@ -237,7 +264,8 @@
           "sentence": "This mango is sweet.",
           "sentence_translate": "Це манго солодке.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:2993a82e4ccd8aa3315af39bba636d38"
         },
         {
           "word": "meat",
@@ -245,7 +273,8 @@
           "sentence": "We have meat and vegetables for dinner.",
           "sentence_translate": "На вечерю в нас м’ясо та овочі.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:30cc9a8e352736035e7a0d800d259b73"
         },
         {
           "word": "meatballs",
@@ -253,7 +282,8 @@
           "sentence": "I like meatballs with rice.",
           "sentence_translate": "Я люблю м’ясні кульки з рисом.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:6efe06fb033297351775f3e5fa54eec4"
         },
         {
           "word": "milk",
@@ -261,7 +291,8 @@
           "sentence": "There is some milk in the fridge.",
           "sentence_translate": "У холодильнику є трохи молока.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:6a7d541ea48456db5b72e576aaecf372"
         },
         {
           "word": "onion",
@@ -269,7 +300,8 @@
           "sentence": "We need an onion for the soup.",
           "sentence_translate": "Нам потрібна цибулина для супу.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:d907632be04659a6aa033605eb4d24dd"
         },
         {
           "word": "orange",
@@ -277,7 +309,8 @@
           "sentence": "I eat an orange after lunch.",
           "sentence_translate": "Я їм апельсин після обіду.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:63d2499774a13e5ea30c187ee72fe9d1"
         },
         {
           "word": "pea",
@@ -285,7 +318,8 @@
           "sentence": "There is a pea on my plate.",
           "sentence_translate": "На моїй тарілці є горошина.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:5877e2b40a07b1af5497613b86e3c8bb"
         },
         {
           "word": "pear",
@@ -293,7 +327,8 @@
           "sentence": "This pear is sweet.",
           "sentence_translate": "Ця груша солодка.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:0de0c09fd4edcdb68003e3de3d27b06d"
         },
         {
           "word": "pie",
@@ -301,7 +336,8 @@
           "sentence": "Would you like some apple pie?",
           "sentence_translate": "Хочеш трохи яблучного пирога?",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:c580023d6e369d14c4597810b59de128"
         },
         {
           "word": "pineapple",
@@ -309,7 +345,8 @@
           "sentence": "This pineapple is very big.",
           "sentence_translate": "Цей ананас дуже великий.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:8c36224c9841a8a77fadfc809976d56b"
         },
         {
           "word": "potato",
@@ -317,7 +354,8 @@
           "sentence": "Put the potato in the bag.",
           "sentence_translate": "Поклади картоплину в пакет.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:4c3942a64a611ea25033396e85dafa8c"
         },
         {
           "word": "rice",
@@ -325,7 +363,8 @@
           "sentence": "We have rice with chicken for dinner.",
           "sentence_translate": "На вечерю в нас рис із курятиною.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:c0c5f72c7a344543415df301eb7377b1"
         },
         {
           "word": "sausage",
@@ -333,7 +372,8 @@
           "sentence": "I would like a sausage with my eggs.",
           "sentence_translate": "Я хотів би сосиску до яєць.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:8bce5011114351f821c1ec408052e23a"
         },
         {
           "word": "sweet(s)",
@@ -341,7 +381,8 @@
           "sentence": "I have two sweets in my bag.",
           "sentence_translate": "У мене в сумці дві цукерки.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:e5fc95c05c8ea55a2a57f4071066da13"
         },
         {
           "word": "tomato",
@@ -349,7 +390,8 @@
           "sentence": "There is a tomato in the salad.",
           "sentence_translate": "У салаті є помідор.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:f7f56afcce910a1df74e067f230b3722"
         },
         {
           "word": "water",
@@ -357,7 +399,8 @@
           "sentence": "Please drink some water.",
           "sentence_translate": "Будь ласка, випий трохи води.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:e69ba69d8d98624b23fbd84b88720f66"
         },
         {
           "word": "watermelon",
@@ -365,7 +408,8 @@
           "sentence": "This watermelon is very sweet.",
           "sentence_translate": "Цей кавун дуже солодкий.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:56e15d6368e443c724c119939d403a3f"
         },
         {
           "word": "bottle",
@@ -373,7 +417,8 @@
           "sentence": "There is a bottle of water in my bag.",
           "sentence_translate": "У моїй сумці є пляшка води.",
           "рівень": "A1",
-          "тема": "Посуд і ємності"
+          "тема": "Посуд і ємності",
+          "id": "builtin:35a7f68291cdfeff5eadf35a1210a357"
         },
         {
           "word": "bowl",
@@ -381,7 +426,8 @@
           "sentence": "I eat my soup from a bowl.",
           "sentence_translate": "Я їм суп із глибокої тарілки.",
           "рівень": "A1",
-          "тема": "Посуд і ємності"
+          "тема": "Посуд і ємності",
+          "id": "builtin:fd44f04638256c174b501453bea1733a"
         },
         {
           "word": "cheese",
@@ -389,7 +435,8 @@
           "sentence": "I like bread with cheese.",
           "sentence_translate": "Я люблю хліб із сиром.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:119dea56b11e048d345b39cad6f68c2e"
         },
         {
           "word": "coffee",
@@ -397,7 +444,8 @@
           "sentence": "My dad drinks coffee in the morning.",
           "sentence_translate": "Мій тато п’є каву вранці.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:527035c86fca036f5f518518c21f5fd8"
         },
         {
           "word": "cook",
@@ -405,7 +453,8 @@
           "sentence": "My dad can cook very well.",
           "sentence_translate": "Мій тато вміє дуже добре готувати.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:ef49b6f63f981458ed1cc5de85ac5928"
         },
         {
           "word": "cup",
@@ -413,7 +462,8 @@
           "sentence": "Would you like a cup of tea?",
           "sentence_translate": "Хочеш чашку чаю?",
           "рівень": "A1",
-          "тема": "Посуд і ємності"
+          "тема": "Посуд і ємності",
+          "id": "builtin:a890360a061af9e177772c965bd8db6a"
         },
         {
           "word": "glass",
@@ -421,7 +471,8 @@
           "sentence": "Can I have a glass of water?",
           "sentence_translate": "Можна мені склянку води?",
           "рівень": "A1",
-          "тема": "Посуд і ємності"
+          "тема": "Посуд і ємності",
+          "id": "builtin:2b686ac42a5ea137193acbbdc70fb776"
         },
         {
           "word": "milkshake",
@@ -429,7 +480,8 @@
           "sentence": "I would like a banana milkshake.",
           "sentence_translate": "Я хотів би банановий молочний коктейль.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:232a972276beaeea5d6dea3e8364a645"
         },
         {
           "word": "noodles",
@@ -437,7 +489,8 @@
           "sentence": "We eat noodles with vegetables.",
           "sentence_translate": "Ми їмо локшину з овочами.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:24d09ac18795b862efeab0bcf7fe8fa7"
         },
         {
           "word": "pancake",
@@ -445,7 +498,8 @@
           "sentence": "I eat a pancake with honey.",
           "sentence_translate": "Я їм млинець із медом.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:a14c513b4e3b037377a476b98ae77fbe"
         },
         {
           "word": "pasta",
@@ -453,7 +507,8 @@
           "sentence": "We have pasta for dinner.",
           "sentence_translate": "На вечерю в нас макарони.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:7811a6069646efd2fedc50cc39f3e4e4"
         },
         {
           "word": "plate",
@@ -461,7 +516,8 @@
           "sentence": "Put your sandwich on a plate.",
           "sentence_translate": "Поклади свій бутерброд на тарілку.",
           "рівень": "A1",
-          "тема": "Посуд і ємності"
+          "тема": "Посуд і ємності",
+          "id": "builtin:f5301e4de995813c689ed1d6867b239e"
         },
         {
           "word": "salad",
@@ -469,7 +525,8 @@
           "sentence": "I make a salad with tomatoes and cheese.",
           "sentence_translate": "Я готую салат із помідорами та сиром.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:6e1099c281702793ede1499aff8036b1"
         },
         {
           "word": "sandwich",
@@ -477,7 +534,8 @@
           "sentence": "I have a cheese sandwich for lunch.",
           "sentence_translate": "На обід я їм бутерброд із сиром.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:5205b74e6366834b2e72d83c5490a12c"
         },
         {
           "word": "sauce",
@@ -485,7 +543,8 @@
           "sentence": "Would you like some sauce with your pasta?",
           "sentence_translate": "Хочеш трохи соусу до макаронів?",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:50d554b8b5fe0fee890a59142d5a8c7e"
         },
         {
           "word": "soup",
@@ -493,7 +552,8 @@
           "sentence": "We have vegetable soup for lunch.",
           "sentence_translate": "На обід у нас овочевий суп.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:ebd3e3dc1734204c49de312fc92f0d59"
         },
         {
           "word": "sweet",
@@ -501,7 +561,8 @@
           "sentence": "These grapes are very sweet.",
           "sentence_translate": "Цей виноград дуже солодкий.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:da1c2f21b4d5ba733e07db213dc371fe"
         },
         {
           "word": "tea",
@@ -509,7 +570,8 @@
           "sentence": "Would you like a cup of tea?",
           "sentence_translate": "Хочеш чашку чаю?",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:0e3a4f1313e0246173a48c01bcdd9e21"
         },
         {
           "word": "vegetable",
@@ -517,7 +579,8 @@
           "sentence": "A carrot is a vegetable.",
           "sentence_translate": "Морква — це овоч.",
           "рівень": "A1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:e49a86b4062b32cc971746d6aee0bd0d"
         },
         {
           "word": "add",
@@ -525,7 +588,8 @@
           "sentence": "Add some milk to the tea.",
           "sentence_translate": "Додай трохи молока до чаю.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:502fe760982efaf6fee541a7e56e2387"
         }
       ]
     },
@@ -538,7 +602,8 @@
           "sentence": "Would you like a biscuit with your tea?",
           "sentence_translate": "Хочеш печиво до чаю?",
           "рівень": "A2",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:69090723f1366acaa1734a7a589293d7"
         },
         {
           "word": "butter",
@@ -546,7 +611,8 @@
           "sentence": "I put butter on my bread.",
           "sentence_translate": "Я намащую хліб вершковим маслом.",
           "рівень": "A2",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:0473a47c019facacb7cdf3139d1171df"
         },
         {
           "word": "cereal",
@@ -554,7 +620,8 @@
           "sentence": "I eat cereal with milk for breakfast.",
           "sentence_translate": "На сніданок я їм пластівці з молоком.",
           "рівень": "A2",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:594b146fc5093fc2a3c8d9047bec6bc9"
         },
         {
           "word": "chopsticks",
@@ -562,7 +629,8 @@
           "sentence": "She eats noodles with chopsticks.",
           "sentence_translate": "Вона їсть локшину паличками.",
           "рівень": "A2",
-          "тема": "Посуд і ємності"
+          "тема": "Посуд і ємності",
+          "id": "builtin:442a358561fc382d49b7bf5cff4f25af"
         },
         {
           "word": "cookie",
@@ -570,7 +638,8 @@
           "sentence": "I ate a chocolate cookie after lunch.",
           "sentence_translate": "Після обіду я з’їв шоколадне печиво.",
           "рівень": "A2",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:714f7132f888bc29816277eafbc1f7c6"
         },
         {
           "word": "delicious",
@@ -578,7 +647,8 @@
           "sentence": "This soup is delicious.",
           "sentence_translate": "Цей суп дуже смачний.",
           "рівень": "A2",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:a503c2f13a24f56b66fac104547ef9db"
         },
         {
           "word": "flour",
@@ -586,7 +656,8 @@
           "sentence": "We need flour to make pancakes.",
           "sentence_translate": "Нам потрібне борошно, щоб приготувати млинці.",
           "рівень": "A2",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:8c31af0af77f2d3d6336c0d8cbd2ff7f"
         },
         {
           "word": "fork",
@@ -594,7 +665,8 @@
           "sentence": "I eat pasta with a fork.",
           "sentence_translate": "Я їм макарони виделкою.",
           "рівень": "A2",
-          "тема": "Посуд і ємності"
+          "тема": "Посуд і ємності",
+          "id": "builtin:e5da170856e93339bb8b515261461939"
         },
         {
           "word": "honey",
@@ -602,7 +674,8 @@
           "sentence": "I like honey in my tea.",
           "sentence_translate": "Я люблю чай із медом.",
           "рівень": "A2",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:ef80c9c3e975894b85da340e36020d5c"
         },
         {
           "word": "jam",
@@ -610,7 +683,8 @@
           "sentence": "I like strawberry jam on my toast.",
           "sentence_translate": "Я люблю тости з полуничним варенням.",
           "рівень": "A2",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:f6cdffcc272ba7471a14b5e086953a64"
         },
         {
           "word": "knife",
@@ -618,7 +692,8 @@
           "sentence": "Use a knife to cut the bread.",
           "sentence_translate": "Скористайся ножем, щоб нарізати хліб.",
           "рівень": "A2",
-          "тема": "Посуд і ємності"
+          "тема": "Посуд і ємності",
+          "id": "builtin:75930786330287d592ff9e4e2bc656db"
         },
         {
           "word": "meal",
@@ -626,7 +701,8 @@
           "sentence": "Breakfast is my favourite meal of the day.",
           "sentence_translate": "Сніданок — мій улюблений прийом їжі протягом дня.",
           "рівень": "A2",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:a88a9cde5a848bad18260488085fcc21"
         },
         {
           "word": "mix",
@@ -634,7 +710,8 @@
           "sentence": "Mix the flour and eggs in a bowl.",
           "sentence_translate": "Змішай борошно та яйця в мисці.",
           "рівень": "A2",
-          "тема": "Приготування їжі"
+          "тема": "Приготування їжі",
+          "id": "builtin:d627af82b097a9782e104251d4c00926"
         },
         {
           "word": "olives",
@@ -642,7 +719,8 @@
           "sentence": "I like olives in my salad.",
           "sentence_translate": "Я люблю оливки в салаті.",
           "рівень": "A2",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:527d7694f9e28db58d091f2e9c3edb20"
         },
         {
           "word": "pepper",
@@ -650,7 +728,8 @@
           "sentence": "Please pass the salt and pepper.",
           "sentence_translate": "Будь ласка, передай сіль і перець.",
           "рівень": "A2",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:270419b3f1aeb0d17b29c84f1b6dae95"
         },
         {
           "word": "pizza",
@@ -658,7 +737,8 @@
           "sentence": "We made a pizza with cheese and tomatoes.",
           "sentence_translate": "Ми приготували піцу із сиром і помідорами.",
           "рівень": "A2",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:f0e1fb7905760a76f29fe0ea35e918d0"
         },
         {
           "word": "restaurant",
@@ -666,7 +746,8 @@
           "sentence": "We had dinner at a small restaurant by the sea.",
           "sentence_translate": "Ми повечеряли в маленькому ресторані біля моря.",
           "рівень": "A2",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:a6a12ff15f6b4e4bd4553310469b0063"
         },
         {
           "word": "salt",
@@ -674,7 +755,8 @@
           "sentence": "This soup needs a little salt.",
           "sentence_translate": "У цей суп потрібно додати трохи солі.",
           "рівень": "A2",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:02b9290b2283b58b2e5fd3c0256abe10"
         },
         {
           "word": "snack",
@@ -682,7 +764,8 @@
           "sentence": "I have a small snack after school.",
           "sentence_translate": "Я трохи перекушую після школи.",
           "рівень": "A2",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:2565bb90d8a2eea20e641598c0cc268b"
         },
         {
           "word": "spoon",
@@ -690,7 +773,8 @@
           "sentence": "Use a spoon to eat your soup.",
           "sentence_translate": "Їж суп ложкою.",
           "рівень": "A2",
-          "тема": "Посуд і ємності"
+          "тема": "Посуд і ємності",
+          "id": "builtin:d9b0af1f72e9729c76130ccbc1fb9d48"
         },
         {
           "word": "strawberry",
@@ -698,7 +782,8 @@
           "sentence": "This strawberry is sweet and juicy.",
           "sentence_translate": "Ця ягода полуниці солодка й соковита.",
           "рівень": "A2",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:3971584785463c8aedefd1bf424f9ad0"
         },
         {
           "word": "sugar",
@@ -706,7 +791,8 @@
           "sentence": "Would you like sugar in your tea?",
           "sentence_translate": "Хочеш цукру в чай?",
           "рівень": "A2",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:69ff3c40062ef6f4f6b2de804643b9f2"
         },
         {
           "word": "taste",
@@ -714,7 +800,8 @@
           "sentence": "This soup tastes delicious.",
           "sentence_translate": "Цей суп дуже смачний.",
           "рівень": "A2",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:d55f2532c3b75fdd4414efb9a52790d7"
         },
         {
           "word": "yoghurt",
@@ -722,7 +809,8 @@
           "sentence": "I eat yoghurt with fruit for breakfast.",
           "sentence_translate": "На сніданок я їм йогурт із фруктами.",
           "рівень": "A2",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:7f0ec45c3f071138df33601a3bed1f1d"
         },
         {
           "word": "cut",
@@ -730,7 +818,8 @@
           "sentence": "Please cut the apple into four pieces.",
           "sentence_translate": "Будь ласка, розріж яблуко на чотири частини.",
           "рівень": "A2",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:891f9c8c60603131fc90ec05a6b5e368"
         }
       ]
     },
@@ -743,7 +832,8 @@
           "sentence": "We baked fresh bread for breakfast.",
           "sentence_translate": "Ми спекли свіжий хліб на сніданок.",
           "рівень": "B1",
-          "тема": "Приготування їжі"
+          "тема": "Приготування їжі",
+          "id": "builtin:4459315ea179f87f12b72263b167778a"
         },
         {
           "word": "bar",
@@ -751,7 +841,8 @@
           "sentence": "I bought a bar of chocolate for the journey.",
           "sentence_translate": "Я купив плитку шоколаду в дорогу.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:e650ea7e2d005c57efa09663773aab4a"
         },
         {
           "word": "barbecue",
@@ -759,7 +850,8 @@
           "sentence": "We had a barbecue in the garden on Sunday.",
           "sentence_translate": "У неділю ми влаштували барбекю в саду.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:40ca563bfb1970aea994129e8edcf350"
         },
         {
           "word": "beef",
@@ -767,7 +859,8 @@
           "sentence": "We ordered beef with vegetables at the restaurant.",
           "sentence_translate": "У ресторані ми замовили яловичину з овочами.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:85859d4b6b7e1eb77df4f3caf3ca556e"
         },
         {
           "word": "bitter",
@@ -775,7 +868,8 @@
           "sentence": "The coffee tasted bitter without sugar.",
           "sentence_translate": "Без цукру кава була гіркою на смак.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:8c58514e401185dfad08c3b7d53cf85e"
         },
         {
           "word": "boil",
@@ -783,7 +877,8 @@
           "sentence": "Boil the water before adding the pasta.",
           "sentence_translate": "Закип’яти воду, перш ніж додавати макарони.",
           "рівень": "B1",
-          "тема": "Приготування їжі"
+          "тема": "Приготування їжі",
+          "id": "builtin:199eb735ddbb6fe923a1270586529103"
         },
         {
           "word": "boiled",
@@ -791,7 +886,8 @@
           "sentence": "I had a boiled egg and toast for breakfast.",
           "sentence_translate": "На сніданок я з’їв варене яйце й тост.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:d08ce5f2a4fdd097268714145ba374a8"
         },
         {
           "word": "broccoli",
@@ -799,7 +895,8 @@
           "sentence": "We had chicken with rice and broccoli for dinner.",
           "sentence_translate": "На вечерю в нас була курятина з рисом і броколі.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:f5b334b0d66a6189556af2940a766118"
         },
         {
           "word": "cabbage",
@@ -807,7 +904,8 @@
           "sentence": "This salad is made with cabbage and carrots.",
           "sentence_translate": "Цей салат готують із капусти та моркви.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:7aeef4e310c6cf086c2bfd04777d5672"
         },
         {
           "word": "cafeteria",
@@ -815,7 +913,8 @@
           "sentence": "The college cafeteria serves hot meals at lunchtime.",
           "sentence_translate": "В обідню пору в їдальні коледжу подають гарячі страви.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:2f1babe20b1df99825834a27e27cb5f8"
         },
         {
           "word": "café/cafe",
@@ -823,7 +922,8 @@
           "sentence": "We met at a café opposite the museum.",
           "sentence_translate": "Ми зустрілися в кафе навпроти музею.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:d6209de1649a97c46528a54c2d0d4de4"
         },
         {
           "word": "can",
@@ -831,7 +931,8 @@
           "sentence": "Can you open this can of beans?",
           "sentence_translate": "Можеш відкрити цю бляшанку квасолі?",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:62cd3f26c406a8edb83d6482a4b85f18"
         },
         {
           "word": "canteen",
@@ -839,7 +940,8 @@
           "sentence": "Most students have lunch in the school canteen.",
           "sentence_translate": "Більшість учнів обідають у шкільній їдальні.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:9730b7fd546ac042038f73f198f81b32"
         },
         {
           "word": "chicken",
@@ -847,7 +949,8 @@
           "sentence": "We ordered grilled chicken with vegetables.",
           "sentence_translate": "Ми замовили курятину на грилі з овочами.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:6aa78448f2ba2d40b013dd911dd09606"
         },
         {
           "word": "chilli",
@@ -855,7 +958,8 @@
           "sentence": "Add a little chilli if you like spicy food.",
           "sentence_translate": "Додай трохи перцю чилі, якщо любиш гостру їжу.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:997028a3d646264828dc80aecad738d4"
         },
         {
           "word": "cod",
@@ -863,7 +967,8 @@
           "sentence": "I ordered grilled cod with potatoes.",
           "sentence_translate": "Я замовив тріску на грилі з картоплею.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:819131575049cbf9d3730ced92e6420e"
         },
         {
           "word": "cola",
@@ -871,7 +976,8 @@
           "sentence": "She ordered a cola with ice.",
           "sentence_translate": "Вона замовила колу з льодом.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:726dc8f29e29eac61b41457da79bf513"
         },
         {
           "word": "cookery",
@@ -879,7 +985,8 @@
           "sentence": "She signed up for a cookery course at the college.",
           "sentence_translate": "Вона записалася на кулінарний курс у коледжі.",
           "рівень": "B1",
-          "тема": "Приготування їжі"
+          "тема": "Приготування їжі",
+          "id": "builtin:dde862c0425fb8ab1d62536575ed4cf4"
         },
         {
           "word": "cooking",
@@ -887,7 +994,8 @@
           "sentence": "Cooking at home can save you money.",
           "sentence_translate": "Приготування їжі вдома може допомогти заощадити гроші.",
           "рівень": "B1",
-          "тема": "Приготування їжі"
+          "тема": "Приготування їжі",
+          "id": "builtin:6651737ca1f91259549734682437b987"
         },
         {
           "word": "corn",
@@ -895,7 +1003,8 @@
           "sentence": "We bought fresh corn at the market.",
           "sentence_translate": "Ми купили свіжу кукурудзу на ринку.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:eaff719269ec3a9c7bf9b7469e9a059e"
         },
         {
           "word": "cream",
@@ -903,7 +1012,8 @@
           "sentence": "Would you like cream with your apple pie?",
           "sentence_translate": "Хочеш вершків до яблучного пирога?",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:5827d23307a49e9419389b04837de15b"
         },
         {
           "word": "cucumber",
@@ -911,7 +1021,8 @@
           "sentence": "Slice the cucumber and add it to the salad.",
           "sentence_translate": "Наріж огірок і додай його до салату.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:2353b1257d0036847f0edc499fe30280"
         },
         {
           "word": "curry",
@@ -919,7 +1030,8 @@
           "sentence": "We cooked a vegetable curry for dinner.",
           "sentence_translate": "Ми приготували овочеве карі на вечерю.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:38cba5c3c1f87d48d482afc38c5b31cb"
         },
         {
           "word": "cut up",
@@ -927,7 +1039,8 @@
           "sentence": "Cut up the vegetables before you start cooking.",
           "sentence_translate": "Наріж овочі, перш ніж починати готувати.",
           "рівень": "B1",
-          "тема": "Приготування їжі"
+          "тема": "Приготування їжі",
+          "id": "builtin:9cb51b04af6367844f1dd8f6f2917021"
         },
         {
           "word": "dessert",
@@ -935,7 +1048,8 @@
           "sentence": "We had ice cream and fresh fruit for dessert.",
           "sentence_translate": "На десерт у нас було морозиво зі свіжими фруктами.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:eeb6f01d64441262885e087793bcc72f"
         },
         {
           "word": "diet",
@@ -943,7 +1057,8 @@
           "sentence": "A balanced diet includes different kinds of food.",
           "sentence_translate": "Збалансований раціон включає різні види їжі.",
           "рівень": "B1",
-          "тема": "Харчування"
+          "тема": "Харчування",
+          "id": "builtin:6564ced25d7ddcaafe38e98762767087"
         },
         {
           "word": "dish",
@@ -951,7 +1066,8 @@
           "sentence": "This dish is made with rice and fresh vegetables.",
           "sentence_translate": "Цю страву готують із рису та свіжих овочів.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:7881f27fbadced483f96c91962d46eb8"
         },
         {
           "word": "fast food",
@@ -959,7 +1075,8 @@
           "sentence": "We stopped for fast food on the way home.",
           "sentence_translate": "Дорогою додому ми зупинилися перекусити фастфудом.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:88fe0ade0d17bbf8ab6bf002d00acdd1"
         },
         {
           "word": "flavour",
@@ -967,7 +1084,8 @@
           "sentence": "This soup has a rich flavour.",
           "sentence_translate": "Цей суп має насичений смак.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:e99628f3de90abfd779c2f4ebcfa2b4a"
         },
         {
           "word": "fresh",
@@ -975,7 +1093,8 @@
           "sentence": "We bought fresh vegetables from a local farmer.",
           "sentence_translate": "Ми купили свіжі овочі в місцевого фермера.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:448e9949bace7477df3f2c9cdfa664b0"
         },
         {
           "word": "fried",
@@ -983,7 +1102,8 @@
           "sentence": "I chose grilled fish instead of fried chicken.",
           "sentence_translate": "Я вибрав рибу на грилі замість смаженої курятини.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:9861bcc68db5db79b28e24b8944ad3c1"
         },
         {
           "word": "frozen",
@@ -991,7 +1111,8 @@
           "sentence": "You can use fresh or frozen vegetables in this recipe.",
           "sentence_translate": "У цьому рецепті можна використовувати свіжі або заморожені овочі.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:499b8d0d7c8e252bb4863f37c49d5100"
         },
         {
           "word": "fry",
@@ -999,7 +1120,8 @@
           "sentence": "Fry the onions until they are soft.",
           "sentence_translate": "Смаж цибулю, доки вона не стане м’якою.",
           "рівень": "B1",
-          "тема": "Приготування їжі"
+          "тема": "Приготування їжі",
+          "id": "builtin:404ec2973cc47ae70b2cea74ed08fda7"
         },
         {
           "word": "frying pan",
@@ -1007,7 +1129,8 @@
           "sentence": "Heat a little oil in the frying pan.",
           "sentence_translate": "Розігрій трохи олії на сковорідці.",
           "рівень": "B1",
-          "тема": "Посуд і ємності"
+          "тема": "Посуд і ємності",
+          "id": "builtin:e9d49e88ca7d790b57bb65d3bb92b05e"
         },
         {
           "word": "garlic",
@@ -1015,7 +1138,8 @@
           "sentence": "Add some garlic to give the sauce more flavour.",
           "sentence_translate": "Додай трохи часнику, щоб зробити смак соусу насиченішим.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:a6111f1f89d3c589efc2c03f5c3c14dc"
         },
         {
           "word": "grill",
@@ -1023,7 +1147,8 @@
           "sentence": "Grill the vegetables for a few minutes on each side.",
           "sentence_translate": "Смаж овочі на грилі по кілька хвилин із кожного боку.",
           "рівень": "B1",
-          "тема": "Приготування їжі"
+          "тема": "Приготування їжі",
+          "id": "builtin:a3940bf19f31928f7323f618fe860970"
         },
         {
           "word": "grilled",
@@ -1031,7 +1156,8 @@
           "sentence": "I ordered grilled fish with a fresh salad.",
           "sentence_translate": "Я замовив рибу на грилі зі свіжим салатом.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:708f38cb684b54e0e06d5206bfc993f6"
         },
         {
           "word": "gum",
@@ -1039,7 +1165,8 @@
           "sentence": "Would you like a piece of chewing gum?",
           "sentence_translate": "Хочеш подушечку жувальної гумки?",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:1ac320242bb5a426e593ce8c584eb51e"
         },
         {
           "word": "herb",
@@ -1047,7 +1174,8 @@
           "sentence": "Add some fresh herbs to the soup before serving.",
           "sentence_translate": "Перед подачею додай до супу трохи свіжої зелені.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:b2dbcb6ddaa6fa3de4eafe22deacd40d"
         },
         {
           "word": "hot",
@@ -1055,7 +1183,8 @@
           "sentence": "This curry is too hot for me.",
           "sentence_translate": "Це карі для мене занадто гостре.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:5e82fbd3b888897e71d1a43483f37106"
         },
         {
           "word": "ingredient",
@@ -1063,7 +1192,8 @@
           "sentence": "Check the ingredients before you start cooking.",
           "sentence_translate": "Перевір інгредієнти, перш ніж починати готувати.",
           "рівень": "B1",
-          "тема": "Приготування їжі"
+          "тема": "Приготування їжі",
+          "id": "builtin:8978857cd6484caa3d820d0b32a86a07"
         },
         {
           "word": "jar",
@@ -1071,7 +1201,8 @@
           "sentence": "She opened a jar of strawberry jam.",
           "sentence_translate": "Вона відкрила банку полуничного варення.",
           "рівень": "B1",
-          "тема": "Посуд і ємності"
+          "тема": "Посуд і ємності",
+          "id": "builtin:e301c0f4e5ddb5655f46815dd5db7a27"
         },
         {
           "word": "jug",
@@ -1079,7 +1210,8 @@
           "sentence": "She filled a jug with cold water for the guests.",
           "sentence_translate": "Вона наповнила глечик холодною водою для гостей.",
           "рівень": "B1",
-          "тема": "Посуд і ємності"
+          "тема": "Посуд і ємності",
+          "id": "builtin:e9c0db5c38e20416f059025e0ac0ac90"
         },
         {
           "word": "lamb",
@@ -1087,7 +1219,8 @@
           "sentence": "We ordered roast lamb with potatoes.",
           "sentence_translate": "Ми замовили запечену ягнятину з картоплею.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:4532ec968e95ec9896680532c32c6f70"
         },
         {
           "word": "lettuce",
@@ -1095,7 +1228,8 @@
           "sentence": "Put some lettuce and tomato in the sandwich.",
           "sentence_translate": "Поклади в бутерброд трохи салатного листя й помідор.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:959b6f4788c45ba87e36bd5bbe5de36d"
         },
         {
           "word": "main course",
@@ -1103,7 +1237,8 @@
           "sentence": "For my main course, I chose grilled fish.",
           "sentence_translate": "Як основну страву я вибрав рибу на грилі.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:053ab002cb1db8b069a237953317d8a3"
         },
         {
           "word": "melon",
@@ -1111,7 +1246,8 @@
           "sentence": "We had fresh melon for dessert.",
           "sentence_translate": "На десерт у нас була свіжа диня.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:97e87ed40339e798e88bf530a0e3480e"
         },
         {
           "word": "menu",
@@ -1119,7 +1255,8 @@
           "sentence": "The menu includes several vegetarian dishes.",
           "sentence_translate": "У меню є кілька вегетаріанських страв.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:59763bb358b8a2dbbeabffd9b6bf62af"
         },
         {
           "word": "mineral water",
@@ -1127,7 +1264,8 @@
           "sentence": "We ordered a bottle of mineral water with our meal.",
           "sentence_translate": "Ми замовили пляшку мінеральної води до їжі.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:d7e3f388fe7d5eb0c90543310db53af1"
         },
         {
           "word": "mug",
@@ -1135,7 +1273,8 @@
           "sentence": "She filled a mug with hot tea.",
           "sentence_translate": "Вона наповнила горнятко гарячим чаєм.",
           "рівень": "B1",
-          "тема": "Посуд і ємності"
+          "тема": "Посуд і ємності",
+          "id": "builtin:f47835688b5f943de472f1450821e765"
         },
         {
           "word": "mushroom",
@@ -1143,7 +1282,8 @@
           "sentence": "This sauce is made with mushrooms and cream.",
           "sentence_translate": "Цей соус готують із грибів і вершків.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:901d708c4c5b79779c8c322e8a5b891e"
         },
         {
           "word": "oil",
@@ -1151,7 +1291,8 @@
           "sentence": "Heat a little oil in the frying pan.",
           "sentence_translate": "Розігрій трохи олії на сковорідці.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:0bcc9d4c2e1098c1f00ed811aa7c2ccc"
         },
         {
           "word": "omelette",
@@ -1159,7 +1300,8 @@
           "sentence": "I made an omelette with mushrooms for lunch.",
           "sentence_translate": "Я приготував омлет із грибами на обід.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:793980e7623cfcbd9556b2f204154afc"
         },
         {
           "word": "pan",
@@ -1167,7 +1309,8 @@
           "sentence": "Heat the soup in a pan over a low heat.",
           "sentence_translate": "Розігрій суп у каструлі на слабкому вогні.",
           "рівень": "B1",
-          "тема": "Посуд і ємності"
+          "тема": "Посуд і ємності",
+          "id": "builtin:fd892d2e856a8b7c7db0bf0d688744a0"
         },
         {
           "word": "peach",
@@ -1175,7 +1318,8 @@
           "sentence": "She added a sliced peach to her breakfast.",
           "sentence_translate": "Вона додала нарізаний персик до сніданку.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:3b2cfc2c96ad76e0337428828e0ac78e"
         },
         {
           "word": "peanut",
@@ -1183,7 +1327,8 @@
           "sentence": "This dish contains peanuts, so check for allergies.",
           "sentence_translate": "Ця страва містить арахіс, тому перевір, чи немає в тебе на нього алергії.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:9b3e5f0b4ee8eaff339d6e0036af15aa"
         },
         {
           "word": "peel",
@@ -1191,7 +1336,8 @@
           "sentence": "Peel the potatoes before you boil them.",
           "sentence_translate": "Почисть картоплю, перш ніж її варити.",
           "рівень": "B1",
-          "тема": "Приготування їжі"
+          "тема": "Приготування їжі",
+          "id": "builtin:5d9e6b0105f4467d14e99464ba9816b5"
         },
         {
           "word": "pot",
@@ -1199,7 +1345,8 @@
           "sentence": "The soup is cooking in a large pot.",
           "sentence_translate": "Суп готується у великій каструлі.",
           "рівень": "B1",
-          "тема": "Посуд і ємності"
+          "тема": "Посуд і ємності",
+          "id": "builtin:29478e80306cc23672dc4ef2b5f4d4b5"
         },
         {
           "word": "pour",
@@ -1207,7 +1354,8 @@
           "sentence": "Pour the sauce over the pasta before serving.",
           "sentence_translate": "Перед подачею полий макарони соусом.",
           "рівень": "B1",
-          "тема": "Приготування їжі"
+          "тема": "Приготування їжі",
+          "id": "builtin:f115e313e1640c9881b885c3f5410a35"
         },
         {
           "word": "raw",
@@ -1215,7 +1363,8 @@
           "sentence": "The salad contains raw carrots and cabbage.",
           "sentence_translate": "Салат містить сиру моркву й капусту.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:babc8be8eca4070f5d085822ee12ea09"
         },
         {
           "word": "recipe",
@@ -1223,7 +1372,8 @@
           "sentence": "This recipe is simple enough for beginners.",
           "sentence_translate": "Цей рецепт достатньо простий для початківців.",
           "рівень": "B1",
-          "тема": "Приготування їжі"
+          "тема": "Приготування їжі",
+          "id": "builtin:cec2ff8c24b6aeb58925ce57fcd128ca"
         },
         {
           "word": "refreshments",
@@ -1231,7 +1381,8 @@
           "sentence": "Refreshments will be available during the interval.",
           "sentence_translate": "Під час антракту будуть доступні легкі закуски й напої.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:783fcbaa472fcabab1096bbffd131d49"
         },
         {
           "word": "roast",
@@ -1239,7 +1390,8 @@
           "sentence": "We had roast chicken with potatoes for dinner.",
           "sentence_translate": "На вечерю в нас була запечена курятина з картоплею.",
           "рівень": "B1",
-          "тема": "Приготування їжі"
+          "тема": "Приготування їжі",
+          "id": "builtin:0da682d4a998e05d445daaa3db20dc2a"
         },
         {
           "word": "roll",
@@ -1247,7 +1399,8 @@
           "sentence": "I bought a cheese roll for lunch.",
           "sentence_translate": "Я купив булочку із сиром на обід.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:963e2f04e3d8a2b13f8aae071a50cdf8"
         },
         {
           "word": "salmon",
@@ -1255,7 +1408,8 @@
           "sentence": "We ordered grilled salmon with vegetables.",
           "sentence_translate": "Ми замовили лосося на грилі з овочами.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:4192b67afe940aa16c01523a3575afae"
         },
         {
           "word": "saucepan",
@@ -1263,7 +1417,8 @@
           "sentence": "Heat the milk gently in a small saucepan.",
           "sentence_translate": "Обережно підігрій молоко в маленькій каструлі.",
           "рівень": "B1",
-          "тема": "Посуд і ємності"
+          "тема": "Посуд і ємності",
+          "id": "builtin:2c0eece7185e593c9a5a432a382b7075"
         },
         {
           "word": "saucer",
@@ -1271,7 +1426,8 @@
           "sentence": "She placed the cup on a matching saucer.",
           "sentence_translate": "Вона поставила чашку на відповідне блюдце.",
           "рівень": "B1",
-          "тема": "Посуд і ємності"
+          "тема": "Посуд і ємності",
+          "id": "builtin:bd9c47b4c5d1b6fccf91a241605f4f16"
         },
         {
           "word": "slice",
@@ -1279,7 +1435,8 @@
           "sentence": "Would you like a slice of homemade bread?",
           "sentence_translate": "Хочеш скибочку домашнього хліба?",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:ab4c34dfbf02f90d7a86348c63c8e349"
         },
         {
           "word": "sour",
@@ -1287,7 +1444,8 @@
           "sentence": "The milk smelled sour, so I did not use it.",
           "sentence_translate": "Молоко пахло кислим, тому я його не використав.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:0b7f811ad2655ae0d97ce6fc38924cb8"
         },
         {
           "word": "sparkling",
@@ -1295,7 +1453,8 @@
           "sentence": "Would you prefer still or sparkling water?",
           "sentence_translate": "Ти віддаєш перевагу негазованій чи газованій воді?",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:8abd84eaab5c230ee075ab3331158270"
         },
         {
           "word": "spice",
@@ -1303,7 +1462,8 @@
           "sentence": "This recipe uses several different spices.",
           "sentence_translate": "У цьому рецепті використовують кілька різних спецій.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:74fd5fa3b73ad6b6af51cbc285007603"
         },
         {
           "word": "spicy",
@@ -1311,7 +1471,8 @@
           "sentence": "The curry was too spicy for me.",
           "sentence_translate": "Карі було для мене занадто гострим.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:9419ac70a51038a289a73b0a4483368a"
         },
         {
           "word": "spinach",
@@ -1319,7 +1480,8 @@
           "sentence": "We added fresh spinach to the pasta sauce.",
           "sentence_translate": "Ми додали свіжий шпинат до соусу для макаронів.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:91d0b119afd0baaafb04252cdb3cb7cd"
         },
         {
           "word": "steak",
@@ -1327,7 +1489,8 @@
           "sentence": "He ordered a steak with potatoes and salad.",
           "sentence_translate": "Він замовив стейк із картоплею та салатом.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:c8a118d915f93416bff7c4c6fdd130be"
         },
         {
           "word": "stir",
@@ -1335,7 +1498,8 @@
           "sentence": "Stir the sauce until it becomes smooth.",
           "sentence_translate": "Помішуй соус, доки він не стане однорідним.",
           "рівень": "B1",
-          "тема": "Приготування їжі"
+          "тема": "Приготування їжі",
+          "id": "builtin:7cb0342576a9939214f5b959be02d4f7"
         },
         {
           "word": "supper",
@@ -1343,7 +1507,8 @@
           "sentence": "We had a light supper after returning from the theatre.",
           "sentence_translate": "Ми легко повечеряли після повернення з театру.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:c56f28499cd4382225677f199d26e93d"
         },
         {
           "word": "takeaway",
@@ -1351,7 +1516,8 @@
           "sentence": "We ordered a takeaway because we were too tired to cook.",
           "sentence_translate": "Ми замовили їжу на виніс, бо були надто втомлені, щоб готувати.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:c9925a164cd8748bf4e9d274383f1fa8"
         },
         {
           "word": "tasty",
@@ -1359,7 +1525,8 @@
           "sentence": "The café serves tasty meals at reasonable prices.",
           "sentence_translate": "У кафе подають смачні страви за помірними цінами.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:7ad3b8c321c943cb404425cfe1dfdf3f"
         },
         {
           "word": "tin",
@@ -1367,7 +1534,8 @@
           "sentence": "We opened a tin of tomatoes to make the sauce.",
           "sentence_translate": "Ми відкрили бляшанку помідорів, щоб приготувати соус.",
           "рівень": "B1",
-          "тема": "Посуд і ємності"
+          "тема": "Посуд і ємності",
+          "id": "builtin:98a363755699b929243a3615bd0f24e6"
         },
         {
           "word": "toast",
@@ -1375,7 +1543,8 @@
           "sentence": "I had toast with honey for breakfast.",
           "sentence_translate": "На сніданок я їв тости з медом.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:c68ef09111ab94dd37d0d21d68fa8378"
         },
         {
           "word": "tuna",
@@ -1383,7 +1552,8 @@
           "sentence": "I ordered a tuna sandwich for lunch.",
           "sentence_translate": "Я замовив бутерброд із тунцем на обід.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:24f2b041b7c743516cb3d4d01a253dd5"
         },
         {
           "word": "turkey",
@@ -1391,7 +1561,8 @@
           "sentence": "We had roast turkey with vegetables.",
           "sentence_translate": "Ми їли запечену індичатину з овочами.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:40bb8d6afaf6fa079e389489a94a88d6"
         },
         {
           "word": "vanilla",
@@ -1399,7 +1570,8 @@
           "sentence": "I chose vanilla ice cream with fresh fruit.",
           "sentence_translate": "Я вибрав ванільне морозиво зі свіжими фруктами.",
           "рівень": "B1",
-          "тема": "Їжа та напої"
+          "тема": "Їжа та напої",
+          "id": "builtin:0e7d4d6b920c05d69113588e1e02c6d9"
         },
         {
           "word": "vegetarian",
@@ -1407,7 +1579,8 @@
           "sentence": "The restaurant has several vegetarian options.",
           "sentence_translate": "У ресторані є кілька вегетаріанських варіантів.",
           "рівень": "B1",
-          "тема": "Харчування"
+          "тема": "Харчування",
+          "id": "builtin:b4dffee59ccf600e9aaa6698ed101ee5"
         },
         {
           "word": "self-service",
@@ -1415,7 +1588,8 @@
           "sentence": "We had lunch at a self-service restaurant.",
           "sentence_translate": "Ми пообідали в ресторані самообслуговування.",
           "рівень": "B1",
-          "тема": "Послуги"
+          "тема": "Послуги",
+          "id": "builtin:565d4aafbea9a8f5fe00ac446e6d303e"
         },
         {
           "word": "serve",
@@ -1423,7 +1597,8 @@
           "sentence": "The café serves breakfast until eleven.",
           "sentence_translate": "У кафе подають сніданки до одинадцятої.",
           "рівень": "B1",
-          "тема": "Послуги"
+          "тема": "Послуги",
+          "id": "builtin:81a369666eb0de1076fc7daa393644cc"
         },
         {
           "word": "cover",
@@ -1431,7 +1606,8 @@
           "sentence": "Cover the bowl and put it in the fridge.",
           "sentence_translate": "Накрий миску й постав її в холодильник.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:d4a86da729a9478e7fff258c5717396e"
         },
         {
           "word": "fill",
@@ -1439,7 +1615,8 @@
           "sentence": "Fill the bottle with water before the walk.",
           "sentence_translate": "Наповни пляшку водою перед прогулянкою.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:2f2458add471eb6c0a759ffeffe63bb6"
         },
         {
           "word": "spill",
@@ -1447,7 +1624,8 @@
           "sentence": "Be careful not to spill your coffee on the keyboard.",
           "sentence_translate": "Будь обережний, щоб не розлити каву на клавіатуру.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:500af89d7274bb6d1f3afef9d804a090"
         },
         {
           "word": "take away",
@@ -1455,7 +1633,8 @@
           "sentence": "The waiter took away the empty plates.",
           "sentence_translate": "Офіціант забрав порожні тарілки.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:6bf48321e6b06f62cb64b3a675179f78"
         },
         {
           "word": "crop",
@@ -1463,7 +1642,8 @@
           "sentence": "The farmers grow crops such as wheat and corn.",
           "sentence_translate": "Фермери вирощують такі культури, як пшениця й кукурудза.",
           "рівень": "B1",
-          "тема": "Сільське господарство"
+          "тема": "Сільське господарство",
+          "id": "builtin:fe226f9dc2ca807e63ef465161df4e06"
         },
         {
           "word": "powder",
@@ -1471,7 +1651,8 @@
           "sentence": "Add a spoonful of cocoa powder to the mixture.",
           "sentence_translate": "Додай до суміші ложку какао-порошку.",
           "рівень": "B1",
-          "тема": "Матеріали"
+          "тема": "Матеріали",
+          "id": "builtin:6db2459d0430b7086eb1d26919c34dc3"
         }
       ]
     }

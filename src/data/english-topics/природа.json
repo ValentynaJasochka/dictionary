@@ -18,7 +18,8 @@
           "sentence": "This flower is pink.",
           "sentence_translate": "Ця квітка рожева.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:1f8a2261e1f026e95d45bc9952c0a73a"
         },
         {
           "word": "tree",
@@ -26,7 +27,8 @@
           "sentence": "There is a big tree in our garden.",
           "sentence_translate": "У нашому саду є велике дерево.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:95a4cd0bc7e376c7819bebd015fcc36f"
         },
         {
           "word": "grass",
@@ -34,7 +36,8 @@
           "sentence": "The children are sitting on the grass.",
           "sentence_translate": "Діти сидять на траві.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:0a3f71881521e340082c5bf6b8cdad76"
         },
         {
           "word": "leaf/leaves",
@@ -42,7 +45,8 @@
           "sentence": "The leaves are yellow in autumn.",
           "sentence_translate": "Восени листя жовте.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:1136820b171a21bc46cf28b91a689211"
         },
         {
           "word": "plant",
@@ -50,7 +54,8 @@
           "sentence": "We plant flowers in spring.",
           "sentence_translate": "Ми саджаємо квіти навесні.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:b2dcb85dca894994c9d4dee08d03fe13"
         },
         {
           "word": "grow plants",
@@ -58,7 +63,8 @@
           "sentence": "We grow plants in our garden.",
           "sentence_translate": "Ми вирощуємо рослини у своєму саду.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:aa19bde238ac5e75d4b8c8272362ccb7"
         },
         {
           "word": "daisy",
@@ -66,7 +72,8 @@
           "sentence": "There is a white daisy in the grass.",
           "sentence_translate": "У траві росте біла стокротка.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:2ecd8d2ae481ee8fc1d4f0a39a4a29d7"
         },
         {
           "word": "tulip",
@@ -74,7 +81,8 @@
           "sentence": "This tulip is red.",
           "sentence_translate": "Цей тюльпан червоний.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:faff0b2ee32793f53200b6de43668acd"
         },
         {
           "word": "sunflower",
@@ -82,7 +90,8 @@
           "sentence": "The sunflower is tall and yellow.",
           "sentence_translate": "Соняшник високий і жовтий.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:1fae89f919a7a42e0e3521be1250231f"
         },
         {
           "word": "lily",
@@ -90,7 +99,8 @@
           "sentence": "My mum has a white lily in a pot.",
           "sentence_translate": "У моєї мами є біла лілія в горщику.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:3f38f210f274a918c4b550d5f4790525"
         },
         {
           "word": "cactus",
@@ -98,7 +108,8 @@
           "sentence": "There is a small cactus on my desk.",
           "sentence_translate": "На моєму столі стоїть маленький кактус.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:8789bb453b923fe4a0fc4784cb06ab36"
         },
         {
           "word": "palm tree",
@@ -106,7 +117,8 @@
           "sentence": "We sit under a palm tree on the beach.",
           "sentence_translate": "Ми сидимо під пальмою на пляжі.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:9fd14828f06ac33784c77f81e677f1a1"
         }
       ]
     },
@@ -119,7 +131,8 @@
           "sentence": "The air is fresh in the forest.",
           "sentence_translate": "У лісі свіже повітря.",
           "рівень": "A2",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:88c43f8c39e696cfa831df42d9a4e9dc"
         },
         {
           "word": "environment",
@@ -127,7 +140,8 @@
           "sentence": "We should keep our environment clean.",
           "sentence_translate": "Нам слід підтримувати чистоту довкілля.",
           "рівень": "A2",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:bf6e1e42cc3238114fbb47f4aa08d9a9"
         },
         {
           "word": "oak",
@@ -135,7 +149,8 @@
           "sentence": "An old oak grows near our house.",
           "sentence_translate": "Біля нашого будинку росте старий дуб.",
           "рівень": "A2",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:bddd9a51316a72592f26950403d81b3e"
         },
         {
           "word": "pine",
@@ -143,7 +158,8 @@
           "sentence": "The pine stays green in winter.",
           "sentence_translate": "Сосна залишається зеленою взимку.",
           "рівень": "A2",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:824469f5e4212221ce4c0419d1f6decd"
         },
         {
           "word": "birch",
@@ -151,7 +167,8 @@
           "sentence": "The birch has a white trunk.",
           "sentence_translate": "У берези білий стовбур.",
           "рівень": "A2",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:ffd83b98f01599efab01472ddd0295f8"
         },
         {
           "word": "maple",
@@ -159,7 +176,8 @@
           "sentence": "The maple leaves turn red in autumn.",
           "sentence_translate": "Листя клена червоніє восени.",
           "рівень": "A2",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:e71b1158e210369e2b63e3d1303afa00"
         },
         {
           "word": "bamboo",
@@ -167,7 +185,8 @@
           "sentence": "We saw tall bamboo in the garden.",
           "sentence_translate": "Ми побачили високий бамбук у саду.",
           "рівень": "A2",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:2d45bbd50f718ff8e8132b2b092cd553"
         },
         {
           "word": "mint",
@@ -175,7 +194,8 @@
           "sentence": "We grow mint in a pot by the window.",
           "sentence_translate": "Ми вирощуємо м’яту в горщику біля вікна.",
           "рівень": "A2",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:5347c531b34cafb29959c599c8d4b6b6"
         },
         {
           "word": "burn",
@@ -183,7 +203,8 @@
           "sentence": "Do not touch the hot pan, or you may burn your hand.",
           "sentence_translate": "Не торкайся гарячої сковорідки, бо можеш обпекти руку.",
           "рівень": "A2",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:23cdbb6f4cfd2be8610a8f361ce22acd"
         },
         {
           "word": "fire",
@@ -191,7 +212,8 @@
           "sentence": "Do not stand too close to the fire.",
           "sentence_translate": "Не стій надто близько до вогню.",
           "рівень": "A2",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:1f502a3965b6291891c78726c3e170b2"
         }
       ]
     },
@@ -204,7 +226,8 @@
           "sentence": "We took the empty glass bottles to the bottle bank.",
           "sentence_translate": "Ми віднесли порожні скляні пляшки до контейнера для переробки.",
           "рівень": "B1",
-          "тема": "Довкілля"
+          "тема": "Довкілля",
+          "id": "builtin:3f511e7ac963b3d84efb8d61fb53a151"
         },
         {
           "word": "branch",
@@ -212,7 +235,8 @@
           "sentence": "A bird was sitting on the highest branch of the tree.",
           "sentence_translate": "На найвищій гілці дерева сидів птах.",
           "рівень": "B1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:e30ce983292facdbf0a3374fc77c6947"
         },
         {
           "word": "bush",
@@ -220,7 +244,8 @@
           "sentence": "A small bird was hiding in the bush.",
           "sentence_translate": "Маленький птах ховався в кущі.",
           "рівень": "B1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:618850356cccd9859b6d7554cdba138d"
         },
         {
           "word": "climate change",
@@ -228,7 +253,8 @@
           "sentence": "Scientists study how climate change affects wildlife.",
           "sentence_translate": "Науковці досліджують, як зміна клімату впливає на дику природу.",
           "рівень": "B1",
-          "тема": "Довкілля"
+          "тема": "Довкілля",
+          "id": "builtin:84a99b116276c7d923d5f4c1bb5ec476"
         },
         {
           "word": "die",
@@ -236,7 +262,8 @@
           "sentence": "The plants will die if we do not water them.",
           "sentence_translate": "Рослини загинуть, якщо ми не поливатимемо їх.",
           "рівень": "B1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:c88fe5e39a1c69a15183bd5e1bcd1ef5"
         },
         {
           "word": "environmental",
@@ -244,7 +271,8 @@
           "sentence": "We discussed several environmental problems in class.",
           "sentence_translate": "На уроці ми обговорили кілька екологічних проблем.",
           "рівень": "B1",
-          "тема": "Довкілля"
+          "тема": "Довкілля",
+          "id": "builtin:5130f026a089b55312f81dae3b249542"
         },
         {
           "word": "global warming",
@@ -252,7 +280,8 @@
           "sentence": "Scientists study the effects of global warming on the oceans.",
           "sentence_translate": "Науковці вивчають вплив глобального потепління на океани.",
           "рівень": "B1",
-          "тема": "Довкілля"
+          "тема": "Довкілля",
+          "id": "builtin:7af9c3987f8e356ff249adfce890b9f2"
         },
         {
           "word": "kill",
@@ -260,7 +289,8 @@
           "sentence": "The cold weather killed several plants in the garden.",
           "sentence_translate": "Холодна погода знищила кілька рослин у саду.",
           "рівень": "B1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:b5650ba5aed5ca5411bc0b5fad25f7c6"
         },
         {
           "word": "litter",
@@ -268,7 +298,8 @@
           "sentence": "Volunteers collected litter from the beach.",
           "sentence_translate": "Волонтери зібрали сміття на пляжі.",
           "рівень": "B1",
-          "тема": "Довкілля"
+          "тема": "Довкілля",
+          "id": "builtin:c83dcd2dd995cb470fee23690680ed9b"
         },
         {
           "word": "natural",
@@ -276,7 +307,8 @@
           "sentence": "The park protects the natural environment of many animals.",
           "sentence_translate": "Парк захищає природне середовище багатьох тварин.",
           "рівень": "B1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:4c7611ffc888934e4ca0ab955a32c065"
         },
         {
           "word": "nature",
@@ -284,7 +316,8 @@
           "sentence": "We enjoy spending time in nature at the weekend.",
           "sentence_translate": "Нам подобається проводити час на природі у вихідні.",
           "рівень": "B1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:41d41f919af64f066342b97e11dbf72c"
         },
         {
           "word": "pollution",
@@ -292,7 +325,8 @@
           "sentence": "The city is trying to reduce air pollution.",
           "sentence_translate": "Місто намагається зменшити забруднення повітря.",
           "рівень": "B1",
-          "тема": "Довкілля"
+          "тема": "Довкілля",
+          "id": "builtin:0f129e3924ce1a1692f181c890480fb2"
         },
         {
           "word": "recycle",
@@ -300,7 +334,8 @@
           "sentence": "We recycle paper, glass and plastic at home.",
           "sentence_translate": "Ми здаємо папір, скло й пластик із дому на переробку.",
           "рівень": "B1",
-          "тема": "Довкілля"
+          "тема": "Довкілля",
+          "id": "builtin:1fbbc85340346e7ecd7ef02761091aad"
         },
         {
           "word": "recycled",
@@ -308,7 +343,8 @@
           "sentence": "These notebooks are made from recycled paper.",
           "sentence_translate": "Ці зошити виготовлені з переробленого паперу.",
           "рівень": "B1",
-          "тема": "Довкілля"
+          "тема": "Довкілля",
+          "id": "builtin:e08137831952e272002391d28f38bfeb"
         },
         {
           "word": "recycling",
@@ -316,7 +352,8 @@
           "sentence": "The school encourages recycling by providing separate bins.",
           "sentence_translate": "Школа заохочує переробку відходів, установлюючи окремі контейнери.",
           "рівень": "B1",
-          "тема": "Довкілля"
+          "тема": "Довкілля",
+          "id": "builtin:fccc3496c7434ca60b0fc9428e0d19d8"
         },
         {
           "word": "rose",
@@ -324,7 +361,8 @@
           "sentence": "He gave her a red rose for her birthday.",
           "sentence_translate": "Він подарував їй червону троянду на день народження.",
           "рівень": "B1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:b811878468d0fdd4c68756630d80dbbe"
         },
         {
           "word": "waste",
@@ -332,7 +370,8 @@
           "sentence": "Do not waste water while brushing your teeth.",
           "sentence_translate": "Не марнуй воду, коли чистиш зуби.",
           "рівень": "B1",
-          "тема": "Довкілля"
+          "тема": "Довкілля",
+          "id": "builtin:99d93e441c466dd6e20d51c4c0fce860"
         },
         {
           "word": "wildlife",
@@ -340,7 +379,8 @@
           "sentence": "The reserve protects local wildlife.",
           "sentence_translate": "Заповідник захищає місцевих диких тварин.",
           "рівень": "B1",
-          "тема": "Довкілля"
+          "тема": "Довкілля",
+          "id": "builtin:5208ae41df6c2ec94c784a8c9820cb55"
         },
         {
           "word": "soil",
@@ -348,7 +388,8 @@
           "sentence": "The soil was too dry to plant flowers.",
           "sentence_translate": "Ґрунт був надто сухий, щоб саджати квіти.",
           "рівень": "B1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:0c630cc01438fa08afa4092a4227c754"
         },
         {
           "word": "eco-friendly",
@@ -356,7 +397,8 @@
           "sentence": "We use eco-friendly bags when we shop.",
           "sentence_translate": "Ми користуємося екологічними сумками, коли йдемо за покупками.",
           "рівень": "B1",
-          "тема": "Довкілля"
+          "тема": "Довкілля",
+          "id": "builtin:23089f6a18523e491628646f67904c98"
         },
         {
           "word": "fern",
@@ -364,7 +406,8 @@
           "sentence": "A large fern grew in the shade beneath the trees.",
           "sentence_translate": "Велика папороть росла в тіні під деревами.",
           "рівень": "B1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:9d5bcf5db45da16915e8d1c282eeef8d"
         },
         {
           "word": "moss",
@@ -372,7 +415,8 @@
           "sentence": "Soft moss covered the stones beside the stream.",
           "sentence_translate": "М’який мох вкривав каміння біля струмка.",
           "рівень": "B1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:97f5c95d734a5ab88c4830d7244efd7b"
         },
         {
           "word": "willow",
@@ -380,7 +424,8 @@
           "sentence": "The branches of the willow hung over the river.",
           "sentence_translate": "Гілки верби звисали над річкою.",
           "рівень": "B1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:decc8bbf25008a0b371f07fcd9bbf2c7"
         },
         {
           "word": "lavender",
@@ -388,7 +433,8 @@
           "sentence": "We planted lavender because its flowers attract bees.",
           "sentence_translate": "Ми посадили лаванду, бо її квіти приваблюють бджіл.",
           "рівень": "B1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:436edc9d2dcf7bd319d4cdc81f827c9d"
         },
         {
           "word": "orchid",
@@ -396,7 +442,8 @@
           "sentence": "The orchid on the windowsill has finally started to flower.",
           "sentence_translate": "Орхідея на підвіконні нарешті почала цвісти.",
           "рівень": "B1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:2be8da49297aad2a6c654a9d127430f0"
         },
         {
           "word": "rosemary",
@@ -404,7 +451,8 @@
           "sentence": "Rosemary grows well in a sunny part of the garden.",
           "sentence_translate": "Розмарин добре росте на сонячній ділянці саду.",
           "рівень": "B1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:39f3496490850ac6c46d800e838f2f85"
         },
         {
           "word": "alive",
@@ -412,7 +460,8 @@
           "sentence": "The plant is still alive despite the cold weather.",
           "sentence_translate": "Рослина досі жива попри холодну погоду.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:1dc7ff1ba1b46c6e39a2f36829550234"
         },
         {
           "word": "reduce",
@@ -420,7 +469,8 @@
           "sentence": "Taking public transport can reduce air pollution.",
           "sentence_translate": "Користування громадським транспортом може зменшити забруднення повітря.",
           "рівень": "B1",
-          "тема": "Зміни"
+          "тема": "Зміни",
+          "id": "builtin:bafaa2e29ac35d4b1a147b67afdb0eb1"
         },
         {
           "word": "alarm",
@@ -428,7 +478,8 @@
           "sentence": "The fire alarm rang during the lesson.",
           "sentence_translate": "Під час уроку пролунала пожежна сигналізація.",
           "рівень": "B1",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:377c11b1559650cbd8285f32e6186683"
         },
         {
           "word": "burning",
@@ -436,7 +487,8 @@
           "sentence": "The fire fighters entered the burning building.",
           "sentence_translate": "Пожежники увійшли до палаючої будівлі.",
           "рівень": "B1",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:d21ae63c7c37ca8db2ece92e45ae90d6"
         },
         {
           "word": "explode",
@@ -444,7 +496,8 @@
           "sentence": "The old battery began to smoke but did not explode.",
           "sentence_translate": "Стара батарея почала диміти, але не вибухнула.",
           "рівень": "B1",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:5c3aeb349485d37d0b5347b54a7ff78a"
         },
         {
           "word": "on fire",
@@ -452,7 +505,8 @@
           "sentence": "The neighbours called for help when they saw the garage was on fire.",
           "sentence_translate": "Сусіди покликали на допомогу, коли побачили, що гараж горить.",
           "рівень": "B1",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:6933d1b414220e489628ad78e3cddb52"
         },
         {
           "word": "put out",
@@ -460,7 +514,8 @@
           "sentence": "The firefighters put out the fire before it spread.",
           "sentence_translate": "Пожежники загасили вогонь, перш ніж він поширився.",
           "рівень": "B1",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:972720228f90dcff8609d7a60986b0bb"
         },
         {
           "word": "smoke",
@@ -468,7 +523,8 @@
           "sentence": "Smoke was coming from the old engine.",
           "sentence_translate": "Зі старого двигуна йшов дим.",
           "рівень": "B1",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:020cfe5cd86d9482060173663898dec2"
         },
         {
           "word": "destroy",
@@ -476,7 +532,8 @@
           "sentence": "The fire destroyed several buildings in the village.",
           "sentence_translate": "Пожежа знищила кілька будівель у селі.",
           "рівень": "B1",
-          "тема": "Події"
+          "тема": "Події",
+          "id": "builtin:cf1301d375e3781bd99e49eef68c90dd"
         }
       ]
     }

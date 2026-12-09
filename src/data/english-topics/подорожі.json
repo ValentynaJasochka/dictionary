@@ -31,7 +31,8 @@
           "sentence": "We go to the beach on holiday.",
           "sentence_translate": "Під час відпустки ми ходимо на пляж.",
           "рівень": "A1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:48768dadcd7788afe52c6c6e1ae50bb5"
         },
         {
           "word": "sail",
@@ -39,7 +40,8 @@
           "sentence": "We sail on the lake in summer.",
           "sentence_translate": "Улітку ми плаваємо озером під вітрилами.",
           "рівень": "A1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:e3c03ea85678f5a2de984f0074d253a9"
         },
         {
           "word": "ticket",
@@ -47,7 +49,8 @@
           "sentence": "I have a ticket for the train.",
           "sentence_translate": "У мене є квиток на поїзд.",
           "рівень": "A1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:554ccb5a09e76dd78cbfdc73b46b9bcd"
         },
         {
           "word": "travel",
@@ -55,7 +58,8 @@
           "sentence": "We travel by train in summer.",
           "sentence_translate": "Улітку ми подорожуємо поїздом.",
           "рівень": "A1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:b3e1860e37348bf025c6a65578ca2efe"
         },
         {
           "word": "trip",
@@ -63,7 +67,8 @@
           "sentence": "We go on a school trip to the zoo.",
           "sentence_translate": "Ми їдемо зі школою на екскурсію до зоопарку.",
           "рівень": "A1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:970a65cd6abb507164a349b7c068990f"
         },
         {
           "word": "climb",
@@ -71,7 +76,8 @@
           "sentence": "The monkey can climb the tree.",
           "sentence_translate": "Мавпа може вилізти на дерево.",
           "рівень": "A1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:b901c77eb32cc5a75a63899153f4463f"
         }
       ]
     },
@@ -84,7 +90,8 @@
           "sentence": "Our trip to the island was a great adventure.",
           "sentence_translate": "Наша поїздка на острів була чудовою пригодою.",
           "рівень": "A2",
-          "тема": "Пригоди"
+          "тема": "Пригоди",
+          "id": "builtin:ef86305a42230c51576ed4f4769589c5"
         },
         {
           "word": "airport",
@@ -92,7 +99,8 @@
           "sentence": "We arrived at the airport early.",
           "sentence_translate": "Ми приїхали до аеропорту рано.",
           "рівень": "A2",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:23a1810568dccde56307d72963f2eb60"
         },
         {
           "word": "arrive",
@@ -100,7 +108,8 @@
           "sentence": "We arrive at school at half past eight.",
           "sentence_translate": "Ми приходимо до школи о пів на дев’яту.",
           "рівень": "A2",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:bae1be9fdb54b1dbed31d26a862d1605"
         },
         {
           "word": "camp",
@@ -108,7 +117,8 @@
           "sentence": "We camp near the lake in summer.",
           "sentence_translate": "Улітку ми живемо в наметі біля озера.",
           "рівень": "A2",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:d51de8ffc02c8a6e1de4fdb752bb423b"
         },
         {
           "word": "explore",
@@ -116,7 +126,8 @@
           "sentence": "We want to explore the island.",
           "sentence_translate": "Ми хочемо дослідити острів.",
           "рівень": "A2",
-          "тема": "Пригоди"
+          "тема": "Пригоди",
+          "id": "builtin:e56a189221206023b9a17058f9847a1a"
         },
         {
           "word": "hotel",
@@ -124,7 +135,8 @@
           "sentence": "We stayed in a small hotel near the sea.",
           "sentence_translate": "Ми зупинилися в маленькому готелі біля моря.",
           "рівень": "A2",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:e1362b00df4c52e09f39b137debbc92a"
         },
         {
           "word": "journey",
@@ -132,7 +144,8 @@
           "sentence": "The journey to the beach takes two hours.",
           "sentence_translate": "Дорога до пляжу займає дві години.",
           "рівень": "A2",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:ce5fa1a9e2f548eafa3c5fd813dea50b"
         },
         {
           "word": "museum",
@@ -140,7 +153,8 @@
           "sentence": "We saw old coins at the museum.",
           "sentence_translate": "У музеї ми побачили старовинні монети.",
           "рівень": "A2",
-          "тема": "Дозвілля"
+          "тема": "Дозвілля",
+          "id": "builtin:0f8eee7c5a0fdf9b5d96d2581751aaf2"
         },
         {
           "word": "stay",
@@ -148,7 +162,8 @@
           "sentence": "We will stay at a hotel near the beach.",
           "sentence_translate": "Ми зупинимося в готелі біля пляжу.",
           "рівень": "A2",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:91f2d52579efd5041ef262fb22a649f0"
         },
         {
           "word": "suitcase",
@@ -156,7 +171,8 @@
           "sentence": "I packed my clothes in a suitcase.",
           "sentence_translate": "Я склав одяг у валізу.",
           "рівень": "A2",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:d7448ea4b7876eeb7d27941eb6d2c8bf"
         },
         {
           "word": "tent",
@@ -164,7 +180,8 @@
           "sentence": "We slept in a tent near the lake.",
           "sentence_translate": "Ми спали в наметі біля озера.",
           "рівень": "A2",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:caa4fc5b52eaa538cdec577de9e92a6b"
         },
         {
           "word": "tour",
@@ -172,7 +189,8 @@
           "sentence": "We went on a tour of the old castle.",
           "sentence_translate": "Ми побували на екскурсії старим замком.",
           "рівень": "A2",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:3dd9e9de43ff8d79150ddf316770e31d"
         },
         {
           "word": "follow",
@@ -180,7 +198,8 @@
           "sentence": "Follow me, and I will show you the way.",
           "sentence_translate": "Іди за мною, і я покажу тобі дорогу.",
           "рівень": "A2",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:7014b52e91b72b4d1eae489d7cfc0ae3"
         },
         {
           "word": "hurry",
@@ -188,7 +207,8 @@
           "sentence": "We must hurry or we will miss the bus.",
           "sentence_translate": "Ми мусимо поквапитися, інакше пропустимо автобус.",
           "рівень": "A2",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:bfc127e86ec8f95dd38e5e4845cd2b33"
         },
         {
           "word": "postcard",
@@ -196,7 +216,8 @@
           "sentence": "We sent a postcard to Grandma from our holiday.",
           "sentence_translate": "Ми надіслали бабусі листівку з відпочинку.",
           "рівень": "A2",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:eadfcf2cab8ec3b26403eb74be738ac0"
         },
         {
           "word": "timetable",
@@ -204,7 +225,8 @@
           "sentence": "Check the timetable before you go to the station.",
           "sentence_translate": "Перевір розклад, перш ніж іти на вокзал.",
           "рівень": "A2",
-          "тема": "Час"
+          "тема": "Час",
+          "id": "builtin:27aca97c37ed00241df4c1b71a921180"
         }
       ]
     },
@@ -217,7 +239,8 @@
           "sentence": "We found cheap accommodation near the city centre.",
           "sentence_translate": "Ми знайшли недороге житло неподалік від центру міста.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:604cde5dd841c9613d6e929ee00483d9"
         },
         {
           "word": "admission",
@@ -225,7 +248,8 @@
           "sentence": "Admission to the museum is free on Sundays.",
           "sentence_translate": "У неділю вхід до музею безкоштовний.",
           "рівень": "B1",
-          "тема": "Дозвілля"
+          "тема": "Дозвілля",
+          "id": "builtin:21c2e3a71c68f86e66cba475d69eb9a5"
         },
         {
           "word": "airline",
@@ -233,7 +257,8 @@
           "sentence": "This airline offers direct flights to London.",
           "sentence_translate": "Ця авіакомпанія пропонує прямі рейси до Лондона.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:8a363c190a73aa3d9996986122bc0c63"
         },
         {
           "word": "arrival",
@@ -241,7 +266,8 @@
           "sentence": "We checked the arrival time of the train.",
           "sentence_translate": "Ми перевірили час прибуття поїзда.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:797b3d56a7a01cf97b5f89d9deffe8b9"
         },
         {
           "word": "attraction",
@@ -249,7 +275,8 @@
           "sentence": "The old castle is the town’s main attraction.",
           "sentence_translate": "Старий замок — головна пам’ятка міста.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:1af764dcd2615f93b4d6626dcf18391d"
         },
         {
           "word": "backpack",
@@ -257,7 +284,8 @@
           "sentence": "I packed a waterproof jacket in my backpack.",
           "sentence_translate": "Я поклав водонепроникну куртку в рюкзак.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:f29a9420fdd5a6a7e189148dc855e60e"
         },
         {
           "word": "backpacker",
@@ -265,7 +293,8 @@
           "sentence": "The backpacker stayed at a cheap hostel near the station.",
           "sentence_translate": "Мандрівник із рюкзаком зупинився в недорогому хостелі біля вокзалу.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:838434cbeadf253bc0dd75602d24348a"
         },
         {
           "word": "backpacking",
@@ -273,7 +302,8 @@
           "sentence": "We went backpacking around Europe last summer.",
           "sentence_translate": "Минулого літа ми подорожували Європою з рюкзаками.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:863c7533219e0b0cd7750f8e83daf7e8"
         },
         {
           "word": "baggage",
@@ -281,7 +311,8 @@
           "sentence": "Passengers should keep their baggage with them.",
           "sentence_translate": "Пасажирам слід тримати багаж при собі.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:cba885a4700f534fbdd57e50cbc0e368"
         },
         {
           "word": "boarding pass",
@@ -289,7 +320,8 @@
           "sentence": "You must show your boarding pass before entering the plane.",
           "sentence_translate": "Перед входом у літак потрібно показати посадковий талон.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:bbefa792656f878db26b4e8be579bb07"
         },
         {
           "word": "booking",
@@ -297,7 +329,8 @@
           "sentence": "I received an email confirming my hotel booking.",
           "sentence_translate": "Я отримав електронного листа з підтвердженням бронювання готелю.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:5818a7df5429e5d4fa71e86a862a1274"
         },
         {
           "word": "booking office",
@@ -305,7 +338,8 @@
           "sentence": "We bought our train tickets at the booking office.",
           "sentence_translate": "Ми купили залізничні квитки в касі.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:9518decf712f711cddecf6a33fb04f36"
         },
         {
           "word": "brochure",
@@ -313,7 +347,8 @@
           "sentence": "The travel brochure contains useful information about the island.",
           "sentence_translate": "Туристична брошура містить корисну інформацію про острів.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:20c3c412c0651cac48c2b8875ac6c652"
         },
         {
           "word": "cabin",
@@ -321,7 +356,8 @@
           "sentence": "We stayed in a wooden cabin near the lake.",
           "sentence_translate": "Ми зупинилися в дерев’яному будиночку біля озера.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:1e322cf75ce619c6e74fa96e57f1753d"
         },
         {
           "word": "camping",
@@ -329,7 +365,8 @@
           "sentence": "Camping is a cheap way to explore the countryside.",
           "sentence_translate": "Відпочинок із наметами — недорогий спосіб дослідити сільську місцевість.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:4106d192e30a0cd43956ae718d5b7748"
         },
         {
           "word": "campsite",
@@ -337,7 +374,8 @@
           "sentence": "The campsite has showers and a small shop.",
           "sentence_translate": "У кемпінгу є душові й маленький магазин.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:4eb70f0212c4f2640f64e740c9fde176"
         },
         {
           "word": "check in",
@@ -345,7 +383,8 @@
           "sentence": "We need to check in two hours before the flight.",
           "sentence_translate": "Нам потрібно зареєструватися за дві години до рейсу.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:509e9994b83a7a2451dc49a615a7b149"
         },
         {
           "word": "check out",
@@ -353,7 +392,8 @@
           "sentence": "We must check out of the hotel by eleven.",
           "sentence_translate": "Ми маємо виписатися з готелю до одинадцятої.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:0bd096f53057012dfd779310c559eb38"
         },
         {
           "word": "check-in",
@@ -361,7 +401,8 @@
           "sentence": "Online check-in opens twenty-four hours before departure.",
           "sentence_translate": "Онлайн-реєстрація відкривається за двадцять чотири години до вильоту.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:0c559ce6bacb4e86036171f99dc1e835"
         },
         {
           "word": "cruise",
@@ -369,7 +410,8 @@
           "sentence": "They went on a cruise around the Greek islands.",
           "sentence_translate": "Вони вирушили в круїз грецькими островами.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:978a9cc73f5420c0dea99bfa331ff211"
         },
         {
           "word": "customs",
@@ -377,7 +419,8 @@
           "sentence": "We had to show our bags at customs.",
           "sentence_translate": "Нам довелося показати сумки на митниці.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:7234c261c3958539a4f7cf52a6d96667"
         },
         {
           "word": "departure",
@@ -385,7 +428,8 @@
           "sentence": "Please check the departure time before leaving home.",
           "sentence_translate": "Будь ласка, перевір час відправлення, перш ніж вийти з дому.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:d8953f5238be591803d67926eebc4801"
         },
         {
           "word": "destination",
@@ -393,7 +437,8 @@
           "sentence": "We reached our destination just before sunset.",
           "sentence_translate": "Ми дісталися місця призначення незадовго до заходу сонця.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:17e8c47cda02891cebff437f2688e308"
         },
         {
           "word": "discover",
@@ -401,7 +446,8 @@
           "sentence": "We discovered a quiet beach during our trip.",
           "sentence_translate": "Під час поїздки ми знайшли тихий пляж.",
           "рівень": "B1",
-          "тема": "Пригоди"
+          "тема": "Пригоди",
+          "id": "builtin:af5e1e0375657e50957665e9720cffd5"
         },
         {
           "word": "embassy",
@@ -409,7 +455,8 @@
           "sentence": "She contacted the embassy after losing her passport.",
           "sentence_translate": "Вона зв’язалася з посольством після втрати паспорта.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:2bfca71765edd7138f54c274729d1539"
         },
         {
           "word": "entry",
@@ -417,7 +464,8 @@
           "sentence": "Entry to the exhibition is free for students.",
           "sentence_translate": "Вхід на виставку для студентів безкоштовний.",
           "рівень": "B1",
-          "тема": "Дозвілля"
+          "тема": "Дозвілля",
+          "id": "builtin:921063008942209cc059fd0b801d0805"
         },
         {
           "word": "expedition",
@@ -425,7 +473,8 @@
           "sentence": "The team prepared for an expedition to the mountains.",
           "sentence_translate": "Команда підготувалася до експедиції в гори.",
           "рівень": "B1",
-          "тема": "Пригоди"
+          "тема": "Пригоди",
+          "id": "builtin:6177c32214083dcfb5dd5c0f1630f38f"
         },
         {
           "word": "flight",
@@ -433,7 +482,8 @@
           "sentence": "Our flight was delayed by two hours.",
           "sentence_translate": "Наш рейс затримали на дві години.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:b05cadfcd96620975cbdcef905cafee3"
         },
         {
           "word": "gate",
@@ -441,7 +491,8 @@
           "sentence": "Our flight leaves from gate twelve.",
           "sentence_translate": "На наш рейс посадка відбувається через дванадцятий вихід.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:4f17b9a3a6c470867c969a19994cbe2a"
         },
         {
           "word": "guest",
@@ -449,7 +500,8 @@
           "sentence": "The hotel offers free breakfast to all its guests.",
           "sentence_translate": "Готель пропонує безкоштовний сніданок усім своїм гостям.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:e4980c779ac55095445b76aad9c86934"
         },
         {
           "word": "guest-house",
@@ -457,7 +509,8 @@
           "sentence": "We stayed in a guest-house run by a local family.",
           "sentence_translate": "Ми зупинилися в гостьовому будинку, яким керує місцева родина.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:698a80b09dac46085f5eff25832e724f"
         },
         {
           "word": "guide",
@@ -465,7 +518,8 @@
           "sentence": "Our guide explained the history of the castle.",
           "sentence_translate": "Наш екскурсовод розповів історію замку.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:90405f3f9eafd60620bdd77b1297e089"
         },
         {
           "word": "guidebook",
@@ -473,7 +527,8 @@
           "sentence": "The guidebook recommends several walks along the coast.",
           "sentence_translate": "Путівник рекомендує кілька пішохідних маршрутів уздовж узбережжя.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:f838d751af61cdbcac291297d4f84875"
         },
         {
           "word": "guided",
@@ -481,7 +536,8 @@
           "sentence": "We joined a guided tour of the old city.",
           "sentence_translate": "Ми приєдналися до екскурсії старим містом із гідом.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:4f99f209dae1c868f82c25b37d32637c"
         },
         {
           "word": "hike",
@@ -489,7 +545,8 @@
           "sentence": "We plan to hike through the mountains next weekend.",
           "sentence_translate": "Наступними вихідними ми плануємо піти в похід горами.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:52e804453db038665483876e83722d29"
         },
         {
           "word": "hitchhike",
@@ -497,7 +554,8 @@
           "sentence": "He used to hitchhike around Europe during the summer.",
           "sentence_translate": "Раніше влітку він подорожував Європою автостопом.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:5db9cd2c9abcc6a035d9363ba8659684"
         },
         {
           "word": "hostel",
@@ -505,7 +563,8 @@
           "sentence": "We stayed in a hostel to save money on accommodation.",
           "sentence_translate": "Ми зупинилися в хостелі, щоб заощадити на житлі.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:e2edf5e995c6374732dd5f5f2d86f57b"
         },
         {
           "word": "immigration",
@@ -513,7 +572,8 @@
           "sentence": "We showed our passports at immigration after the flight.",
           "sentence_translate": "Після польоту ми показали паспорти на імміграційному контролі.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:1372a458dc0a34d7b49714f552bebddb"
         },
         {
           "word": "luggage",
@@ -521,7 +581,8 @@
           "sentence": "Please keep your luggage with you at all times.",
           "sentence_translate": "Будь ласка, увесь час тримай багаж при собі.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:18c7b0d37d344f49bbf153760265174d"
         },
         {
           "word": "on board",
@@ -529,7 +590,8 @@
           "sentence": "There were fifty passengers on board the ferry.",
           "sentence_translate": "На борту порома було п’ятдесят пасажирів.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:bc7e91987f8bdeeda50b4cf5787cfd61"
         },
         {
           "word": "on holiday",
@@ -537,7 +599,8 @@
           "sentence": "We met them while we were on holiday in Spain.",
           "sentence_translate": "Ми познайомилися з ними під час відпочинку в Іспанії.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:a88c2da9e5224fb3b225d159bf3ac5ab"
         },
         {
           "word": "on vacation",
@@ -545,7 +608,8 @@
           "sentence": "They are on vacation until the end of the month.",
           "sentence_translate": "Вони у відпустці до кінця місяця.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:4d4b69d20ecb84b61616c59c38d3261e"
         },
         {
           "word": "pack",
@@ -553,7 +617,8 @@
           "sentence": "I need to pack my suitcase before dinner.",
           "sentence_translate": "Мені потрібно зібрати валізу до вечері.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:e8add59f838986b0a3fdca26c11b7c8d"
         },
         {
           "word": "put up",
@@ -561,7 +626,8 @@
           "sentence": "We put up our tent beside the lake.",
           "sentence_translate": "Ми поставили намет біля озера.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:27d4be573eb97f418ebd8d7e9bdbd3d2"
         },
         {
           "word": "reservation",
@@ -569,7 +635,8 @@
           "sentence": "I would like to confirm my reservation for Friday.",
           "sentence_translate": "Я хотів би підтвердити своє бронювання на п’ятницю.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:a1ec5f2cc0fb1835caaa6df6f4fcca4b"
         },
         {
           "word": "reserve",
@@ -577,7 +644,8 @@
           "sentence": "We reserved seats on the early train.",
           "sentence_translate": "Ми забронювали місця на ранній поїзд.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:7a40621c1d923ea180e26fb601d62d47"
         },
         {
           "word": "resort",
@@ -585,7 +653,8 @@
           "sentence": "The resort offers activities for all ages.",
           "sentence_translate": "Курорт пропонує розваги для будь-якого віку.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:1a6f51c80de6019c56586508096eff3f"
         },
         {
           "word": "set off",
@@ -593,7 +662,8 @@
           "sentence": "We set off early to avoid the heavy traffic.",
           "sentence_translate": "Ми вирушили рано, щоб уникнути інтенсивного руху.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:e5b38386e2ab22e70aa5840f07b8d11e"
         },
         {
           "word": "set out",
@@ -601,7 +671,8 @@
           "sentence": "They set out on their journey just after sunrise.",
           "sentence_translate": "Вони вирушили в подорож відразу після сходу сонця.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:ef24eec8351cac8bb7fa5e42bb6db619"
         },
         {
           "word": "sightseeing",
@@ -609,7 +680,8 @@
           "sentence": "We spent the afternoon sightseeing in the old town.",
           "sentence_translate": "Ми провели другу половину дня, оглядаючи пам’ятки старого міста.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:0d0595f9f12794c6274b5f761bf97181"
         },
         {
           "word": "single",
@@ -617,7 +689,8 @@
           "sentence": "I would like a single ticket to London, please.",
           "sentence_translate": "Я хотів би квиток до Лондона в один бік, будь ласка.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:5e4b092787043e6277d98186cabbedc3"
         },
         {
           "word": "souvenir",
@@ -625,7 +698,8 @@
           "sentence": "I bought a small souvenir from the museum shop.",
           "sentence_translate": "Я купив маленький сувенір у музейній крамниці.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:bba6eb0ddf1cf4f0a16af68a10d19dd9"
         },
         {
           "word": "sunbathe",
@@ -633,7 +707,8 @@
           "sentence": "Some guests preferred to sunbathe by the pool.",
           "sentence_translate": "Деякі гості воліли засмагати біля басейну.",
           "рівень": "B1",
-          "тема": "Відпочинок"
+          "тема": "Відпочинок",
+          "id": "builtin:051ea788a06c4bda05d846c6293e0839"
         },
         {
           "word": "tourism",
@@ -641,7 +716,8 @@
           "sentence": "Tourism provides many jobs in this region.",
           "sentence_translate": "Туризм забезпечує багато робочих місць у цьому регіоні.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:1a92f4c12b2633de0aaab19980a3f933"
         },
         {
           "word": "tourist",
@@ -649,7 +725,8 @@
           "sentence": "The tourist asked for directions to the museum.",
           "sentence_translate": "Турист запитав дорогу до музею.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:4ad6d6cc81e5ab6e0e4ffc10cacc7aff"
         },
         {
           "word": "tourist information centre",
@@ -657,7 +734,8 @@
           "sentence": "We picked up a free map at the tourist information centre.",
           "sentence_translate": "Ми взяли безкоштовну карту в туристичному інформаційному центрі.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:b0b4e96ed60eeaec87b78f0e110d1881"
         },
         {
           "word": "unpack",
@@ -665,7 +743,8 @@
           "sentence": "I unpacked my suitcase as soon as we reached the hotel.",
           "sentence_translate": "Я розібрав валізу, щойно ми дісталися готелю.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:09ca32fe81eb2075b018b4e3f34deded"
         },
         {
           "word": "abroad",
@@ -673,7 +752,8 @@
           "sentence": "My sister hopes to study abroad next year.",
           "sentence_translate": "Моя сестра сподівається навчатися за кордоном наступного року.",
           "рівень": "B1",
-          "тема": "Відпочинок і подорожі"
+          "тема": "Відпочинок і подорожі",
+          "id": "builtin:6380099651d47e33f29f033480d54bfb"
         },
         {
           "word": "crowded",
@@ -681,7 +761,8 @@
           "sentence": "The train was crowded during the evening rush hour.",
           "sentence_translate": "Під час вечірньої години пік поїзд був переповнений.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:83d960e6c5aeba0c00292846c5e2c583"
         },
         {
           "word": "prepared",
@@ -689,7 +770,8 @@
           "sentence": "Make sure you are prepared for changes in the weather.",
           "sentence_translate": "Переконайся, що ти готовий до змін погоди.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:e7f7c623c20f2dddd4b471e15cfc2cf0"
         },
         {
           "word": "sight",
@@ -697,7 +779,8 @@
           "sentence": "The mountains were a beautiful sight in the morning light.",
           "sentence_translate": "Гори були прекрасним видовищем у ранковому світлі.",
           "рівень": "B1",
-          "тема": "Сприйняття"
+          "тема": "Сприйняття",
+          "id": "builtin:b6a9a9f9368017721fd03dd956e27eb9"
         },
         {
           "word": "tiring",
@@ -705,7 +788,8 @@
           "sentence": "The journey was tiring, but the view made it worthwhile.",
           "sentence_translate": "Поїздка була виснажливою, але краєвид був того вартий.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:f459dfc5de0efee9dc21e0ef94bf6206"
         },
         {
           "word": "unforgettable",
@@ -713,7 +797,8 @@
           "sentence": "Our journey through the mountains was unforgettable.",
           "sentence_translate": "Наша подорож горами була незабутньою.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:5167c41cb4b6c20c44fd3e34f44bd4a8"
         },
         {
           "word": "approach",
@@ -721,7 +806,8 @@
           "sentence": "We slowed down as we approached the village.",
           "sentence_translate": "Ми сповільнили рух, коли наблизилися до села.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:2a6530aa62a74835b34426f7bba615aa"
         },
         {
           "word": "avoid",
@@ -729,7 +815,8 @@
           "sentence": "We left early to avoid the traffic.",
           "sentence_translate": "Ми вирушили рано, щоб уникнути заторів.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:790669a41938ddd09cf5cac537408d0e"
         },
         {
           "word": "cross",
@@ -737,7 +824,8 @@
           "sentence": "Use the bridge to cross the river safely.",
           "sentence_translate": "Скористайся мостом, щоб безпечно перейти річку.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:b494e6863960e1fc4fe3600dbc270684"
         },
         {
           "word": "get back",
@@ -745,7 +833,8 @@
           "sentence": "What time did you get back from the concert?",
           "sentence_translate": "О котрій ти повернувся з концерту?",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:7d39acc3f8f9bc6ae711efdf636d5204"
         },
         {
           "word": "give out",
@@ -753,7 +842,8 @@
           "sentence": "The assistant gave out maps to the visitors.",
           "sentence_translate": "Помічник роздав карти відвідувачам.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:8839246673bf17d297565bcee619fd2f"
         },
         {
           "word": "keep up",
@@ -761,7 +851,8 @@
           "sentence": "I walked faster to keep up with the group.",
           "sentence_translate": "Я пішов швидше, щоб не відставати від групи.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:432b67b7e1fd6790b5c1d83078885dd5"
         },
         {
           "word": "lead (to)",
@@ -769,7 +860,8 @@
           "sentence": "This path leads to the entrance of the castle.",
           "sentence_translate": "Ця стежка веде до входу в замок.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:c9852dba628aad928998d5bfb2d63ec7"
         },
         {
           "word": "miss",
@@ -777,7 +869,8 @@
           "sentence": "We missed the train because the bus was late.",
           "sentence_translate": "Ми не встигли на поїзд, бо автобус запізнився.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:edff29194ab89568f87e6b72bb69da1d"
         },
         {
           "word": "reach",
@@ -785,7 +878,8 @@
           "sentence": "We reached the village just before sunset.",
           "sentence_translate": "Ми дісталися села незадовго до заходу сонця.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:6db257b8d505a076281fece161adf9b0"
         },
         {
           "word": "sink",
@@ -793,7 +887,8 @@
           "sentence": "The boat began to sink after hitting a rock.",
           "sentence_translate": "Човен почав тонути після удару об камінь.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:e6ece1d76c73b6579f610c09dc92a55e"
         },
         {
           "word": "queue",
@@ -801,7 +896,8 @@
           "sentence": "There was a long queue at the ticket office.",
           "sentence_translate": "Біля квиткової каси була довга черга.",
           "рівень": "B1",
-          "тема": "Люди"
+          "тема": "Люди",
+          "id": "builtin:829fa328bdca0f535ecada1533333cf5"
         },
         {
           "word": "agency",
@@ -809,7 +905,8 @@
           "sentence": "We booked our holiday through a travel agency.",
           "sentence_translate": "Ми забронювали відпочинок через туристичне агентство.",
           "рівень": "B1",
-          "тема": "Послуги та можливості"
+          "тема": "Послуги та можливості",
+          "id": "builtin:fcd7666425e09c950831c8154a809649"
         },
         {
           "word": "available",
@@ -817,7 +914,8 @@
           "sentence": "Are there any rooms available for tonight?",
           "sentence_translate": "Чи є вільні номери на цю ніч?",
           "рівень": "B1",
-          "тема": "Послуги та можливості"
+          "тема": "Послуги та можливості",
+          "id": "builtin:33cdedc89ad10f23dec277f14dc6fc64"
         },
         {
           "word": "hire",
@@ -825,7 +923,8 @@
           "sentence": "We decided to hire a car for the weekend.",
           "sentence_translate": "Ми вирішили орендувати автомобіль на вихідні.",
           "рівень": "B1",
-          "тема": "Послуги"
+          "тема": "Послуги",
+          "id": "builtin:4fd5603793154715b9eb6360d57bfc82"
         },
         {
           "word": "offer",
@@ -833,7 +932,8 @@
           "sentence": "The hotel offers free transport to the airport.",
           "sentence_translate": "Готель пропонує безкоштовний трансфер до аеропорту.",
           "рівень": "B1",
-          "тема": "Послуги"
+          "тема": "Послуги",
+          "id": "builtin:c31a01e872dbc9d7662eca98fd4d7ae3"
         },
         {
           "word": "on request",
@@ -841,7 +941,8 @@
           "sentence": "Extra towels are available on request.",
           "sentence_translate": "Додаткові рушники надають на запит.",
           "рівень": "B1",
-          "тема": "Послуги"
+          "тема": "Послуги",
+          "id": "builtin:be2821bfc1ddafd695d391cc0d988ee4"
         },
         {
           "word": "provide",
@@ -849,7 +950,8 @@
           "sentence": "The hotel provides towels and basic toiletries.",
           "sentence_translate": "Готель надає рушники й основні засоби гігієни.",
           "рівень": "B1",
-          "тема": "Послуги"
+          "тема": "Послуги",
+          "id": "builtin:d3b8cf78313c98ffc5b01ec95d1beb8f"
         },
         {
           "word": "reception",
@@ -857,7 +959,8 @@
           "sentence": "Please leave your key at reception when you leave.",
           "sentence_translate": "Будь ласка, залиш ключ на рецепції перед від’їздом.",
           "рівень": "B1",
-          "тема": "Послуги"
+          "тема": "Послуги",
+          "id": "builtin:fab83c35322eb58c74b9837a16529669"
         },
         {
           "word": "service",
@@ -865,7 +968,8 @@
           "sentence": "We were pleased with the service at the hotel.",
           "sentence_translate": "Ми були задоволені обслуговуванням у готелі.",
           "рівень": "B1",
-          "тема": "Послуги"
+          "тема": "Послуги",
+          "id": "builtin:610c2bf99c48e1a172754db009e759fc"
         },
         {
           "word": "danger",
@@ -873,7 +977,8 @@
           "sentence": "The warning sign tells visitors about the danger.",
           "sentence_translate": "Попереджувальний знак повідомляє відвідувачам про небезпеку.",
           "рівень": "B1",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:400125eb0a1cf40ce43b471ecb14b0cd"
         },
         {
           "word": "declare",
@@ -881,7 +986,8 @@
           "sentence": "You must declare certain goods at customs.",
           "sentence_translate": "Деякі товари потрібно декларувати на митниці.",
           "рівень": "B1",
-          "тема": "Закон і порядок"
+          "тема": "Закон і порядок",
+          "id": "builtin:fc8dfaf42faefa7cfcdddf46e181d86a"
         },
         {
           "word": "limit",
@@ -889,7 +995,8 @@
           "sentence": "There is a limit of two bags per passenger.",
           "sentence_translate": "Кожен пасажир може взяти не більше двох сумок.",
           "рівень": "B1",
-          "тема": "Правила"
+          "тема": "Правила",
+          "id": "builtin:0a7a745ca9aa791d73fc1082426f945d"
         },
         {
           "word": "passport",
@@ -897,7 +1004,8 @@
           "sentence": "Check that your passport is still valid before booking.",
           "sentence_translate": "Перевір, чи твій паспорт досі чинний, перш ніж бронювати.",
           "рівень": "B1",
-          "тема": "Документи"
+          "тема": "Документи",
+          "id": "builtin:649b6e091258e0f5e41769ab75f16233"
         },
         {
           "word": "rescue",
@@ -905,7 +1013,8 @@
           "sentence": "The team rescued two climbers during the storm.",
           "sentence_translate": "Команда врятувала двох альпіністів під час бурі.",
           "рівень": "B1",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:1fe11ac6df1b7b00506c0d4631b67b3f"
         },
         {
           "word": "safely",
@@ -913,7 +1022,8 @@
           "sentence": "Please let us know when you arrive safely.",
           "sentence_translate": "Будь ласка, повідом нам, коли благополучно дістанешся.",
           "рівень": "B1",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:457ffeab9e8576eac895a9ab0e58f732"
         },
         {
           "word": "security",
@@ -921,7 +1031,8 @@
           "sentence": "Airport security checked our bags before the flight.",
           "sentence_translate": "Служба безпеки аеропорту перевірила наші сумки перед польотом.",
           "рівень": "B1",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:4bcedab7349d4ccbedf118f399ca6e4d"
         },
         {
           "word": "visa",
@@ -929,7 +1040,8 @@
           "sentence": "You may need a visa to visit that country.",
           "sentence_translate": "Для відвідування тієї країни тобі може знадобитися віза.",
           "рівень": "B1",
-          "тема": "Документи"
+          "тема": "Документи",
+          "id": "builtin:d7be65a00e1599b111962b94872640f2"
         },
         {
           "word": "warn",
@@ -937,7 +1049,8 @@
           "sentence": "The guide warned us not to go too close to the cliff.",
           "sentence_translate": "Провідник застеріг нас не підходити надто близько до урвища.",
           "рівень": "B1",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:e5c77938457aed5bba0d5519de397ae8"
         },
         {
           "word": "delay",
@@ -945,7 +1058,8 @@
           "sentence": "Heavy snow caused a delay of two hours.",
           "sentence_translate": "Сильний сніг спричинив затримку на дві години.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:f6fce61b5145c366f25c05b0c32cb2aa"
         },
         {
           "word": "delayed",
@@ -953,7 +1067,8 @@
           "sentence": "Our flight was delayed because of thick fog.",
           "sentence_translate": "Наш рейс затримали через густий туман.",
           "рівень": "B1",
-          "тема": "Транспорт і пересування"
+          "тема": "Транспорт і пересування",
+          "id": "builtin:162fc15a570344a705d084cd37ebd5b4"
         },
         {
           "word": "announce",
@@ -961,7 +1076,8 @@
           "sentence": "They will announce the winner after lunch.",
           "sentence_translate": "Переможця оголосять після обіду.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:b6814254fe05101d4895db1202a9a8f6"
         },
         {
           "word": "announcement",
@@ -969,7 +1085,8 @@
           "sentence": "We heard an announcement about a delayed train.",
           "sentence_translate": "Ми почули оголошення про затримку поїзда.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:69a3f433ef8f157b399120348722973c"
         },
         {
           "word": "enquire",
@@ -977,7 +1094,8 @@
           "sentence": "I called the hotel to enquire about available rooms.",
           "sentence_translate": "Я зателефонував до готелю, щоб довідатися про вільні номери.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:5fb6ae683007b128cabf6ac6d5673f87"
         },
         {
           "word": "enquiry",
@@ -985,7 +1103,8 @@
           "sentence": "Please send your enquiry by email.",
           "sentence_translate": "Будь ласка, надішли свій запит електронною поштою.",
           "рівень": "B1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:664b4d80d791caad4dd935c1020858cb"
         },
         {
           "word": "due",
@@ -993,7 +1112,8 @@
           "sentence": "The train is due to arrive at half past five.",
           "sentence_translate": "Очікується, що поїзд прибуде о пів на шосту.",
           "рівень": "B1",
-          "тема": "Час"
+          "тема": "Час",
+          "id": "builtin:4812954129e86dbec0a4485e803411ea"
         },
         {
           "word": "lost",
@@ -1001,7 +1121,8 @@
           "sentence": "We got lost while exploring the old town.",
           "sentence_translate": "Ми заблукали, оглядаючи старе місто.",
           "рівень": "B1",
-          "тема": "Прийменники та розташування"
+          "тема": "Прийменники та розташування",
+          "id": "builtin:ea3b0f8e36ecd51dfde37f3b18b42fd5"
         },
         {
           "word": "overnight",
@@ -1009,7 +1130,8 @@
           "sentence": "We stayed overnight in a small village.",
           "sentence_translate": "Ми залишилися на ніч у маленькому селі.",
           "рівень": "B1",
-          "тема": "Час"
+          "тема": "Час",
+          "id": "builtin:fe5c3c0e4413938021ffa9cf0bf321e6"
         }
       ]
     }

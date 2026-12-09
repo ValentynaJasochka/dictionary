@@ -19,7 +19,8 @@
           "sentence": "I have a bath before bed.",
           "sentence_translate": "Я приймаю ванну перед сном.",
           "рівень": "A1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:c8938b5cc493ad980755b2f3d4ae0dbc"
         },
         {
           "word": "clean",
@@ -27,7 +28,8 @@
           "sentence": "I clean my room on Saturdays.",
           "sentence_translate": "Я прибираю свою кімнату щосуботи.",
           "рівень": "A1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:149ab1ebf458e640af8f0598a8992633"
         },
         {
           "word": "go to bed",
@@ -35,7 +37,8 @@
           "sentence": "I go to bed at nine.",
           "sentence_translate": "Я лягаю спати о дев’ятій.",
           "рівень": "A1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:576e9eda7d53ac2c16f60e668e6055b7"
         },
         {
           "word": "go to sleep",
@@ -43,7 +46,8 @@
           "sentence": "I go to sleep after a bedtime story.",
           "sentence_translate": "Я засинаю після казки на ніч.",
           "рівень": "A1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:789ea4c823a7b146a262226d3d84dbcf"
         },
         {
           "word": "sleep",
@@ -51,7 +55,8 @@
           "sentence": "The baby is sleeping.",
           "sentence_translate": "Немовля спить.",
           "рівень": "A1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:84a205602579f2b8afdf9b2bb301223b"
         },
         {
           "word": "asleep",
@@ -59,7 +64,8 @@
           "sentence": "The baby is asleep.",
           "sentence_translate": "Немовля спить.",
           "рівень": "A1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:ec6110dbcad85de23f4dac596fc15596"
         },
         {
           "word": "awake",
@@ -67,7 +73,8 @@
           "sentence": "Are you awake?",
           "sentence_translate": "Ти не спиш?",
           "рівень": "A1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:005efd950675a19f69cafcb32df89046"
         },
         {
           "word": "busy",
@@ -75,7 +82,8 @@
           "sentence": "My mum is busy in the kitchen.",
           "sentence_translate": "Моя мама зайнята на кухні.",
           "рівень": "A1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:23037a30699e668fac9ee2450fb9348b"
         },
         {
           "word": "dry",
@@ -83,7 +91,8 @@
           "sentence": "Please dry your hands with this towel.",
           "sentence_translate": "Будь ласка, витри руки насухо цим рушником.",
           "рівень": "A1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:e87c76872db57e2d7fd6dc0483a45695"
         },
         {
           "word": "get dressed",
@@ -91,7 +100,8 @@
           "sentence": "I get dressed before breakfast.",
           "sentence_translate": "Я одягаюся перед сніданком.",
           "рівень": "A1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:f9401da916a7c53f0d2d7fd6980ab166"
         },
         {
           "word": "get undressed",
@@ -99,7 +109,8 @@
           "sentence": "I get undressed before my bath.",
           "sentence_translate": "Я роздягаюся перед купанням у ванні.",
           "рівень": "A1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:b0081c7ceca5f2faf0f82d0011b6312f"
         },
         {
           "word": "get up",
@@ -107,7 +118,8 @@
           "sentence": "I get up at seven every morning.",
           "sentence_translate": "Я встаю о сьомій щоранку.",
           "рівень": "A1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:7f0fbcb7a0fd9bdbf4df2f9f5e390cf8"
         },
         {
           "word": "wake (up)",
@@ -115,7 +127,8 @@
           "sentence": "I wake up at seven every morning.",
           "sentence_translate": "Я прокидаюся о сьомій щоранку.",
           "рівень": "A1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:3e2bf2b9d383280c50420ed50d069da8"
         },
         {
           "word": "water",
@@ -123,7 +136,8 @@
           "sentence": "I water the plants every morning.",
           "sentence_translate": "Я поливаю рослини щоранку.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:ddefa169be553104f2ed57e86e5967f0"
         },
         {
           "word": "pick up",
@@ -131,7 +145,8 @@
           "sentence": "Please pick up your toys.",
           "sentence_translate": "Будь ласка, підніми свої іграшки.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:5533f1899d8070a79a6a1c638e308866"
         }
       ]
     },
@@ -144,7 +159,8 @@
           "sentence": "I write in my diary every evening.",
           "sentence_translate": "Я пишу у своєму щоденнику щовечора.",
           "рівень": "A2",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:8e839d64a7728a91d95cb5944446f562"
         },
         {
           "word": "tidy",
@@ -152,7 +168,8 @@
           "sentence": "Please tidy your room before dinner.",
           "sentence_translate": "Будь ласка, прибери свою кімнату до вечері.",
           "рівень": "A2",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:062972cf23503d3408a2b4e80b987771"
         },
         {
           "word": "ready",
@@ -160,7 +177,8 @@
           "sentence": "Are you ready to leave?",
           "sentence_translate": "Ти готовий вирушати?",
           "рівень": "A2",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:dff93b5af9aa45dc82dcd6dda6063bee"
         },
         {
           "word": "fetch",
@@ -168,7 +186,8 @@
           "sentence": "Can you fetch my bag from the bedroom?",
           "sentence_translate": "Можеш сходити в спальню й принести мою сумку?",
           "рівень": "A2",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:8a53a7716e04603fe112d37a8419514c"
         }
       ]
     },
@@ -181,7 +200,8 @@
           "sentence": "Let’s take a short break before we continue.",
           "sentence_translate": "Зробімо коротку перерву, перш ніж продовжити.",
           "рівень": "B1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:2b1f18aa22cdcbaa8942dc7d0bf1494d"
         },
         {
           "word": "housework",
@@ -189,7 +209,8 @@
           "sentence": "We share the housework so that everyone has free time.",
           "sentence_translate": "Ми ділимо хатню роботу, щоб у всіх був вільний час.",
           "рівень": "B1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:6a80e1156aeedad1eeb43001ed6c9a07"
         },
         {
           "word": "iron",
@@ -197,7 +218,8 @@
           "sentence": "I need to iron my shirt before the interview.",
           "sentence_translate": "Мені потрібно попрасувати сорочку перед співбесідою.",
           "рівень": "B1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:d078efdbafdddcba9dfb51b88405f9ac"
         },
         {
           "word": "ironing",
@@ -205,7 +227,8 @@
           "sentence": "I usually do the ironing while listening to music.",
           "sentence_translate": "Я зазвичай прасую під музику.",
           "рівень": "B1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:9ee0fa5f2bfc0917b481743722d62cd7"
         },
         {
           "word": "laundry",
@@ -213,7 +236,8 @@
           "sentence": "The hotel offers a laundry service for guests.",
           "sentence_translate": "Готель пропонує гостям послуги прання.",
           "рівень": "B1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:f24b0848bd37c6239bba9df2b7f3ac44"
         },
         {
           "word": "lay",
@@ -221,7 +245,8 @@
           "sentence": "Could you lay the table before dinner?",
           "sentence_translate": "Можеш накрити на стіл перед вечерею?",
           "рівень": "B1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:aed77395b1ce76072b5da2d05d02d270"
         },
         {
           "word": "put away",
@@ -229,7 +254,8 @@
           "sentence": "Put away your books before dinner.",
           "sentence_translate": "Прибери книжки на місце перед вечерею.",
           "рівень": "B1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:5ccf7a45d58fe0cf538ba0bfb1e7b503"
         },
         {
           "word": "routine",
@@ -237,7 +263,8 @@
           "sentence": "Exercise is part of my daily routine.",
           "sentence_translate": "Фізичні вправи — частина мого щоденного розпорядку.",
           "рівень": "B1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:8eac29387f553cdc964a38cc104845ff"
         },
         {
           "word": "throw away",
@@ -245,7 +272,8 @@
           "sentence": "Do not throw away the receipt until you have checked the product.",
           "sentence_translate": "Не викидай чек, доки не перевіриш товар.",
           "рівень": "B1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:beda12fbd5408448837b01362adfdd93"
         },
         {
           "word": "tidy up",
@@ -253,7 +281,8 @@
           "sentence": "We tidied up the classroom after the activity.",
           "sentence_translate": "Ми прибрали клас після заняття.",
           "рівень": "B1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:50027ec0f860ca75414ec78cb8dff86e"
         },
         {
           "word": "undress",
@@ -261,7 +290,8 @@
           "sentence": "The child was old enough to undress without help.",
           "sentence_translate": "Дитина була вже достатньо дорослою, щоб роздягатися без допомоги.",
           "рівень": "B1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:086395b5d3f100655d8817400a12e174"
         },
         {
           "word": "wash up",
@@ -269,7 +299,8 @@
           "sentence": "I will wash up if you dry the dishes.",
           "sentence_translate": "Я помию посуд, якщо ти його витреш.",
           "рівень": "B1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:93f5544e6d67103a51f79237217f9d4f"
         },
         {
           "word": "washing-up",
@@ -277,7 +308,8 @@
           "sentence": "We shared the washing-up after dinner.",
           "sentence_translate": "Після вечері ми разом помили посуд.",
           "рівень": "B1",
-          "тема": "Щоденні справи"
+          "тема": "Щоденні справи",
+          "id": "builtin:3abe3a01188f2ec65e79cff786c68688"
         },
         {
           "word": "dig",
@@ -285,7 +317,8 @@
           "sentence": "We need to dig a hole before planting the tree.",
           "sentence_translate": "Нам потрібно викопати яму, перш ніж саджати дерево.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:9c59236ff5e8092e37d424d1ac301fe4"
         },
         {
           "word": "pick",
@@ -293,7 +326,8 @@
           "sentence": "We picked apples from the trees in the garden.",
           "sentence_translate": "Ми зібрали яблука з дерев у саду.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:15d8c6176cdd7f914663a14ac5db8ac0"
         },
         {
           "word": "get rid of",
@@ -301,7 +335,8 @@
           "sentence": "We need to get rid of the broken furniture.",
           "sentence_translate": "Нам потрібно позбутися зламаних меблів.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:938ca00a8ac619c8b7d858898bd463a4"
         },
         {
           "word": "set",
@@ -309,7 +344,8 @@
           "sentence": "Set your alarm for six so we do not miss the train.",
           "sentence_translate": "Постав будильник на шосту, щоб ми не пропустили поїзд.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:bf5afcd334d2d35f8a273cc3bea8431b"
         },
         {
           "word": "go off",
@@ -317,7 +353,8 @@
           "sentence": "My alarm went off at half past six.",
           "sentence_translate": "Мій будильник задзвонив о пів на сьому.",
           "рівень": "B1",
-          "тема": "Події"
+          "тема": "Події",
+          "id": "builtin:46bb5c595d43858e9ea4c596f99200e7"
         },
         {
           "word": "lunchtime",
@@ -325,7 +362,8 @@
           "sentence": "The shop is usually busy at lunchtime.",
           "sentence_translate": "В обідню пору в магазині зазвичай людно.",
           "рівень": "B1",
-          "тема": "Час"
+          "тема": "Час",
+          "id": "builtin:81e49c9f5d6be58af612a004c551551d"
         }
       ]
     }

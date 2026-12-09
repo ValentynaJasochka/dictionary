@@ -1,3 +1,4 @@
+const { createIdAssigner } = require('./stable-card-ids.cjs');
 const fs = require('fs');
 const path = require('path');
 const { rules, curateEntry, isManagedEntry } = require('./manual-topic-rules.cjs');
@@ -72,7 +73,9 @@ for (const { file, topic } of affected) {
     throw new Error(`Cannot remove a topic with unmanaged entries: ${topic.name}`);
   }
 }
+const assignIds = createIdAssigner(output);
 for (const topic of topics) {
+  assignIds(topic);
   fs.writeFileSync(path.join(output, filenameFor(topic.name)), JSON.stringify(topic, null, 2) + '\n');
 }
 for (const { file } of affected) {

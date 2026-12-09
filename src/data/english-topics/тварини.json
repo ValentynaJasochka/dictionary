@@ -15,7 +15,8 @@
           "sentence": "A cat is a small animal.",
           "sentence_translate": "Кіт — це маленька тварина.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:afb0c85f44032c778ba61e961c02db4b"
         },
         {
           "word": "bear",
@@ -23,7 +24,8 @@
           "sentence": "The bear is big and brown.",
           "sentence_translate": "Ведмідь великий і коричневий.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:72f481d27118d59f043c395fb1b11df0"
         },
         {
           "word": "bee",
@@ -31,7 +33,8 @@
           "sentence": "A bee is on the flower.",
           "sentence_translate": "На квітці сидить бджола.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:7d9ec9f448d6c72fc01ac09e061a7cfd"
         },
         {
           "word": "bird",
@@ -39,7 +42,8 @@
           "sentence": "A bird is singing in the tree.",
           "sentence_translate": "На дереві співає птах.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:41c5ed2a73c913bb882394537b18fac0"
         },
         {
           "word": "cat",
@@ -47,7 +51,8 @@
           "sentence": "The cat is sleeping on the sofa.",
           "sentence_translate": "Кіт спить на дивані.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:709b2d2b3610cd2a969f8fa0fe6312a0"
         },
         {
           "word": "chicken",
@@ -55,7 +60,8 @@
           "sentence": "There is a chicken in the garden.",
           "sentence_translate": "У саду є курка.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:8e185c6aacc492a6568d79f630556d19"
         },
         {
           "word": "cow",
@@ -63,7 +69,8 @@
           "sentence": "The cow is eating grass.",
           "sentence_translate": "Корова їсть траву.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:28190474f4245868e37dac9e8d20a258"
         },
         {
           "word": "crocodile",
@@ -71,7 +78,8 @@
           "sentence": "The crocodile has a long tail.",
           "sentence_translate": "У крокодила довгий хвіст.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:908baae3823aa6ac8439fb52ac487e85"
         },
         {
           "word": "dog",
@@ -79,7 +87,8 @@
           "sentence": "Our dog likes to run.",
           "sentence_translate": "Наш собака любить бігати.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:8cda4cf4e20afb0db2bd6b5eb5978a27"
         },
         {
           "word": "donkey",
@@ -87,7 +96,8 @@
           "sentence": "The donkey has long ears.",
           "sentence_translate": "В осла довгі вуха.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:0398151e0fee8547015382fad38e8631"
         },
         {
           "word": "duck",
@@ -95,7 +105,8 @@
           "sentence": "A duck is swimming in the pond.",
           "sentence_translate": "У ставку плаває качка.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:f7b091ceb7c13e94695e39d3f382ec9d"
         },
         {
           "word": "elephant",
@@ -103,7 +114,8 @@
           "sentence": "The elephant is very big.",
           "sentence_translate": "Слон дуже великий.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:684ffef2e3361684515a2a12d41e3bd2"
         },
         {
           "word": "fish",
@@ -111,7 +123,8 @@
           "sentence": "There are three fish in the water.",
           "sentence_translate": "У воді три риби.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:454ebb549d32cf2f2a8cad341aec30d9"
         },
         {
           "word": "frog",
@@ -119,7 +132,8 @@
           "sentence": "The frog is green.",
           "sentence_translate": "Жаба зелена.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:c45eb27ca39c4914a7dfdc5988894d67"
         },
         {
           "word": "giraffe",
@@ -127,7 +141,8 @@
           "sentence": "The giraffe has a long neck.",
           "sentence_translate": "У жирафи довга шия.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:03a5323cdaee654116f47c3cc225bd4b"
         },
         {
           "word": "goat",
@@ -135,7 +150,8 @@
           "sentence": "The goat is eating grass.",
           "sentence_translate": "Коза їсть траву.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:9318e981662003fd98e86e74f75b6f9e"
         },
         {
           "word": "hippo",
@@ -143,7 +159,8 @@
           "sentence": "The hippo is in the water.",
           "sentence_translate": "Бегемот у воді.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:28c4740c9b0db37b64988761c0ff5a64"
         },
         {
           "word": "horse",
@@ -151,7 +168,8 @@
           "sentence": "The horse is brown.",
           "sentence_translate": "Кінь коричневий.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:1c5bdd692d65c56892bb86877254213b"
         },
         {
           "word": "jellyfish",
@@ -159,7 +177,8 @@
           "sentence": "There is a jellyfish in the sea.",
           "sentence_translate": "У морі є медуза.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:aa934396dcfe4694a3b67f14351181e2"
         },
         {
           "word": "lizard",
@@ -167,7 +186,8 @@
           "sentence": "The lizard is on a rock.",
           "sentence_translate": "Ящірка на камені.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:44e030ea14b4fa3be1120c3e0484a677"
         },
         {
           "word": "monkey",
@@ -175,7 +195,8 @@
           "sentence": "The monkey is eating a banana.",
           "sentence_translate": "Мавпа їсть банан.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:fd7b370a6ecb547ec63526bdc77c9fad"
         },
         {
           "word": "mouse/mice",
@@ -183,7 +204,8 @@
           "sentence": "Two mice are under the table.",
           "sentence_translate": "Дві миші під столом.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:1deae5d707c593d646990965ce507d5f"
         },
         {
           "word": "pet",
@@ -191,7 +213,8 @@
           "sentence": "My pet is a small rabbit.",
           "sentence_translate": "Мій домашній улюбленець — маленький кролик.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:545e4b3c6ca363ffb86e1190d1d0335a"
         },
         {
           "word": "polar bear",
@@ -199,7 +222,8 @@
           "sentence": "The polar bear has white fur.",
           "sentence_translate": "У білого ведмедя біле хутро.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:c40568b1a4ffd259a528d869b5d5826d"
         },
         {
           "word": "sheep",
@@ -207,7 +231,8 @@
           "sentence": "There are three sheep in the field.",
           "sentence_translate": "У полі три вівці.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:8f7a209145bcd74370fe6049d6740c36"
         },
         {
           "word": "snake",
@@ -215,7 +240,8 @@
           "sentence": "The snake is long and green.",
           "sentence_translate": "Змія довга й зелена.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:88a468e38063b8a1bcfbac117fe25730"
         },
         {
           "word": "spider",
@@ -223,7 +249,8 @@
           "sentence": "There is a spider on the wall.",
           "sentence_translate": "На стіні є павук.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:732776ec2110ccf7e2d4721cc4753184"
         },
         {
           "word": "tail",
@@ -231,7 +258,8 @@
           "sentence": "The dog has a long tail.",
           "sentence_translate": "У собаки довгий хвіст.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:70ee6e0d05c80ea486d11d2db9b12a7d"
         },
         {
           "word": "tiger",
@@ -239,7 +267,8 @@
           "sentence": "The tiger has black stripes.",
           "sentence_translate": "У тигра чорні смуги.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:65d996b838f0d26832390e27873bd008"
         },
         {
           "word": "zebra",
@@ -247,7 +276,8 @@
           "sentence": "The zebra has black and white stripes.",
           "sentence_translate": "У зебри чорні й білі смуги.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:f64cb295c42f5c5fc4544af2e638e7cc"
         },
         {
           "word": "zoo",
@@ -255,7 +285,8 @@
           "sentence": "We can see monkeys at the zoo.",
           "sentence_translate": "У зоопарку ми можемо побачити мавп.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:bf71fa93dee51202298eec01f9e3ece8"
         },
         {
           "word": "bat",
@@ -263,7 +294,8 @@
           "sentence": "A bat flies out of the cave.",
           "sentence_translate": "Кажан вилітає з печери.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:f95921ec49687b632f7f4f295a96b758"
         },
         {
           "word": "cage",
@@ -271,7 +303,8 @@
           "sentence": "The bird is in its cage.",
           "sentence_translate": "Птах у своїй клітці.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:71afc09191245f407ac24cfc48453ec1"
         },
         {
           "word": "dolphin",
@@ -279,7 +312,8 @@
           "sentence": "The dolphin jumps out of the water.",
           "sentence_translate": "Дельфін вистрибує з води.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:4b7f8f78914905dbead5dd9e9a69ae6b"
         },
         {
           "word": "feed",
@@ -287,7 +321,8 @@
           "sentence": "I feed my rabbit every morning.",
           "sentence_translate": "Я годую свого кролика щоранку.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:cf1e523207e7efe1e54ffe33b435de47"
         },
         {
           "word": "fly",
@@ -295,7 +330,8 @@
           "sentence": "There is a fly on the window.",
           "sentence_translate": "На вікні є муха.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:9b9f22b9bfc016587b74f4c3efbd7895"
         },
         {
           "word": "kangaroo",
@@ -303,7 +339,8 @@
           "sentence": "The kangaroo has a long tail.",
           "sentence_translate": "У кенгуру довгий хвіст.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:a03548339ef2d40b6956d53a73637b3c"
         },
         {
           "word": "kitten",
@@ -311,7 +348,8 @@
           "sentence": "The kitten is sleeping on the sofa.",
           "sentence_translate": "Кошеня спить на дивані.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:4463fc10b1529f5442f5e2ff264d013f"
         },
         {
           "word": "lion",
@@ -319,7 +357,8 @@
           "sentence": "The lion has a thick mane.",
           "sentence_translate": "У лева густа грива.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:e33d61ce248dfff5668cb9a93739fdd8"
         },
         {
           "word": "panda",
@@ -327,7 +366,8 @@
           "sentence": "The panda is eating bamboo.",
           "sentence_translate": "Панда їсть бамбук.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:bd6d91b1583563a1dd51e64a7ffaa1ce"
         },
         {
           "word": "parrot",
@@ -335,7 +375,8 @@
           "sentence": "Our parrot can say hello.",
           "sentence_translate": "Наш папуга вміє казати «привіт».",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:dee94b9006f4f3c86b772fe459cf5688"
         },
         {
           "word": "penguin",
@@ -343,7 +384,8 @@
           "sentence": "The penguin swims very well.",
           "sentence_translate": "Пінгвін дуже добре плаває.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:b9c51c84675def0caf2d7e16443b890e"
         },
         {
           "word": "puppy",
@@ -351,7 +393,8 @@
           "sentence": "Our puppy likes playing with a ball.",
           "sentence_translate": "Наше цуценя любить гратися з м’ячем.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:73433ebf168e97a1c2998becc114682a"
         },
         {
           "word": "rabbit",
@@ -359,7 +402,8 @@
           "sentence": "My rabbit has long ears.",
           "sentence_translate": "У мого кролика довгі вуха.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:7065ce21e01391e3d4a49ef2a4f1ff62"
         },
         {
           "word": "shark",
@@ -367,7 +411,8 @@
           "sentence": "The shark is swimming in the sea.",
           "sentence_translate": "Акула плаває в морі.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:0615da18acf6d20c05e419ec04ca3411"
         },
         {
           "word": "snail",
@@ -375,7 +420,8 @@
           "sentence": "The snail is on a leaf.",
           "sentence_translate": "Равлик на листку.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:fdf8417302ffef190e933b2ab17e8dd6"
         },
         {
           "word": "whale",
@@ -383,7 +429,8 @@
           "sentence": "The whale is swimming in the sea.",
           "sentence_translate": "Кит плаває в морі.",
           "рівень": "A1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:0d66db14f9efda373eb120a4ccfb0f7b"
         },
         {
           "word": "shell",
@@ -391,7 +438,8 @@
           "sentence": "I found a shell on the beach.",
           "sentence_translate": "Я знайшов мушлю на пляжі.",
           "рівень": "A1",
-          "тема": "Природа"
+          "тема": "Природа",
+          "id": "builtin:0eca8c8aafd94378561d815819b3db1e"
         }
       ]
     },
@@ -404,7 +452,8 @@
           "sentence": "A small beetle is crawling on the leaf.",
           "sentence_translate": "Маленький жук повзе по листку.",
           "рівень": "A2",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:6a71c356bc8b03d42dc329ac55fd1973"
         },
         {
           "word": "butterfly",
@@ -412,7 +461,8 @@
           "sentence": "A colourful butterfly landed on the flower.",
           "sentence_translate": "Барвистий метелик сів на квітку.",
           "рівень": "A2",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:31fb3ba609446c04d3fbcbd2ecd77a18"
         },
         {
           "word": "camel",
@@ -420,7 +470,8 @@
           "sentence": "The camel walks across the desert.",
           "sentence_translate": "Верблюд іде через пустелю.",
           "рівень": "A2",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:cf14a09e27142da094ba8d94764ccc1e"
         },
         {
           "word": "creature",
@@ -428,7 +479,8 @@
           "sentence": "We saw a strange sea creature in the film.",
           "sentence_translate": "У фільмі ми побачили дивну морську істоту.",
           "рівень": "A2",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:3c787aaf8e6405bea15716acab2c35e2"
         },
         {
           "word": "dinosaur",
@@ -436,7 +488,8 @@
           "sentence": "We saw a dinosaur skeleton at the museum.",
           "sentence_translate": "У музеї ми побачили скелет динозавра.",
           "рівень": "A2",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:9d4a0797999bbbcf7a4fc8111859cfd9"
         },
         {
           "word": "eagle",
@@ -444,7 +497,8 @@
           "sentence": "An eagle is flying above the mountains.",
           "sentence_translate": "Над горами летить орел.",
           "рівень": "A2",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:f2f27afc2fd8af2824a349a6ca2decca"
         },
         {
           "word": "extinct",
@@ -452,7 +506,8 @@
           "sentence": "Many animals from the past are now extinct.",
           "sentence_translate": "Багато тварин, які жили в минулому, тепер вимерли.",
           "рівень": "A2",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:4e2ca5dbaae61f1d0da8e0b97529db8f"
         },
         {
           "word": "fur",
@@ -460,7 +515,8 @@
           "sentence": "The rabbit has soft white fur.",
           "sentence_translate": "У кролика м’яке біле хутро.",
           "рівень": "A2",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:44bc50bee9608080765b9ce501190cb2"
         },
         {
           "word": "furry",
@@ -468,7 +524,8 @@
           "sentence": "We saw a small furry animal in the garden.",
           "sentence_translate": "Ми побачили в саду маленьку пухнасту тварину.",
           "рівень": "A2",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:ce0429eeae4b5069e1842496ac4beb7c"
         },
         {
           "word": "insect",
@@ -476,7 +533,8 @@
           "sentence": "A butterfly is an insect.",
           "sentence_translate": "Метелик — це комаха.",
           "рівень": "A2",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:4e05e9084996d79d5570efab2ec8cb6f"
         },
         {
           "word": "nest",
@@ -484,7 +542,8 @@
           "sentence": "The birds built a nest in the tree.",
           "sentence_translate": "Птахи звили гніздо на дереві.",
           "рівень": "A2",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:9bc834dc1456cfd1a5b921e464a8ebc2"
         },
         {
           "word": "octopus",
@@ -492,7 +551,8 @@
           "sentence": "An octopus has eight arms.",
           "sentence_translate": "У восьминога вісім щупалець.",
           "рівень": "A2",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:844ad70d86c0655f87819c1f2a205b98"
         },
         {
           "word": "swan",
@@ -500,7 +560,8 @@
           "sentence": "A white swan is swimming on the lake.",
           "sentence_translate": "По озеру пливе білий лебідь.",
           "рівень": "A2",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:617fc4348270e7c837bff5045dc49553"
         },
         {
           "word": "tortoise",
@@ -508,7 +569,8 @@
           "sentence": "Our tortoise likes eating lettuce.",
           "sentence_translate": "Наша черепаха любить їсти салатне листя.",
           "рівень": "A2",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:3946d06cfe34c578cf3bc1b1fb798761"
         },
         {
           "word": "wild",
@@ -516,7 +578,8 @@
           "sentence": "Wild animals need safe places to live.",
           "sentence_translate": "Диким тваринам потрібні безпечні місця для життя.",
           "рівень": "A2",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:35d5655776bf5c0bbdd52e88bdd6349d"
         },
         {
           "word": "wing",
@@ -524,7 +587,8 @@
           "sentence": "The bird has a broken wing.",
           "sentence_translate": "У птаха зламане крило.",
           "рівень": "A2",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:0e1365ffd6a29dc88b5782581c3fb260"
         }
       ]
     },
@@ -537,7 +601,8 @@
           "sentence": "An ant was carrying a tiny piece of food.",
           "sentence_translate": "Мураха несла крихітний шматочок їжі.",
           "рівень": "B1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:5c5b6e774608e461c4e5252497dea6e7"
         },
         {
           "word": "bull",
@@ -545,7 +610,8 @@
           "sentence": "The farmer kept the bull in a separate field.",
           "sentence_translate": "Фермер тримав бика на окремому пасовищі.",
           "рівень": "B1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:235e38e1a2ddeac2be6934418a713884"
         },
         {
           "word": "calf",
@@ -553,7 +619,8 @@
           "sentence": "The calf stayed close to its mother in the field.",
           "sentence_translate": "Теля трималося біля матері на пасовищі.",
           "рівень": "B1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:ff29410a87222ac3b98b4ba7d1c2f79f"
         },
         {
           "word": "cattle",
@@ -561,7 +628,8 @@
           "sentence": "The farmer keeps cattle in the field near the river.",
           "sentence_translate": "Фермер тримає худобу на пасовищі біля річки.",
           "рівень": "B1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:66282fe6377cdd3cd7b1066a06bb243c"
         },
         {
           "word": "female",
@@ -569,7 +637,8 @@
           "sentence": "The female bird stays near the nest.",
           "sentence_translate": "Самиця птаха тримається біля гнізда.",
           "рівень": "B1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:af448e18bad09e03885e54281f25da0e"
         },
         {
           "word": "hunt",
@@ -577,7 +646,8 @@
           "sentence": "Owls usually hunt at night.",
           "sentence_translate": "Сови зазвичай полюють уночі.",
           "рівень": "B1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:1cf03c925fc1d3861b7950cfd892ce6f"
         },
         {
           "word": "male",
@@ -585,7 +655,8 @@
           "sentence": "The male bird has brighter feathers than the female.",
           "sentence_translate": "Самець птаха має яскравіше пір’я, ніж самиця.",
           "рівень": "B1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:d53a7cc87b01fc7fad55566e22f3a4cf"
         },
         {
           "word": "mosquito",
@@ -593,7 +664,8 @@
           "sentence": "We closed the windows to keep mosquitoes out.",
           "sentence_translate": "Ми зачинили вікна, щоб не впускати комарів.",
           "рівень": "B1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:259d9e4fabc4a783c5dda61c3e41aa87"
         },
         {
           "word": "pig",
@@ -601,7 +673,8 @@
           "sentence": "The farmer keeps pigs in a large field.",
           "sentence_translate": "Фермер тримає свиней на великій ділянці.",
           "рівень": "B1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:8dc0eda17900f79a127cbd98bd6a4d67"
         },
         {
           "word": "species",
@@ -609,7 +682,8 @@
           "sentence": "This island is home to several rare species of bird.",
           "sentence_translate": "На цьому острові живе кілька рідкісних видів птахів.",
           "рівень": "B1",
-          "тема": "Тварини"
+          "тема": "Тварини",
+          "id": "builtin:cbace24eab31a522d906ed31447a5031"
         },
         {
           "word": "attack",
@@ -617,7 +691,8 @@
           "sentence": "The dog may attack if it feels threatened.",
           "sentence_translate": "Собака може напасти, якщо відчує загрозу.",
           "рівень": "B1",
-          "тема": "Безпека"
+          "тема": "Безпека",
+          "id": "builtin:5eebebf0cfdd24c7717cee3be6014ffb"
         }
       ]
     }

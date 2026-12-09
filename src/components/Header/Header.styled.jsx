@@ -2,6 +2,7 @@ import styled from 'styled-components';
 import { tokens as t } from '../../designTokens';
 
 export const HeaderWrapper = styled.header`
+  padding-top: var(--safe-top, 0px);
   background: ${t.color.brand};
   color: ${t.color.brandText};
   border-bottom: 1px solid ${t.color.border};
@@ -18,7 +19,7 @@ export const Navigation = styled.nav`
   @media (max-width: 1023px) { gap: ${t.space.md}; padding: ${t.space.lg}; }
   @media (max-width: 767px) {
     min-height: 56px; gap: ${t.space.sm}; flex-wrap: nowrap;
-    padding: max(10px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) 10px max(16px, env(safe-area-inset-left));
+    padding: 10px 16px;
   }
 `;
 export const Brand = styled.div`

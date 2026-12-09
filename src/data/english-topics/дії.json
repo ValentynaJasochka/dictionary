@@ -24,7 +24,8 @@
           "sentence": "I want to be a teacher.",
           "sentence_translate": "Я хочу бути вчителем.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:cd7d6a272c7e4d8b9e568814f4f03f80"
         },
         {
           "word": "can",
@@ -32,7 +33,8 @@
           "sentence": "I can swim.",
           "sentence_translate": "Я вмію плавати.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:c423d3144996407138a1e99430e3f4fc"
         },
         {
           "word": "do",
@@ -40,7 +42,8 @@
           "sentence": "I do my homework after school.",
           "sentence_translate": "Я роблю домашнє завдання після школи.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:a50ae06db1a571962be321c5574fd64b"
         },
         {
           "word": "find",
@@ -48,7 +51,8 @@
           "sentence": "I cannot find my bag.",
           "sentence_translate": "Я не можу знайти свою сумку.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:dd18c1dc1060bb0c91109b50277bb49f"
         },
         {
           "word": "get",
@@ -56,7 +60,8 @@
           "sentence": "I get presents on my birthday.",
           "sentence_translate": "Я отримую подарунки на день народження.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:ed455224eb11da39740963d99e95d811"
         },
         {
           "word": "give",
@@ -64,7 +69,8 @@
           "sentence": "Please give me the red pen.",
           "sentence_translate": "Будь ласка, дай мені червону ручку.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:fcbed1de98181a5df1c9b06fb398ff2a"
         },
         {
           "word": "have got",
@@ -72,7 +78,8 @@
           "sentence": "I have got a new bike.",
           "sentence_translate": "У мене є новий велосипед.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:0124802e4867668957161be5f7d6df16"
         },
         {
           "word": "have",
@@ -80,7 +87,8 @@
           "sentence": "We have lunch at one.",
           "sentence_translate": "Ми обідаємо о першій.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:11b3f07a757b4dc6e727d1310039a283"
         },
         {
           "word": "hold",
@@ -88,7 +96,8 @@
           "sentence": "Please hold my bag.",
           "sentence_translate": "Будь ласка, потримай мою сумку.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:ff2af4b86645b295865564e05467471d"
         },
         {
           "word": "look at",
@@ -96,7 +105,8 @@
           "sentence": "Look at this beautiful bird.",
           "sentence_translate": "Подивись на цього гарного птаха.",
           "рівень": "A1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:2a25c8c969fd297d4ec1fd43c2a4b6d1"
         },
         {
           "word": "look",
@@ -104,7 +114,8 @@
           "sentence": "Look! There is a rainbow!",
           "sentence_translate": "Дивись! Там веселка!",
           "рівень": "A1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:51b0b73918b8c334cbeca27948ed77ee"
         },
         {
           "word": "make",
@@ -112,7 +123,8 @@
           "sentence": "Let’s make a paper boat.",
           "sentence_translate": "Давай зробимо паперовий човен.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:3b012b3fc1a6bbcbdd0822ec0aa05e20"
         },
         {
           "word": "point",
@@ -120,7 +132,8 @@
           "sentence": "Point to the red balloon.",
           "sentence_translate": "Покажи пальцем на червону кульку.",
           "рівень": "A1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:6bd90fbd577155523b97d30e0631ef80"
         },
         {
           "word": "put",
@@ -128,7 +141,8 @@
           "sentence": "Put your book on the desk.",
           "sentence_translate": "Поклади книжку на парту.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:f2a327cbc52cd15019504a2b43ca6c45"
         },
         {
           "word": "see",
@@ -136,7 +150,8 @@
           "sentence": "I can see a bird in the tree.",
           "sentence_translate": "Я бачу птаха на дереві.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:9dbd890684314b3db7d8e5d8f2fed5aa"
         },
         {
           "word": "sit",
@@ -144,7 +159,8 @@
           "sentence": "Please sit next to me.",
           "sentence_translate": "Будь ласка, сядь поруч зі мною.",
           "рівень": "A1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:465746b7438a3850d2b9c4dde475f8d8"
         },
         {
           "word": "stand",
@@ -152,7 +168,8 @@
           "sentence": "Please stand next to the door.",
           "sentence_translate": "Будь ласка, стань біля дверей.",
           "рівень": "A1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:45c79292f37216bb78536947b65368e9"
         },
         {
           "word": "start",
@@ -160,7 +177,8 @@
           "sentence": "We start school at nine.",
           "sentence_translate": "Наші заняття в школі починаються о дев’ятій.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:cb427423ab08f75e21671729ccdeb61e"
         },
         {
           "word": "stop",
@@ -168,7 +186,8 @@
           "sentence": "Please stop talking.",
           "sentence_translate": "Будь ласка, припини розмовляти.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:7622e687da8e8116907af078236f5787"
         },
         {
           "word": "try",
@@ -176,7 +195,8 @@
           "sentence": "Can I try this game?",
           "sentence_translate": "Можна мені спробувати цю гру?",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:8a0066f70715cc9d02858cc9f7356b0c"
         },
         {
           "word": "want",
@@ -184,7 +204,8 @@
           "sentence": "I want a glass of water.",
           "sentence_translate": "Я хочу склянку води.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:bcb827568086d83f5382621f1c32fa40"
         },
         {
           "word": "bring",
@@ -192,7 +213,8 @@
           "sentence": "Please bring your book to school.",
           "sentence_translate": "Будь ласка, принеси свою книжку до школи.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:e8ab3d37f8af42c10b8ee4597c27338b"
         },
         {
           "word": "carry",
@@ -200,7 +222,8 @@
           "sentence": "Can you carry this box?",
           "sentence_translate": "Можеш понести цю коробку?",
           "рівень": "A1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:200eac688097e829405444ec74a9d65e"
         },
         {
           "word": "drop",
@@ -208,7 +231,8 @@
           "sentence": "Do not drop the glass.",
           "sentence_translate": "Не впусти склянку.",
           "рівень": "A1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:f38419cf58d30bdfee975cbf9df99ab1"
         },
         {
           "word": "look for",
@@ -216,7 +240,8 @@
           "sentence": "I am looking for my keys.",
           "sentence_translate": "Я шукаю свої ключі.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:88b60eec1ab49f182278c3e197cb65a6"
         },
         {
           "word": "lose",
@@ -224,7 +249,8 @@
           "sentence": "Do not lose your ticket.",
           "sentence_translate": "Не загуби свій квиток.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:938d04daa709bd69c4d31cdd20416cce"
         },
         {
           "word": "move",
@@ -232,7 +258,8 @@
           "sentence": "Please move your chair closer to the table.",
           "sentence_translate": "Будь ласка, посунь свій стілець ближче до столу.",
           "рівень": "A1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:bebe82df4e7019f4b6392677b207c41a"
         },
         {
           "word": "need",
@@ -240,7 +267,8 @@
           "sentence": "I need a new pencil.",
           "sentence_translate": "Мені потрібен новий олівець.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:002bddf1b24e7920a02fd29ccc7b7e36"
         },
         {
           "word": "take",
@@ -248,7 +276,8 @@
           "sentence": "Take your umbrella with you.",
           "sentence_translate": "Візьми із собою парасольку.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:5c3f4b7aa48902ba650aaf0b70b373f8"
         },
         {
           "word": "wait",
@@ -256,7 +285,8 @@
           "sentence": "Please wait for me at the door.",
           "sentence_translate": "Будь ласка, почекай мене біля дверей.",
           "рівень": "A1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:e386474b9a8388637ea7bcad6bf830a6"
         },
         {
           "word": "hide",
@@ -264,7 +294,8 @@
           "sentence": "The kitten likes to hide under the bed.",
           "sentence_translate": "Кошеня любить ховатися під ліжком.",
           "рівень": "A1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:78e457ec0d0f4e43858d52cbff195b9a"
         },
         {
           "word": "fall",
@@ -272,7 +303,8 @@
           "sentence": "Leaves fall from the trees in autumn.",
           "sentence_translate": "Восени листя падає з дерев.",
           "рівень": "A1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:258e0484ee8bd156caf8db905de018cb"
         },
         {
           "word": "quickly",
@@ -280,7 +312,8 @@
           "sentence": "The rabbit runs quickly.",
           "sentence_translate": "Кролик швидко бігає.",
           "рівень": "A1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:f345bac66ffda21a9018bf457697dc3e"
         },
         {
           "word": "slowly",
@@ -288,7 +321,8 @@
           "sentence": "Please walk slowly on the ice.",
           "sentence_translate": "Будь ласка, йди повільно по льоду.",
           "рівень": "A1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:e57fa38f1ee840014e330fe12d30d153"
         },
         {
           "word": "listen",
@@ -296,7 +330,8 @@
           "sentence": "Please listen to the teacher.",
           "sentence_translate": "Будь ласка, слухай учителя.",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:db887e7139aa113a6fdea0f08aaecf00"
         },
         {
           "word": "show",
@@ -304,7 +339,8 @@
           "sentence": "Please show me your drawing.",
           "sentence_translate": "Будь ласка, покажи мені свій малюнок.",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:c20c9cb3bdea678e804f5cb16858c91d"
         },
         {
           "word": "shout",
@@ -312,7 +348,8 @@
           "sentence": "Please do not shout in the classroom.",
           "sentence_translate": "Будь ласка, не кричи в класній кімнаті.",
           "рівень": "A1",
-          "тема": "Спілкування"
+          "тема": "Спілкування",
+          "id": "builtin:3c4a78604ece7325ef851773d847b67a"
         }
       ]
     },
@@ -325,7 +362,8 @@
           "sentence": "The film will begin at seven.",
           "sentence_translate": "Фільм почнеться о сьомій.",
           "рівень": "A2",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:b6d07123e71e2305332f5aeee4512922"
         },
         {
           "word": "borrow",
@@ -333,7 +371,8 @@
           "sentence": "Can I borrow your dictionary?",
           "sentence_translate": "Можна позичити в тебе словник?",
           "рівень": "A2",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:43ed8416f6ef43a3f8988af06a1896f2"
         },
         {
           "word": "break",
@@ -341,7 +380,8 @@
           "sentence": "Be careful not to break the glass.",
           "sentence_translate": "Будь обережний, щоб не розбити склянку.",
           "рівень": "A2",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:a7a01ac499a41090f1d0c314f3b1d118"
         },
         {
           "word": "end",
@@ -349,7 +389,8 @@
           "sentence": "The lesson ends at three.",
           "sentence_translate": "Урок закінчується о третій.",
           "рівень": "A2",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:e14a8a1e43b3081295a8e0bf1b30e86d"
         },
         {
           "word": "finish",
@@ -357,7 +398,8 @@
           "sentence": "I will finish my homework before dinner.",
           "sentence_translate": "Я закінчу домашнє завдання до вечері.",
           "рівень": "A2",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:1e36e3772997b31cdd05bf8539df2f61"
         },
         {
           "word": "keep",
@@ -365,7 +407,8 @@
           "sentence": "I keep my favourite photos in a box.",
           "sentence_translate": "Я зберігаю улюблені фотографії в коробці.",
           "рівень": "A2",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:994072946856b98cb9e6e9fff0fa43ef"
         },
         {
           "word": "let",
@@ -373,7 +416,8 @@
           "sentence": "My parents let me play outside after lunch.",
           "sentence_translate": "Батьки дозволяють мені гратися надворі після обіду.",
           "рівень": "A2",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:f72fb1536e00db9a4d07c35d5e793355"
         },
         {
           "word": "lie",
@@ -381,7 +425,8 @@
           "sentence": "I like to lie on the grass and watch the clouds.",
           "sentence_translate": "Я люблю лежати на траві й дивитися на хмари.",
           "рівень": "A2",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:d1d7020ef24ad33ea17bc57763e1515f"
         },
         {
           "word": "lift",
@@ -389,7 +434,8 @@
           "sentence": "Can you help me lift this box?",
           "sentence_translate": "Можеш допомогти мені підняти цю коробку?",
           "рівень": "A2",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:b95b96123f72068287724a1063e4c512"
         },
         {
           "word": "pull",
@@ -397,7 +443,8 @@
           "sentence": "Pull the door to open it.",
           "sentence_translate": "Потягни двері на себе, щоб відчинити їх.",
           "рівень": "A2",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:a0c087c8b8a475358a8f91236de0a0cd"
         },
         {
           "word": "push",
@@ -405,7 +452,8 @@
           "sentence": "Push the button to start the machine.",
           "sentence_translate": "Натисни кнопку, щоб запустити апарат.",
           "рівень": "A2",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:fc3d07de3e849c2c4f62b0e1aa94b2a2"
         },
         {
           "word": "search",
@@ -413,7 +461,8 @@
           "sentence": "We searched the garden for the missing kitten.",
           "sentence_translate": "Ми обшукали сад у пошуках зниклого кошеняти.",
           "рівень": "A2",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:18149a6d82e89563b6ceb6e2437363e4"
         },
         {
           "word": "touch",
@@ -421,7 +470,8 @@
           "sentence": "Do not touch the hot oven.",
           "sentence_translate": "Не торкайся гарячої духовки.",
           "рівень": "A2",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:62f3f70b1f9324589a7db3f0bafc256d"
         },
         {
           "word": "appear",
@@ -429,7 +479,8 @@
           "sentence": "Stars appear in the sky at night.",
           "sentence_translate": "Уночі на небі з’являються зорі.",
           "рівень": "A2",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:c2a344a2c3b9e3a7ceb212e930fe4e4a"
         },
         {
           "word": "disappear",
@@ -437,7 +488,8 @@
           "sentence": "The sun disappeared behind a cloud.",
           "sentence_translate": "Сонце зникло за хмарою.",
           "рівень": "A2",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:33bcb6bf29f6854f67f5b9d9b4b00526"
         },
         {
           "word": "turn off",
@@ -445,7 +497,8 @@
           "sentence": "Please turn off the light before you leave.",
           "sentence_translate": "Будь ласка, вимкни світло перед виходом.",
           "рівень": "A2",
-          "тема": "Техніка та пристрої"
+          "тема": "Техніка та пристрої",
+          "id": "builtin:515dfefa0b6f07ea5cdc7d40359041ef"
         },
         {
           "word": "turn on",
@@ -453,7 +506,8 @@
           "sentence": "Can you turn on the radio?",
           "sentence_translate": "Можеш увімкнути радіо?",
           "рівень": "A2",
-          "тема": "Техніка та пристрої"
+          "тема": "Техніка та пристрої",
+          "id": "builtin:dab3a376d795dc68bcf56319c766cc9e"
         },
         {
           "word": "hear",
@@ -461,7 +515,8 @@
           "sentence": "Can you hear the birds singing?",
           "sentence_translate": "Ти чуєш, як співають птахи?",
           "рівень": "A2",
-          "тема": "Сприйняття"
+          "тема": "Сприйняття",
+          "id": "builtin:76e51b0bbbeb93b7c17dcdfddd0d7d55"
         },
         {
           "word": "smell",
@@ -469,7 +524,8 @@
           "sentence": "The flowers smell lovely.",
           "sentence_translate": "Квіти чудово пахнуть.",
           "рівень": "A2",
-          "тема": "Сприйняття"
+          "тема": "Сприйняття",
+          "id": "builtin:af92e6f7e1036b44bdf34f7d41d5af2c"
         },
         {
           "word": "whistle",
@@ -477,7 +533,8 @@
           "sentence": "Can you whistle a tune?",
           "sentence_translate": "Ти вмієш насвистувати мелодію?",
           "рівень": "A2",
-          "тема": "Звуки"
+          "тема": "Звуки",
+          "id": "builtin:977b962f2bd339fcd26114cd31238ea3"
         },
         {
           "word": "happen",
@@ -485,7 +542,8 @@
           "sentence": "What happened at school today?",
           "sentence_translate": "Що сталося сьогодні в школі?",
           "рівень": "A2",
-          "тема": "Події"
+          "тема": "Події",
+          "id": "builtin:48ac89e9a2619730310c8ca34965e12d"
         }
       ]
     },
@@ -498,7 +556,8 @@
           "sentence": "She became interested in science at school.",
           "sentence_translate": "Вона зацікавилася наукою в школі.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:fdd6f74ee43de2ff66da2aac9aef2304"
         },
         {
           "word": "carry on",
@@ -506,7 +565,8 @@
           "sentence": "We carried on walking despite the rain.",
           "sentence_translate": "Ми продовжили йти попри дощ.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:fdbf3c1902d6bc2798764215e61aea3d"
         },
         {
           "word": "come",
@@ -514,7 +574,8 @@
           "sentence": "Would you like to come to dinner on Friday?",
           "sentence_translate": "Хочеш прийти на вечерю в п’ятницю?",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:ef082bfa2a36f3c69927a1ec75d5f42b"
         },
         {
           "word": "continue",
@@ -522,7 +583,8 @@
           "sentence": "We continued our journey after a short break.",
           "sentence_translate": "Ми продовжили подорож після короткої перерви.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:b7da8977a42afb480decdf2dfcc9fd1e"
         },
         {
           "word": "exist",
@@ -530,7 +592,8 @@
           "sentence": "Many animals that once lived here no longer exist.",
           "sentence_translate": "Багато тварин, які колись тут жили, більше не існують.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:3e994c7cf65c1a71610b7e56ad2698b1"
         },
         {
           "word": "give back",
@@ -538,7 +601,8 @@
           "sentence": "Please give back the books you borrowed.",
           "sentence_translate": "Будь ласка, поверни книжки, які ти позичив.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:885e1e9e467de455f806c1ea8b987f4b"
         },
         {
           "word": "go on",
@@ -546,7 +610,8 @@
           "sentence": "Please go on with your explanation.",
           "sentence_translate": "Будь ласка, продовжуй своє пояснення.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:2ec90da8c7f0decb2a8f5ab22b952723"
         },
         {
           "word": "grab",
@@ -554,7 +619,8 @@
           "sentence": "I grabbed my bag and ran to catch the bus.",
           "sentence_translate": "Я схопив сумку й побіг, щоб встигнути на автобус.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:beab261faf0c9667b70a4cf1881176ee"
         },
         {
           "word": "hand",
@@ -562,7 +628,8 @@
           "sentence": "Please hand me the map so I can check the route.",
           "sentence_translate": "Будь ласка, передай мені карту, щоб я міг перевірити маршрут.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:11e9b41f49072c8da036576d9afba044"
         },
         {
           "word": "hang",
@@ -570,7 +637,8 @@
           "sentence": "Hang your coat on the hook by the door.",
           "sentence_translate": "Повісь пальто на гачок біля дверей.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:d3e7fa40a463585bda889ef4c58b7351"
         },
         {
           "word": "keep in",
@@ -578,7 +646,8 @@
           "sentence": "We kept the children in because the weather was terrible.",
           "sentence_translate": "Ми залишили дітей удома, бо погода була жахливою.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:355287a4d2d1ceff0a375b22f4a0537c"
         },
         {
           "word": "leave",
@@ -586,7 +655,8 @@
           "sentence": "Please leave a message if I do not answer.",
           "sentence_translate": "Будь ласка, залиш повідомлення, якщо я не відповім.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:793a2c828aa14718ac75263ae358d703"
         },
         {
           "word": "lend",
@@ -594,7 +664,8 @@
           "sentence": "Could you lend me your umbrella until tomorrow?",
           "sentence_translate": "Можеш позичити мені парасольку до завтра?",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:896b99d2fae3a33e227bf82938094d2e"
         },
         {
           "word": "pause",
@@ -602,7 +673,8 @@
           "sentence": "She paused for a moment before answering.",
           "sentence_translate": "Вона на мить замовкла, перш ніж відповісти.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:1174e69a93d48017de9ac4c2b3b4900e"
         },
         {
           "word": "receive",
@@ -610,7 +682,8 @@
           "sentence": "You will receive an email confirming your booking.",
           "sentence_translate": "Ти отримаєш електронного листа з підтвердженням бронювання.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:ff9743295c00d6ff1fb5592a1f3e4892"
         },
         {
           "word": "remain",
@@ -618,7 +691,8 @@
           "sentence": "Please remain seated until the plane has stopped.",
           "sentence_translate": "Будь ласка, залишайся на місці, доки літак не зупиниться.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:705f38d5224a82ceeddf188525c5fe00"
         },
         {
           "word": "sit down",
@@ -626,7 +700,8 @@
           "sentence": "Please sit down while I check your reservation.",
           "sentence_translate": "Будь ласка, сядь, поки я перевірю твоє бронювання.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:5e8488a50b4fceb2e7628f26ca5ecee0"
         },
         {
           "word": "stay behind",
@@ -634,7 +709,8 @@
           "sentence": "A few students stayed behind to ask questions.",
           "sentence_translate": "Кілька учнів залишилися після інших, щоб поставити запитання.",
           "рівень": "B1",
-          "тема": "Основні дієслова"
+          "тема": "Основні дієслова",
+          "id": "builtin:c9b9bb87be6a6305864b5878ed832478"
         },
         {
           "word": "step forward/back(wards)/out",
@@ -642,7 +718,8 @@
           "sentence": "Please step forward when your name is called.",
           "sentence_translate": "Будь ласка, зроби крок уперед, коли назвуть твоє ім’я.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:2c58e270598cb8c1eec8c85b6a9e64db"
         },
         {
           "word": "step over/in/on/out of (sth)",
@@ -650,7 +727,8 @@
           "sentence": "Be careful when you step over the cable.",
           "sentence_translate": "Будь обережний, коли переступаєш через кабель.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:9309ea3a8051658883dc9b1278e5a636"
         },
         {
           "word": "tear",
@@ -658,7 +736,8 @@
           "sentence": "Be careful not to tear the page.",
           "sentence_translate": "Будь обережний, щоб не порвати сторінку.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:370fb3e4afda6baa9ca2af878951876d"
         },
         {
           "word": "bite",
@@ -666,7 +745,8 @@
           "sentence": "Be careful, because that dog may bite.",
           "sentence_translate": "Будь обережний, бо той собака може вкусити.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:33114ded2d93dbe373449627192d3b1e"
         },
         {
           "word": "bury",
@@ -674,7 +754,8 @@
           "sentence": "The dog tried to bury a bone in the garden.",
           "sentence_translate": "Собака намагався закопати кістку в саду.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:a891634d1539221aaf4e5c3c662a74b5"
         },
         {
           "word": "escape",
@@ -682,7 +763,8 @@
           "sentence": "The cat managed to escape through an open window.",
           "sentence_translate": "Котові вдалося втекти через відчинене вікно.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:aed9a9e6bc2a5ce71522214a46e007f1"
         },
         {
           "word": "get down",
@@ -690,7 +772,8 @@
           "sentence": "The cat climbed the tree but could not get down.",
           "sentence_translate": "Кіт виліз на дерево, але не зміг спуститися.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:2d35d6f9a2e0d978315e51850881a47f"
         },
         {
           "word": "float",
@@ -698,7 +781,8 @@
           "sentence": "The empty bottle floated on the surface of the lake.",
           "sentence_translate": "Порожня пляшка плавала на поверхні озера.",
           "рівень": "B1",
-          "тема": "Рух і дії"
+          "тема": "Рух і дії",
+          "id": "builtin:fffb1ff2fea6db334a010c9f19ddb40a"
         },
         {
           "word": "delete",
@@ -706,7 +790,8 @@
           "sentence": "Do not delete the file until you have saved a copy.",
           "sentence_translate": "Не видаляй файл, доки не збережеш копію.",
           "рівень": "B1",
-          "тема": "Техніка та пристрої"
+          "тема": "Техніка та пристрої",
+          "id": "builtin:b115231d34819f2de4ba8905caf65bfb"
         },
         {
           "word": "dial",
@@ -714,7 +799,8 @@
           "sentence": "Dial the number shown on the screen.",
           "sentence_translate": "Набери номер, показаний на екрані.",
           "рівень": "B1",
-          "тема": "Техніка та пристрої"
+          "тема": "Техніка та пристрої",
+          "id": "builtin:aebdbd2c623d6081d7ee63529c416dd5"
         },
         {
           "word": "dial up",
@@ -722,7 +808,8 @@
           "sentence": "The old computer had to dial up to connect to the internet.",
           "sentence_translate": "Старому комп’ютеру доводилося підключатися до інтернету через телефонну лінію.",
           "рівень": "B1",
-          "тема": "Техніка та пристрої"
+          "тема": "Техніка та пристрої",
+          "id": "builtin:0b31bdd52ef1522de93574d6401b7bf2"
         },
         {
           "word": "handle",
@@ -730,7 +817,8 @@
           "sentence": "She knows how to handle difficult situations calmly.",
           "sentence_translate": "Вона знає, як спокійно справлятися зі складними ситуаціями.",
           "рівень": "B1",
-          "тема": "Здібності"
+          "тема": "Здібності",
+          "id": "builtin:42fa2a62ea50ad34c5a3e96f5347f464"
         },
         {
           "word": "manage",
@@ -738,7 +826,8 @@
           "sentence": "We managed to catch the last train.",
           "sentence_translate": "Нам вдалося встигнути на останній поїзд.",
           "рівень": "B1",
-          "тема": "Здібності"
+          "тема": "Здібності",
+          "id": "builtin:859f7150dcfecfc685e5f99d5fca9581"
         },
         {
           "word": "glance",
@@ -746,7 +835,8 @@
           "sentence": "She glanced at her watch before answering.",
           "sentence_translate": "Вона глянула на годинник, перш ніж відповісти.",
           "рівень": "B1",
-          "тема": "Сприйняття"
+          "тема": "Сприйняття",
+          "id": "builtin:ccd542b16cc35b5f4ccb9406892e5045"
         },
         {
           "word": "notice",
@@ -754,7 +844,8 @@
           "sentence": "I noticed a mistake in the timetable.",
           "sentence_translate": "Я помітив помилку в розкладі.",
           "рівень": "B1",
-          "тема": "Сприйняття"
+          "тема": "Сприйняття",
+          "id": "builtin:4be533e2c2fe4bbec6a827a6abca56ac"
         },
         {
           "word": "recognise",
@@ -762,7 +853,8 @@
           "sentence": "I recognised her voice immediately.",
           "sentence_translate": "Я відразу впізнав її голос.",
           "рівень": "B1",
-          "тема": "Сприйняття"
+          "тема": "Сприйняття",
+          "id": "builtin:1c3182145893a7c12c97a0d1d1dd4694"
         },
         {
           "word": "scream",
@@ -770,7 +862,8 @@
           "sentence": "We heard a scream from the next room.",
           "sentence_translate": "Ми почули крик із сусідньої кімнати.",
           "рівень": "B1",
-          "тема": "Звуки"
+          "тема": "Звуки",
+          "id": "builtin:d7bd10da59a5939a7783090cdb95e902"
         },
         {
           "word": "to suit",
@@ -778,7 +871,8 @@
           "sentence": "The morning class suits me better than the evening one.",
           "sentence_translate": "Ранкове заняття підходить мені краще, ніж вечірнє.",
           "рівень": "B1",
-          "тема": "Опис і оцінка"
+          "тема": "Опис і оцінка",
+          "id": "builtin:e81d522cc82a6150d5c26ce629085599"
         },
         {
           "word": "end up",
@@ -786,7 +880,8 @@
           "sentence": "We missed the bus and ended up taking a taxi.",
           "sentence_translate": "Ми пропустили автобус і зрештою поїхали на таксі.",
           "рівень": "B1",
-          "тема": "Події"
+          "тема": "Події",
+          "id": "builtin:0b3c093fbdeb946492e4952eeb8e43f5"
         },
         {
           "word": "run out",
@@ -794,7 +889,8 @@
           "sentence": "We ran out of milk, so I went to the shop.",
           "sentence_translate": "У нас закінчилося молоко, тому я пішов до магазину.",
           "рівень": "B1",
-          "тема": "Кількість і лічба"
+          "тема": "Кількість і лічба",
+          "id": "builtin:2d0421770f67d37a09764c68f758579f"
         },
         {
           "word": "show up",
@@ -802,7 +898,8 @@
           "sentence": "Only half the people showed up for the meeting.",
           "sentence_translate": "На зустріч прийшла лише половина людей.",
           "рівень": "B1",
-          "тема": "Події"
+          "тема": "Події",
+          "id": "builtin:acc018525df33ac1b4d8d60890a35e3f"
         },
         {
           "word": "take place",
@@ -810,7 +907,8 @@
           "sentence": "The ceremony will take place in the main hall.",
           "sentence_translate": "Церемонія відбудеться в головній залі.",
           "рівень": "B1",
-          "тема": "Події"
+          "тема": "Події",
+          "id": "builtin:1b7d1b017b315d98612cc9e2f3ca6183"
         },
         {
           "word": "turn up",
@@ -818,7 +916,8 @@
           "sentence": "He turned up late for the meeting.",
           "sentence_translate": "Він з’явився на зустріч із запізненням.",
           "рівень": "B1",
-          "тема": "Події"
+          "тема": "Події",
+          "id": "builtin:cc2cfe9d8e4ca8c25ede4728a318a7c4"
         }
       ]
     }
